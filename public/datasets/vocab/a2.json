@@ -35499,6 +35499,1549 @@
         "daily",
         "travel"
       ]
+    },
+    {
+      "id": "en-pdf-026",
+      "word": "area",
+      "phonetic": "/ˈɛriə/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bölge, alan",
+          "en": "a particular geographical region of indefinite boundary (usually serving some special purpose or distinguished by its people or culture or geography).",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "There are many parks in this area.",
+          "tr": "Bu bölgede çok sayıda park var.",
+          "highlight": "area",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The policy focuses on job creation in rural areas.",
+          "tr": "Politika, kırsal bölgelerde istihdam yaratılmasına odaklanıyor.",
+          "highlight": "areas",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "country"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "rural area",
+        "local area",
+        "area code"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "areas",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-027",
+      "word": "carrot",
+      "phonetic": "/ˈkɛrət/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "havuç",
+          "en": "deep orange edible root of the cultivated carrot plant.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Carrots are my favourite vegetable.",
+          "tr": "Havuç en sevdiğim sebzedir.",
+          "highlight": "Carrots",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "She cut a carrot into thin slices for the salad.",
+          "tr": "Salata için bir havucu ince dilimlere kesti.",
+          "highlight": "carrot",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "carrot juice",
+        "grated carrot",
+        "carrot cake"
+      ],
+      "relatedWords": [
+        "carroty"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "carrots",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-028",
+      "word": "dentist",
+      "phonetic": "/ˈdɛntɪst/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "diş hekimi",
+          "en": "a person qualified to practice dentistry.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "You should visit the dentist at least twice a year.",
+          "tr": "Diş hekimine yılda en az iki kez gitmelisiniz.",
+          "highlight": "dentist",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "My mother works as an assistant in a dentist's office.",
+          "tr": "Annem bir diş hekimi muayenehanesinde asistan olarak çalışıyor.",
+          "highlight": "dentist's",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "visit the dentist",
+        "dentist’s office",
+        "family dentist"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "dentists",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-029",
+      "word": "east",
+      "phonetic": "/ist/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "doğu",
+          "en": "the cardinal compass point that is at 90 degrees.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The sun rises in the east.",
+          "tr": "Güneş doğudan doğar.",
+          "highlight": "east",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Israel is in the Middle East.",
+          "tr": "İsrail Orta Doğu'dadır.",
+          "highlight": "East",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "eastward",
+        "orient"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "the Middle East",
+        "east of",
+        "face east"
+      ],
+      "relatedWords": [
+        "oriental"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "easts",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-030",
+      "word": "elephant",
+      "phonetic": "/ˈɛləfənt/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "fil",
+          "en": "five-toed pachyderm.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "fil Elephants have very big ears.",
+          "tr": "Fillerin çok büyük kulakları vardır.",
+          "highlight": "Elephants",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Lions and elephants live in Africa.",
+          "tr": "Aslanlar ve filler Afrika'da yaşar.",
+          "highlight": "elephants",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "wild elephant",
+        "elephant herd",
+        "baby elephant"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "elephants",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-031",
+      "word": "garage",
+      "phonetic": "/gərɑʒ/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "garaj, oto tamirhanesi",
+          "en": "an outbuilding (or part of a building) for housing automobiles.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Dad parks the car in the garage.",
+          "tr": "Babam arabayı garaja park eder.",
+          "highlight": "garage",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "He parked the car in the garage overnight.",
+          "tr": "Arabayı gece boyunca garajda park etti.",
+          "highlight": "garage",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "car garage",
+        "park in the garage",
+        "garage door"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "garages",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-032",
+      "word": "lake",
+      "phonetic": "/leɪk/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "göl",
+          "en": "a large area of water surrounded by land",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We had a picnic by the lake.",
+          "tr": "Gölün kenarında piknik yaptık.",
+          "highlight": "lake",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Have you ever swum in a lake?",
+          "tr": "Hiç gölde yüzdün mü?",
+          "highlight": "lake",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "pond",
+        "reservoir"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "by the lake",
+        "lake water",
+        "frozen lake"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "lakes",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-033",
+      "word": "lemon",
+      "phonetic": "/ˈlɛmən/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "limon",
+          "en": "yellow oval fruit with juicy acidic flesh.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I drink my tea with lemon.",
+          "tr": "Çayımı limonla içerim.",
+          "highlight": "lemon",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Squeeze the juice of one lemon over the salad.",
+          "tr": "Bir limonun suyunu salatanın üzerine sıkın.",
+          "highlight": "lemon",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "gamboge",
+        "maize"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "lemon juice",
+        "slice of lemon",
+        "lemon tree"
+      ],
+      "relatedWords": [
+        "lemony"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "lemons",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-034",
+      "word": "million",
+      "phonetic": "/ˈmɪljən/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "milyon",
+          "en": "the number that is represented as a one followed by 6 zeros.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "More than fifteen million people live in Istanbul.",
+          "tr": "İstanbul'da on beş milyondan fazla insan yaşıyor.",
+          "highlight": "million",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The company is worth over a million dollars.",
+          "tr": "Şirketin değeri bir milyon dolardan fazla.",
+          "highlight": "million",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "meg",
+        "billion",
+        "trillion"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "million people",
+        "million dollars",
+        "two million"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "millions",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-035",
+      "word": "onion",
+      "phonetic": "/ˈənjən/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "soğan",
+          "en": "bulbous plant having hollow leaves cultivated worldwide for its rounded edible bulb.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I don't like onions in my salad.",
+          "tr": "Salatamda soğan sevmem.",
+          "highlight": "onions",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Chop the onions finely and fry them in olive oil.",
+          "tr": "Soğanları ince ince doğrayıp zeytinyağında kavurun.",
+          "highlight": "onions",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "chop an onion",
+        "onion soup",
+        "red onion"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "onions",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-036",
+      "word": "part",
+      "phonetic": "/pɑrt/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "parça, kısım, bölüm",
+          "en": "something determined in relation to something that includes it.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The first part of the film was boring.",
+          "tr": "Filmin ilk kısmı sıkıcıydı.",
+          "highlight": "part",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Ten students took part in the race.",
+          "tr": "Yarışa on öğrenci katıldı.",
+          "highlight": "part",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "portion",
+        "component",
+        "constituent"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "part of",
+        "take part",
+        "important part"
+      ],
+      "relatedWords": [
+        "partial"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "parts",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-037",
+      "word": "pasta",
+      "phonetic": "/ˈpɑstə/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "makarna",
+          "en": "shaped and dried dough made from flour and water and sometimes egg.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We had pasta with tomato sauce for dinner.",
+          "tr": "Akşam yemeğinde domates soslu makarna yedik.",
+          "highlight": "pasta",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The pasta is served with a tomato and basil sauce.",
+          "tr": "Makarna domates ve fesleğenli sosla servis ediliyor.",
+          "highlight": "pasta",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "tomato pasta",
+        "pasta sauce",
+        "eat pasta"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "pastas",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-038",
+      "word": "police",
+      "phonetic": "/pəˈlis/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "polis, emniyet",
+          "en": "the force of policemen and officers.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The police helped the lost child.",
+          "tr": "Polis kaybolan çocuğa yardım etti.",
+          "highlight": "police",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Police are investigating the incident.",
+          "tr": "Polis olayı soruşturuyor.",
+          "highlight": "Police",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "law"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "police station",
+        "police officer",
+        "call the police"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "polices",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "'The police are...' denir; 'police' çoğul anlamlıdır ve tekil fiil kullanılmaz.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-039",
+      "word": "road",
+      "phonetic": "/roʊd/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yol, cadde",
+          "en": "an open way (generally public) for travel or transportation.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Be careful when you cross the road.",
+          "tr": "Yolu geçerken dikkatli ol.",
+          "highlight": "road",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The strike caused chaos on the roads.",
+          "tr": "Grev yollarda kaosa yol açtı.",
+          "highlight": "roads",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "route"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "main road",
+        "road accident",
+        "cross the road"
+      ],
+      "relatedWords": [
+        "route"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "roads",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-040",
+      "word": "slowly",
+      "phonetic": "/sˈloʊli/",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yavaşça, yavaş yavaş",
+          "en": "without speed (`slow' is sometimes used informally for `slowly').",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The glacier slides slowly down the valley.",
+          "tr": "Buzul vadiden aşağı yavaşça kayıyor.",
+          "highlight": "slowly",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The old man walked slowly with his back bent.",
+          "tr": "Yaşlı adam beli bükük bir şekilde yavaşça yürüyordu.",
+          "highlight": "slowly",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "slow",
+        "easy",
+        "tardily"
+      ],
+      "antonyms": [
+        "quickly"
+      ],
+      "collocations": [
+        "walk slowly",
+        "speak slowly",
+        "slowly but surely"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "adverb": {
+          "derivedFrom": "slow",
+          "position": "end"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "adverb",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-041",
+      "word": "south",
+      "phonetic": "/saʊθ/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güney",
+          "en": "the direction opposite to north; the compass point at 180 degrees",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The wind is blowing from the south.",
+          "tr": "Rüzgâr güneyden esiyor.",
+          "highlight": "south",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Birds fly south in winter.",
+          "tr": "Kuşlar kışın güneye uçar.",
+          "highlight": "south",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "southward"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "south of",
+        "travel south",
+        "southern wind"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "souths",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-042",
+      "word": "toothbrush",
+      "phonetic": "/ˈtuθbrəʃ/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "diş fırçası",
+          "en": "small brush; has long handle; used to clean teeth.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I need a new toothbrush.",
+          "tr": "Yeni bir diş fırçasına ihtiyacım var.",
+          "highlight": "toothbrush",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "I bought a soft toothbrush for my son.",
+          "tr": "Oğlum için yumuşak bir diş fırçası aldım.",
+          "highlight": "toothbrush",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "soft toothbrush",
+        "buy a toothbrush",
+        "toothbrush bristles"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "toothbrushes",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-043",
+      "word": "upstairs",
+      "phonetic": "/əpˈstɛrz/",
+      "level": "A2",
+      "partOfSpeech": "adverb",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "üst katta, yukarıya",
+          "en": "on or toward a higher floor of a building",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My bedroom is upstairs.",
+          "tr": "Yatak odam üst katta.",
+          "highlight": "upstairs",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The bedrooms are upstairs, next to the bathroom.",
+          "tr": "Yatak odaları üst katta, banyonun yanında.",
+          "highlight": "upstairs",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "downstairs"
+      ],
+      "collocations": [
+        "go upstairs",
+        "live upstairs",
+        "upstairs bedroom"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "adverb": {
+          "derivedFrom": null,
+          "position": "mid"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Zarf olarak kullanılır; 'go upstairs' (yukarı çıkmak) ifadesinde 'to' kullanılmaz.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "adverb",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-044",
+      "word": "west",
+      "phonetic": "/wɛst/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "batı",
+          "en": "the direction where the sun sets; the compass point at 270 degrees",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The sun sets in the west.",
+          "tr": "Güneş batıdan batar.",
+          "highlight": "west",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "We drove west along the coast for three hours.",
+          "tr": "Sahil boyunca batıya doğru üç saat araba sürdük.",
+          "highlight": "west",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "occident",
+        "westward"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "the West",
+        "west of",
+        "drive west"
+      ],
+      "relatedWords": [
+        "occidental"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "wests",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-045",
+      "word": "wine",
+      "phonetic": "/waɪn/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "şarap",
+          "en": "fermented juice (of grapes especially).",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Grapes are used to make wine.",
+          "tr": "Üzüm, şarap yapmak için kullanılır.",
+          "highlight": "wine",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Only sparkling wine from the Champagne region of France can legally be called champagne.",
+          "tr": "Yasal olarak yalnızca Fransa'nın Champagne bölgesinden gelen köpüklü şaraba şampanya denebilir.",
+          "highlight": "wine",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "vino"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "red wine",
+        "wine bottle",
+        "glass of wine"
+      ],
+      "relatedWords": [
+        "vinous",
+        "vinaceous",
+        "vinify"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "wines",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-046",
+      "word": "balcony",
+      "phonetic": "/ˈbælkəni/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "balkon",
+          "en": "a platform outside a building with a wall or rail around it",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "They had breakfast on the balcony overlooking the sea.",
+          "tr": "Kahvaltıyı denize bakan balkonda yaptılar.",
+          "highlight": "balcony",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The apartment has two bedrooms and a small balcony.",
+          "tr": "Dairenin iki yatak odası ve küçük bir balkonu var.",
+          "highlight": "balcony",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "veranda",
+        "terrace"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "small balcony",
+        "balcony door",
+        "on the balcony"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "balconies",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-047",
+      "word": "balloon",
+      "phonetic": "/bəˈlun/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "balon, sıcak hava balonu",
+          "en": "large tough nonrigid bag filled with gas or heated air.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We bought red balloons for the party.",
+          "tr": "Parti için kırmızı balonlar aldık.",
+          "highlight": "balloons",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "This balloon is full of gas.",
+          "tr": "Bu balon gazla dolu.",
+          "highlight": "balloon",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "hot-air balloon",
+        "blow up a balloon",
+        "party balloon"
+      ],
+      "relatedWords": [
+        "balloonist"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "balloons",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-048",
+      "word": "basket",
+      "phonetic": "/ˈbæskət/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sepet",
+          "en": "a container made of woven material, used for carrying things",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She carried a basket of fresh vegetables from the market.",
+          "tr": "Pazardan taze sebzelerle dolu bir sepet taşıdı.",
+          "highlight": "basket",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "She filled the basket with apples.",
+          "tr": "Sepeti elmalarla doldurdu.",
+          "highlight": "basket",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "container",
+        "hamper"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "shopping basket",
+        "basket of fruit",
+        "wicker basket"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "baskets",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-049",
+      "word": "beginner",
+      "phonetic": "/bɪˈgɪnər/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yeni başlayan, acemi",
+          "en": "someone new to a field or activity.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "This English course is for beginners.",
+          "tr": "Bu İngilizce kursu yeni başlayanlar için.",
+          "highlight": "beginners",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Even a beginner can learn this quickly.",
+          "tr": "Bir yeni başlayan bile bunu çabuk öğrenebilir.",
+          "highlight": "beginner",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "novice",
+        "tyro",
+        "tiro"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "beginner level",
+        "complete beginner",
+        "beginner course"
+      ],
+      "relatedWords": [
+        "begin",
+        "initiate",
+        "found"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "beginners",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-050",
+      "word": "blood",
+      "phonetic": "/bləd/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kan",
+          "en": "the red liquid that flows through the veins and arteries",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The nurse took some blood from my arm.",
+          "tr": "Hemşire kolumdan biraz kan aldı.",
+          "highlight": "blood",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The lungs supply the blood with oxygen.",
+          "tr": "Akciğerler kana oksijen sağlar.",
+          "highlight": "blood",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "blood pressure",
+        "high blood",
+        "high blood pressure"
+      ],
+      "relatedWords": [
+        "bloody"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "bloods",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Sayılamayan isimdir; 'a blood' denmez, 'some blood' denir.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
     }
   ]
 }

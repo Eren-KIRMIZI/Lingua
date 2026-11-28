@@ -56174,6 +56174,1594 @@
         "work",
         "b2"
       ]
+    },
+    {
+      "id": "en-pdf-076",
+      "word": "absurd",
+      "phonetic": "/əbˈsərd/",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "saçma, anlamsız, gülünç",
+          "en": "so unreasonable or silly that it seems impossible to believe",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "It is absurd to suggest that the poor are responsible for their own poverty.",
+          "tr": "Yoksulların kendi yoksulluklarından sorumlu olduğunu ileri sürmek saçmadır.",
+          "highlight": "absurd",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "It is absurd to blame the weather for the delay.",
+          "tr": "Gecikmeyi hava durumuna bağlamak saçma.",
+          "highlight": "absurd",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "cockeyed",
+        "derisory",
+        "idiotic"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "absurd idea",
+        "absurd suggestion",
+        "completely absurd"
+      ],
+      "relatedWords": [
+        "absurdity",
+        "absurdness",
+        "deride",
+        "ridiculousness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more absurd",
+          "superlative": "most absurd"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-077",
+      "word": "acid",
+      "phonetic": "/ˈæsəd/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "asit",
+          "en": "a chemical substance with a sour taste that can burn or dissolve materials",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Hydrochloric acid is produced naturally in the stomach.",
+          "tr": "Hidroklorik asit midede doğal olarak üretilir.",
+          "highlight": "acid",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "This cleaning product contains acid.",
+          "tr": "Bu temizlik ürünü asit içeriyor.",
+          "highlight": "acid",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "dose",
+        "dot",
+        "elvis"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "acid rain",
+        "hydrochloric acid",
+        "fatty acid"
+      ],
+      "relatedWords": [
+        "acidulate",
+        "acidify"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "acids",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-078",
+      "word": "affordable",
+      "phonetic": "/əˈfɔrdəbəl/",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "uygun fiyatlı, karşılanabilir",
+          "en": "that you have the financial means for.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The lack of affordable housing is pushing young families out of the city.",
+          "tr": "Uygun fiyatlı konut eksikliği genç aileleri kentin dışına itiyor.",
+          "highlight": "affordable",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The shop sells affordable clothes for students.",
+          "tr": "Dükkan öğrenciler için uygun fiyatlı kıyafetler satıyor.",
+          "highlight": "affordable",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "low-cost"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "affordable housing",
+        "affordable price",
+        "affordable healthcare"
+      ],
+      "relatedWords": [
+        "afford"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more affordable",
+          "superlative": "most affordable"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-079",
+      "word": "alert",
+      "phonetic": "/əˈlərt/",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "uyanık, tetikte, dikkatli",
+          "en": "engaged in or accustomed to close observation.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Drivers must stay alert on long journeys.",
+          "tr": "Sürücüler uzun yolculuklarda uyanık kalmalıdır.",
+          "highlight": "alert",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The guard stayed alert all night.",
+          "tr": "Görevli bütün gece uyanık kaldı.",
+          "highlight": "alert",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "watchful",
+        "brisk",
+        "lively"
+      ],
+      "antonyms": [
+        "unalert"
+      ],
+      "collocations": [
+        "stay alert",
+        "alert system",
+        "alert to danger"
+      ],
+      "relatedWords": [
+        "alertness",
+        "watchfulness",
+        "briskness",
+        "liveliness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "alerter",
+          "superlative": "alertest"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-080",
+      "word": "ambassador",
+      "phonetic": "/æmˈbæsədər/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "büyükelçi, temsilci",
+          "en": "a diplomat of the highest rank; accredited as representative from one country to another.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The ambassador was summoned to the Foreign Ministry.",
+          "tr": "Büyükelçi Dışişleri Bakanlığı'na çağrıldı.",
+          "highlight": "ambassador",
+          "register": "formal"
+        },
+        {
+          "id": "e2",
+          "en": "She was appointed ambassador to Germany.",
+          "tr": "Almanya'ya büyükelçi atandı.",
+          "highlight": "ambassador",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "ambassador to",
+        "appointed ambassador",
+        "former ambassador"
+      ],
+      "relatedWords": [
+        "ambassadorial",
+        "ambassadorship"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "ambassadors",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-081",
+      "word": "analyst",
+      "phonetic": "/ˈænəlɪst/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "analist, çözümleyici",
+          "en": "someone who is skilled at analyzing data.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Financial analysts expect interest rates to rise next year.",
+          "tr": "Finans analistleri faiz oranlarının gelecek yıl yükselmesini bekliyor.",
+          "highlight": "analysts",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The analyst warned about rising inflation.",
+          "tr": "Analist artan enflasyon konusunda uyardı.",
+          "highlight": "analyst",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "financial analyst",
+        "data analyst",
+        "senior analyst"
+      ],
+      "relatedWords": [
+        "analyze"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "analysts",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-082",
+      "word": "backward",
+      "phonetic": "/ˈbækwərd/",
+      "level": "B2",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "geriye doğru; geri kalmış",
+          "en": "directed or facing toward the back or rear.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He left the village without a backward glance and never returned.",
+          "tr": "Köyden arkasına bakmadan ayrıldı ve bir daha geri dönmedi.",
+          "highlight": "backward",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The car moved slowly backward.",
+          "tr": "Araba yavaşça geriye doğru hareket etti.",
+          "highlight": "backward",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "forward"
+      ],
+      "collocations": [
+        "backward glance",
+        "move backward",
+        "backward step"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "adjective": {
+          "comparative": "more backward",
+          "superlative": "most backward"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Hem sıfat hem zarf kullanımı vardır; İngiltere İngilizcesinde 'backwards' daha yaygındır.",
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "adjective",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-083",
+      "word": "ballet",
+      "phonetic": "/bæˈleɪ/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bale",
+          "en": "a form of dance with graceful movements, usually performed to classical music",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She trained in classical ballet from the age of six.",
+          "tr": "Altı yaşından itibaren klasik bale eğitimi aldı.",
+          "highlight": "ballet",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "She practises ballet for two hours every day.",
+          "tr": "Her gün iki saat bale çalışıyor.",
+          "highlight": "ballet",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "classical ballet",
+        "ballet dancer",
+        "ballet school"
+      ],
+      "relatedWords": [
+        "balletic"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "ballets",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-084",
+      "word": "betray",
+      "phonetic": "/bɪˈtreɪ/",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ihanet etmek, ele vermek",
+          "en": "deliver to an enemy by treachery.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He felt that his closest friend had betrayed him.",
+          "tr": "En yakın arkadaşının kendisine ihanet ettiğini hissetti.",
+          "highlight": "betrayed",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The novel tells the story of a man who seeks revenge on those who betrayed him.",
+          "tr": "Roman, kendisine ihanet edenlerden intikam almak isteyen bir adamın hikâyesini anlatıyor.",
+          "highlight": "betrayed",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "bewray",
+        "sell"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "betray a friend",
+        "betray a secret",
+        "betray trust"
+      ],
+      "relatedWords": [
+        "betrayer",
+        "betrayal"
+      ],
+      "grammar": {
+        "verb": {
+          "base": "betray",
+          "thirdPerson": "betrays",
+          "pastSimple": "betrayed",
+          "pastParticiple": "betrayed",
+          "gerund": "betraying",
+          "irregular": false,
+          "phrasal": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "verb",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-085",
+      "word": "brake",
+      "phonetic": "/breɪk/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "fren",
+          "en": "a device used to slow down or stop a vehicle",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Modern cars use electronic systems to prevent the brakes from locking.",
+          "tr": "Modern otomobiller frenlerin kilitlenmesini önlemek için elektronik sistemler kullanır.",
+          "highlight": "brakes",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The mechanic said the car needed new brakes.",
+          "tr": "Tamirci arabanın yeni frenlere ihtiyacı olduğunu söyledi.",
+          "highlight": "brakes",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "stopping device"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "hit the brakes",
+        "brake pedal",
+        "hand brake"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "brakes",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "'break' (kırmak) ile karıştırılmamalıdır; 'brake' araba frenidir.",
+        "falseFriend": "'Brake' fren, 'break' kırmak demektir; yazımı karıştırılır.",
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-086",
+      "word": "brochure",
+      "phonetic": "/broʊˈʃʊr/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "broşür, tanıtım kitapçığı",
+          "en": "a small book usually having a paper cover.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The travel agent gave us a brochure about holidays in Greece.",
+          "tr": "Seyahat acentesi bize Yunanistan tatilleri hakkında bir broşür verdi.",
+          "highlight": "brochure",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The hotel brochure shows photos of every room.",
+          "tr": "Otel broşüründe her odanın fotoğrafı var.",
+          "highlight": "brochure",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "booklet",
+        "folder",
+        "leaflet"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "travel brochure",
+        "brochure about",
+        "hotel brochure"
+      ],
+      "relatedWords": [
+        "book",
+        "leaf",
+        "pamphleteer"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "brochures",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-087",
+      "word": "browser",
+      "phonetic": "/ˈbraʊzər/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "tech",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "internet tarayıcısı",
+          "en": "a computer program used to visit and read pages on the internet",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Clear your browser's cache if the page does not load correctly.",
+          "tr": "Sayfa düzgün yüklenmiyorsa tarayıcınızın önbelleğini temizleyin.",
+          "highlight": "browser's",
+          "register": "technical"
+        },
+        {
+          "id": "e2",
+          "en": "Open a new tab in your browser.",
+          "tr": "Tarayıcında yeni bir sekme aç.",
+          "highlight": "browser",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "web browser"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "web browser",
+        "browser window",
+        "open a browser"
+      ],
+      "relatedWords": [
+        "browse"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "browsers",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Teknoloji bağlamında kullanılır: web browser."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "tech",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-088",
+      "word": "bully",
+      "phonetic": "/ˈbʊli/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "zorba, kabadayı",
+          "en": "a cruel and brutal fellow.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The school introduced a programme to deal with bullies.",
+          "tr": "Okul zorbalık yapan öğrencilerle başa çıkmak için bir program başlattı.",
+          "highlight": "bullies",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The teacher spoke to the boy who bullied his classmate.",
+          "tr": "Öğretmen, sınıf arkadaşına zorbalık yapan çocukla konuştu.",
+          "highlight": "bullied",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "tough",
+        "hooligan",
+        "ruffian"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "school bully",
+        "bully a classmate",
+        "cyber bully"
+      ],
+      "relatedWords": [
+        "ruffianly"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "bullies",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-089",
+      "word": "cabinet",
+      "phonetic": "/ˈkæbənət/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kabine, bakanlar kurulu; dolap",
+          "en": "persons appointed by a head of state to head executive departments of government and act as official advisers.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The prime minister announced changes to the cabinet.",
+          "tr": "Başbakan kabinede değişiklik yapıldığını duyurdu.",
+          "highlight": "cabinet",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The kitchen cabinets are made of wood.",
+          "tr": "Mutfak dolapları tahtadan yapılmış.",
+          "highlight": "cabinets",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "kitchen cabinet",
+        "cabinet member",
+        "cabinet meeting"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "cabinets",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-090",
+      "word": "certificate",
+      "phonetic": "/sərˈtɪfɪkət/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "belge, sertifika, diploma",
+          "en": "a document attesting to the truth of certain stated facts.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Applicants must provide a copy of their birth certificate.",
+          "tr": "Başvuru sahiplerinin doğum belgelerinin bir kopyasını sunmaları gerekir.",
+          "highlight": "certificate",
+          "register": "formal"
+        },
+        {
+          "id": "e2",
+          "en": "You will receive a certificate after completing the course.",
+          "tr": "Kursu tamamladıktan sonra bir sertifika alacaksın.",
+          "highlight": "certificate",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "security"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "birth certificate",
+        "certificate of completion",
+        "get a certificate"
+      ],
+      "relatedWords": [
+        "certify"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "certificates",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Belge adlarıyla birlikte kullanılır: a certificate of achievement."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-091",
+      "word": "chimney",
+      "phonetic": "/ˈʧɪmni/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "baca, ocak bacası",
+          "en": "a vertical flue that provides a path through which smoke from a fire is carried away through the wall or roof of a building.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Smoke rose from the chimneys of the factory.",
+          "tr": "Fabrikanın bacalarından duman yükseliyordu.",
+          "highlight": "chimneys",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The old house has a tall brick chimney.",
+          "tr": "Eski evin yüksek bir tuğla bacası var.",
+          "highlight": "chimney",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "brick chimney",
+        "chimney smoke",
+        "chimney sweep"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "chimneys",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-092",
+      "word": "commute",
+      "phonetic": "/kəmˈjut/",
+      "level": "B2",
+      "partOfSpeech": "verb",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "işe gidip gelmek",
+          "en": "to travel regularly between home and work",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Many people commute more than an hour each way to work.",
+          "tr": "Pek çok kişi işe gidip gelirken her yön için bir saatten fazla yol yapıyor.",
+          "highlight": "commute",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "She commutes to work by train every day.",
+          "tr": "İşe her gün trenle gidip geliyor.",
+          "highlight": "commutes",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "transpose"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "daily commute",
+        "commute to work",
+        "long commute"
+      ],
+      "relatedWords": [
+        "commutation",
+        "commuter",
+        "commuting"
+      ],
+      "grammar": {
+        "verb": {
+          "base": "commute",
+          "thirdPerson": "commutes",
+          "pastSimple": "commuted",
+          "pastParticiple": "commuted",
+          "gerund": "commuting",
+          "irregular": false,
+          "phrasal": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "verb",
+        "work"
+      ]
+    },
+    {
+      "id": "en-pdf-093",
+      "word": "consultant",
+      "phonetic": "/kənˈsəltənt/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "danışman, müşavir",
+          "en": "an expert who gives advice.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The company hired a team of consultants to restructure its operations.",
+          "tr": "Şirket, faaliyetlerini yeniden yapılandırmak için bir danışman ekibi tuttu.",
+          "highlight": "consultants",
+          "register": "formal"
+        },
+        {
+          "id": "e2",
+          "en": "We hired a consultant to review the project.",
+          "tr": "Projeyi incelemesi için bir danışman tuttuk.",
+          "highlight": "consultant",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "adviser",
+        "advisor"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "hire a consultant",
+        "management consultant",
+        "consultant report"
+      ],
+      "relatedWords": [
+        "advise",
+        "consultancy",
+        "consult"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "consultants",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-094",
+      "word": "copper",
+      "phonetic": "/ˈkɑpər/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "tech",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bakır",
+          "en": "a reddish-brown metal used for electrical wires and pipes",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Copper is an excellent conductor of electricity.",
+          "tr": "Bakır mükemmel bir elektrik iletkenidir.",
+          "highlight": "Copper",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The roof turned green as the copper aged.",
+          "tr": "Bakır yaşlandıkça çatı yeşile döndü.",
+          "highlight": "copper",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "metal"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "copper wire",
+        "copper pipe",
+        "copper mine"
+      ],
+      "relatedWords": [
+        "cupric"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "coppers",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "tech",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-095",
+      "word": "core",
+      "phonetic": "/kɔr/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çekirdek, öz, merkez",
+          "en": "the central or most important part of something",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The Earth's core is made mainly of iron and nickel.",
+          "tr": "Dünya'nın çekirdeği ağırlıklı olarak demir ve nikelden oluşur.",
+          "highlight": "core",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The apple core was left on the plate.",
+          "tr": "Elmanın çekirdeği tabakta kaldı.",
+          "highlight": "core",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "centre",
+        "heart",
+        "essence"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "core value",
+        "apple core",
+        "Earth’s core"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "cores",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-096",
+      "word": "corridor",
+      "phonetic": "/ˈkɔrɪdər/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "koridor, geçit",
+          "en": "an enclosed passageway; rooms usually open onto it.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The classrooms are on both sides of a long corridor.",
+          "tr": "Sınıflar uzun bir koridorun iki yanında yer alıyor.",
+          "highlight": "corridor",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "We walked down the corridor to the lecture hall.",
+          "tr": "Ders salonuna gitmek için koridorda yürüdük.",
+          "highlight": "corridor",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "long corridor",
+        "corridor door",
+        "hotel corridor"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "corridors",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": "'Corridor' koridor demektir; 'kori' ile ilgisi yoktur.",
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-097",
+      "word": "costume",
+      "phonetic": "/ˈkɑstum/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kostüm, kıyafet",
+          "en": "unusual or period attire not characteristic of or appropriate to the time and place.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The actors spent hours in hair and costume before each show.",
+          "tr": "Oyuncular her gösteriden önce saç ve kostüm için saatler harcıyordu.",
+          "highlight": "costume",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "They wore traditional costumes for the festival.",
+          "tr": "Festival için geleneksel kostümler giydiler.",
+          "highlight": "costumes",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "traditional costume",
+        "costume party",
+        "fancy costume"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "costumes",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-098",
+      "word": "crew",
+      "phonetic": "/kru/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "mürettebat, tayfa; ekip",
+          "en": "the men and women who man a vehicle (ship, aircraft, etc.).",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "All passengers and crew survived the emergency landing.",
+          "tr": "Acil inişte tüm yolcular ve mürettebat kurtuldu.",
+          "highlight": "crew",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The cabin crew prepared the passengers for landing.",
+          "tr": "Kabin ekibi yolcuları inişe hazırladı.",
+          "highlight": "crew",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "gang"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "cabin crew",
+        "film crew",
+        "crew member"
+      ],
+      "relatedWords": [
+        "gang"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "crews",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-099",
+      "word": "harm",
+      "phonetic": "/hɑrm/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "zarar, hasar, kötülük",
+          "en": "any physical damage to the body caused by violence or accident or fracture etc.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "There is no harm in asking for a second opinion.",
+          "tr": "İkinci bir görüş istemenin hiçbir zararı yok.",
+          "highlight": "harm",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "Smoking can cause serious harm to your lungs.",
+          "tr": "Sigara akciğerlerine ciddi zarar verebilir.",
+          "highlight": "harm",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "injury",
+        "hurt",
+        "trauma"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "cause harm",
+        "harm to health",
+        "no harm done"
+      ],
+      "relatedWords": [
+        "injurious",
+        "injure",
+        "hurt",
+        "traumatic"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "harms",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Genellikle sayılamaz; 'do harm to someone' kalıbı yaygındır.",
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-100",
+      "word": "immigrant",
+      "phonetic": "/ˈɪməgrənt/",
+      "level": "B2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "göçmen",
+          "en": "a person who comes to a country where they were not born in order to settle there.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Many immigrants struggle to find jobs that match their qualifications.",
+          "tr": "Pek çok göçmen niteliklerine uygun iş bulmakta zorlanıyor.",
+          "highlight": "immigrants",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The immigrant family opened a small shop.",
+          "tr": "Göçmen aile küçük bir dükkan açtı.",
+          "highlight": "immigrant",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "settler",
+        "newcomer"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "immigrant community",
+        "immigrant worker",
+        "immigrant family"
+      ],
+      "relatedWords": [
+        "immigrate"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "immigrants",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Bir ülkeye gelen kişi için 'immigrant', ayrılan kişi için 'emigrant' kullanılır.",
+        "falseFriend": null,
+        "registerNote": "Göçmenlik tartışmalarında 'immigrant community' gibi kalıplarla görülür."
+      },
+      "tags": [
+        "b2",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
     }
   ]
 }

@@ -8,3 +8,7 @@ Bu klasördeki `cefr-backbone-v1.json` yalnızca kelime/tür/CEFR seviyesi bilgi
   C1/C2 satırları bu lisansla paylaşılmalıdır (share-alike): bu dosyayı yeniden dağıtırken aynı lisansı koru.
 
 Not: Lingua'daki anlam, örnek cümle ve açıklamalar bu kaynaklardan kopyalanmamıştır; seviye etiketleri için referans olarak kullanılmıştır.
+
+## Ek kelime girdileri (A1–B2)
+
+`en-pdf-001`–`en-pdf-100` kimlikli 100 kelime girdisi, yerel çalışma klasöründeki **Zafer Hoca / Dil Akademisi ücretsiz kelime listeleri** (A1–A2 ve YDT B1–B2 PDF'leri) başlıkları arasından seçilerek hazırlanmıştır. Seçim, mevcut veri setinde bulunmayan ve Oxford 3000/5000 ile omurga listelerinde yer alan kelimelerden yapılmıştır. Türkçe karşılıklar ve örnek cümleler kaynak listelerden alınıp düzenlenmiş; IPA `eng-to-ipa`, eş/zıt anlamlar ve türevler WordNet üzerinden üretilmiştir. Kaynak PDF'ler `.gitignore` ile depo dışında tutulur; atıf bilgisi bu belgededir.

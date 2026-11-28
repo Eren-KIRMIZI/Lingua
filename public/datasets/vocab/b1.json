@@ -50563,6 +50563,1625 @@
         "academic",
         "b1"
       ]
+    },
+    {
+      "id": "en-pdf-051",
+      "word": "absent",
+      "phonetic": "/ˈæbsənt/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yok, bulunmayan; devamsız",
+          "en": "not being in a specified place.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Nearly a third of the students were absent because of the flu.",
+          "tr": "Öğrencilerin neredeyse üçte biri grip yüzünden okula gelmedi.",
+          "highlight": "absent",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "Two students were absent from class today.",
+          "tr": "Bugün iki öğrenci derse gelmedi.",
+          "highlight": "absent",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "lacking",
+        "missing",
+        "wanting"
+      ],
+      "antonyms": [
+        "present"
+      ],
+      "collocations": [
+        "absent from",
+        "be absent",
+        "absent student"
+      ],
+      "relatedWords": [
+        "absence"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more absent",
+          "superlative": "most absent"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "'absent from' ile kullanılır: 'He was absent from class.'",
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-052",
+      "word": "absolute",
+      "phonetic": "/ˈæbsəˌlut/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tam, salt, mutlak; kesin",
+          "en": "perfect or complete or pure.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The new law requires absolute transparency in public spending.",
+          "tr": "Yeni yasa kamu harcamalarında tam şeffaflık gerektiriyor.",
+          "highlight": "absolute",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "This is an absolute fact.",
+          "tr": "Bu kesin bir gerçektir.",
+          "highlight": "absolute",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "downright",
+        "rank",
+        "sheer"
+      ],
+      "antonyms": [
+        "relative"
+      ],
+      "collocations": [
+        "absolute truth",
+        "absolute power",
+        "absolute certainty"
+      ],
+      "relatedWords": [
+        "absoluteness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more absolute",
+          "superlative": "most absolute"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-053",
+      "word": "abstract",
+      "phonetic": "/ˈæbˌstrækt/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "academic",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "soyut, kuramsal",
+          "en": "existing only in the mind; separated from embodiment.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Young children find it difficult to understand abstract concepts.",
+          "tr": "Küçük çocuklar soyut kavramları anlamakta zorlanır.",
+          "highlight": "abstract",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The concept is too abstract for young children.",
+          "tr": "Bu kavram küçük çocuklar için fazla soyut.",
+          "highlight": "abstract",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "concrete"
+      ],
+      "collocations": [
+        "abstract concept",
+        "abstract idea",
+        "abstract art"
+      ],
+      "relatedWords": [
+        "abstractness",
+        "abstractionist"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more abstract",
+          "superlative": "most abstract"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "İsim ve sıfat olarak kullanılabilir; 'an abstract idea' (soyut fikir) yaygındır.",
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "academic",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-054",
+      "word": "academy",
+      "phonetic": "/əˈkædəmi/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "academic",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "akademi, yüksekokul",
+          "en": "a school or institution for advanced study or training",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She trained at the Royal Academy of Music.",
+          "tr": "Kraliyet Müzik Akademisi'nde eğitim aldı.",
+          "highlight": "Academy",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "She studied at the Academy of Fine Arts.",
+          "tr": "Güzel Sanatlar Akademisi'nde okudu.",
+          "highlight": "Academy",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "school",
+        "institute",
+        "college"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "art academy",
+        "military academy",
+        "academy of sciences"
+      ],
+      "relatedWords": [
+        "academician",
+        "academic"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "academies",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Kurum adlarında özel isim gibi büyük harfle yazılabilir: Royal Academy."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "academic",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-055",
+      "word": "agriculture",
+      "phonetic": "/ˈægrɪˌkəlʧər/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "academic",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tarım, ziraat",
+          "en": "the practice of farming land to grow crops and raise animals",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Agriculture accounts for 70 percent of global freshwater use.",
+          "tr": "Tarım küresel tatlı su kullanımının yüzde 70'ini oluşturuyor.",
+          "highlight": "Agriculture",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "Modern agriculture depends on careful water management.",
+          "tr": "Modern tarım dikkatli su yönetimine bağlıdır.",
+          "highlight": "agriculture",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "farming",
+        "husbandry"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "modern agriculture",
+        "agriculture sector",
+        "sustainable agriculture"
+      ],
+      "relatedWords": [
+        "agriculturist",
+        "farm"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "agricultures",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "academic",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-056",
+      "word": "alarm",
+      "phonetic": "/əˈlɑrm/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "alarm, uyarı sinyali; endişe",
+          "en": "a warning sound or device that tells people about danger",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The rapid spread of the virus caused alarm among health officials.",
+          "tr": "Virüsün hızla yayılması sağlık yetkilileri arasında endişeye neden oldu.",
+          "highlight": "alarm",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The fire alarm rang at midnight.",
+          "tr": "Yangın alarmı gece yarısı çaldı.",
+          "highlight": "alarm",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "dismay"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "fire alarm",
+        "alarm clock",
+        "raise the alarm"
+      ],
+      "relatedWords": [
+        "dismay"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "alarms",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-057",
+      "word": "alcohol",
+      "phonetic": "/ˈælkəˌhɑl/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "alkol, alkollü içki",
+          "en": "any of a series of volatile hydroxyl compounds that are made from hydrocarbons by distillation.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Excessive alcohol consumption increases the risk of liver disease.",
+          "tr": "Aşırı alkol tüketimi karaciğer hastalığı riskini artırır.",
+          "highlight": "alcohol",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "You need a license to sell alcohol in most countries.",
+          "tr": "Çoğu ülkede alkol satmak için ruhsat gerekir.",
+          "highlight": "alcohol",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "inebriant"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "alcohol consumption",
+        "alcohol-free",
+        "buy alcohol"
+      ],
+      "relatedWords": [
+        "alcoholic",
+        "alcoholize",
+        "intoxicate",
+        "inebriate"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "alcohols",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Sayılamaz isimdir; 'an alcohol' yalnızca kimyasal madde için kullanılır.",
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-058",
+      "word": "anger",
+      "phonetic": "/ˈæŋgər/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "öfke, kızgınlık, hiddet",
+          "en": "belligerence aroused by a real or supposed wrong (personified as one of the deadly sins).",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The decision caused widespread anger among farmers.",
+          "tr": "Karar çiftçiler arasında yaygın bir öfkeye yol açtı.",
+          "highlight": "anger",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The minister's remarks about immigrants caused widespread anger.",
+          "tr": "Bakanın göçmenlerle ilgili sözleri geniş çaplı öfkeye yol açtı.",
+          "highlight": "anger",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "choler",
+        "ire",
+        "angriness"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "anger at",
+        "express anger",
+        "control your anger"
+      ],
+      "relatedWords": [
+        "angry",
+        "choleric"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "angers",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Sayılamaz isimdir; 'an anger' denmez, 'anger at/against someone' denir.",
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-059",
+      "word": "architect",
+      "phonetic": "/ˈɑrkəˌtɛkt/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "mimar",
+          "en": "someone who creates plans to be used in making something (such as buildings).",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The building was designed by a famous Japanese architect.",
+          "tr": "Bina ünlü bir Japon mimar tarafından tasarlandı.",
+          "highlight": "architect",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "We hired an architect to design our house.",
+          "tr": "Evimizi tasarlaması için bir mimar tuttuk.",
+          "highlight": "architect",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "designer"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "famous architect",
+        "chief architect",
+        "architect’s plan"
+      ],
+      "relatedWords": [
+        "design"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "architects",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-060",
+      "word": "awkward",
+      "phonetic": "/ˈɔkwərd/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "beceriksiz, sakar; tuhaf",
+          "en": "lacking grace or skill in manner or movement or performance.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "There was an awkward silence after his question.",
+          "tr": "Sorusundan sonra tuhaf bir sessizlik oldu.",
+          "highlight": "awkward",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "It felt awkward to ask for help in front of everyone.",
+          "tr": "Herkesin önünde yardım istemek utanç vericiydi.",
+          "highlight": "awkward",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "graceful"
+      ],
+      "collocations": [
+        "awkward silence",
+        "awkward question",
+        "feel awkward"
+      ],
+      "relatedWords": [
+        "awkwardness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more awkward",
+          "superlative": "most awkward"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-061",
+      "word": "blind",
+      "phonetic": "/blaɪnd/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kör, görme engelli",
+          "en": "unable to see because of a loss of sight",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The charity trains guide dogs for blind people.",
+          "tr": "Yardım kuruluşu görme engelliler için rehber köpek yetiştiriyor.",
+          "highlight": "blind",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "He has been blind since birth.",
+          "tr": "Doğumundan beri kördür.",
+          "highlight": "blind",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "unsighted"
+      ],
+      "antonyms": [
+        "sighted"
+      ],
+      "collocations": [
+        "blind person",
+        "blind spot",
+        "go blind"
+      ],
+      "relatedWords": [
+        "blindness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "blinder",
+          "superlative": "blindest"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-062",
+      "word": "broad",
+      "phonetic": "/brɔd/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "geniş, yaygın",
+          "en": "having great (or a certain) extent from one side to the other.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The course covers a broad range of topics, from economics to history.",
+          "tr": "Ders, ekonomiden tarihe kadar geniş bir konu yelpazesini kapsıyor.",
+          "highlight": "broad",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "He has broad shoulders.",
+          "tr": "Geniş omuzları var.",
+          "highlight": "broad",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "wide",
+        "blanket",
+        "extensive"
+      ],
+      "antonyms": [
+        "narrow"
+      ],
+      "collocations": [
+        "broad range",
+        "broad shoulders",
+        "broad subject"
+      ],
+      "relatedWords": [
+        "wideness",
+        "broadness",
+        "extensiveness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "broader",
+          "superlative": "broadest"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-063",
+      "word": "bubble",
+      "phonetic": "/ˈbəbəl/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kabarcık, baloncuk; ekonomik balon",
+          "en": "a hollow globule of gas (e.g., air or carbon dioxide).",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Air bubbles rose to the surface of the water.",
+          "tr": "Hava kabarcıkları suyun yüzeyine yükseldi.",
+          "highlight": "bubbles",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The children blew soap bubbles in the garden.",
+          "tr": "Çocuklar bahçede sabun balonları üfledi.",
+          "highlight": "bubbles",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "soap bubble",
+        "air bubble",
+        "bubble wrap"
+      ],
+      "relatedWords": [
+        "bubbly"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "bubbles",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-064",
+      "word": "camel",
+      "phonetic": "/ˈkæməl/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "deve",
+          "en": "cud-chewing mammal used as a draft or saddle animal in desert regions.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Camels can survive for long periods without drinking water.",
+          "tr": "Develer su içmeden uzun süre hayatta kalabilir.",
+          "highlight": "Camels",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "Camels can live in the desert.",
+          "tr": "Develer çölde yaşayabilir.",
+          "highlight": "Camels",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "desert camel",
+        "camel ride",
+        "camel milk"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "camels",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-065",
+      "word": "canal",
+      "phonetic": "/kəˈnæl/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kanal, yapay su yolu",
+          "en": "an artificial waterway built for boats or for carrying water",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The Suez Canal links the Mediterranean with the Red Sea.",
+          "tr": "Süveyş Kanalı Akdeniz'i Kızıldeniz'e bağlar.",
+          "highlight": "Canal",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The canal connects the river to the sea.",
+          "tr": "Kanal nehri denize bağlar.",
+          "highlight": "canal",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "waterway",
+        "channel"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "Suez Canal",
+        "canal boat",
+        "irrigation canal"
+      ],
+      "relatedWords": [
+        "canalize",
+        "channelize"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "canals",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-066",
+      "word": "cautious",
+      "phonetic": "/ˈkɔʃəs/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "temkinli, dikkatli, ihtiyatlı",
+          "en": "showing careful forethought.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Scientists are cautious about drawing conclusions from such a small study.",
+          "tr": "Bilim insanları bu kadar küçük bir çalışmadan sonuç çıkarma konusunda temkinli.",
+          "highlight": "cautious",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "Be cautious when you share personal information online.",
+          "tr": "Kişisel bilgilerini çevrimiçi paylaşırken dikkatli ol.",
+          "highlight": "cautious",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "conservative"
+      ],
+      "antonyms": [
+        "incautious"
+      ],
+      "collocations": [
+        "cautious about",
+        "be cautious",
+        "cautious approach"
+      ],
+      "relatedWords": [
+        "caution",
+        "cautiousness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more cautious",
+          "superlative": "most cautious"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-067",
+      "word": "cheerful",
+      "phonetic": "/ˈʧɪrfəl/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "neşeli, güler yüzlü",
+          "en": "being full of or promoting cheer; having or showing good spirits.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Despite the long journey, the children remained cheerful.",
+          "tr": "Uzun yolculuğa rağmen çocuklar neşeli kalmayı sürdürdü.",
+          "highlight": "cheerful",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "She greeted us with a cheerful smile.",
+          "tr": "Bizi neşeli bir gülümsemeyle karşıladı.",
+          "highlight": "cheerful",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "upbeat"
+      ],
+      "antonyms": [
+        "depressing"
+      ],
+      "collocations": [
+        "cheerful person",
+        "remain cheerful",
+        "cheerful smile"
+      ],
+      "relatedWords": [
+        "cheerfulness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more cheerful",
+          "superlative": "most cheerful"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-068",
+      "word": "coast",
+      "phonetic": "/koʊst/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kıyı, sahil",
+          "en": "the shore of a sea or ocean.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Rising sea levels threaten towns along the coast.",
+          "tr": "Yükselen deniz seviyesi kıyı boyunca uzanan kasabaları tehdit ediyor.",
+          "highlight": "coast",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "It was a cold and windy day on the coast.",
+          "tr": "Kıyıda soğuk ve rüzgârlı bir gündü.",
+          "highlight": "coast",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "seashore",
+        "seacoast",
+        "sea-coast"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "along the coast",
+        "coastal town",
+        "rocky coast"
+      ],
+      "relatedWords": [
+        "coastal"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "coasts",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-069",
+      "word": "competitive",
+      "phonetic": "/kəmˈpɛtɪtɪv/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "rekabetçi, rekabet edebilir",
+          "en": "involving competition or competitiveness.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The labour market has become highly competitive.",
+          "tr": "İş piyasası son derece rekabetçi bir hâl aldı.",
+          "highlight": "competitive",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "Admission to the university is highly competitive.",
+          "tr": "Üniversiteye kabul son derece rekabetçidir.",
+          "highlight": "competitive",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [
+        "noncompetitive"
+      ],
+      "collocations": [
+        "highly competitive",
+        "competitive market",
+        "competitive price"
+      ],
+      "relatedWords": [
+        "compete",
+        "competitiveness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more competitive",
+          "superlative": "most competitive"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-070",
+      "word": "concentration",
+      "phonetic": "/ˌkɑnsənˈtreɪʃən/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dikkat, odaklanma",
+          "en": "the ability to focus your attention on one thing",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Lack of sleep affects concentration and memory.",
+          "tr": "Uykusuzluk dikkati ve belleği olumsuz etkiler.",
+          "highlight": "concentration",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The noise made concentration difficult.",
+          "tr": "Gürültü odaklanmayı zorlaştırdı.",
+          "highlight": "concentration",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "density",
+        "denseness",
+        "tightness"
+      ],
+      "antonyms": [
+        "distribution"
+      ],
+      "collocations": [
+        "deep concentration",
+        "improve concentration",
+        "lack of concentration"
+      ],
+      "relatedWords": [
+        "concentrate",
+        "dense",
+        "tight"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "concentrations",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-071",
+      "word": "detective",
+      "phonetic": "/dɪˈtɛktɪv/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dedektif, polis hafiyesi",
+          "en": "a police officer who investigates crimes.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Detectives are investigating the cause of the fire.",
+          "tr": "Dedektifler yangının nedenini araştırıyor.",
+          "highlight": "Detectives",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The detective solved the case in three days.",
+          "tr": "Dedektif davayı üç günde çözdü.",
+          "highlight": "detective",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "investigator",
+        "tec"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "private detective",
+        "detective story",
+        "detective work"
+      ],
+      "relatedWords": [
+        "investigate"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "detectives",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-072",
+      "word": "examination",
+      "phonetic": "/ɪgˌzæməˈneɪʃən/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "academic",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sınav; inceleme; muayene",
+          "en": "formal systematic questioning.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Candidates must pass a written examination.",
+          "tr": "Adayların yazılı bir sınavı geçmesi gerekiyor.",
+          "highlight": "examination",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The doctor ordered a blood examination.",
+          "tr": "Doktor bir kan muayenesi istedi.",
+          "highlight": "examination",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "scrutiny",
+        "exam",
+        "test"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "written examination",
+        "medical examination",
+        "pass an examination"
+      ],
+      "relatedWords": [
+        "examine",
+        "scrutineer",
+        "scrutinize",
+        "scrutinise"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "examinations",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "academic",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-073",
+      "word": "exit",
+      "phonetic": "/ˈɛksət/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çıkış, çıkış kapısı",
+          "en": "a door or place where you can leave a building or road",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Passengers should locate the nearest emergency exit.",
+          "tr": "Yolcuların en yakın acil çıkışı belirlemesi gerekir.",
+          "highlight": "exit",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "We used the emergency exit during the fire drill.",
+          "tr": "Yangın tatbikatında acil çıkışı kullandık.",
+          "highlight": "exit",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "way out",
+        "departure",
+        "escape"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "emergency exit",
+        "exit door",
+        "fire exit"
+      ],
+      "relatedWords": [
+        "issue",
+        "pass",
+        "depart",
+        "expire"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "exits",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Yönlendirme tabelalarında 'EXIT' olarak büyük harfle görülür."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-074",
+      "word": "experiment",
+      "phonetic": "/ɪkˈspɛrəmənt/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "academic",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "deney, deneme",
+          "en": "the act of conducting a controlled test or investigation.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Scientists carried out a series of experiments to test the new vaccine.",
+          "tr": "Bilim insanları yeni aşıyı test etmek için bir dizi deney yaptı.",
+          "highlight": "experiments",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "The experiment produced some unexpected results.",
+          "tr": "Deney bazı beklenmedik sonuçlar verdi.",
+          "highlight": "experiment",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "scientific experiment",
+        "conduct an experiment",
+        "experiment results"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "experiments",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bilimsel bağlamda 'carry out an experiment' kalıbı yaygındır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "academic",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-075",
+      "word": "extinct",
+      "phonetic": "/ɪkˈstɪŋkt/",
+      "level": "B1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "nesli tükenmiş; sönmüş",
+          "en": "no longer in existence; lost or especially having died out leaving no living representatives.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The Tasmanian tiger was declared extinct in 1936.",
+          "tr": "Tazmanya kaplanının nesli 1936'da resmen tükenmiş ilan edildi.",
+          "highlight": "extinct",
+          "register": "academic"
+        },
+        {
+          "id": "e2",
+          "en": "Species that fail to adapt to climate change may become extinct.",
+          "tr": "İklim değişikliğine uyum sağlayamayan türlerin nesli tükenebilir.",
+          "highlight": "extinct",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "nonextant"
+      ],
+      "antonyms": [
+        "extant",
+        "active"
+      ],
+      "collocations": [
+        "become extinct",
+        "may become extinct",
+        "declared extinct"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "adjective": {
+          "comparative": "more extinct",
+          "superlative": "most extinct"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Daha çok yazılı ve akademik bağlamlarda görülür."
+      },
+      "tags": [
+        "b1",
+        "adjective",
+        "general"
+      ]
     }
   ]
 }

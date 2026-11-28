@@ -21077,6 +21077,1571 @@
       "tags": [
         "daily"
       ]
+    },
+    {
+      "id": "en-pdf-001",
+      "word": "animal",
+      "phonetic": "/ˈænəməl/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hayvan",
+          "en": "a living creature such as a cat, dog, or bird",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The cat is my favourite animal.",
+          "tr": "Kedi en sevdiğim hayvandır.",
+          "highlight": "animal",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Lions are wild animals.",
+          "tr": "Aslanlar vahşi hayvanlardır.",
+          "highlight": "animals",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "beast",
+        "brute",
+        "creature"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "wild animal",
+        "farm animal",
+        "animal kingdom"
+      ],
+      "relatedWords": [
+        "animalize",
+        "animalise",
+        "beastly",
+        "bestial"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "animals",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-002",
+      "word": "aunt",
+      "phonetic": "/ɔnt/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "teyze, hala",
+          "en": "the sister of your father or mother; the wife of your uncle.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My aunt makes the best cakes.",
+          "tr": "En güzel pastaları teyzem yapar.",
+          "highlight": "aunt",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "My aunt is a housewife.",
+          "tr": "Teyzem ev hanımı.",
+          "highlight": "aunt",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "auntie",
+        "aunty"
+      ],
+      "antonyms": [
+        "uncle"
+      ],
+      "collocations": [
+        "favourite aunt",
+        "visit your aunt",
+        "aunt and uncle"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "aunts",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-003",
+      "word": "bicycle",
+      "phonetic": "/ˈbaɪsɪkəl/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bisiklet",
+          "en": "a wheeled vehicle that has two wheels and is moved by foot pedals.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I ride my bicycle to school every day.",
+          "tr": "Her gün okula bisikletle giderim.",
+          "highlight": "bicycle",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "She has a red bicycle.",
+          "tr": "Kırmızı bir bisikleti var.",
+          "highlight": "bicycle",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "bike",
+        "wheel",
+        "cycle"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "ride a bicycle",
+        "bicycle lane",
+        "by bicycle"
+      ],
+      "relatedWords": [
+        "bicyclist",
+        "bike",
+        "cyclist"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "bicycles",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "'by bicycle' ile kullanılır; 'with bicycle' doğru değildir.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-004",
+      "word": "boat",
+      "phonetic": "/boʊt/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tekne, kayık",
+          "en": "a small vessel for travel on water.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We took a boat trip on the lake.",
+          "tr": "Gölde tekne gezisi yaptık.",
+          "highlight": "boat",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "We saw dolphins from the boat.",
+          "tr": "Tekneden yunuslar gördük.",
+          "highlight": "boat",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "vessel",
+        "ship",
+        "craft"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "boat trip",
+        "fishing boat",
+        "by boat"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "boats",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "'by boat' denir; 'ship' daha büyük gemiler için kullanılır.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-005",
+      "word": "body",
+      "phonetic": "/ˈbɑdi/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "vücut, beden",
+          "en": "the entire structure of an organism (an animal, plant, or human being).",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Exercise keeps the body healthy.",
+          "tr": "Egzersiz vücudu sağlıklı tutar.",
+          "highlight": "body",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The human body needs water.",
+          "tr": "İnsan vücudunun suya ihtiyacı vardır.",
+          "highlight": "body",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "human body",
+        "body language",
+        "body temperature"
+      ],
+      "relatedWords": [
+        "bodily"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "bodies",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-006",
+      "word": "brown",
+      "phonetic": "/braʊn/",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kahverengi, esmer",
+          "en": "of a color similar to that of wood or earth.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He has brown eyes and black hair.",
+          "tr": "Kahverengi gözleri ve siyah saçları var.",
+          "highlight": "brown",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The leaves turn brown in autumn.",
+          "tr": "Yapraklar sonbaharda kahverengiye döner.",
+          "highlight": "brown",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "brownish",
+        "chestnut"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "brown eyes",
+        "brown hair",
+        "dark brown"
+      ],
+      "relatedWords": [
+        "brownness"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "browner",
+          "superlative": "brownest"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "adjective",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-007",
+      "word": "cafe",
+      "phonetic": "/kəˈfeɪ/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kafe, küçük lokanta",
+          "en": "a small restaurant where drinks and snacks are sold.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Let's meet at the cafe after school.",
+          "tr": "Okuldan sonra kafede buluşalım.",
+          "highlight": "cafe",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "We met for coffee at a small cafe near the station.",
+          "tr": "İstasyon yakınındaki küçük bir kafede kahve içmek için buluştuk.",
+          "highlight": "cafe",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "small cafe",
+        "cafe menu",
+        "sit in a cafe"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "cafes",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-008",
+      "word": "card",
+      "phonetic": "/kɑrd/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kart, tebrik kartı",
+          "en": "one of a set of small pieces of stiff paper marked in various ways and used for playing games or for telling fortunes.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I sent my grandmother a birthday card.",
+          "tr": "Büyükanneme bir doğum günü kartı gönderdim.",
+          "highlight": "card",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "We played cards to kill time.",
+          "tr": "Vakit öldürmek için kart oynadık.",
+          "highlight": "cards",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "birthday card",
+        "credit card",
+        "card fraud"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "cards",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-009",
+      "word": "classroom",
+      "phonetic": "/ˈklæsˌrum/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "academic",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sınıf, derslik",
+          "en": "a room in a school where lessons take place.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Our classroom is on the second floor.",
+          "tr": "Sınıfımız ikinci katta.",
+          "highlight": "classroom",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Our classroom has twenty desks.",
+          "tr": "Sınıfımızda yirmi masa var.",
+          "highlight": "classroom",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "classroom activities",
+        "in the classroom",
+        "classroom door"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "classrooms",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "academic",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-010",
+      "word": "cow",
+      "phonetic": "/kaʊ/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "inek",
+          "en": "a female farm animal kept for milk or meat",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The cows are eating grass in the field.",
+          "tr": "İnekler tarlada ot yiyor.",
+          "highlight": "cows",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "There are pigs and cows on the farm.",
+          "tr": "Çiftlikte domuzlar ve inekler var.",
+          "highlight": "cows",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "bull",
+        "cattle"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "dairy cow",
+        "milk a cow",
+        "cow farm"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "cows",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-011",
+      "word": "farmer",
+      "phonetic": "/ˈfɑrmər/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çiftçi, tarımcı",
+          "en": "a person who owns or works on a farm",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The farmer gets up very early every day.",
+          "tr": "Çiftçi her gün çok erken kalkar.",
+          "highlight": "farmer",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The farmer has two donkeys.",
+          "tr": "Çiftçinin iki eşeği var.",
+          "highlight": "farmer",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "grower",
+        "cultivator"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "local farmer",
+        "farmer’s market",
+        "dairy farmer"
+      ],
+      "relatedWords": [
+        "farmerette",
+        "farm"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "farmers",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-012",
+      "word": "favorite",
+      "phonetic": "/ˈfeɪvərɪt/",
+      "level": "A1",
+      "partOfSpeech": "adjective",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "en sevilen, gözde",
+          "en": "appealing to the general public.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Pizza is my favorite food.",
+          "tr": "Pizza en sevdiğim yemek.",
+          "highlight": "favorite",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "What is your favorite color?",
+          "tr": "En sevdiğin renk hangisi?",
+          "highlight": "favorite",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "favourite",
+        "favored",
+        "pet"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "favorite color",
+        "favorite food",
+        "favorite tv"
+      ],
+      "relatedWords": [
+        "favourite",
+        "preference"
+      ],
+      "grammar": {
+        "adjective": {
+          "comparative": "more favorite",
+          "superlative": "most favorite"
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": "İngiliz İngilizcesinde 'favourite' yazılır; anlamı 'en sevilen'dir, 'favor' (ABD) fiil değildir.",
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "adjective",
+        "general"
+      ]
+    },
+    {
+      "id": "en-pdf-013",
+      "word": "food",
+      "phonetic": "/fud/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yiyecek, besin, gıda",
+          "en": "any substance that can be metabolized by an animal to give energy and build tissue.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We need to buy some food for the weekend.",
+          "tr": "Hafta sonu için biraz yiyecek almamız gerekiyor.",
+          "highlight": "food",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "I love Italian food.",
+          "tr": "İtalyan yemeklerini çok severim.",
+          "highlight": "food",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "nutrient"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "healthy food",
+        "fast food",
+        "food waste"
+      ],
+      "relatedWords": [
+        "nutrient",
+        "nutrify"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "foods",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Genel anlamda sayılamaz; 'a food' yalnızca 'bir tür yiyecek' anlamında kullanılır.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-014",
+      "word": "football",
+      "phonetic": "/ˈfʊtˌbɔl/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "futbol, futbol topu",
+          "en": "any of various games played with a ball (round or oval) in which two teams try to kick or carry or propel the ball into each other's goal.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Football is the most popular sport in the world.",
+          "tr": "Futbol dünyadaki en popüler spordur.",
+          "highlight": "Football",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "I'm interested in football.",
+          "tr": "Futbolla ilgileniyorum.",
+          "highlight": "football",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "play football",
+        "football match",
+        "football team"
+      ],
+      "relatedWords": [
+        "footballer"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "footballs",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-015",
+      "word": "grandfather",
+      "phonetic": "/ˈgrænˌfɑðər/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "büyükbaba, dede",
+          "en": "the father of your father or mother.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My grandfather is seventy years old.",
+          "tr": "Büyükbabam yetmiş yaşında.",
+          "highlight": "grandfather",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "My grandfather is very old.",
+          "tr": "Dedem çok yaşlı.",
+          "highlight": "grandfather",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "gramps",
+        "granddad",
+        "grandad"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "my grandfather",
+        "great-grandfather",
+        "grandfather clock"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "grandfathers",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-016",
+      "word": "guitar",
+      "phonetic": "/gɪˈtɑr/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "gitar",
+          "en": "a stringed instrument usually having six strings; played by strumming or plucking.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He learned to play the guitar at the age of twelve.",
+          "tr": "On iki yaşında gitar çalmayı öğrendi.",
+          "highlight": "guitar",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "My brother plays the guitar in a band.",
+          "tr": "Ağabeyim bir grupta gitar çalıyor.",
+          "highlight": "guitar",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "play the guitar",
+        "electric guitar",
+        "guitar strings"
+      ],
+      "relatedWords": [
+        "guitarist"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "guitars",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-017",
+      "word": "hair",
+      "phonetic": "/hɛr/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "saç, kıl",
+          "en": "the fine strands that grow on a person’s head",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She has long black hair.",
+          "tr": "Uzun siyah saçları var.",
+          "highlight": "hair",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "I need a new hair brush.",
+          "tr": "Yeni bir saç fırçasına ihtiyacım var.",
+          "highlight": "hair",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "whisker"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "black hair",
+        "long black hair",
+        "dark hair"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "hairs",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Tek bir saç teli 'a hair', genel saçlar 'hair' (sayılamayan) olarak kullanılır.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-018",
+      "word": "half",
+      "phonetic": "/hæf/",
+      "level": "A1",
+      "partOfSpeech": "determiner",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yarı, yarım",
+          "en": "one of two equal parts of a divisible whole.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Half of the cake is for you.",
+          "tr": "Pastanın yarısı senin için.",
+          "highlight": "Half",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The team played badly in the second half.",
+          "tr": "Takım ikinci yarıda kötü oynadı.",
+          "highlight": "half",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "one-half"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "second half",
+        "only half",
+        "nearly half"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "yarı, yarım — örnek: “half” kullanımı."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "determiner",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-019",
+      "word": "horse",
+      "phonetic": "/hɔrs/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "at",
+          "en": "solid-hoofed herbivorous quadruped domesticated since prehistoric times.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Horse riding is a popular sport here.",
+          "tr": "Binicilik burada popüler bir spor.",
+          "highlight": "Horse",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "She learned to ride a horse at the age of six.",
+          "tr": "Altı yaşında ata binmeyi öğrendi.",
+          "highlight": "horse",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "ride a horse",
+        "horse racing",
+        "wild horse"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "horses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-020",
+      "word": "inside",
+      "phonetic": "/ˌɪnˈsaɪd/",
+      "level": "A1",
+      "partOfSpeech": "preposition",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "içinde, içeri",
+          "en": "relating to or being on the side closer to the center or within a defined space.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The cat is inside the box.",
+          "tr": "Kedi kutunun içinde.",
+          "highlight": "inside",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "She unlocked the door and stepped inside.",
+          "tr": "Kapının kilidini açıp içeri girdi.",
+          "highlight": "inside",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "interior"
+      ],
+      "antonyms": [
+        "outside"
+      ],
+      "collocations": [
+        "inside the house",
+        "step inside",
+        "inside pocket"
+      ],
+      "relatedWords": [
+        "interiorize"
+      ],
+      "grammar": {
+        "other": {
+          "patternTr": "içinde, içeri — örnek: “inside” kullanımı."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "İsim, sıfat ve edat olarak kullanılabilir: 'inside the box'.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "preposition",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-021",
+      "word": "machine",
+      "phonetic": "/məˈʃin/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "tech",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "makine, aygıt",
+          "en": "any mechanical or electrical device that transmits or modifies energy to perform or assist in the performance of human tasks.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We have a new washing machine.",
+          "tr": "Yeni bir çamaşır makinemiz var.",
+          "highlight": "machine",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Press the red button to stop the machine.",
+          "tr": "Makineyi durdurmak için kırmızı düğmeye basın.",
+          "highlight": "machine",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "washing machine",
+        "vending machine",
+        "machine parts"
+      ],
+      "relatedWords": [
+        "machinist"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "machines",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "tech",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-022",
+      "word": "mouse",
+      "phonetic": "/maʊs/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "fare, sıçan",
+          "en": "a small rodent with a pointed nose and a thin tail",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "There's a mouse in the kitchen!",
+          "tr": "Mutfakta bir fare var!",
+          "highlight": "mouse",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "A mouse ran across the kitchen floor.",
+          "tr": "Bir fare mutfak zemininden koşup geçti.",
+          "highlight": "mouse",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "rodent"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "computer mouse",
+        "field mouse",
+        "catch a mouse"
+      ],
+      "relatedWords": [
+        "mousey"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "mice",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-023",
+      "word": "movie",
+      "phonetic": "/ˈmuvi/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "film",
+          "en": "a form of entertainment that enacts a story by sound and a sequence of images giving the illusion of continuous movement.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Let's watch a movie tonight.",
+          "tr": "Bu akşam bir film izleyelim.",
+          "highlight": "movie",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "The movie was so long that I fell asleep.",
+          "tr": "Film o kadar uzundu ki uyuyakaldım.",
+          "highlight": "movie",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "film",
+        "picture",
+        "pic"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "watch a movie",
+        "movie theatre",
+        "action movie"
+      ],
+      "relatedWords": [
+        "film"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "movies",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "general",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-024",
+      "word": "nurse",
+      "phonetic": "/nərs/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "work",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hemşire, bakıcı",
+          "en": "one skilled in caring for young children or the sick (usually under the supervision of a physician).",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My aunt is a nurse at the hospital.",
+          "tr": "Teyzem hastanede hemşire.",
+          "highlight": "nurse",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "His girlfriend is a nurse.",
+          "tr": "Kız arkadaşı hemşire.",
+          "highlight": "nurse",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "nanny",
+        "nursemaid"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "hospital nurse",
+        "nurse practitioner",
+        "trained nurse"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "nurses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "work",
+        "oxford3000"
+      ]
+    },
+    {
+      "id": "en-pdf-025",
+      "word": "paper",
+      "phonetic": "/ˈpeɪpər/",
+      "level": "A1",
+      "partOfSpeech": "noun",
+      "domain": "academic",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kâğıt; gazete; bilimsel makale",
+          "en": "a material made of cellulose pulp derived mainly from wood or rags or certain grasses.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Can I have a piece of paper?",
+          "tr": "Bir parça kâğıt alabilir miyim?",
+          "highlight": "paper",
+          "register": "daily"
+        },
+        {
+          "id": "e2",
+          "en": "Please write your name on the paper.",
+          "tr": "Lütfen adınızı kâğıda yazın.",
+          "highlight": "paper",
+          "register": "daily"
+        }
+      ],
+      "synonyms": [
+        "composition",
+        "report",
+        "theme"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "paper flowers",
+        "paper napkin",
+        "recycled paper"
+      ],
+      "relatedWords": [
+        "papery"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "papers",
+          "countable": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": "Gazete anlamında 'a paper', kağıt malzemesi anlamında sayılamaz 'paper' kullanılır.",
+        "falseFriend": null,
+        "registerNote": "Günlük ve yazılı İngilizcede yaygın kullanılır."
+      },
+      "tags": [
+        "a1",
+        "noun",
+        "academic",
+        "oxford3000"
+      ]
     }
   ]
 }

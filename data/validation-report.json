@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-11-28T09:48:19.035Z",
+  "timestamp": "2026-11-28T10:26:37.274Z",
   "schemaVersion": "1.0",
   "layout": "split-by-cefr-level",
   "passed": true,
   "summary": {
     "vocab": {
-      "total": 3054,
+      "total": 3154,
       "byLevel": {
-        "A1": 321,
-        "A2": 527,
-        "B1": 751,
-        "B2": 820,
+        "A1": 346,
+        "A2": 552,
+        "B1": 776,
+        "B2": 845,
         "C1": 407,
         "C2": 228
       }
