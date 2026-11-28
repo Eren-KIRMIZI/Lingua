@@ -4,7 +4,7 @@ import type {
   Collection, CEFRLevel, LearningDomain, PartOfSpeech, Word, WordExample, WordGrammar, WordMeaning, WordUsageNotes,
 } from './types';
 
-export const CORE_PACK_ID = 'lingua-en-core-v10';
+export const CORE_PACK_ID = 'lingua-en-core-v11';
 
 interface RawPackWord {
   id: string;

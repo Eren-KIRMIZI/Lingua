@@ -12,3 +12,12 @@ Not: Lingua'daki anlam, örnek cümle ve açıklamalar bu kaynaklardan kopyalanm
 ## Ek kelime girdileri (A1–B2)
 
 `en-pdf-001`–`en-pdf-100` kimlikli 100 kelime girdisi, yerel çalışma klasöründeki **Zafer Hoca / Dil Akademisi ücretsiz kelime listeleri** (A1–A2 ve YDT B1–B2 PDF'leri) başlıkları arasından seçilerek hazırlanmıştır. Seçim, mevcut veri setinde bulunmayan ve Oxford 3000/5000 ile omurga listelerinde yer alan kelimelerden yapılmıştır. Türkçe karşılıklar ve örnek cümleler kaynak listelerden alınıp düzenlenmiş; IPA `eng-to-ipa`, eş/zıt anlamlar ve türevler WordNet üzerinden üretilmiştir. Kaynak PDF'ler `.gitignore` ile depo dışında tutulur; atıf bilgisi bu belgededir.
+
+### 6.000 kelime omurgası genişletmesi
+
+Mevcut 3.101 benzersiz başlık, aşağıdaki kaynaklarla **6.000 benzersiz başlığa** çıkarılmıştır:
+
+- `en-pdf-101`–`en-pdf-2382`: 2.282 girdi yerel A1–A2 ve B1–B2 PDF listelerinden; Türkçe karşılıklar ve örnek cümleler kaynak metinden düzenlenmiştir.
+- `en-bb-001`–`en-bb-617`: 617 girdi `cefr-backbone-v1.json` içindeki eksik A1/C1/C2 başlıklarından seçilmiştir. İngilizce tanımlar WordNet'ten, Türkçe karşılıklar makine çevirisi destekli olarak üretilmiş ve örneklemelerle kontrol edilmiştir.
+
+Tüm yeni girdiler aynı `WordEntry` şemasına uyar; seviye ve tür etiketleri omurgadaki değerlerden alınmış, mevcut girdilerin seviyeleri otomatik değiştirilmemiştir. IPA `eng-to-ipa`, eş/zıt anlamlar ve türev ilişkileri WordNet üzerinden üretilmiştir. Kaynak PDF'ler ve Oxford listeleri depoya eklenmemiştir.
