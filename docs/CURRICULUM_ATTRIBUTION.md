@@ -29,3 +29,7 @@ Tüm yeni girdiler aynı `WordEntry` şemasına uyar; seviye ve tür etiketleri 
 ### 9.000 kelime omurgası (1. tur)
 
 `en-r1-0001`–`en-r1-3354` kimlikli 3.354 girdi eklenmiştir: 3.069'u `cefr-backbone-v1.json` içindeki kalan başlıklardan, 250'si Oxford 5000 ve 35'i OPAL spoken/written listelerindendir. Omurgadan gelen girdilerin seviye ve tür etiketleri kaynak dosyadan alınmış; Oxford/OPAL girdilerinin seviyesi `wordfreq` sıklık bandına göre atanmıştır. İngilizce tanımlar WordNet'ten, Türkçe karşılıklar makine çevirisi destekli olarak üretilmiş; örnek cümleler WordNet ve şablon cümlelerden seçilmiştir. Mevcut girdilerin CEFR etiketleri değiştirilmemiştir. Yeni koleksiyon: `col-en-expanded-9000`.
+
+### 8.000+ kelime ailesi (2. tur)
+
+`en-r2-0001`–`en-r2-1354` ve `en-r2b-0001`–`en-r2b-0204` kimlikli 1.558 girdi, `wordfreq` İngilizce ilk 16.000 kelimesinden seçilmiştir. Özel isimler, kısaltmalar ve yalnızca çekimli formlar filtrelenmiş; yalnızca mevcut aile köklerine bağlanmayan yeni kökler eklenmiştir. Seviyeler sıklık bandına göre atanmış; tanım, çeviri ve örnek üretimi 1. turdaki aynı WordNet + makine çevirisi destekli akışla yapılmıştır. Yeni koleksiyon: `col-en-frequency-9000`. Sonuç: **10.912 benzersiz başlık / 8.167 kelime ailesi**.

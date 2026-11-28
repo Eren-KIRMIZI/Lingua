@@ -97,6 +97,7 @@
         "role": "inflection",
         "members": [
           "apologize",
+          "apologise",
           "apology"
         ]
       },
@@ -3672,11 +3673,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-miss",
-        "root": "miss",
-        "role": "root",
+        "id": "fam-mis",
+        "root": "mis",
+        "role": "inflection",
         "members": [
           "miss",
+          "mis",
           "miserable",
           "misery",
           "missing",
@@ -3772,7 +3774,8 @@
         "role": "root",
         "members": [
           "save",
-          "saving"
+          "saving",
+          "savvy"
         ]
       },
       "usageGoal": "productive",
@@ -11057,7 +11060,8 @@
         "root": "sale",
         "role": "root",
         "members": [
-          "sale"
+          "sale",
+          "sally"
         ]
       },
       "usageGoal": "productive",
@@ -11440,7 +11444,8 @@
         "root": "order",
         "role": "root",
         "members": [
-          "order"
+          "order",
+          "ordeal"
         ]
       },
       "usageGoal": "productive",
@@ -11523,13 +11528,14 @@
       "domain": "work",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-deliver",
-        "root": "deliver",
-        "role": "root",
+        "id": "fam-dell",
+        "root": "dell",
+        "role": "inflection",
         "members": [
           "deliver",
           "deliverable",
-          "delivery"
+          "delivery",
+          "dell"
         ]
       },
       "usageGoal": "productive",
@@ -12453,12 +12459,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-lonely",
-        "root": "lonely",
-        "role": "root",
+        "id": "fam-lone",
+        "root": "lone",
+        "role": "derivation",
         "members": [
           "lonely",
-          "loneliness"
+          "lone"
         ]
       },
       "usageGoal": "receptive",
@@ -13131,7 +13137,8 @@
         "role": "derivation",
         "members": [
           "river",
-          "rival"
+          "rival",
+          "rivalry"
         ]
       },
       "usageGoal": "productive",
@@ -13719,14 +13726,16 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-fine",
-        "root": "fine",
+        "id": "fam-fin",
+        "root": "fin",
         "role": "derivation",
         "members": [
           "finally",
+          "fin",
           "final",
           "finance",
-          "fine"
+          "fine",
+          "fined"
         ]
       },
       "usageGoal": "productive",
@@ -14838,11 +14847,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-change",
-        "root": "change",
-        "role": "root",
+        "id": "fam-chang",
+        "root": "chang",
+        "role": "inflection",
         "members": [
-          "change"
+          "change",
+          "chang"
         ]
       },
       "usageGoal": "productive",
@@ -14925,6 +14935,7 @@
           "continue",
           "continual",
           "continually",
+          "continuation",
           "continuity",
           "continuous",
           "continuously"
@@ -15010,7 +15021,6 @@
         "role": "root",
         "members": [
           "create",
-          "creation",
           "creative",
           "creativity",
           "creator",
@@ -18763,7 +18773,8 @@
         "root": "cinema",
         "role": "root",
         "members": [
-          "cinema"
+          "cinema",
+          "cinematic"
         ]
       },
       "usageGoal": "receptive",
@@ -20111,7 +20122,8 @@
         "role": "root",
         "members": [
           "repeat",
-          "repetition"
+          "repetition",
+          "repetitive"
         ]
       },
       "usageGoal": "receptive",
@@ -20189,7 +20201,8 @@
         "root": "reply",
         "role": "root",
         "members": [
-          "reply"
+          "reply",
+          "repeal"
         ]
       },
       "usageGoal": "receptive",
@@ -22808,6 +22821,7 @@
         "role": "root",
         "members": [
           "heavy",
+          "heavier",
           "heavily"
         ]
       },
@@ -23576,11 +23590,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-pose",
-        "root": "pose",
+        "id": "fam-pos",
+        "root": "pos",
         "role": "derivation",
         "members": [
           "possible",
+          "pos",
           "pose",
           "position",
           "possess",
@@ -23739,6 +23754,7 @@
         "role": "root",
         "members": [
           "simple",
+          "simpler",
           "simplicity",
           "simplify",
           "simply"
@@ -23814,15 +23830,15 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-special",
-        "root": "special",
-        "role": "root",
+        "id": "fam-spec",
+        "root": "spec",
+        "role": "derivation",
         "members": [
           "special",
+          "spec",
           "specialist",
-          "species",
           "specify",
-          "specious"
+          "specs"
         ]
       },
       "usageGoal": "productive",
@@ -24286,6 +24302,7 @@
         "role": "derivation",
         "members": [
           "useful",
+          "usable",
           "usage",
           "use",
           "useless",
@@ -24521,6 +24538,7 @@
         "role": "derivation",
         "members": [
           "tidy",
+          "tidal",
           "tide"
         ]
       },
@@ -26160,7 +26178,8 @@
         "root": "air",
         "role": "root",
         "members": [
-          "air"
+          "air",
+          "aerial"
         ]
       },
       "usageGoal": "productive",
@@ -26229,11 +26248,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-fire",
-        "root": "fire",
-        "role": "root",
+        "id": "fam-fir",
+        "root": "fir",
+        "role": "derivation",
         "members": [
-          "fire"
+          "fire",
+          "fir"
         ]
       },
       "usageGoal": "productive",
@@ -30589,12 +30609,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-cover",
-        "root": "cover",
-        "role": "root",
+        "id": "fam-cove",
+        "root": "cove",
+        "role": "inflection",
         "members": [
           "cover",
-          "coverage"
+          "cove"
         ]
       },
       "usageGoal": "productive",
@@ -32449,7 +32469,8 @@
         "role": "root",
         "members": [
           "introduce",
-          "introduction"
+          "introduction",
+          "introductory"
         ]
       },
       "usageGoal": "receptive",
@@ -33322,13 +33343,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-marry",
-        "root": "marry",
-        "role": "root",
+        "id": "fam-mare",
+        "root": "mare",
+        "role": "inflection",
         "members": [
           "marry",
-          "marriage",
-          "married"
+          "mare"
         ]
       },
       "usageGoal": "receptive",
@@ -35673,11 +35693,13 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-shine",
-        "root": "shine",
-        "role": "root",
+        "id": "fam-shin",
+        "root": "shin",
+        "role": "inflection",
         "members": [
           "shine",
+          "shin",
+          "shining",
           "shiny"
         ]
       },
@@ -38244,15 +38266,15 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-gene",
-        "root": "gene",
+        "id": "fam-gen",
+        "root": "gen",
         "role": "derivation",
         "members": [
           "generous",
+          "gen",
           "gene",
           "general",
-          "generation",
-          "genetic"
+          "generation"
         ]
       },
       "usageGoal": "receptive",
@@ -38948,7 +38970,8 @@
         "role": "root",
         "members": [
           "large",
-          "largely"
+          "largely",
+          "larger"
         ]
       },
       "usageGoal": "productive",
@@ -39178,8 +39201,7 @@
         "role": "derivation",
         "members": [
           "married",
-          "marriage",
-          "marry"
+          "marriage"
         ]
       },
       "usageGoal": "productive",
@@ -39407,7 +39429,8 @@
         "root": "perfect",
         "role": "root",
         "members": [
-          "perfect"
+          "perfect",
+          "perfection"
         ]
       },
       "usageGoal": "productive",
@@ -41025,7 +41048,8 @@
         "role": "root",
         "members": [
           "wide",
-          "widely"
+          "widely",
+          "wider"
         ]
       },
       "usageGoal": "productive",
@@ -41389,11 +41413,12 @@
       "domain": "work",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-dental",
-        "root": "dental",
+        "id": "fam-dent",
+        "root": "dent",
         "role": "derivation",
         "members": [
           "dentist",
+          "dent",
           "dental"
         ]
       },
@@ -43200,7 +43225,8 @@
         "root": "adult",
         "role": "root",
         "members": [
-          "adult"
+          "adult",
+          "adulthood"
         ]
       },
       "usageGoal": "productive",
@@ -46148,6 +46174,7 @@
           "am",
           "are",
           "be",
+          "beings",
           "is",
           "was",
           "were"
@@ -47257,7 +47284,8 @@
         "root": "bride",
         "role": "root",
         "members": [
-          "bride"
+          "bride",
+          "bridal"
         ]
       },
       "usageGoal": "receptive",
@@ -49384,6 +49412,7 @@
           "cheer",
           "cheerful",
           "cheese",
+          "cheesy",
           "chess"
         ]
       },
@@ -49612,7 +49641,8 @@
           "chess",
           "cheer",
           "cheerful",
-          "cheese"
+          "cheese",
+          "cheesy"
         ]
       },
       "usageGoal": "receptive",
@@ -51330,7 +51360,8 @@
         "root": "cruise",
         "role": "root",
         "members": [
-          "cruise"
+          "cruise",
+          "cruiser"
         ]
       },
       "usageGoal": "receptive",
@@ -52363,7 +52394,8 @@
         "root": "diet",
         "role": "root",
         "members": [
-          "diet"
+          "diet",
+          "dietary"
         ]
       },
       "usageGoal": "productive",
@@ -53875,7 +53907,8 @@
         "root": "easy",
         "role": "derivation",
         "members": [
-          "easily"
+          "easily",
+          "easier"
         ]
       },
       "usageGoal": "productive",
@@ -55456,14 +55489,16 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-fine",
-        "root": "fine",
+        "id": "fam-fin",
+        "root": "fin",
         "role": "derivation",
         "members": [
           "final",
+          "fin",
           "finally",
           "finance",
-          "fine"
+          "fine",
+          "fined"
         ]
       },
       "usageGoal": "productive",
@@ -56690,11 +56725,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-gale",
-        "root": "gale",
+        "id": "fam-gal",
+        "root": "gal",
         "role": "derivation",
         "members": [
           "gallery",
+          "gal",
           "gale",
           "gall"
         ]
@@ -58717,6 +58753,7 @@
         "members": [
           "happily",
           "hapless",
+          "happier",
           "happiness",
           "happy"
         ]
@@ -60698,11 +60735,14 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-inner",
-        "root": "inner",
-        "role": "root",
+        "id": "fam-inn",
+        "root": "inn",
+        "role": "derivation",
         "members": [
-          "inner"
+          "inner",
+          "inn",
+          "inning",
+          "innings"
         ]
       },
       "usageGoal": "receptive",
@@ -62465,11 +62505,12 @@
       "domain": "travel",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-lane",
-        "root": "lane",
-        "role": "root",
+        "id": "fam-lan",
+        "root": "lan",
+        "role": "derivation",
         "members": [
-          "lane"
+          "lane",
+          "lan"
         ]
       },
       "usageGoal": "productive",
@@ -62840,11 +62881,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-less",
-        "root": "less",
-        "role": "root",
+        "id": "fam-les",
+        "root": "les",
+        "role": "derivation",
         "members": [
-          "less"
+          "less",
+          "les"
         ]
       },
       "usageGoal": "productive",
@@ -62996,11 +63038,12 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-liter",
-        "root": "liter",
-        "role": "root",
+        "id": "fam-lite",
+        "root": "lite",
+        "role": "derivation",
         "members": [
           "liter",
+          "lite",
           "literally",
           "litter"
         ]
@@ -63950,11 +63993,13 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-medal",
-        "root": "medal",
-        "role": "root",
+        "id": "fam-med",
+        "root": "med",
+        "role": "derivation",
         "members": [
-          "medal"
+          "medal",
+          "med",
+          "meds"
         ]
       },
       "usageGoal": "receptive",
@@ -64552,11 +64597,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-miss",
-        "root": "miss",
+        "id": "fam-mis",
+        "root": "mis",
         "role": "derivation",
         "members": [
           "missing",
+          "mis",
           "miserable",
           "misery",
           "miss",
@@ -67921,11 +67967,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-pepper",
-        "root": "pepper",
-        "role": "root",
+        "id": "fam-pep",
+        "root": "pep",
+        "role": "derivation",
         "members": [
-          "pepper"
+          "pepper",
+          "pep"
         ]
       },
       "usageGoal": "receptive",
@@ -68439,6 +68486,7 @@
         "members": [
           "photograph",
           "photographer",
+          "photographic",
           "photography"
         ]
       },
@@ -68518,6 +68566,7 @@
         "members": [
           "photographer",
           "photograph",
+          "photographic",
           "photography"
         ]
       },
@@ -68594,7 +68643,8 @@
         "members": [
           "photography",
           "photograph",
-          "photographer"
+          "photographer",
+          "photographic"
         ]
       },
       "usageGoal": "receptive",
@@ -69039,7 +69089,8 @@
         "root": "planet",
         "role": "root",
         "members": [
-          "planet"
+          "planet",
+          "planetary"
         ]
       },
       "usageGoal": "productive",
@@ -70397,6 +70448,7 @@
         "role": "root",
         "members": [
           "pursue",
+          "pursuant",
           "pursuit"
         ]
       },
@@ -71782,15 +71834,15 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-reveal",
-        "root": "reveal",
-        "role": "root",
+        "id": "fam-rev",
+        "root": "rev",
+        "role": "inflection",
         "members": [
           "reveal",
-          "revelation",
-          "revelatory",
+          "rev",
           "revere",
           "reverence",
+          "reversal",
           "reverse",
           "revise",
           "revival",
@@ -72341,11 +72393,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-rome",
-        "root": "rome",
+        "id": "fam-rom",
+        "root": "rom",
         "role": "derivation",
         "members": [
           "Romance",
+          "rom",
           "Rome"
         ]
       },
@@ -72417,11 +72470,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-rome",
-        "root": "rome",
-        "role": "root",
+        "id": "fam-rom",
+        "root": "rom",
+        "role": "derivation",
         "members": [
           "Rome",
+          "rom",
           "Romance"
         ]
       },
@@ -74182,7 +74236,8 @@
         "root": "shade",
         "role": "root",
         "members": [
-          "shade"
+          "shade",
+          "shady"
         ]
       },
       "usageGoal": "receptive",
@@ -80298,7 +80353,8 @@
         "root": "treasure",
         "role": "root",
         "members": [
-          "treasure"
+          "treasure",
+          "treasury"
         ]
       },
       "usageGoal": "receptive",
@@ -82360,11 +82416,12 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-wander",
-        "root": "wander",
-        "role": "root",
+        "id": "fam-wand",
+        "root": "wand",
+        "role": "inflection",
         "members": [
-          "wander"
+          "wander",
+          "wand"
         ]
       },
       "usageGoal": "receptive",
@@ -88556,7 +88613,8 @@
         "members": [
           "grace",
           "graceful",
-          "gracefulness"
+          "gracefulness",
+          "gracious"
         ]
       },
       "usageGoal": "productive",
@@ -88703,6 +88761,7 @@
         "role": "derivation",
         "members": [
           "greedy",
+          "greed",
           "grey"
         ]
       },
@@ -89206,6 +89265,7 @@
         "members": [
           "happiness",
           "hapless",
+          "happier",
           "happily",
           "happy"
         ]
@@ -89353,6 +89413,7 @@
         "role": "derivation",
         "members": [
           "heavily",
+          "heavier",
           "heavy"
         ]
       },
@@ -93318,11 +93379,12 @@
       "domain": "travel",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-pose",
-        "root": "pose",
+        "id": "fam-pos",
+        "root": "pos",
         "role": "derivation",
         "members": [
           "position",
+          "pos",
           "pose",
           "possess",
           "possessed",
@@ -94753,7 +94815,8 @@
           "remain",
           "remainder",
           "remaining",
-          "remains"
+          "remains",
+          "remnants"
         ]
       },
       "usageGoal": "productive",
@@ -95559,11 +95622,12 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-rumor",
-        "root": "rumor",
-        "role": "root",
+        "id": "fam-rum",
+        "root": "rum",
+        "role": "derivation",
         "members": [
-          "rumor"
+          "rumor",
+          "rum"
         ]
       },
       "usageGoal": "receptive",
@@ -95991,11 +96055,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-shall",
-        "root": "shall",
-        "role": "root",
+        "id": "fam-shale",
+        "root": "shale",
+        "role": "inflection",
         "members": [
-          "shall"
+          "shall",
+          "shale"
         ]
       },
       "usageGoal": "productive",
@@ -96208,6 +96273,7 @@
         "members": [
           "simply",
           "simple",
+          "simpler",
           "simplicity",
           "simplify"
         ]
@@ -100318,11 +100384,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-valley",
-        "root": "valley",
-        "role": "root",
+        "id": "fam-vale",
+        "root": "vale",
+        "role": "derivation",
         "members": [
-          "valley"
+          "valley",
+          "vale"
         ]
       },
       "usageGoal": "productive",
@@ -101373,6 +101440,386 @@
         "general",
         "backbone-round1",
         "oxford3000"
+      ]
+    },
+    {
+      "id": "en-r2-0001",
+      "word": "fuck",
+      "phonetic": "/fək/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top1k",
+      "wordFamily": {
+        "id": "fam-fuck",
+        "root": "fuck",
+        "role": "root",
+        "members": [
+          "fuck",
+          "fucked",
+          "fucking",
+          "fucks"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "cinsel ilişki için argo.",
+          "en": "slang for sexual intercourse.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Fuck is discussed in this context.",
+          "tr": "Lanet bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Fuck"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of fuck.",
+          "tr": "Bu açık bir sikiş örneğidir.",
+          "register": "daily",
+          "highlight": "fuck"
+        }
+      ],
+      "synonyms": [
+        "fucking",
+        "screw",
+        "screwing"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common fuck",
+        "fuck example"
+      ],
+      "relatedWords": [
+        "screw"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "fucks",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda sık görülür."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0002",
+      "word": "fucking",
+      "phonetic": "/ˈfəkɪŋ/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top1k",
+      "wordFamily": {
+        "id": "fam-fuck",
+        "root": "fuck",
+        "role": "derivation",
+        "members": [
+          "fucking",
+          "fuck",
+          "fucked",
+          "fucks"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "cinsel ilişki için argo.",
+          "en": "slang for sexual intercourse.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Fucking is discussed in this context.",
+          "tr": "Sikişmek bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Fucking"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of fucking.",
+          "tr": "Bu açık bir sikişme örneğidir.",
+          "register": "daily",
+          "highlight": "fucking"
+        }
+      ],
+      "synonyms": [
+        "fuck",
+        "screw",
+        "screwing"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common fucking",
+        "fucking example"
+      ],
+      "relatedWords": [
+        "screw"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "fuckings",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda sık görülür."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0003",
+      "word": "non",
+      "phonetic": "/nɑn/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top1k",
+      "wordFamily": {
+        "id": "fam-non",
+        "root": "non",
+        "role": "root",
+        "members": [
+          "non"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Bir kelimenin veya kelime grubunun olumsuzlanması.",
+          "en": "negation of a word or group of words.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Non is discussed in this context.",
+          "tr": "Non bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Non"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of non.",
+          "tr": "Bu, olmayanın açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "non"
+        }
+      ],
+      "synonyms": [
+        "not"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common non",
+        "non example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "nons",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda sık görülür."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0004",
+      "word": "shit",
+      "phonetic": "/ʃɪt/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top1k",
+      "wordFamily": {
+        "id": "fam-shit",
+        "root": "shit",
+        "role": "root",
+        "members": [
+          "shit",
+          "shits",
+          "shitty"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kabul edilemez davranışlar için müstehcen sözler.",
+          "en": "obscene words for unacceptable behavior.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Shit is discussed in this context.",
+          "tr": "Bu bağlamda saçmalıklar tartışılıyor.",
+          "register": "daily",
+          "highlight": "Shit"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of shit.",
+          "tr": "Bu açık bir saçmalık örneğidir.",
+          "register": "daily",
+          "highlight": "shit"
+        }
+      ],
+      "synonyms": [
+        "crap",
+        "dirt",
+        "shite"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common shit",
+        "shit example"
+      ],
+      "relatedWords": [
+        "bullshit",
+        "bull",
+        "crappy"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "shits",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda sık görülür."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0005",
+      "word": "shits",
+      "phonetic": "/ʃɪt/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top1k",
+      "wordFamily": {
+        "id": "fam-shit",
+        "root": "shit",
+        "role": "inflection",
+        "members": [
+          "shits",
+          "shit",
+          "shitty"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kabul edilemez davranışlar için müstehcen sözler.",
+          "en": "obscene words for unacceptable behavior.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Shits is discussed in this context.",
+          "tr": "Bu bağlamda saçmalıklar tartışılıyor.",
+          "register": "daily",
+          "highlight": "Shits"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of shits.",
+          "tr": "Bu açık bir saçmalık örneğidir.",
+          "register": "daily",
+          "highlight": "shits"
+        }
+      ],
+      "synonyms": [
+        "crap",
+        "dirt",
+        "shit"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common shits",
+        "shits example"
+      ],
+      "relatedWords": [
+        "bullshit",
+        "bull",
+        "crappy"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "shitses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda sık görülür."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "frequency-round2"
       ]
     }
   ]

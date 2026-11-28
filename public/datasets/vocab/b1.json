@@ -2593,11 +2593,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-eventually",
-        "root": "eventually",
-        "role": "root",
+        "id": "fam-eventual",
+        "root": "eventual",
+        "role": "derivation",
         "members": [
-          "eventually"
+          "eventually",
+          "eventual"
         ]
       },
       "usageGoal": "productive",
@@ -6143,11 +6144,12 @@
       "domain": "work",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-focus",
-        "root": "focus",
-        "role": "root",
+        "id": "fam-focal",
+        "root": "focal",
+        "role": "inflection",
         "members": [
-          "focus"
+          "focus",
+          "focal"
         ]
       },
       "usageGoal": "productive",
@@ -6478,9 +6480,7 @@
         "root": "ambition",
         "role": "derivation",
         "members": [
-          "ambitious",
-          "ambition",
-          "ambivalence"
+          "ambitious"
         ]
       },
       "usageGoal": "receptive",
@@ -7393,11 +7393,7 @@
         "root": "sense",
         "role": "derivation",
         "members": [
-          "sensitive",
-          "sensation",
-          "sense",
-          "sensible",
-          "sensory"
+          "sensitive"
         ]
       },
       "usageGoal": "receptive",
@@ -8050,11 +8046,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-pick-up",
-        "root": "pick up",
-        "role": "root",
+        "id": "fam-pickup",
+        "root": "pickup",
+        "role": "phrase",
         "members": [
-          "pick up"
+          "pick up",
+          "pickup"
         ]
       },
       "usageGoal": "productive",
@@ -9299,11 +9296,12 @@
       "domain": "work",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-ball",
-        "root": "ball",
+        "id": "fam-bale",
+        "root": "bale",
         "role": "derivation",
         "members": [
           "balance",
+          "bale",
           "ball",
           "balls"
         ]
@@ -9825,7 +9823,9 @@
         "root": "charge",
         "role": "root",
         "members": [
-          "charge"
+          "charge",
+          "charger",
+          "chargers"
         ]
       },
       "usageGoal": "productive",
@@ -10201,6 +10201,7 @@
         "role": "derivation",
         "members": [
           "conference",
+          "confederation",
           "confer",
           "confess",
           "confession"
@@ -10278,6 +10279,7 @@
         "role": "root",
         "members": [
           "contract",
+          "contraction",
           "contractor",
           "contractual"
         ]
@@ -11733,11 +11735,12 @@
       "domain": "work",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-assess",
-        "root": "assess",
+        "id": "fam-asses",
+        "root": "asses",
         "role": "inflection",
         "members": [
           "assist",
+          "asses",
           "assess",
           "assessment",
           "assistance"
@@ -12062,7 +12065,9 @@
         "root": "charge",
         "role": "root",
         "members": [
-          "charge"
+          "charge",
+          "charger",
+          "chargers"
         ]
       },
       "usageGoal": "productive",
@@ -13452,7 +13457,8 @@
         "role": "root",
         "members": [
           "exist",
-          "existence"
+          "existence",
+          "existent"
         ]
       },
       "usageGoal": "productive",
@@ -15304,13 +15310,14 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-recognize",
-        "root": "recognize",
-        "role": "root",
+        "id": "fam-recognise",
+        "root": "recognise",
+        "role": "inflection",
         "members": [
           "recognize",
-          "recognition",
-          "recognizable"
+          "recognise",
+          "recognised",
+          "recognition"
         ]
       },
       "usageGoal": "receptive",
@@ -15637,7 +15644,8 @@
         "root": "respond",
         "role": "root",
         "members": [
-          "respond"
+          "respond",
+          "responsive"
         ]
       },
       "usageGoal": "productive",
@@ -17448,6 +17456,7 @@
         "role": "derivation",
         "members": [
           "user",
+          "usable",
           "usage",
           "use",
           "useful",
@@ -21222,15 +21231,15 @@
       "domain": "academic",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-gene",
-        "root": "gene",
+        "id": "fam-gen",
+        "root": "gen",
         "role": "derivation",
         "members": [
           "generation",
+          "gen",
           "gene",
           "general",
-          "generous",
-          "genetic"
+          "generous"
         ]
       },
       "usageGoal": "productive",
@@ -21600,17 +21609,19 @@
       "domain": "academic",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-mine",
-        "root": "mine",
+        "id": "fam-min",
+        "root": "min",
         "role": "derivation",
         "members": [
           "minority",
+          "min",
           "mine",
           "miner",
           "mineral",
           "mining",
           "minister",
-          "minor"
+          "minor",
+          "mins"
         ]
       },
       "usageGoal": "receptive",
@@ -21752,11 +21763,13 @@
       "domain": "academic",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-memory",
-        "root": "memory",
-        "role": "root",
+        "id": "fam-meme",
+        "root": "meme",
+        "role": "derivation",
         "members": [
           "memory",
+          "meme",
+          "memes",
           "memorable",
           "memorial",
           "memorize"
@@ -22590,7 +22603,8 @@
           "process",
           "procedure",
           "proceed",
-          "processing"
+          "processing",
+          "procession"
         ]
       },
       "usageGoal": "productive",
@@ -24318,14 +24332,16 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-sense",
-        "root": "sense",
-        "role": "root",
+        "id": "fam-sen",
+        "root": "sen",
+        "role": "derivation",
         "members": [
           "sense",
+          "sen",
           "sensation",
           "sensible",
-          "sensitive",
+          "sensor",
+          "sensors",
           "sensory"
         ]
       },
@@ -24701,9 +24717,6 @@
         "role": "inflection",
         "members": [
           "species",
-          "special",
-          "specialist",
-          "specify",
           "specious"
         ]
       },
@@ -25611,7 +25624,8 @@
         "members": [
           "value",
           "evaluate",
-          "valuable"
+          "valuable",
+          "valuation"
         ]
       },
       "usageGoal": "productive",
@@ -26660,7 +26674,8 @@
         "root": "ceremony",
         "role": "root",
         "members": [
-          "ceremony"
+          "ceremony",
+          "ceremonial"
         ]
       },
       "usageGoal": "receptive",
@@ -26729,11 +26744,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-charity",
-        "root": "charity",
-        "role": "root",
+        "id": "fam-char",
+        "root": "char",
+        "role": "derivation",
         "members": [
-          "charity"
+          "charity",
+          "char"
         ]
       },
       "usageGoal": "receptive",
@@ -29486,7 +29502,6 @@
         "members": [
           "creative",
           "create",
-          "creation",
           "creativity",
           "creator",
           "creature"
@@ -29795,7 +29810,8 @@
         "role": "root",
         "members": [
           "definite",
-          "definitely"
+          "definitely",
+          "definitive"
         ]
       },
       "usageGoal": "receptive",
@@ -31960,8 +31976,7 @@
         "root": "grade",
         "role": "derivation",
         "members": [
-          "gradual",
-          "grade"
+          "gradual"
         ]
       },
       "usageGoal": "receptive",
@@ -33264,17 +33279,19 @@
       "domain": "work",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-mine",
-        "root": "mine",
+        "id": "fam-min",
+        "root": "min",
         "role": "derivation",
         "members": [
           "minor",
+          "min",
           "mine",
           "miner",
           "mineral",
           "mining",
           "minister",
-          "minority"
+          "minority",
+          "mins"
         ]
       },
       "usageGoal": "productive",
@@ -33428,7 +33445,8 @@
         "members": [
           "moral",
           "morale",
-          "more"
+          "more",
+          "morse"
         ]
       },
       "usageGoal": "receptive",
@@ -33657,7 +33675,8 @@
         "role": "derivation",
         "members": [
           "negative",
-          "negate"
+          "negate",
+          "negativity"
         ]
       },
       "usageGoal": "productive",
@@ -35879,14 +35898,16 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-sense",
-        "root": "sense",
+        "id": "fam-sen",
+        "root": "sen",
         "role": "derivation",
         "members": [
           "sensible",
+          "sen",
           "sensation",
           "sense",
-          "sensitive",
+          "sensor",
+          "sensors",
           "sensory"
         ]
       },
@@ -35965,7 +35986,8 @@
         "role": "root",
         "members": [
           "severe",
-          "severely"
+          "severely",
+          "severity"
         ]
       },
       "usageGoal": "receptive",
@@ -36813,7 +36835,8 @@
         "root": "urge",
         "role": "derivation",
         "members": [
-          "urgent"
+          "urgent",
+          "urgency"
         ]
       },
       "usageGoal": "receptive",
@@ -36891,6 +36914,7 @@
         "members": [
           "valuable",
           "evaluate",
+          "valuation",
           "value"
         ]
       },
@@ -36970,9 +36994,10 @@
           "various",
           "variable",
           "variance",
+          "variant",
+          "variants",
           "variation",
-          "varied",
-          "vary"
+          "varied"
         ]
       },
       "usageGoal": "productive",
@@ -37128,6 +37153,7 @@
         "role": "root",
         "members": [
           "visible",
+          "visibility",
           "visibly"
         ]
       },
@@ -37359,7 +37385,8 @@
         "root": "wise",
         "role": "root",
         "members": [
-          "wise"
+          "wise",
+          "wiser"
         ]
       },
       "usageGoal": "receptive",
@@ -37962,7 +37989,8 @@
         "role": "derivation",
         "members": [
           "definitely",
-          "definite"
+          "definite",
+          "definitive"
         ]
       },
       "usageGoal": "productive",
@@ -39283,11 +39311,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-come-back",
-        "root": "come back",
-        "role": "root",
+        "id": "fam-comeback",
+        "root": "comeback",
+        "role": "phrase",
         "members": [
-          "come back"
+          "come back",
+          "comeback"
         ]
       },
       "usageGoal": "productive",
@@ -40558,12 +40587,12 @@
       "domain": "work",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-ambition",
-        "root": "ambition",
-        "role": "root",
+        "id": "fam-amber",
+        "root": "amber",
+        "role": "derivation",
         "members": [
           "ambition",
-          "ambitious",
+          "amber",
           "ambivalence"
         ]
       },
@@ -40642,6 +40671,7 @@
         "role": "root",
         "members": [
           "apology",
+          "apologise",
           "apologize"
         ]
       },
@@ -41651,16 +41681,12 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-create",
-        "root": "create",
+        "id": "fam-creed",
+        "root": "creed",
         "role": "derivation",
         "members": [
           "creation",
-          "create",
-          "creative",
-          "creativity",
-          "creator",
-          "creature"
+          "creed"
         ]
       },
       "usageGoal": "receptive",
@@ -41738,7 +41764,6 @@
         "members": [
           "creativity",
           "create",
-          "creation",
           "creative",
           "creator",
           "creature"
@@ -41819,7 +41844,6 @@
         "members": [
           "creature",
           "create",
-          "creation",
           "creative",
           "creativity",
           "creator"
@@ -41972,13 +41996,14 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-deliver",
-        "root": "deliver",
+        "id": "fam-dell",
+        "root": "dell",
         "role": "derivation",
         "members": [
           "delivery",
           "deliver",
-          "deliverable"
+          "deliverable",
+          "dell"
         ]
       },
       "usageGoal": "receptive",
@@ -42208,7 +42233,8 @@
         "root": "discipline",
         "role": "root",
         "members": [
-          "discipline"
+          "discipline",
+          "disciplinary"
         ]
       },
       "usageGoal": "receptive",
@@ -42286,7 +42312,8 @@
         "role": "derivation",
         "members": [
           "discrimination",
-          "discriminate"
+          "discriminate",
+          "discriminatory"
         ]
       },
       "usageGoal": "receptive",
@@ -43522,7 +43549,8 @@
         "role": "derivation",
         "members": [
           "existence",
-          "exist"
+          "exist",
+          "existent"
         ]
       },
       "usageGoal": "receptive",
@@ -44665,14 +44693,16 @@
       "domain": "work",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-fine",
-        "root": "fine",
+        "id": "fam-fin",
+        "root": "fin",
         "role": "derivation",
         "members": [
           "finance",
+          "fin",
           "final",
           "finally",
-          "fine"
+          "fine",
+          "fined"
         ]
       },
       "usageGoal": "productive",
@@ -45730,12 +45760,12 @@
       "domain": "academic",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-grade",
-        "root": "grade",
-        "role": "root",
+        "id": "fam-grad",
+        "root": "grad",
+        "role": "derivation",
         "members": [
           "grade",
-          "gradual"
+          "grad"
         ]
       },
       "usageGoal": "productive",
@@ -48091,7 +48121,8 @@
         "role": "derivation",
         "members": [
           "introduction",
-          "introduce"
+          "introduce",
+          "introductory"
         ]
       },
       "usageGoal": "receptive",
@@ -48246,6 +48277,7 @@
         "members": [
           "investigation",
           "investigate",
+          "investigative",
           "investigator"
         ]
       },
@@ -50323,7 +50355,8 @@
         "root": "absorb",
         "role": "root",
         "members": [
-          "absorb"
+          "absorb",
+          "absorption"
         ]
       },
       "usageGoal": "receptive",
@@ -50405,7 +50438,8 @@
         "root": "accelerate",
         "role": "root",
         "members": [
-          "accelerate"
+          "accelerate",
+          "acceleration"
         ]
       },
       "usageGoal": "receptive",
@@ -51975,11 +52009,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-ball",
-        "root": "ball",
+        "id": "fam-bale",
+        "root": "bale",
         "role": "inflection",
         "members": [
           "balance",
+          "bale",
           "ball",
           "balls"
         ]
@@ -57048,7 +57083,8 @@
         "root": "eliminate",
         "role": "root",
         "members": [
-          "eliminate"
+          "eliminate",
+          "elimination"
         ]
       },
       "usageGoal": "receptive",
@@ -57967,6 +58003,7 @@
         "role": "root",
         "members": [
           "expose",
+          "exposition",
           "exposure"
         ]
       },
@@ -60128,6 +60165,7 @@
           "cheerful",
           "cheer",
           "cheese",
+          "cheesy",
           "chess"
         ]
       },
@@ -63793,7 +63831,8 @@
         "root": "bacteria",
         "role": "root",
         "members": [
-          "bacteria"
+          "bacteria",
+          "bacterial"
         ]
       },
       "usageGoal": "receptive",
@@ -67592,7 +67631,8 @@
         "root": "cell",
         "role": "root",
         "members": [
-          "cell"
+          "cell",
+          "cellular"
         ]
       },
       "usageGoal": "productive",
@@ -69373,6 +69413,7 @@
         "members": [
           "continually",
           "continual",
+          "continuation",
           "continue",
           "continuity",
           "continuous",
@@ -69808,7 +69849,6 @@
         "members": [
           "creator",
           "create",
-          "creation",
           "creative",
           "creativity",
           "creature"
@@ -70778,6 +70818,7 @@
           "defence",
           "defer",
           "deference",
+          "defiance",
           "defy"
         ]
       },
@@ -76445,7 +76486,8 @@
         "role": "derivation",
         "members": [
           "gaming",
-          "game"
+          "game",
+          "gamer"
         ]
       },
       "usageGoal": "receptive",
@@ -76597,15 +76639,15 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-gene",
-        "root": "gene",
-        "role": "root",
+        "id": "fam-gen",
+        "root": "gen",
+        "role": "derivation",
         "members": [
           "gene",
+          "gen",
           "general",
           "generation",
-          "generous",
-          "genetic"
+          "generous"
         ]
       },
       "usageGoal": "receptive",
@@ -76677,15 +76719,15 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-gene",
-        "root": "gene",
+        "id": "fam-gen",
+        "root": "gen",
         "role": "derivation",
         "members": [
           "general",
+          "gen",
           "gene",
           "generation",
-          "generous",
-          "genetic"
+          "generous"
         ]
       },
       "usageGoal": "productive",
@@ -76759,11 +76801,7 @@
         "root": "gene",
         "role": "derivation",
         "members": [
-          "genetic",
-          "gene",
-          "general",
-          "generation",
-          "generous"
+          "genetic"
         ]
       },
       "usageGoal": "receptive",
@@ -80197,7 +80235,8 @@
         "role": "derivation",
         "members": [
           "holy",
-          "hole"
+          "hole",
+          "holly"
         ]
       },
       "usageGoal": "productive",
@@ -80942,11 +80981,12 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-humor",
-        "root": "humor",
+        "id": "fam-hum",
+        "root": "hum",
         "role": "derivation",
         "members": [
-          "humorous"
+          "humorous",
+          "hum"
         ]
       },
       "usageGoal": "receptive",
@@ -82364,7 +82404,8 @@
         "role": "root",
         "members": [
           "infinite",
-          "infinitive"
+          "infinitive",
+          "infinity"
         ]
       },
       "usageGoal": "receptive",
@@ -82580,7 +82621,8 @@
         "root": "innocent",
         "role": "root",
         "members": [
-          "innocent"
+          "innocent",
+          "innocence"
         ]
       },
       "usageGoal": "receptive",
@@ -85324,7 +85366,8 @@
         "role": "derivation",
         "members": [
           "largely",
-          "large"
+          "large",
+          "larger"
         ]
       },
       "usageGoal": "receptive",
@@ -87003,11 +87046,12 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-lorry",
-        "root": "lorry",
-        "role": "root",
+        "id": "fam-lore",
+        "root": "lore",
+        "role": "derivation",
         "members": [
-          "lorry"
+          "lorry",
+          "lore"
         ]
       },
       "usageGoal": "receptive",
@@ -89537,11 +89581,13 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-memory",
-        "root": "memory",
+        "id": "fam-meme",
+        "root": "meme",
         "role": "derivation",
         "members": [
           "memorable",
+          "meme",
+          "memes",
           "memorial",
           "memorize",
           "memory"
@@ -89610,11 +89656,13 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-memory",
-        "root": "memory",
+        "id": "fam-meme",
+        "root": "meme",
         "role": "inflection",
         "members": [
           "memorize",
+          "meme",
+          "memes",
           "memorable",
           "memorial",
           "memory"
@@ -90222,11 +90270,12 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-mile",
-        "root": "mile",
-        "role": "root",
+        "id": "fam-mil",
+        "root": "mil",
+        "role": "derivation",
         "members": [
           "mile",
+          "mil",
           "mill"
         ]
       },
@@ -90294,17 +90343,19 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-mine",
-        "root": "mine",
+        "id": "fam-min",
+        "root": "min",
         "role": "derivation",
         "members": [
           "mineral",
+          "min",
           "mine",
           "miner",
           "mining",
           "minister",
           "minor",
-          "minority"
+          "minority",
+          "mins"
         ]
       },
       "usageGoal": "receptive",
@@ -90444,17 +90495,19 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-mine",
-        "root": "mine",
+        "id": "fam-min",
+        "root": "min",
         "role": "derivation",
         "members": [
           "mining",
+          "min",
           "mine",
           "miner",
           "mineral",
           "minister",
           "minor",
-          "minority"
+          "minority",
+          "mins"
         ]
       },
       "usageGoal": "receptive",
@@ -90735,11 +90788,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-miss",
-        "root": "miss",
+        "id": "fam-mis",
+        "root": "mis",
         "role": "derivation",
         "members": [
           "miserable",
+          "mis",
           "misery",
           "miss",
           "missing",
@@ -90818,11 +90872,12 @@
       "domain": "work",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-miss",
-        "root": "miss",
+        "id": "fam-mis",
+        "root": "mis",
         "role": "derivation",
         "members": [
           "mission",
+          "mis",
           "miserable",
           "misery",
           "miss",
@@ -91429,7 +91484,8 @@
         "members": [
           "more",
           "moral",
-          "morale"
+          "morale",
+          "morse"
         ]
       },
       "usageGoal": "productive",
@@ -93626,6 +93682,7 @@
           "obesity",
           "obedience",
           "obedient",
+          "obese",
           "obey"
         ]
       },
@@ -99314,7 +99371,8 @@
           "proceed",
           "procedure",
           "process",
-          "processing"
+          "processing",
+          "procession"
         ]
       },
       "usageGoal": "receptive",
@@ -99398,7 +99456,8 @@
           "processing",
           "procedure",
           "proceed",
-          "process"
+          "process",
+          "procession"
         ]
       },
       "usageGoal": "receptive",
@@ -102325,7 +102384,8 @@
         "role": "root",
         "members": [
           "register",
-          "registration"
+          "registration",
+          "registry"
         ]
       },
       "usageGoal": "receptive",
@@ -102398,7 +102458,8 @@
         "role": "derivation",
         "members": [
           "registration",
-          "register"
+          "register",
+          "registry"
         ]
       },
       "usageGoal": "receptive",
@@ -103243,7 +103304,8 @@
         "root": "resemble",
         "role": "root",
         "members": [
-          "resemble"
+          "resemble",
+          "resemblance"
         ]
       },
       "usageGoal": "receptive",
@@ -103395,7 +103457,8 @@
         "role": "derivation",
         "members": [
           "resident",
-          "residence"
+          "residence",
+          "residency"
         ]
       },
       "usageGoal": "receptive",
@@ -103468,12 +103531,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-resist",
-        "root": "resist",
-        "role": "root",
+        "id": "fam-res",
+        "root": "res",
+        "role": "inflection",
         "members": [
           "resist",
-          "resistant"
+          "res"
         ]
       },
       "usageGoal": "receptive",
@@ -103799,16 +103862,16 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-reveal",
-        "root": "reveal",
+        "id": "fam-rev",
+        "root": "rev",
         "role": "inflection",
         "members": [
           "revise",
+          "rev",
           "reveal",
-          "revelation",
-          "revelatory",
           "revere",
           "reverence",
+          "reversal",
           "reverse",
           "revival",
           "revive"
@@ -106554,7 +106617,8 @@
         "role": "derivation",
         "members": [
           "severely",
-          "severe"
+          "severe",
+          "severity"
         ]
       },
       "usageGoal": "receptive",
@@ -107951,6 +108015,7 @@
         "members": [
           "simplify",
           "simple",
+          "simpler",
           "simplicity",
           "simply"
         ]
@@ -109273,15 +109338,15 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-special",
-        "root": "special",
+        "id": "fam-spec",
+        "root": "spec",
         "role": "derivation",
         "members": [
           "specialist",
+          "spec",
           "special",
-          "species",
           "specify",
-          "specious"
+          "specs"
         ]
       },
       "usageGoal": "receptive",
@@ -111777,7 +111842,8 @@
         "root": "suicide",
         "role": "root",
         "members": [
-          "suicide"
+          "suicide",
+          "suicidal"
         ]
       },
       "usageGoal": "receptive",
@@ -113943,7 +114009,8 @@
         "root": "temper",
         "role": "root",
         "members": [
-          "temper"
+          "temper",
+          "temporal"
         ]
       },
       "usageGoal": "receptive",
@@ -114492,7 +114559,8 @@
         "root": "terminal",
         "role": "root",
         "members": [
-          "terminal"
+          "terminal",
+          "termination"
         ]
       },
       "usageGoal": "receptive",
@@ -115310,6 +115378,7 @@
         "role": "root",
         "members": [
           "tide",
+          "tidal",
           "tidy"
         ]
       },
@@ -118369,6 +118438,7 @@
         "role": "derivation",
         "members": [
           "useless",
+          "usable",
           "usage",
           "use",
           "useful",
@@ -118733,10 +118803,11 @@
         "members": [
           "variable",
           "variance",
+          "variant",
+          "variants",
           "variation",
           "varied",
-          "various",
-          "vary"
+          "various"
         ]
       },
       "usageGoal": "receptive",
@@ -118809,16 +118880,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-vary",
-        "root": "vary",
-        "role": "root",
+        "id": "fam-var",
+        "root": "var",
+        "role": "inflection",
         "members": [
           "vary",
-          "variable",
-          "variance",
-          "variation",
-          "varied",
-          "various"
+          "var"
         ]
       },
       "usageGoal": "receptive",
@@ -119852,7 +119919,8 @@
         "root": "volcano",
         "role": "root",
         "members": [
-          "volcano"
+          "volcano",
+          "volcanic"
         ]
       },
       "usageGoal": "receptive",
@@ -123944,11 +124012,12 @@
       "domain": "academic",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-analyse",
-        "root": "analyse",
-        "role": "root",
+        "id": "fam-anal",
+        "root": "anal",
+        "role": "inflection",
         "members": [
-          "analyse"
+          "analyse",
+          "anal"
         ]
       },
       "usageGoal": "receptive",
@@ -124104,12 +124173,13 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-animal",
-        "root": "animal",
+        "id": "fam-anime",
+        "root": "anime",
         "role": "derivation",
         "members": [
           "animation",
-          "animal"
+          "animal",
+          "anime"
         ]
       },
       "usageGoal": "receptive",
@@ -124923,6 +124993,7 @@
         "role": "derivation",
         "members": [
           "astronomer",
+          "astronomical",
           "astronomy"
         ]
       },
@@ -130865,6 +130936,7 @@
         "members": [
           "continual",
           "continually",
+          "continuation",
           "continue",
           "continuity",
           "continuous",
@@ -130941,6 +131013,7 @@
           "continuous",
           "continual",
           "continually",
+          "continuation",
           "continue",
           "continuity",
           "continuously"
@@ -131021,6 +131094,7 @@
           "continuously",
           "continual",
           "continually",
+          "continuation",
           "continue",
           "continuity",
           "continuous"
@@ -133525,11 +133599,13 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-disgusting",
-        "root": "disgusting",
-        "role": "root",
+        "id": "fam-disgust",
+        "root": "disgust",
+        "role": "derivation",
         "members": [
-          "disgusting"
+          "disgusting",
+          "disgust",
+          "disgusted"
         ]
       },
       "usageGoal": "receptive",
@@ -135204,7 +135280,8 @@
         "root": "enclose",
         "role": "root",
         "members": [
-          "enclose"
+          "enclose",
+          "enclosure"
         ]
       },
       "usageGoal": "receptive",
@@ -138991,11 +139068,12 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-gale",
-        "root": "gale",
+        "id": "fam-gal",
+        "root": "gal",
         "role": "derivation",
         "members": [
           "gall",
+          "gal",
           "gale",
           "gallery"
         ]
@@ -139847,7 +139925,8 @@
         "members": [
           "graceful",
           "grace",
-          "gracefulness"
+          "gracefulness",
+          "gracious"
         ]
       },
       "usageGoal": "receptive",
@@ -142936,7 +143015,8 @@
         "root": "income",
         "role": "root",
         "members": [
-          "income"
+          "income",
+          "incoming"
         ]
       },
       "usageGoal": "productive",
@@ -143152,7 +143232,8 @@
         "role": "derivation",
         "members": [
           "infinitive",
-          "infinite"
+          "infinite",
+          "infinity"
         ]
       },
       "usageGoal": "receptive",
@@ -143766,7 +143847,8 @@
         "root": "insane",
         "role": "root",
         "members": [
-          "insane"
+          "insane",
+          "insanity"
         ]
       },
       "usageGoal": "receptive",
@@ -144157,7 +144239,8 @@
         "role": "derivation",
         "members": [
           "invasion",
-          "invade"
+          "invade",
+          "invasive"
         ]
       },
       "usageGoal": "receptive",
@@ -146806,8 +146889,7 @@
         "role": "derivation",
         "members": [
           "marriage",
-          "married",
-          "marry"
+          "married"
         ]
       },
       "usageGoal": "productive",
@@ -147316,11 +147398,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-miss",
-        "root": "miss",
+        "id": "fam-mis",
+        "root": "mis",
         "role": "derivation",
         "members": [
           "misery",
+          "mis",
           "miserable",
           "miss",
           "missing",
@@ -147610,6 +147693,7 @@
         "role": "root",
         "members": [
           "mode",
+          "moderation",
           "modify"
         ]
       },
@@ -147830,7 +147914,8 @@
         "root": "molecule",
         "role": "root",
         "members": [
-          "molecule"
+          "molecule",
+          "molecular"
         ]
       },
       "usageGoal": "receptive",
@@ -154351,11 +154436,12 @@
       "domain": "academic",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-pose",
-        "root": "pose",
+        "id": "fam-pos",
+        "root": "pos",
         "role": "inflection",
         "members": [
           "possess",
+          "pos",
           "pose",
           "position",
           "possessed",
@@ -154440,11 +154526,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-pose",
-        "root": "pose",
+        "id": "fam-pos",
+        "root": "pos",
         "role": "derivation",
         "members": [
           "possession",
+          "pos",
           "pose",
           "position",
           "possess",
@@ -154521,11 +154608,12 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-pose",
-        "root": "pose",
+        "id": "fam-pos",
+        "root": "pos",
         "role": "derivation",
         "members": [
           "possessive",
+          "pos",
           "pose",
           "position",
           "possess",
@@ -156582,11 +156670,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-puppy",
-        "root": "puppy",
-        "role": "root",
+        "id": "fam-pup",
+        "root": "pup",
+        "role": "derivation",
         "members": [
-          "puppy"
+          "puppy",
+          "pup"
         ]
       },
       "usageGoal": "receptive",
@@ -157699,6 +157788,8 @@
         "role": "derivation",
         "members": [
           "reception",
+          "receptor",
+          "receptors",
           "recipient"
         ]
       },
@@ -158463,7 +158554,8 @@
           "remainder",
           "remain",
           "remaining",
-          "remains"
+          "remains",
+          "remnants"
         ]
       },
       "usageGoal": "receptive",
@@ -158840,7 +158932,8 @@
         "role": "root",
         "members": [
           "reproduce",
-          "reproduction"
+          "reproduction",
+          "reproductive"
         ]
       },
       "usageGoal": "receptive",
@@ -160983,7 +161076,9 @@
         "root": "seize",
         "role": "root",
         "members": [
-          "seize"
+          "seize",
+          "seizure",
+          "seizures"
         ]
       },
       "usageGoal": "receptive",
@@ -161200,14 +161295,16 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-sense",
-        "root": "sense",
+        "id": "fam-sen",
+        "root": "sen",
         "role": "derivation",
         "members": [
           "sensation",
+          "sen",
           "sense",
           "sensible",
-          "sensitive",
+          "sensor",
+          "sensors",
           "sensory"
         ]
       },
@@ -161725,12 +161822,14 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-shine",
-        "root": "shine",
+        "id": "fam-shin",
+        "root": "shin",
         "role": "derivation",
         "members": [
           "shiny",
-          "shine"
+          "shin",
+          "shine",
+          "shining"
         ]
       },
       "usageGoal": "receptive",
@@ -171837,6 +171936,7 @@
         "role": "derivation",
         "members": [
           "usage",
+          "usable",
           "use",
           "useful",
           "useless",
@@ -173668,6 +173768,2451 @@
         "noun",
         "general",
         "backbone-round1"
+      ]
+    },
+    {
+      "id": "en-r2-0006",
+      "word": "ben",
+      "phonetic": "/bɛn/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-ben",
+        "root": "ben",
+        "role": "root",
+        "members": [
+          "ben",
+          "benny"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bir dağ veya yüksek bir tepe.",
+          "en": "a mountain or tall hill.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "they were climbing the ben",
+          "tr": "Ben'e tırmanıyorlardı",
+          "register": "daily",
+          "highlight": "ben"
+        },
+        {
+          "id": "e2",
+          "en": "Ben is discussed in this context.",
+          "tr": "ben kullanımına örnek.",
+          "register": "daily",
+          "highlight": "Ben"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "bees are useful",
+        "common ben"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "bens",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0007",
+      "word": "bible",
+      "phonetic": "/ˈbaɪbəl/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-bible",
+        "root": "bible",
+        "role": "root",
+        "members": [
+          "bible",
+          "biblical"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Hıristiyan dinlerinin kutsal yazıları.",
+          "en": "the sacred writings of the Christian religions.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Bible is discussed in this context.",
+          "tr": "İncil bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "Bible"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of bible.",
+          "tr": "Bu İncil'in açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "bible"
+        }
+      ],
+      "synonyms": [
+        "book",
+        "scripture",
+        "word"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common bible",
+        "bible example"
+      ],
+      "relatedWords": [
+        "biblical",
+        "scriptural"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "bibles",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0008",
+      "word": "biggest",
+      "phonetic": "/ˈbɪgəst/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-biggest",
+        "root": "biggest",
+        "role": "root",
+        "members": [
+          "biggest"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "boyut veya sayı veya miktar veya büyüklük veya kapsam bakımından ortalamanın üzerinde.",
+          "en": "above average in size or number or quantity or magnitude or extent.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Biggest is discussed in this context.",
+          "tr": "En büyüğü bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Biggest"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of biggest.",
+          "tr": "Bu en büyüğünün açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "biggest"
+        }
+      ],
+      "synonyms": [
+        "large",
+        "big"
+      ],
+      "antonyms": [
+        "small",
+        "little"
+      ],
+      "collocations": [
+        "biggest cat",
+        "common biggest"
+      ],
+      "relatedWords": [
+        "large",
+        "largeness",
+        "bigness"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "biggests",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0009",
+      "word": "bitch",
+      "phonetic": "/bɪʧ/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-bitch",
+        "root": "bitch",
+        "role": "root",
+        "members": [
+          "bitch",
+          "bitches"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "İtiraz için resmi olmayan şartlar.",
+          "en": "informal terms for objecting.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "this problem is a real bitch",
+          "tr": "bitch kullanımına örnek.",
+          "register": "daily",
+          "highlight": "bitch"
+        },
+        {
+          "id": "e2",
+          "en": "she said her son thought Hillary was a bitch",
+          "tr": "bitch kullanımına örnek.",
+          "register": "daily",
+          "highlight": "bitch"
+        }
+      ],
+      "synonyms": [
+        "cunt"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common bitch",
+        "bitch example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "bitches",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0010",
+      "word": "bob",
+      "phonetic": "/bɑb/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-bob",
+        "root": "bob",
+        "role": "root",
+        "members": [
+          "bob"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Büyük Britanya'da eski bir para birimi.",
+          "en": "a former monetary unit in Great Britain.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Bob is discussed in this context.",
+          "tr": "Bob bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Bob"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of bob.",
+          "tr": "Bu bariz bir bob örneğidir.",
+          "register": "daily",
+          "highlight": "bob"
+        }
+      ],
+      "synonyms": [
+        "shilling"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common bob",
+        "bob example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "bobs",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0011",
+      "word": "cas",
+      "phonetic": "/kæs/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-cas",
+        "root": "cas",
+        "role": "root",
+        "members": [
+          "cas",
+          "case"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "parlak bir ışıkla yanan beyaz metalik bir element;",
+          "en": "a white metallic element that burns with a brilliant light; the fifth most abundant element in the earth's crust; an important component of most plants and animals.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Cas is discussed in this context.",
+          "tr": "yer kabuğunda en çok bulunan beşinci element;",
+          "register": "daily",
+          "highlight": "Cas"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of cas.",
+          "tr": "çoğu bitki ve hayvanın önemli bir bileşenidir.",
+          "register": "daily",
+          "highlight": "cas"
+        }
+      ],
+      "synonyms": [
+        "calcium"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common cas",
+        "cas example"
+      ],
+      "relatedWords": [
+        "calcify",
+        "californian"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "cases",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "travel",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0012",
+      "word": "das",
+      "phonetic": "/dɑs/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-da",
+        "root": "da",
+        "role": "inflection",
+        "members": [
+          "das"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Cas bu bağlamda tartışılıyor.",
+          "en": "any of several small ungulate mammals of Africa and Asia with rodent-like incisors and feet with hooflike toes.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Das is discussed in this context.",
+          "tr": "Bu cas'ın açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "Das"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of das.",
+          "tr": "kemirgen benzeri kesici dişleri ve toynak benzeri ayak parmakları olan ayakları olan Afrika ve Asya'daki birkaç küçük toynaklı memeliden herhangi biri.",
+          "register": "daily",
+          "highlight": "das"
+        }
+      ],
+      "synonyms": [
+        "hyrax",
+        "coney",
+        "cony"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common das",
+        "das example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "dases",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0013",
+      "word": "earlier",
+      "phonetic": "/ˈərliər/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-early",
+        "root": "early",
+        "role": "derivation",
+        "members": [
+          "earlier"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Das bu bağlamda tartışılmaktadır.",
+          "en": "(comparative and superlative of `early') more early than; most early.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "a fashion popular in earlier times",
+          "tr": "earlier kullanımına örnek.",
+          "register": "daily",
+          "highlight": "earlier"
+        },
+        {
+          "id": "e2",
+          "en": "his earlier work reflects the influence of his teacher",
+          "tr": "earlier kullanımına örnek.",
+          "register": "daily",
+          "highlight": "earlier"
+        }
+      ],
+      "synonyms": [
+        "earliest",
+        "early"
+      ],
+      "antonyms": [
+        "middle",
+        "late"
+      ],
+      "collocations": [
+        "error earlier",
+        "common earlier"
+      ],
+      "relatedWords": [
+        "earliness"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "earliers",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0014",
+      "word": "easier",
+      "phonetic": "/ˈiziər/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-easy",
+        "root": "easy",
+        "role": "derivation",
+        "members": [
+          "easier",
+          "easily"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Bu das'ın açık bir örneğidir.",
+          "en": "posing no difficulty; requiring little effort.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Easier is discussed in this context.",
+          "tr": "(\"erken\" kelimesinin karşılaştırmalı ve üstünlük hali) daha erken;",
+          "register": "daily",
+          "highlight": "Easier"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of easier.",
+          "tr": "easier kullanımına örnek.",
+          "register": "daily",
+          "highlight": "easier"
+        }
+      ],
+      "synonyms": [
+        "easy",
+        "easygoing",
+        "leisurely"
+      ],
+      "antonyms": [
+        "difficult"
+      ],
+      "collocations": [
+        "common easier",
+        "easier example"
+      ],
+      "relatedWords": [
+        "easiness",
+        "leisure",
+        "leisureliness"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "easiers",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0015",
+      "word": "eds",
+      "phonetic": "/eds/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-ed",
+        "root": "ed",
+        "role": "inflection",
+        "members": [
+          "eds"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hiçbir zorluk yaratmıyor;",
+          "en": "impotence resulting from a man's inability to have or maintain an erection of his penis.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Eds is discussed in this context.",
+          "tr": "az çaba gerektirir.",
+          "register": "daily",
+          "highlight": "Eds"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of eds.",
+          "tr": "Bu bağlamda daha kolay tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "eds"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "common eds",
+        "eds example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "edses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0016",
+      "word": "fucked",
+      "phonetic": "/fəkt/",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-fuck",
+        "root": "fuck",
+        "role": "inflection",
+        "members": [
+          "fucked",
+          "fuck",
+          "fucking",
+          "fucks"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Bu daha kolay olmanın açık bir örneğidir.",
+          "en": "have sexual intercourse with.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "You can fucked when the situation requires it.",
+          "tr": "Bir erkeğin penisinde ereksiyon sağlayamamasından veya ereksiyonunu sürdürememesinden kaynaklanan iktidarsızlık.",
+          "register": "daily",
+          "highlight": "fucked"
+        },
+        {
+          "id": "e2",
+          "en": "They decided to fucked after the meeting.",
+          "tr": "Eds bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "fucked"
+        }
+      ],
+      "synonyms": [
+        "love",
+        "know",
+        "screw"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "fucked carefully",
+        "try to fucked"
+      ],
+      "relatedWords": [
+        "love",
+        "lover",
+        "screw",
+        "screwing"
+      ],
+      "grammar": {
+        "verb": {
+          "base": "fucked",
+          "thirdPerson": "fuckeds",
+          "pastSimple": "fuckeded",
+          "pastParticiple": "fuckeded",
+          "gerund": "fuckeding",
+          "irregular": false,
+          "phrasal": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "verb",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0017",
+      "word": "google",
+      "phonetic": "/ˈgugəl/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "tech",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-google",
+        "root": "google",
+        "role": "root",
+        "members": [
+          "google"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Bu, ed'lerin açık bir örneğidir.",
+          "en": "a widely used search engine that uses text-matching techniques to find web pages that are important and relevant to a user's search.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Google is discussed in this context.",
+          "tr": "ile cinsel ilişkiye girmek.",
+          "register": "technical",
+          "highlight": "Google"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of google.",
+          "tr": "Durum gerektirdiğinde sikişebilirsin.",
+          "register": "technical",
+          "highlight": "google"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "common google",
+        "google example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "googles",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "tech",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0018",
+      "word": "greatest",
+      "phonetic": "/ˈgreɪtəst/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-greatest",
+        "root": "greatest",
+        "role": "root",
+        "members": [
+          "greatest"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Toplantıdan sonra sikişmeye karar verdiler.",
+          "en": "relatively large in size or number or extent; larger than others of its kind.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Greatest is discussed in this context.",
+          "tr": "Kullanıcının aramasıyla önemli ve alakalı web sayfalarını bulmak için metin eşleştirme tekniklerini kullanan, yaygın olarak kullanılan bir arama motoru.",
+          "register": "daily",
+          "highlight": "Greatest"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of greatest.",
+          "tr": "Google bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "greatest"
+        }
+      ],
+      "synonyms": [
+        "sterling",
+        "superlative",
+        "great"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "greatest challenge",
+        "greatest challenge facing",
+        "greatest threats"
+      ],
+      "relatedWords": [
+        "superlative",
+        "greatness"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "greatests",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0019",
+      "word": "harry",
+      "phonetic": "/ˈhɛri/",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-hare",
+        "root": "hare",
+        "role": "inflection",
+        "members": [
+          "harry",
+          "hare",
+          "harness"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ormanın içinden yolunu hackledi",
+          "en": "annoy continually or chronically.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He is known to harry his staff when he is overworked",
+          "tr": "Bu Google'ın açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "harry"
+        },
+        {
+          "id": "e2",
+          "en": "You can harry when the situation requires it.",
+          "tr": "harry kullanımına örnek.",
+          "register": "daily",
+          "highlight": "harry"
+        }
+      ],
+      "synonyms": [
+        "harass",
+        "hassle",
+        "chivy"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "harry carefully",
+        "try to harry"
+      ],
+      "relatedWords": [
+        "harasser",
+        "harassment",
+        "hassle",
+        "harrier"
+      ],
+      "grammar": {
+        "verb": {
+          "base": "harry",
+          "thirdPerson": "harrys",
+          "pastSimple": "harryed",
+          "pastParticiple": "harryed",
+          "gerund": "harrying",
+          "irregular": false,
+          "phrasal": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "verb",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0020",
+      "word": "highest",
+      "phonetic": "/haɪəst/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-highest",
+        "root": "highest",
+        "role": "root",
+        "members": [
+          "highest"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "boyut, sayı veya kapsam bakımından nispeten büyük;",
+          "en": "greater than normal in degree or intensity or amount.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Highest is discussed in this context.",
+          "tr": "türünün diğerlerine göre daha büyüktür.",
+          "register": "daily",
+          "highlight": "Highest"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of highest.",
+          "tr": "Bu en yüksek seviyenin açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "highest"
+        }
+      ],
+      "synonyms": [
+        "high"
+      ],
+      "antonyms": [
+        "low"
+      ],
+      "collocations": [
+        "common highest",
+        "highest example"
+      ],
+      "relatedWords": [
+        "highness",
+        "high"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "highests",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0021",
+      "word": "http",
+      "phonetic": "/http/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "tech",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-http",
+        "root": "http",
+        "role": "root",
+        "members": [
+          "http",
+          "https"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Köprü metni isteklerini ve bilgileri sunucular ve tarayıcılar arasında aktarmak için (TCP kullanan) bir protokol.",
+          "en": "a protocol (utilizing TCP) to transfer hypertext requests and information between servers and browsers.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Http is discussed in this context.",
+          "tr": "Http bu bağlamda tartışılmaktadır.",
+          "register": "technical",
+          "highlight": "Http"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of http.",
+          "tr": "Bu http'nin açık bir örneğidir.",
+          "register": "technical",
+          "highlight": "http"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "common http",
+        "http example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "https",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "tech",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0022",
+      "word": "iii",
+      "phonetic": "/iii/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-iii",
+        "root": "iii",
+        "role": "root",
+        "members": [
+          "iii"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bir ile bir ve birin toplamı olan asal sayı.",
+          "en": "the cardinal number that is the sum of one and one and one.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Iii is discussed in this context.",
+          "tr": "Iii bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "Iii"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of iii.",
+          "tr": "Bu iii'ün açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "iii"
+        }
+      ],
+      "synonyms": [
+        "three",
+        "trio",
+        "threesome"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common iii",
+        "iii example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "iiis",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0023",
+      "word": "jewish",
+      "phonetic": "/ʤuɪʃ/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-jewish",
+        "root": "jewish",
+        "role": "root",
+        "members": [
+          "jewish"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Yahudilere ya da kültürlerine ya da dinlerine ilişkin ya da bunlarla ilgili.",
+          "en": "of or relating to Jews or their culture or religion.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Jewish is discussed in this context.",
+          "tr": "Yahudilik bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "Jewish"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of jewish.",
+          "tr": "Bu açık bir Yahudi örneğidir.",
+          "register": "daily",
+          "highlight": "jewish"
+        }
+      ],
+      "synonyms": [
+        "judaic"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common jewish",
+        "jewish example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "jewishes",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0024",
+      "word": "kinda",
+      "phonetic": "/ˈkɪndə/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-kinda",
+        "root": "kinda",
+        "role": "root",
+        "members": [
+          "kinda"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bir dereceye kadar (büyük veya küçük).",
+          "en": "to some (great or small) extent.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Kinda is discussed in this context.",
+          "tr": "Bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Kinda"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of kinda.",
+          "tr": "Bu, bunun açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "kinda"
+        }
+      ],
+      "synonyms": [
+        "rather"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common kinda",
+        "kinda example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "kindas",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0025",
+      "word": "larger",
+      "phonetic": "/ˈlɑrʤər/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-large",
+        "root": "large",
+        "role": "derivation",
+        "members": [
+          "larger",
+          "large",
+          "largely"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "başka bir şeye göre büyük veya büyük.",
+          "en": "large or big relative to something else.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Larger is discussed in this context.",
+          "tr": "Daha büyüğü bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Larger"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of larger.",
+          "tr": "Bu daha büyük olanın açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "larger"
+        }
+      ],
+      "synonyms": [
+        "bigger",
+        "large",
+        "big"
+      ],
+      "antonyms": [
+        "small",
+        "little"
+      ],
+      "collocations": [
+        "common larger",
+        "larger example"
+      ],
+      "relatedWords": [
+        "large",
+        "largeness",
+        "bigness"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "largers",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0026",
+      "word": "largest",
+      "phonetic": "/ˈlɑrʤəst/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-largest",
+        "root": "largest",
+        "role": "root",
+        "members": [
+          "largest"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "boyut veya sayı veya miktar veya büyüklük veya kapsam bakımından ortalamanın üzerinde.",
+          "en": "above average in size or number or quantity or magnitude or extent.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Largest is discussed in this context.",
+          "tr": "En büyüğü bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Largest"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of largest.",
+          "tr": "Bu en büyüğünün açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "largest"
+        }
+      ],
+      "synonyms": [
+        "large",
+        "big"
+      ],
+      "antonyms": [
+        "small",
+        "little"
+      ],
+      "collocations": [
+        "largest country",
+        "largest island",
+        "world's largest"
+      ],
+      "relatedWords": [
+        "large",
+        "largeness",
+        "bigness"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "largests",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0027",
+      "word": "mid",
+      "phonetic": "/mɪd/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-mid",
+        "root": "mid",
+        "role": "root",
+        "members": [
+          "mid"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ortayı belirtmek için birlikte kullanılır.",
+          "en": "used in combination to denote the middle.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Mid is discussed in this context.",
+          "tr": "Orta bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "Mid"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of mid.",
+          "tr": "Bu ortanın açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "mid"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "common mid",
+        "mid example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "mids",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0028",
+      "word": "mike",
+      "phonetic": "/maɪk/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "tech",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-mike",
+        "root": "mike",
+        "role": "root",
+        "members": [
+          "mike"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Ses dalgalarını elektrik enerjisine dönüştüren cihaz.",
+          "en": "device for converting sound waves into electrical energy.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Mike is discussed in this context.",
+          "tr": "Mike bu bağlamda tartışılıyor.",
+          "register": "technical",
+          "highlight": "Mike"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of mike.",
+          "tr": "Bu Mike'ın açık bir örneğidir.",
+          "register": "technical",
+          "highlight": "mike"
+        }
+      ],
+      "synonyms": [
+        "microphone"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common mike",
+        "mike example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "mikes",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "tech",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0029",
+      "word": "mrs",
+      "phonetic": "/ˈmɪsɪz/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-mr",
+        "root": "mr",
+        "role": "inflection",
+        "members": [
+          "mrs"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "evli bir kadının hitap şekli.",
+          "en": "a form of address for a married woman.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Mrs is discussed in this context.",
+          "tr": "Bayan bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Mrs"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of mrs.",
+          "tr": "Bu, Bayan'ın açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "mrs"
+        }
+      ],
+      "synonyms": [
+        "mister"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common mrs",
+        "mrs example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "mrses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0030",
+      "word": "nick",
+      "phonetic": "/nɪk/",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-nick",
+        "root": "nick",
+        "role": "root",
+        "members": [
+          "nick"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "usturayla hafifçe kesin.",
+          "en": "cut slightly, with a razor.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The barber's knife nicked his cheek",
+          "tr": "Berberin bıçağı yanağını sıyırdı",
+          "register": "daily",
+          "highlight": "nicked"
+        },
+        {
+          "id": "e2",
+          "en": "You can nick when the situation requires it.",
+          "tr": "nick kullanımına örnek.",
+          "register": "daily",
+          "highlight": "nick"
+        }
+      ],
+      "synonyms": [
+        "snick",
+        "chip"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "nick carefully",
+        "try to nick"
+      ],
+      "relatedWords": [
+        "chip"
+      ],
+      "grammar": {
+        "verb": {
+          "base": "nick",
+          "thirdPerson": "nicks",
+          "pastSimple": "nicked",
+          "pastParticiple": "nicked",
+          "gerund": "nicking",
+          "irregular": false,
+          "phrasal": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "verb",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0031",
+      "word": "sam",
+      "phonetic": "/sæm/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-sam",
+        "root": "sam",
+        "role": "root",
+        "members": [
+          "sam",
+          "same"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "havadaki bir hedefe karadan veya gemiden ateşlenen güdümlü füze.",
+          "en": "a guided missile fired from land or shipboard against an airborne target.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Sam is discussed in this context.",
+          "tr": "Sam bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Sam"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of sam.",
+          "tr": "Bu Sam'in açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "sam"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "common sam",
+        "sam example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "sams",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0032",
+      "word": "semi",
+      "phonetic": "/ˈsɛmi/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-semi",
+        "root": "semi",
+        "role": "root",
+        "members": [
+          "semi"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Bir eleme turnuvasının son turundan bir sonraki iki müsabakadan biri.",
+          "en": "one of the two competitions in the next to the last round of an elimination tournament.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Semi is discussed in this context.",
+          "tr": "Semi bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "Semi"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of semi.",
+          "tr": "Bu yarının açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "semi"
+        }
+      ],
+      "synonyms": [
+        "semifinal",
+        "rig"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common semi",
+        "semi example"
+      ],
+      "relatedWords": [
+        "semifinalist"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "semis",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "travel",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0033",
+      "word": "shots",
+      "phonetic": "/ʃɑts/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-shot",
+        "root": "shot",
+        "role": "inflection",
+        "members": [
+          "shots"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "(spor) bir sopayla, raketle, sopayla, istekayla veya elle topa sallanma veya vurma eylemi.",
+          "en": "(sports) the act of swinging or striking at a ball with a club or racket or bat or cue or hand.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Shots is discussed in this context.",
+          "tr": "Çekimler bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "Shots"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of shots.",
+          "tr": "Bu, çekimlerin açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "shots"
+        }
+      ],
+      "synonyms": [
+        "shooting",
+        "shot",
+        "pellet"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common shots",
+        "shots example"
+      ],
+      "relatedWords": [
+        "shoot"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "shotses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "travel",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0034",
+      "word": "sub",
+      "phonetic": "/səb/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-sub",
+        "root": "sub",
+        "role": "root",
+        "members": [
+          "sub",
+          "subs",
+          "subsist",
+          "subsistence"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "uzunlamasına bölünmüş ve et ve peynirle (ve domates, soğan, marul ve çeşnilerle) doldurulmuş uzun, çıtır bir rulodan yapılmış büyük bir sandviç;",
+          "en": "a large sandwich made of a long crusty roll split lengthwise and filled with meats and cheese (and tomato and onion and lettuce and condiments); different names are used in different sections of the United States.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Sub is discussed in this context.",
+          "tr": "Amerika Birleşik Devletleri'nin farklı bölgelerinde farklı isimler kullanılmaktadır.",
+          "register": "daily",
+          "highlight": "Sub"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of sub.",
+          "tr": "Sub bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "sub"
+        }
+      ],
+      "synonyms": [
+        "bomber",
+        "grinder",
+        "hero"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common sub",
+        "sub example"
+      ],
+      "relatedWords": [
+        "submarine"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "subs",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0035",
+      "word": "subs",
+      "phonetic": "/səbz/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-sub",
+        "root": "sub",
+        "role": "inflection",
+        "members": [
+          "subs",
+          "sub",
+          "subsist",
+          "subsistence"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "uzunlamasına bölünmüş ve et ve peynirle (ve domates, soğan, marul ve çeşnilerle) doldurulmuş uzun, çıtır bir rulodan yapılmış büyük bir sandviç;",
+          "en": "a large sandwich made of a long crusty roll split lengthwise and filled with meats and cheese (and tomato and onion and lettuce and condiments); different names are used in different sections of the United States.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Subs is discussed in this context.",
+          "tr": "Bu açık bir alt örneğidir.",
+          "register": "daily",
+          "highlight": "Subs"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of subs.",
+          "tr": "Subs bu bağlamda tartışılmaktadır.",
+          "register": "daily",
+          "highlight": "subs"
+        }
+      ],
+      "synonyms": [
+        "bomber",
+        "grinder",
+        "hero"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common subs",
+        "subs example"
+      ],
+      "relatedWords": [
+        "submarine"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "subses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0036",
+      "word": "thoughts",
+      "phonetic": "/θɔts/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-think",
+        "root": "think",
+        "role": "derivation",
+        "members": [
+          "thoughts",
+          "think"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Bu, sub'ların açık bir örneğidir.",
+          "en": "the content of cognition; the main thing you are thinking about.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "what are your thoughts on Haiti?",
+          "tr": "bilişin içeriği;",
+          "register": "daily",
+          "highlight": "thoughts"
+        },
+        {
+          "id": "e2",
+          "en": "Thoughts is discussed in this context.",
+          "tr": "thoughts kullanımına örnek.",
+          "register": "daily",
+          "highlight": "Thoughts"
+        }
+      ],
+      "synonyms": [
+        "idea",
+        "thought",
+        "thinking"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common thoughts",
+        "thoughts example"
+      ],
+      "relatedWords": [
+        "ideal",
+        "ideate",
+        "think",
+        "cerebrate"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "thoughtses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0037",
+      "word": "trump",
+      "phonetic": "/trəmp/",
+      "level": "B1",
+      "partOfSpeech": "verb",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-trump",
+        "root": "trump",
+        "role": "root",
+        "members": [
+          "trump"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "düşündüğünüz asıl şey.",
+          "en": "produce a sound as if from a trumpet.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "You can trump when the situation requires it.",
+          "tr": "Haiti hakkında düşünceleriniz neler?",
+          "register": "daily",
+          "highlight": "trump"
+        },
+        {
+          "id": "e2",
+          "en": "They decided to trump after the meeting.",
+          "tr": "sanki bir trompetten geliyormuş gibi bir ses çıkarır.",
+          "register": "daily",
+          "highlight": "trump"
+        }
+      ],
+      "synonyms": [
+        "outdo",
+        "outflank",
+        "best"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "trump carefully",
+        "try to trump"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "verb": {
+          "base": "trump",
+          "thirdPerson": "trumps",
+          "pastSimple": "trumped",
+          "pastParticiple": "trumped",
+          "gerund": "trumping",
+          "irregular": false,
+          "phrasal": false
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "verb",
+        "general",
+        "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r2-0038",
+      "word": "twitter",
+      "phonetic": "/tˈwɪtər/",
+      "level": "B1",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-twitter",
+        "root": "twitter",
+        "role": "root",
+        "members": [
+          "twitter"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "Durum gerektirdiğinde koz verebilirsiniz.",
+          "en": "An English noun that means a series of chirps.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Twitter is discussed in this context.",
+          "tr": "Toplantının ardından koz vermeye karar verdiler.",
+          "register": "daily",
+          "highlight": "Twitter"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of twitter.",
+          "tr": "Bir dizi cıvıltı anlamına gelen İngilizce bir isim.",
+          "register": "daily",
+          "highlight": "twitter"
+        }
+      ],
+      "synonyms": [
+        "chirrup"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common twitter",
+        "twitter example"
+      ],
+      "relatedWords": [
+        "chirrup"
+      ],
+      "grammar": {
+        "noun": {
+          "plural": "twitters",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Hem günlük hem yazılı İngilizcede kullanılır."
+      },
+      "tags": [
+        "b1",
+        "noun",
+        "general",
+        "frequency-round2"
       ]
     }
   ]
