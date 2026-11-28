@@ -1,0 +1,114 @@
+/* ---------- collections ---------- */
+.collection-card {
+  padding: 1rem 1.1rem;
+  margin-bottom: 0.7rem;
+  width: 100%;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.collection-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent);
+}
+
+.collection-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.collection-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.7rem;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  flex-shrink: 0;
+  background: var(--accent);
+}
+
+.collection-name {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.collection-desc {
+  font-size: 0.75rem;
+  color: var(--text-2);
+  margin-top: 0.15rem;
+}
+
+.collection-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-3);
+}
+
+.collection-track {
+  flex: 1;
+  height: 0.38rem;
+  background: var(--surface-2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.collection-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.color-dot {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  border: 3px solid transparent;
+}
+
+.color-dot.on {
+  border-color: var(--text);
+}
+
+.icon-pick {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  color: var(--text-2);
+  background: var(--surface);
+}
+
+.icon-pick.on {
+  border-color: var(--primary);
+  background: var(--tint);
+  color: var(--primary);
+}
+
+.word-pick-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid var(--border-soft);
+  width: 100%;
+  text-align: left;
+}
+
+.word-pick-row:last-child {
+  border-bottom: none;
+}

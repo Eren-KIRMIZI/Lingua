@@ -1,0 +1,95 @@
+{
+  "level": "B2",
+  "mistakes": [
+    {
+      "id": "mk-12",
+      "category": "grammar",
+      "level": "B2",
+      "userText": "Despite of the heavy traffic, we arrived on time.",
+      "correction": "Despite the heavy traffic, we arrived on time.",
+      "turkishEquivalent": "Yoğun trafiğe rağmen zamanında vardık.",
+      "explanationTr": "“in spite of” edatında “of” vardır ama “despite” tek başına kullanılır; asla “despite of” denmez."
+    },
+    {
+      "id": "mk-13",
+      "category": "collocation",
+      "level": "B2",
+      "userText": "We discussed about the new architecture.",
+      "correction": "We discussed the new architecture.",
+      "turkishEquivalent": "Yeni mimariyi tartıştık.",
+      "explanationTr": "“discuss” geçişli fiildir ve nesneyi doğrudan alır (“talk about” denir ama “discuss about” denmez)."
+    },
+    {
+      "id": "mk-b2-01",
+      "category": "tense",
+      "level": "B2",
+      "userText": "I wish I would have more free time this week.",
+      "correction": "I wish I had more free time this week.",
+      "turkishEquivalent": "Keşke bu hafta daha fazla boş zamanım olsaydı.",
+      "explanationTr": "Şimdiki zamana dair bir pişmanlık veya hayal anlatırken 'I wish' ardına 'would' DEĞİL Past Simple (had / knew / were) gelir! ('would' sadece başkalarının rahatsız edici davranışlarının değişmesini dilerken kullanılır: 'I wish you would stop shouting')."
+    },
+    {
+      "id": "mk-b2-02",
+      "category": "vocabulary",
+      "level": "B2",
+      "userText": "My new colleague is very sympathetic — everyone likes hanging out with him.",
+      "correction": "My new colleague is very friendly / likeable.",
+      "turkishEquivalent": "Yeni meslektaşım çok cana yakın / sempatik — herkes onunla vakit geçirmeyi seviyor.",
+      "explanationTr": "False Friend (Sahte Dost): İngilizcede 'sympathetic' Türkçedeki 'sempatik/cana yakın' demek DEĞİLDİR! 'başkasının acısını/sorununu paylaşan, halden anlayan' demektir. Cana yakın/sevimli için 'friendly / likeable / warm' kullanılır."
+    },
+    {
+      "id": "mk-b2-03",
+      "category": "grammar",
+      "level": "B2",
+      "userText": "These criterias are not consistent to our project goals.",
+      "correction": "These criteria are not consistent with our project goals.",
+      "turkishEquivalent": "Bu ölçütler proje hedeflerimizle tutarlı değil.",
+      "explanationTr": "İki B2 hatası birden: 1) 'criteria' zaten çoğuldur (tekili 'criterion'), sonuna '-s' gelmez. 2) 'consistent' sıfatı 'to' değil 'with' edatıyla eşleşir ('consistent with')."
+    },
+    {
+      "id": "mk-b2-04",
+      "category": "vocabulary",
+      "level": "B2",
+      "userText": "This dictionary is completely unvaluable for Turkish students. (çok değerli anlamında)",
+      "correction": "This dictionary is completely invaluable for Turkish students.",
+      "turkishEquivalent": "Bu sözlük Türk öğrenciler için paha biçilmez.",
+      "explanationTr": "\"invaluable\" kelimesindeki \"in-\" eki olumsuzluk vermez! \"Değeri biçilemeyecek kadar kıymetli\" demektir. (\"unvaluable\" diye bir kelime yoktur; \"değersiz\" = worthless)."
+    },
+    {
+      "id": "mk-b2-05",
+      "category": "grammar",
+      "level": "B2",
+      "userText": "He accused his teammate for hiding the error logs.",
+      "correction": "He accused his teammate of hiding the error logs.",
+      "turkishEquivalent": "Ekip arkadaşını hata kayıtlarını gizlemekle suçladı.",
+      "explanationTr": "\"accuse\" fiili Türkçede \"-le/-la suçlamak\" ya da \"-den ötürü\" şeklinde düşünülüp sıkça \"for/with\" ile yanlış eşleştirilir; İngilizcede her zaman \"accuse sb OF sth / doing sth\" alır."
+    },
+    {
+      "id": "mk-b2-06",
+      "category": "grammar",
+      "level": "B2",
+      "userText": "Despite of the rain, thirty hikers joined the trail.",
+      "correction": "Despite the rain / In spite of the rain, thirty hikers joined the trail.",
+      "turkishEquivalent": "Yağmura rağmen otuz yürüyüşçü parkura katıldı.",
+      "explanationTr": "\"Despite\" ile \"in spite of\" aynı anlamdadır ancak \"despite\" ASLA \"of\" almaz! Ya \"Despite the rain\" ya da \"In spite of the rain\" denir."
+    },
+    {
+      "id": "mk-b2-07",
+      "category": "grammar",
+      "level": "B2",
+      "userText": "The report consists from three separate sections.",
+      "correction": "The report consists of three separate sections.",
+      "turkishEquivalent": "Rapor üç ayrı bölümden oluşuyor.",
+      "explanationTr": "Türkçedeki \"-den oluşmak\" ekinden ötürü \"consist from\" çok sık yapılan bir hatadır. İngilizcede tek doğru kullanım \"consist OF\"tur (ve edilgen yapılmaz)."
+    },
+    {
+      "id": "mk-b2-08",
+      "category": "vocabulary",
+      "level": "B2",
+      "userText": "We need more informations and criterias before deciding.",
+      "correction": "We need more information and clearer criteria before deciding.",
+      "turkishEquivalent": "Karar vermeden önce daha fazla bilgiye ve daha net ölçütlere ihtiyacımız var.",
+      "explanationTr": "\"information\", \"advice\", \"feedback\", \"furniture\" ve \"equipment\" sayılamaz olduğu için \"-s\" almaz. \"criterion\" kelimesinin çoğulu ise \"criterias\" değil \"criteria\"dır."
+    }
+  ]
+}

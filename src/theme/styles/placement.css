@@ -1,0 +1,40 @@
+/* ---------- Placement Test ---------- */
+.placement-body { max-width: 640px; margin: 0 auto; }
+.placement-intro, .placement-result { text-align: center; padding: 1.5rem 0; }
+.placement-hero {
+  width: 4.5rem; height: 4.5rem; border-radius: 1.4rem; margin: 0 auto 1rem;
+  display: grid; place-items: center; background: var(--tint); color: var(--primary);
+}
+.placement-intro h1, .placement-result h1 { margin: 0 0 0.6rem; font-family: var(--font-serif); font-size: 1.6rem; }
+.placement-intro p, .placement-result p { margin: 0 0 0.7rem; color: var(--text-2); font-size: 0.9rem; line-height: 1.55; }
+.placement-detail { font-size: 0.8rem !important; }
+.placement-current { font-weight: 700; color: var(--primary) !important; }
+.placement-intro .btn { margin-top: 1rem; }
+
+.placement-quiz { padding: 0.5rem 0 1.5rem; }
+.placement-progress { display: flex; align-items: center; gap: 0.7rem; font-size: 0.75rem; color: var(--text-3); }
+.placement-progress-track { flex: 1; height: 6px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.placement-progress-track span { display: block; height: 100%; background: var(--primary); transition: width 0.2s ease; }
+.placement-level-row { display: flex; align-items: center; gap: 0.5rem; margin: 1rem 0 0.6rem; font-size: 0.74rem; color: var(--text-3); }
+.placement-context { font-size: 0.78rem; color: var(--text-3); margin: 0 0 0.35rem; }
+.placement-prompt { margin: 0 0 0.9rem; font-family: var(--font-serif); font-size: 1.25rem; line-height: 1.35; }
+.placement-options { display: grid; gap: 0.5rem; }
+.placement-option {
+  text-align: left; cursor: pointer; padding: 0.8rem 0.9rem; border-radius: var(--r-md);
+  border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.9rem;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.placement-option:hover:not(:disabled) { border-color: var(--primary); }
+.placement-option.picked { border-color: var(--primary); background: var(--tint); }
+.placement-option.correct { border-color: var(--green); background: var(--green-tint); color: var(--green-text); }
+.placement-option.wrong { border-color: var(--rose); background: var(--rose-tint); color: var(--rose-text); }
+.placement-feedback { margin-top: 0.9rem; padding: 0.85rem; border-radius: var(--r-md); background: var(--tint); }
+.placement-feedback.no { background: var(--surface-2); }
+.placement-feedback p { margin: 0.35rem 0 0.8rem; font-size: 0.82rem; color: var(--text-2); }
+.placement-levels { display: grid; gap: 0.4rem; margin: 1rem 0 1.3rem; text-align: left; }
+.placement-level-row.result {
+  margin: 0; padding: 0.55rem 0.7rem; border-radius: var(--r-md);
+  border: 1px solid var(--border); background: var(--surface); justify-content: flex-start;
+}
+.placement-level-row.result span { color: var(--text-2); font-weight: 700; }
+.placement-level-row.result svg { margin-left: auto; color: var(--green); }

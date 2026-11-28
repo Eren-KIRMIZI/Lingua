@@ -1,0 +1,279 @@
+{
+  "level": "C2",
+  "lessons": [
+    {
+      "id": "spk-fluency-c2",
+      "category": "fluencyPronunciation",
+      "level": "C2",
+      "title": "Diplomacy, Irony & High-Stakes Negotiation",
+      "titleTr": "C2 Diplomasi, İnce Vurgu ve Üst Düzey Müzakere",
+      "contextTr": "Yönetici kurulu sunumlarında ve kritik müzakerelerde nüanslı, ikna edici ve kusursuz tonlama ile konuşma.",
+      "keyPhrases": [
+        {
+          "en": "I take your point, though I wonder if we might be conflating correlation with causation.",
+          "tr": "Noktanızı anlıyorum; ancak korelasyonla nedenselliği birbirine karıştırıyor olabilir miyiz diye düşünüyorum.",
+          "phonetic": "/aɪ wonder ɪf wiː maɪt biː kənˈfleɪtɪŋ/",
+          "register": "academic",
+          "tipTr": "Karşı tarafı savunmaya itmeden mantık hatasına dikkat çekmenin en zarif yoludur."
+        },
+        {
+          "en": "With all due respect, that assumption warrants closer scrutiny.",
+          "tr": "Tüm saygımla, bu varsayım daha yakından incelenmeyi hak ediyor.",
+          "phonetic": "/wɪð ɔːl djuː rɪˈspekt/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "At the risk of sounding overly cautious, let us substantiate those figures first.",
+          "tr": "Aşırı temkinli görünme pahasına, önce o rakamları kanıtlarla destekleyelim.",
+          "phonetic": "/æt ðə rɪsk ɒv ˈsaʊndɪŋ ˈəʊvəli ˈkɔːʃəs/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "Needless to say, the ramifications extend well beyond Q4.",
+          "tr": "Söylemeye gerek yok, bunun yansımaları 4. çeyreğin çok ötesine uzanıyor.",
+          "phonetic": "/ˈniːdləs tuː seɪ ðə ˌræmɪfɪˈkeɪʃənz/",
+          "register": "formal",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "VP",
+          "role": "partner",
+          "en": "Our initial numbers look unprecedented, so we are tempted to expand into three new markets at once.",
+          "tr": "İlk rakamlarımız emsalsiz görünüyor; bu yüzden aynı anda üç yeni pazara açılmaya hevesliyiz.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "The early traction is encouraging indeed; that said, I wonder whether those figures might reflect an ephemeral spike rather than sustained demand.",
+          "tr": "İlk ivme gerçekten cesaret verici; bununla birlikte bu rakamların kalıcı talepten ziyade geçici bir sıçramayı yansıtıp yansıtmadığını merak ediyorum.",
+          "noteTr": "“that said” ve “I wonder whether...” C2 düzeyinde yumuşak geçiş sağlar."
+        },
+        {
+          "speaker": "VP",
+          "role": "partner",
+          "en": "Are you suggesting we hold off entirely?",
+          "tr": "Tamamen beklememizi mi öneriyorsun?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Not at all — I advocate a phased rollout so we can corroborate unit economics in one region before committing capital across three.",
+          "tr": "Kesinlikle hayır — sermayeyi üç bölgeye bağlamadan önce tek bölgede birim ekonomisini doğrulayabileceğimiz aşamalı bir açılımı savunuyorum.",
+          "noteTr": "Önce “Not at all” ile yanlış anlamayı gider, sonra somut stratejiyi sun."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Diplomatic Pitch & Deliberate Pacing",
+        "ipa": "/ˌræm.ɪ.fɪˈkeɪ.ʃən/ · /səbˈstæn.ʃi.eɪt/",
+        "tipTr": "C2 konuşmada otorite hızlı değil, kilit kelimelerden önce milisaniyelik duraklama bırakarak kurulur.",
+        "words": [
+          "substantiate",
+          "ramification",
+          "ephemeral",
+          "unprecedented"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yönetim toplantısında iddialı bir tahmine nazikçe şerh düş ve veriye dayalı doğrulama öner.",
+          "sampleAnswerEn": "While the projection is compelling on the surface, we ought to substantiate our underlying assumptions before scaling spend.",
+          "sampleAnswerTr": "Öngörü yüzeyde ikna edici görünse de harcamaları büyütmeden önce alttaki varsayımlarımızı somut verilerle desteklemeliyiz."
+        },
+        {
+          "promptTr": "İki zıt stratejiyi karşılaştırarak dengeli bir sentez sun (“by and large” veya “that said” kullan).",
+          "sampleAnswerEn": "By and large, speed gives us an edge; that said, sacrificing architectural integrity would exacerbate maintenance costs down the line.",
+          "sampleAnswerTr": "Genel olarak hız bize avantaj sağlıyor; bununla birlikte mimari bütünlükten ödün vermek ileride bakım maliyetlerini ağırlaştıracaktır."
+        }
+      ]
+    },
+    {
+      "id": "spk-debate-c2",
+      "category": "meetingsDebate",
+      "level": "C2",
+      "title": "Intellectual Debate, Nuanced Reframing & Epistemic Precision",
+      "titleTr": "Üst Düzey Münazara, Çerçeve Değiştirme ve İncelikli İfade",
+      "contextTr": "Zorlayıcı tartışmalarda yanlış ikilemleri (false dichotomy) çürütme, kanıta dayalı karşı çıkış ve söylemi yapıcı bir zemine yeniden çerçeveleme.",
+      "keyPhrases": [
+        {
+          "en": "That frames the issue as a false dichotomy — speed and rigor are not mutually exclusive.",
+          "tr": "Bu yaklaşım meseleyi yanlış bir ikilem olarak çerçeveliyor — hız ve titizlik birbirini dışlamaz.",
+          "phonetic": "/fɔːls daɪˈkɒtəmi/",
+          "register": "academic",
+          "tipTr": "'false dichotomy' ve 'not mutually exclusive' ikilisi tartışmayı bir üst düzeye taşır."
+        },
+        {
+          "en": "I would take those early benchmarks with a grain of salt until real-world load corroborates them.",
+          "tr": "Gerçek dünya yükü onları doğrulayana kadar o ilk kıyaslama sonuçlarına ihtiyatla yaklaşırdım.",
+          "phonetic": "/teɪk ... wɪð ə ɡreɪn əv sɔːlt/",
+          "register": "daily",
+          "tipTr": "Agresif olmadan kuşkuculuk belirtmenin en doğal C2 yoludur."
+        },
+        {
+          "en": "Automation is undeniably valuable, yet it is by no means a panacea for unclear product goals.",
+          "tr": "Otomasyon inkâr edilemez biçimde değerlidir, ancak belirsiz ürün hedefleri için kesinlikle her derde deva değildir.",
+          "phonetic": "/baɪ nəʊ miːnz ə ˌpænəˈsiːə/",
+          "register": "formal",
+          "tipTr": "'by no means' = kesinlikle/hiçbir suretle (değil)."
+        },
+        {
+          "en": "To say there were zero risks would be disingenuous; the real question is whether the trade-offs are justified.",
+          "tr": "Hiç risk olmadığını söylemek samimiyetsiz olurdu; asıl soru ödünleşimlerin haklı olup olmadığıdır.",
+          "phonetic": "/ˌdɪsɪnˈdʒenjuəs/",
+          "register": "formal",
+          "tipTr": "Karşı tarafın endişesini açıkça kabul edip soruyu stratejik alana taşır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Panelist",
+          "role": "partner",
+          "en": "Surely AI tools will supersede traditional vocabulary drills entirely within two years?",
+          "tr": "Yapay zeka araçları iki yıl içinde geleneksel kelime alıştırmalarının yerini tamamen alacaktır, değil mi?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Ostensibly that looks plausible, yet memory retention and active recall remain inextricably linked to deliberate repetition.",
+          "tr": "Görünüşte bu makul görünüyor, ancak hafızada kalıcılık ve aktif hatırlama bilinçli tekrarla ayrılmaz biçimde bağlantılı olmayı sürdürüyor.",
+          "noteTr": "'Ostensibly' ile yüzeyde hak verip ardından derin gerçeğe odaklanma."
+        },
+        {
+          "speaker": "Panelist",
+          "role": "partner",
+          "en": "So you see generative tools as unhelpful here?",
+          "tr": "Yani burada üretken araçları faydasız mı görüyorsunuz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Not at all — it is a double-edged sword. Used thoughtfully, they augment context; used passively, they merely obfuscate gaps in mastery.",
+          "tr": "Hiç de değil — iki ucu keskin bir kılıçtır. Düşünceli kullanıldığında bağlamı zenginleştirirler; pasif kullanıldığında ise sadece ustalıktaki boşlukları örterler.",
+          "noteTr": "Paralel cümle yapısı ('Used thoughtfully...; used passively...') C2 belagatinin özüdür."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Greek/Latin Loanword Stress & Silent Letters (dichotomy / sword / paradigm)",
+        "ipa": "/daɪˈkɒtəmi/ · /sɔːd/ · /ˈpærədaɪm/",
+        "tipTr": "'dichotomy'deki ch = /k/; 'sword'deki w sessiz (/sɔːd/); 'paradigm'deki g sessiz (/ˈpærədaɪm/).",
+        "words": [
+          "dichotomy",
+          "sword",
+          "paradigm",
+          "disingenuous",
+          "supersede"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir panelde 'Ya tamamen hızlı ürün çıkarırsınız ya da kusursuz kod yazarsınız' diyen konuşmacıya bunun yanlış bir ikilem (false dichotomy) olduğunu savun.",
+          "sampleAnswerEn": "Framing speed and quality as opposites creates a false dichotomy. Clean architecture may require modest upfront effort, yet it precludes costly anomalies downstream.",
+          "sampleAnswerTr": "Hız ile kaliteyi karşıt uçlar gibi sunmak yanlış bir ikilem yaratır. Temiz mimari başta mütevazı bir çaba gerektirebilir, ancak ileride maliyetli anomalileri baştan önler."
+        },
+        {
+          "promptTr": "Yalnızca tek bir kullanıcı anketine dayanarak büyük bir ürün stratejisini değiştirmek isteyen yöneticiye bu veriye ihtiyatla yaklaşmasını öner.",
+          "sampleAnswerEn": "While the survey highlights an interesting pattern, I would take a single self-reported sample with a grain of salt until longitudinal usage data corroborates the findings.",
+          "sampleAnswerTr": "Anket ilginç bir örüntüye işaret etse de, uzun vadeli kullanım verileri bulguları doğrulayana kadar tek bir öz-bildirim örneğine ihtiyatla yaklaşırdım."
+        }
+      ]
+    },
+    {
+      "id": "spk-work-c2",
+      "category": "workInterviews",
+      "level": "C2",
+      "title": "Executive Crisis Briefings, Understatement & Persuasive Restraint",
+      "titleTr": "Üst Düzey Kriz Brifingi, Ölçülü İfade (Understatement) ve İkna Edici İtidal",
+      "contextTr": "Yönetim kurulu, medya veya büyük kurumsal müşteriler karşısında panik yaratmadan ağır bir gerçeği aktarma, incelikli üslup ve sarsılmaz otorite sergileme.",
+      "keyPhrases": [
+        {
+          "en": "Not to overstate matters, yet our margin for error has effectively vanished.",
+          "tr": "Meseleyi abartmak istemem ancak hata payımız fiilen sıfırlanmış durumda.",
+          "phonetic": "/nɒt tuː ˌəʊvəˈsteɪt ˈmætəz/",
+          "register": "formal",
+          "tipTr": "C2 konuşmacılar dramatik abartı yerine “Not to overstate...” gibi ölçülü ifadelerle dinleyiciye ciddiyeti daha güçlü hissettirir."
+        },
+        {
+          "en": "We are not entirely out of the woods, though the acute phase has passed.",
+          "tr": "Akut aşamayı geride bırakmış olsak da henüz tehlikeyi tamamen atlatmış değiliz.",
+          "phonetic": "/aʊt əv ðə wʊdz/",
+          "register": "daily",
+          "tipTr": "“Out of the woods” tehlikeli dönemden çıkmayı anlatan çok doğal bir ana dili deyimidir."
+        },
+        {
+          "en": "Let us refrain from apportioning blame prematurely until forensics conclude.",
+          "tr": "Adli inceleme sonuçlanana kadar erken suç paylaştırmaktan kaçınalım.",
+          "phonetic": "/rɪˈfreɪn frɒm əˈpɔːʃənɪŋ/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "In plain terms, short-term expediency would compromise long-term probity.",
+          "tr": "Yalın ifade etmek gerekirse, kısa vadeli kolaycılık uzun vadeli dürüstlüğümüzden ödün verir.",
+          "phonetic": "/ˈlɒŋ tɜːm ˈprəʊbɪti/",
+          "register": "formal",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Board Chair",
+          "role": "partner",
+          "en": "The press already has wind of the outage. Should we issue a sweeping denial until Monday?",
+          "tr": "Basın kesintiden şimdiden haberdar olmuş. Pazartesiye kadar kapsamlı bir yalanlama mı yayımlasak?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I would counsel strongly against any sweeping denial. If server logs subsequently surface, equivocation will prove far more damaging to credibility than candid disclosure now.",
+          "tr": "Kapsamlı bir yalanlamadan kesinlikle kaçınmamızı tavsiye ederim. Sunucu kayıtları sonradan ortaya çıkarsa, kaçamak davranmak itibarımıza şimdiki açık sözlü bilgilendirmeden çok daha ağır zarar verir.",
+          "noteTr": "Kibarca ama tavizsiz uyarı: “counsel strongly against”."
+        },
+        {
+          "speaker": "Board Chair",
+          "role": "partner",
+          "en": "Fair enough—yet we cannot publish unverified speculation while engineers are still isolating the root cause.",
+          "tr": "Haklısınız—ancak mühendisler hâlâ kök nedeni yalıtırken doğrulanmamış spekülasyonlar da yayımlayamayız.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Precisely. We acknowledge the disruption unequivocally, detail the interim safeguards already active, and commit to publishing a full forensic post-mortem within forty-eight hours.",
+          "tr": "Kesinlikle. Kesintiyi tereddütsüz biçimde kabul ederiz, halihazırda devrede olan geçici güvenceleri paylaşırız ve kırk sekiz saat içinde eksiksiz bir olay sonrası raporu yayımlama taahhüdü veririz.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Measured Cadence & British/Executive Understatement Stress",
+        "ipa": "/ˌʌnɪˈkwɪvəkəli/ · /əˈpɔːʃən/ · /ɪˌkwɪvəˈkeɪʃən/",
+        "tipTr": "Kriz anında hızı %10 yavaşlatın ve vurguyu eylem/taahhüt fiillerine koyun: “ackNOWledge unequivocally”, “COMMIT to publishing”.",
+        "words": [
+          "unequivocally",
+          "apportion",
+          "equivocation",
+          "probity"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yönetim kuruluna gecikmeyi panik yaratmadan ama ciddiyeti koruyarak aktar (“understatement” tekniğiyle).",
+          "sampleAnswerEn": "Not to overstate matters, yet our supplier timeline is looking rather fragile—we will need an active contingency plan by Friday.",
+          "sampleAnswerTr": "Abartmak istemem ancak tedarikçi takvimimiz oldukça kırılgan görünüyor; Cuma gününe kadar aktif bir acil durum planına ihtiyacımız olacak."
+        },
+        {
+          "promptTr": "Bir krizde erken suçlama yerine sistematik kök neden incelemesini savun.",
+          "sampleAnswerEn": "Let us refrain from apportioning blame prematurely and focus instead on isolating the telemetry gap.",
+          "sampleAnswerTr": "Erkenden suç paylaştırmaktan kaçınalım ve bunun yerine telemetri boşluğunu tespit etmeye odaklanalım."
+        }
+      ]
+    }
+  ]
+}

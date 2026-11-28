@@ -1,0 +1,113 @@
+{
+  "level": "B1",
+  "mistakes": [
+    {
+      "id": "mk-4",
+      "category": "vocabulary",
+      "level": "B1",
+      "userText": "This is the actual news from today. (aktüel/güncel anlamında)",
+      "correction": "This is the current news from today.",
+      "turkishEquivalent": "Bu bugünün güncel haberi.",
+      "explanationTr": "False Friend (Sahte Dost): “actual” = gerçek / asıl demektir. “Güncel” anlamı için “current” kullanılır."
+    },
+    {
+      "id": "mk-5",
+      "category": "vocabulary",
+      "level": "B1",
+      "userText": "Eventually I will visit Paris. (belki/olası anlamında)",
+      "correction": "Possibly / Maybe I will visit Paris. (eventually = sonunda)",
+      "turkishEquivalent": "Belki Paris’i ziyaret ederim.",
+      "explanationTr": "False Friend (Sahte Dost): “eventually” = “belki” değil “sonunda / nihayetinde” demektir."
+    },
+    {
+      "id": "mk-6",
+      "category": "vocabulary",
+      "level": "B1",
+      "userText": "She is very sensible to criticism. (hassas anlamında)",
+      "correction": "She is very sensitive to criticism. (sensible = mantıklı)",
+      "turkishEquivalent": "Eleştiriye karşı çok hassas.",
+      "explanationTr": "False Friend (Sahte Dost): “sensible” = sağduyulu/mantıklı, “sensitive” = hassas/duyarlı demektir."
+    },
+    {
+      "id": "mk-7",
+      "category": "tense",
+      "level": "B1",
+      "userText": "I am living here since 2022.",
+      "correction": "I have lived / have been living here since 2022.",
+      "turkishEquivalent": "2022’den beri burada yaşıyorum.",
+      "explanationTr": "Geçmişte başlayıp hâlâ süren durumlarda “am living” değil Present Perfect (have lived / have been living) kullanılır."
+    },
+    {
+      "id": "mk-8",
+      "category": "grammar",
+      "level": "B1",
+      "userText": "Could you tell me where is the station?",
+      "correction": "Could you tell me where the station is?",
+      "turkishEquivalent": "İstasyonun nerede olduğunu söyleyebilir misiniz?",
+      "explanationTr": "Dolaylı sorularda (Could you tell me...) ikinci kısım düz cümle sırasıyla (Özne + Fiil) kurulur."
+    },
+    {
+      "id": "mk-b1-01",
+      "category": "tense",
+      "level": "B1",
+      "userText": "If it will rain tomorrow, we will cancel the trip.",
+      "correction": "If it rains tomorrow, we will cancel the trip.",
+      "turkishEquivalent": "Yarın yağmur yağarsa geziyi iptal edeceğiz.",
+      "explanationTr": "1. Tip Koşul Cümlesi (First Conditional) kuralı: 'If' veya 'when / until / as soon as' bağlaçlarının bulunduğu yan cümlede gelecekten bahsedilse bile 'will' KULLANILMAZ, Present Simple gelir!"
+    },
+    {
+      "id": "mk-b1-02",
+      "category": "grammar",
+      "level": "B1",
+      "userText": "We discussed about the new strategy yesterday.",
+      "correction": "We discussed the new strategy yesterday.",
+      "turkishEquivalent": "Dün yeni strateji hakkında görüştük.",
+      "explanationTr": "'discuss' ve 'mention' fiilleri Türkçedeki '-hakkında görüşmek/bahsetmek' mantığı nedeniyle yanlışlıkla 'about' ile kullanılır; İngilizcede 'about' ALMAZLAR ('talk about' doğrudur ama 'discuss' doğrudan nesne alır)."
+    },
+    {
+      "id": "mk-b1-03",
+      "category": "grammar",
+      "level": "B1",
+      "userText": "I prefer drinking tea than coffee.",
+      "correction": "I prefer drinking tea to coffee.",
+      "turkishEquivalent": "Çay içmeyi kahveye tercih ederim.",
+      "explanationTr": "'prefer' ile iki şeyi kıyaslarken 'than' değil 'TO' kullanılır: 'prefer A to B'. ('than' sadece 'rather than' yapısında veya 'more ... than' karşılaştırmalarında kullanılır)."
+    },
+    {
+      "id": "mk-b1-04",
+      "category": "collocation",
+      "level": "B1",
+      "userText": "I need to make a research before the meeting.",
+      "correction": "I need to do research / carry out research before the meeting.",
+      "turkishEquivalent": "Toplantıdan önce araştırma yapmam gerekiyor.",
+      "explanationTr": "\"Research\" İngilizcede sayılamaz isimdir (\"a research\" denmez) ve \"make\" yerine \"do\" veya \"conduct/carry out\" fiilleriyle eşleşir."
+    },
+    {
+      "id": "mk-b1-05",
+      "category": "grammar",
+      "level": "B1",
+      "userText": "The stone bridge was build in 1920.",
+      "correction": "The stone bridge was built in 1920.",
+      "turkishEquivalent": "Taş köprü 1920 yılında inşa edildi.",
+      "explanationTr": "Edilgen çatıda (Passive Voice) her zaman fiilin 3. hali (Past Participle) kullanılır: build -> built."
+    },
+    {
+      "id": "mk-b1-06",
+      "category": "grammar",
+      "level": "B1",
+      "userText": "She said me that the train was cancelled.",
+      "correction": "She told me that the train was cancelled.",
+      "turkishEquivalent": "Bana trenin iptal edildiğini söyledi.",
+      "explanationTr": "\"say\" hemen arkasına kişi nesnesi almaz. Kişi (\"me/him/us\") kullanacaksanız \"tell\" seçilir; \"say\" kullanmak isterseniz \"said (that)...\" veya \"said to me\" gerekir."
+    },
+    {
+      "id": "mk-b1-07",
+      "category": "preposition",
+      "level": "B1",
+      "userText": "He is very interested at European history.",
+      "correction": "He is very interested in European history.",
+      "turkishEquivalent": "Avrupa tarihine çok ilgi duyuyor.",
+      "explanationTr": "\"interested\" sıfatı sabit olarak \"in\" edatıyla kullanılır (\"interested in sth\"). Türkçedeki \"-e ilgi duymak\" ekinden dolayı yanlışlıkla \"at/to\" kullanılmamalıdır."
+    }
+  ]
+}

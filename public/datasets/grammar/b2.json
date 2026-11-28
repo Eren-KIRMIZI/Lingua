@@ -1,0 +1,778 @@
+{
+  "level": "B2",
+  "lessons": [
+    {
+      "id": "gram-tenses-b2-past-perfect",
+      "category": "tenses",
+      "level": "B2",
+      "title": "Past Perfect & Future Forms",
+      "titleTr": "Geçmişin Geçmişi (had + V3) ve Gelecek Yapıları",
+      "summaryTr": "Geçmişteki iki olaydan hangisinin daha önce olduğunu netleştirme ve gelecek için will / going to / Present Continuous seçimi.",
+      "formula": "had + V3 (daha eski olay) -> V2 (sonraki olay) | will (anlık/tahmin) vs going to (plan)",
+      "rulesTr": [
+        "Past Perfect (had + V3): Geçmişteki bir referans noktasından DAHA ÖNCE gerçekleşmiş olayı anlatır.",
+        "Future: Konuşma anında verilen kararlar ve genel tahminler için “will”; önceden yapılmış niyet/planlar için “be going to”; kesinleşmiş takvim/randevular için Present Continuous kullanılır.",
+        "Future Perfect (will have + V3): Gelecekte belirli bir ana kadar tamamlanmış olacak işler (By Friday, we will have finished)."
+      ],
+      "examples": [
+        {
+          "en": "By the time I arrived at the station, the train had already left.",
+          "tr": "İstasyona vardığımda tren çoktan hareket etmişti.",
+          "highlight": "had already left",
+          "explanationTr": "İstasyona varıştan (arrived) daha önce tren kalktığı için Past Perfect kullanılır."
+        },
+        {
+          "en": "By next month, we will have migrated all users.",
+          "tr": "Gelecek aya kadar tüm kullanıcıları taşımış olacağız.",
+          "highlight": "will have migrated",
+          "explanationTr": "Gelecekteki belirli bir tarihten önce tamamlanmış olacak iş için Future Perfect kullanılır."
+        },
+        {
+          "en": "We are going to refactor the authentication module next sprint.",
+          "tr": "Gelecek sprintte kimlik doğrulama modülünü yeniden düzenleyeceğiz.",
+          "highlight": "are going to refactor",
+          "explanationTr": "Önceden kararlaştırılmış planlı niyetler için “be going to” tercih edilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "By the time he called, I already went home.",
+          "right": "By the time he called, I had already gone home.",
+          "whyTr": "Aramadan önce gerçekleştiği için daha eski olay Past Perfect olmalıdır."
+        },
+        {
+          "wrong": "By 2030, the company will finish the transition.",
+          "right": "By 2030, the company will have finished the transition.",
+          "whyTr": "“By + gelecek tarih” kalıbında işin o tarihe kadar bitmiş olacağını vurgulamak için “will have V3” kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "migrate",
+        "deadline",
+        "schedule"
+      ],
+      "quiz": [
+        {
+          "prompt": "We noticed that someone ___ the configuration file before the crash.",
+          "options": [
+            "modified",
+            "had modified",
+            "has modified",
+            "modifies"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Fark etme eyleminden (noticed) daha önce gerçekleştiği için Past Perfect (had modified) gerekir."
+        },
+        {
+          "prompt": "Look at those dark clouds — it ___ any minute now.",
+          "options": [
+            "will rained",
+            "is going to rain",
+            "rains",
+            "has rained"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Şimdiki somut kanıta (kara bulutlar) dayalı yakın gelecek tahmini için “be going to” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-modals-b2-past",
+      "category": "modals",
+      "level": "B2",
+      "title": "Past Modals: should have, must have, could have",
+      "titleTr": "Geçmişe Dönük Kipler (Pişmanlık ve Çıkarım)",
+      "summaryTr": "Geçmiş hakkında pişmanlık (“keşke yapsaydım”) veya güçlü tahmin (“kesin şöyle olmuştur”) ifade etme.",
+      "formula": "modal + have + V3",
+      "rulesTr": [
+        "should have + V3: Yapılması gerekirdi ama yapılmadı (eleştiri/pişmanlık).",
+        "must have + V3: Geçmişle ilgili güçlü mantıksal çıkarım (%95 emin olma).",
+        "can’t / couldn’t have + V3: Kesinlikle öyle olmuş olamaz.",
+        "might / could have + V3: Geçmişte bir ihtimal vardı."
+      ],
+      "examples": [
+        {
+          "en": "We should have tested the backup before deleting the table.",
+          "tr": "Tabloyu silmeden önce yedeği test etmeliydik (etmedik).",
+          "highlight": "should have tested",
+          "explanationTr": "Geçmişte yapılması gereken ama ihmal edilen eylem için pişmanlık/eleştiri bildirir."
+        },
+        {
+          "en": "The server is unreachable; someone must have changed the firewall rules.",
+          "tr": "Sunucuya ulaşılamıyor; birisi güvenlik duvarı kurallarını değiştirmiş olmalı.",
+          "highlight": "must have changed",
+          "explanationTr": "Mevcut belirtiye bakarak geçmiş hakkında güçlü çıkarım yapılır."
+        },
+        {
+          "en": "He couldn’t have missed the flight — I saw him check in an hour early.",
+          "tr": "Uçağı kaçırmış olamaz — bir saat erken check-in yaptığını gördüm.",
+          "highlight": "couldn’t have missed",
+          "explanationTr": "Geçmişteki bir olayın imkânsızlığını ifade eder."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I should tested it earlier.",
+          "right": "I should have tested it earlier.",
+          "whyTr": "Geçmiş pişmanlık için sadece V2 değil “should have + V3” yapısı gerekir."
+        },
+        {
+          "wrong": "She mustn’t have forgotten our meeting.",
+          "right": "She can’t / couldn’t have forgotten our meeting.",
+          "whyTr": "Geçmiş hakkında olumsuz imkânsızlık çıkarımında “mustn’t have” değil “can’t/couldn’t have” kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "acknowledge",
+        "overlook",
+        "verify"
+      ],
+      "quiz": [
+        {
+          "prompt": "His desk is empty and his laptop is gone. He ___ home already.",
+          "options": [
+            "should go",
+            "must have gone",
+            "must go",
+            "can’t have gone"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Kanıtlara bakarak geçmiş hakkında güçlü çıkarım yapıldığı için “must have gone” kullanılır."
+        },
+        {
+          "prompt": "I ___ my umbrella at home; now I am completely soaked.",
+          "options": [
+            "shouldn’t leave",
+            "shouldn’t have left",
+            "mustn’t leave",
+            "couldn’t leave"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Yapılmış bir hatadan duyulan pişmanlık “shouldn’t have + V3” ile anlatılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-conditionals-b1-b2",
+      "category": "conditionals",
+      "level": "B2",
+      "title": "Conditionals (0, 1, 2, 3 & Mixed)",
+      "titleTr": "Koşul Cümleleri (If Clauses & Wish)",
+      "summaryTr": "Gerçek olasılıklardan hayalî senaryolara ve geçmişteki pişmanlıklara kadar tüm koşul cümlesi tipleri.",
+      "formula": "1st: If + V1, will V1 | 2nd: If + V2, would V1 | 3rd: If + had V3, would have V3",
+      "rulesTr": [
+        "Type 1 (Gerçek gelecek olasılığı): If tests pass, we will deploy today.",
+        "Type 2 (Şimdi/gelecek hayalî durum): If I had more time, I would learn Rust. (“were” tüm öznelerde resmi/standarttır: If I were you).",
+        "Type 3 (Geçmişte gerçekleşmemiş durum): If we had backed up the DB, we wouldn’t have lost data.",
+        "Mixed Conditional (Geçmişteki sebep → bugünkü sonuç): If I had studied earlier, I would be fluent now."
+      ],
+      "examples": [
+        {
+          "en": "If I were in your shoes, I would negotiate the offer.",
+          "tr": "Senin yerinde olsaydım teklifi müzakere ederdim.",
+          "highlight": "If I were / would negotiate",
+          "explanationTr": "Şu an gerçek olmayan hayalî durumda Type 2 (If + V2, would + V1) kullanılır."
+        },
+        {
+          "en": "If we had caught that bottleneck earlier, the launch wouldn’t have failed.",
+          "tr": "O darboğazı daha erken yakalasaydık lansman başarısız olmazdı.",
+          "highlight": "had caught / wouldn’t have failed",
+          "explanationTr": "Geçmişte yaşanmış bir sonucun alternatifini anlatan Type 3 koşul cümlesidir."
+        },
+        {
+          "en": "Unless we automate this step, errors will keep recurring.",
+          "tr": "Bu adımı otomatikleştirmediğimiz sürece hatalar tekrarlanmaya devam edecek.",
+          "highlight": "Unless we automate",
+          "explanationTr": "“unless” (= if not) olumlu fiille Type 1 koşul kurar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If I will have time, I will call you.",
+          "right": "If I have time, I will call you.",
+          "whyTr": "“If” cümleciğinin içinde “will” veya “would” kullanılmaz."
+        },
+        {
+          "wrong": "If I would know his number, I would text him.",
+          "right": "If I knew his number, I would text him.",
+          "whyTr": "Type 2 koşul cümlesinde “if” yan cümlesi Simple Past (V2) alır."
+        }
+      ],
+      "wordConnections": [
+        "negotiate",
+        "bottleneck",
+        "deploy",
+        "unless"
+      ],
+      "quiz": [
+        {
+          "prompt": "If the team ___ the documentation yesterday, we wouldn’t be confused now.",
+          "options": [
+            "updated",
+            "had updated",
+            "would update",
+            "updates"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Dün yapılmayan bir işin bugünkü sonucundan bahseden Mixed Conditional yapısında If kısmı Past Perfect (had updated) olur."
+        },
+        {
+          "prompt": "If our budget ___ larger next quarter, we will hire two more designers.",
+          "options": [
+            "will be",
+            "is",
+            "would be",
+            "were"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Gerçekleşmesi mümkün gelecek koşulunda (Type 1) “if” içinde Present Simple (is) kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-reported-b2",
+      "category": "reportedSpeech",
+      "level": "B2",
+      "title": "Reported Speech & Reporting Verbs",
+      "titleTr": "Dolaylı Anlatım ve Aktarım Fiilleri",
+      "summaryTr": "Bir başkasının söylediği sözü veya verdiği tavsiyeyi başka birine aktarırken zaman kaydırma (backshift) ve zengin fiiller kullanma.",
+      "formula": "said (that) / told + kişi + (zaman bir derece geçmişe kayar) | advise/warn/promise + to V1",
+      "rulesTr": [
+        "“say” tek başına kullanılır (She said that...); “tell” ise arkasından mutlaka kişi nesnesi alır (She told ME that...).",
+        "Aktarım fiili geçmiş zamandaysa içerideki zaman bir adım geçmişe gider: am -> was, will -> would, have done -> had done.",
+        "B2+ düzeyinde “said” yerine daha net aktarım fiilleri kullan: recommend, warn, promise, remind, claim, acknowledge."
+      ],
+      "examples": [
+        {
+          "en": "The manager told us that the deadline had been extended.",
+          "tr": "Yönetici bize son teslim tarihinin uzatıldığını söyledi.",
+          "highlight": "told us / had been extended",
+          "explanationTr": "“told + kişi” nesne alır; zaman kaydırmasıyla “has been” -> “had been” olur."
+        },
+        {
+          "en": "She advised me to quantify my achievements on my CV.",
+          "tr": "Özgeçmişimde başarılarımı sayılarla ifade etmemi tavsiye etti.",
+          "highlight": "advised me to quantify",
+          "explanationTr": "“advise + kişi + to V1” aktarım kalıbıdır."
+        },
+        {
+          "en": "He acknowledged that the migration had taken longer than expected.",
+          "tr": "Taşıma işleminin beklenenden uzun sürdüğünü kabul etti.",
+          "highlight": "acknowledged that",
+          "explanationTr": "“acknowledge that” gerçeği resmî biçimde kabul etmeyi aktarır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He told that he was busy.",
+          "right": "He told me that he was busy. / He said that he was busy.",
+          "whyTr": "“tell” fiilinden sonra kime söylendiği (me/us/him) yazılmak zorundadır."
+        },
+        {
+          "wrong": "She suggested me to take a break.",
+          "right": "She suggested that I take a break. / She advised me to take a break.",
+          "whyTr": "“suggest” kişi nesnesi + to V1 almaz; “advise someone to” kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "acknowledge",
+        "recommend",
+        "deadline",
+        "promise"
+      ],
+      "quiz": [
+        {
+          "prompt": "“I will review your PR tomorrow.” -> He promised ___ my PR the next day.",
+          "options": [
+            "review",
+            "to review",
+            "reviewing",
+            "that review"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“promise” aktarım fiili olarak doğrudan “to + V1” ile kullanılır."
+        },
+        {
+          "prompt": "“Don’t deploy on Friday.” -> The tech lead warned us ___ on Friday.",
+          "options": [
+            "not deploy",
+            "not to deploy",
+            "to not deploying",
+            "don’t deploy"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Olumsuz emir/uyarı aktarırken “warn someone not to + V1” kalıbı kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-complex-b2-relative",
+      "category": "complexStructures",
+      "level": "B2",
+      "title": "Relative Clauses (Defining & Non-Defining)",
+      "titleTr": "İlgi Cümlecikleri (who, which, that, whose, where)",
+      "summaryTr": "İki kısa basit cümleyi tek bir doğal ve akıcı B2/C1 cümlesinde birleştirmenin en etkili yolu.",
+      "formula": "Noun + who/which/that ... | Noun, which ... (virgüllü ek bilgi, that kullanılmaz!)",
+      "rulesTr": [
+        "Defining (tanımlayıcı) cümlecikte virgül yoktur ve “that” kullanılabilir: The tool that we built works offline.",
+        "Non-Defining (ek bilgi veren) cümlecikte virgül VARDIR ve “that” ASLA kullanılmaz: Lingua, which works offline, uses SRS.",
+        "Virgülden sonra “which” tüm bir cümleye gönderme yapabilir: He finished early, which surprised everyone."
+      ],
+      "examples": [
+        {
+          "en": "An engineer whose communication is clear advances quickly.",
+          "tr": "İletişimi net olan bir mühendis hızla ilerler.",
+          "highlight": "whose",
+          "explanationTr": "İyelik ilişkisi (“mühendisin iletişimi”) kurmak için “whose” kullanılır."
+        },
+        {
+          "en": "The tests passed on the first run, which saved us hours.",
+          "tr": "Testler ilk çalışmada geçti, ki bu bize saatler kazandırdı.",
+          "highlight": ", which saved",
+          "explanationTr": "Virgülden sonra gelen “which” bir önceki cümlenin tamamına gönderme yapar."
+        },
+        {
+          "en": "That is the startup where I worked as a backend developer.",
+          "tr": "Burası arka uç geliştiricisi olarak çalıştığım girişim.",
+          "highlight": "where I worked",
+          "explanationTr": "Bir yerin içinde gerçekleşen eylem anlatılırken “where” kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "My laptop, that I bought last year, is very fast.",
+          "right": "My laptop, which I bought last year, is very fast.",
+          "whyTr": "İki virgül arasındaki ek bilgi cümleciğinde “that” kullanılmaz, “which” kullanılır."
+        },
+        {
+          "wrong": "The colleague who I spoke with him yesterday left early.",
+          "right": "The colleague whom/who I spoke with yesterday left early.",
+          "whyTr": "Relative clause içinde aynı nesneyi gösteren zamir (“him”) tekrar yazılmaz."
+        }
+      ],
+      "wordConnections": [
+        "coherent",
+        "comprehensive",
+        "consequence"
+      ],
+      "quiz": [
+        {
+          "prompt": "The new office, ___ is near the central station, opens next Monday.",
+          "options": [
+            "that",
+            "which",
+            "what",
+            "where"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Virgülden sonra özne görevinde cansız varlıklar için “that” değil “which” kullanılır."
+        },
+        {
+          "prompt": "We interviewed three candidates, one of ___ had ten years of experience.",
+          "options": [
+            "who",
+            "whom",
+            "which",
+            "whose"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“of / with / to” gibi edatlardan hemen sonra kişiler için “who” değil “whom” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-participle-b2",
+      "category": "complexStructures",
+      "level": "B2",
+      "title": "Participle Clauses & Contrast Connectors",
+      "titleTr": "Ortaç Cümlecikleri (Participle Clauses) ve Zıtlık Bağlaçları",
+      "summaryTr": "B2 seviyesinde cümleleri kısaltıp akıcı hale getiren V-ing / V3 ortaç yapıları ve 'although / even though vs despite / in spite of' ayrımı.",
+      "formula": "Active: V-ing ..., [Subject + Verb] | Passive: V3 ..., [Subject + Verb] | Contrast: Although/Even though + Clause vs Despite/In spite of + Noun/V-ing",
+      "rulesTr": [
+        "Etken kısaltmada özne aynıysa 'Because he knew the answer, he raised his hand' yerine 'Knowing the answer, he raised his hand' denir.",
+        "Edilgen kısaltmada ise fiilin 3. hali (V3) öne gelir: 'Written in clear English, the guide is easy to follow.'",
+        "DİKKAT (Dangling Participle): Kısaltma cümleciğinin gizli öznesi ile ana cümlenin öznesi AYNI olmak zorundadır! 'Walking down the street, the building looked huge' YANLIŞTIR (bina yürüyemez!).",
+        "'Although / Even though' ardından ÖZNE + FİİL (tam cümle) alırken, 'Despite / In spite of' ardından İSİM veya V-ing alır ve 'despite OF' diye bir şey yoktur."
+      ],
+      "examples": [
+        {
+          "en": "Having verified the data twice, the engineer deployed the update.",
+          "tr": "Veriyi iki kez doğruladıktan sonra mühendis güncellemeyi yayınladı.",
+          "highlight": "Having verified",
+          "explanationTr": "Bir eylemin diğerinden önce tamamlandığını göstermek için 'Having + V3' kullanılır."
+        },
+        {
+          "en": "Designed for offline learning, Lingua loads instantly without Wi-Fi.",
+          "tr": "Çevrimdışı öğrenme için tasarlanan Lingua, Wi-Fi olmadan anında yüklenir.",
+          "highlight": "Designed for",
+          "explanationTr": "Edilgen ortaça dikkat: 'Lingua tasarlandığı için' V3 ('Designed') ile başlar."
+        },
+        {
+          "en": "Despite facing tight constraints, the team delivered on time.",
+          "tr": "Sıkı kısıtlamalarla karşılaşmasına rağmen ekip zamanında teslim etti.",
+          "highlight": "Despite facing",
+          "explanationTr": "'Despite' doğrudan V-ing ('facing') veya isim alır; araya 'of' almaz."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Despite of the tight deadline, we finished everything.",
+          "right": "Despite the tight deadline, we finished everything.",
+          "whyTr": "'in spite of' içinde 'of' vardır, ancak 'despite' asla 'of' almaz!"
+        },
+        {
+          "wrong": "Although the heavy rain, the flight departed on time.",
+          "right": "Although it rained heavily, the flight departed on time.",
+          "whyTr": "'Although' bağlacından sonra isim öbeği değil tam cümle (özne+fiil) gelmelidir."
+        },
+        {
+          "wrong": "Opening the door, the phone started ringing.",
+          "right": "When I opened the door, the phone started ringing.",
+          "whyTr": "Kapıyı açan telefon değil sensin — özneler uyuşmuyorsa ortaç kısaltması yapılmaz!"
+        }
+      ],
+      "wordConnections": [
+        "despite",
+        "whereas",
+        "consequently",
+        "simultaneously"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ in simple language, the legal contract was surprisingly easy to understand.",
+          "options": [
+            "Writing",
+            "Written",
+            "Having write",
+            "To write"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "'the legal contract' sözleşmeyi yazmaz, yazılır (edilgen) → 'Written'."
+        },
+        {
+          "prompt": "___ having very little sleep, she handled the negotiation calmly.",
+          "options": [
+            "Although",
+            "Whereas",
+            "Despite",
+            "Even though"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Boşluktan sonra '-ing' ('having') geldiği için edat olan 'Despite' gerekir."
+        }
+      ]
+    },
+    {
+      "id": "gram-cond-b2-third-mixed",
+      "category": "conditionals",
+      "level": "B2",
+      "title": "Third & Mixed Conditionals (Regrets & Past-to-Present Links)",
+      "titleTr": "3. Tip ve Karma Koşul Cümleleri (Geçmiş Pişmanlıklar)",
+      "summaryTr": "Geçmişte gerçekleşmemiş varsayımsal durumları (3. Tip) ve geçmiş bir kararın bugünkü sonucunu (Karma Tip) anlatır.",
+      "formula": "3rd: If + had + V3, would have + V3 | Mixed: If + had + V3, would + V1 (now)",
+      "rulesTr": [
+        "3. Tip Koşul geçmişi değiştiremeyeceğimiz pişmanlıklar veya \"iyi ki öyle yapmışız\" durumları için kurulur: If we had backed up the file, we wouldn't have lost the draft.",
+        "Karma Koşul (Mixed Conditional) geçmişteki bir eylemin BUGÜNKÜ sonucunu bağlar: If I had studied Spanish earlier, I would speak it fluently now.",
+        "Resmî B2–C1 yazımında \"If\" atılıp \"Had\" başa alınabilir: Had we checked the logs earlier, the bug would have been obvious.",
+        "Sonuç kısmında \"would have V3\" yerine olasılık için \"could have V3\" veya \"might have V3\" kullanılabilir."
+      ],
+      "examples": [
+        {
+          "en": "If she had left ten minutes earlier, she would have caught the ferry.",
+          "tr": "On dakika daha erken çıksaydı feribotu yakalamış olurdu.",
+          "highlight": "had left ... would have caught",
+          "explanationTr": "Tamamen geçmişte kalmış gerçekleşmeyen durum: If + had + V3 ve would have + V3."
+        },
+        {
+          "en": "If I had taken that remote job in 2022, I would be living in Lisbon now.",
+          "tr": "2022'de o uzaktan işi kabul etseydim şu an Lizbon'da yaşıyor olurdum.",
+          "highlight": "had taken ... would be living",
+          "explanationTr": "Geçmiş koşul (had taken) ile şimdiki zaman sonucu (would be living now) birleşen Karma Koşul."
+        },
+        {
+          "en": "Had they checked the dimensions upfront, the icon would have looked crisp.",
+          "tr": "Boyutları baştan kontrol etselerdi simge net görünürdü.",
+          "highlight": "Had they checked",
+          "explanationTr": "If'siz devrik 3. Tip Koşul: resmi yazıda çok doğal ve güçlü bir yapıdır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If I would have known earlier, I would have helped you.",
+          "right": "If I had known earlier, I would have helped you.",
+          "whyTr": "\"If\" yan cümlesinde asla \"would have\" gelmez; koşul kısmında daima \"had + V3\" yer alır."
+        },
+        {
+          "wrong": "If he studied harder last year, he would pass the exam then.",
+          "right": "If he had studied harder last year, he would have passed the exam then.",
+          "whyTr": "Geçmişteki bitmiş bir olaydan pişmanlık duyarken Past Simple (2. Tip) değil 3. Tip (had V3 / would have V3) gerekir."
+        }
+      ],
+      "wordConnections": [
+        "inevitable",
+        "consequently",
+        "oversight",
+        "hesitation",
+        "foresight"
+      ],
+      "quiz": [
+        {
+          "prompt": "If you ___ the backup yesterday, we wouldn't be rebuilding everything today.",
+          "options": [
+            "saved",
+            "would save",
+            "had saved",
+            "have saved"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Geçmişteki gerçekleşmemiş koşulun bugüne (\"today\") etkisi Karma Koşul ile anlatılır: If + had saved."
+        },
+        {
+          "prompt": "___ we spotted the typo earlier, the release would have shipped on Friday.",
+          "options": [
+            "If had",
+            "Had",
+            "Would",
+            "Were"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "3. Tip devrik koşul cümlesinde \"If we had spotted\" yerine \"Had we spotted\" kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-wish-b2",
+      "category": "modals",
+      "level": "B2",
+      "title": "Expressing Wishes & Regrets (wish / if only / would rather)",
+      "titleTr": "Keşke ve Pişmanlık Kalıpları (I wish / If only / would rather)",
+      "summaryTr": "Bugün farklı olmasını istediğimiz durumları, geçmiş pişmanlıkları ve başkalarından beklentilerimizi ifade eder.",
+      "formula": "Present wish: wish + V2/were | Past regret: wish + had + V3 | Annoyance: wish + sb + would + V1",
+      "rulesTr": [
+        "Şimdiki zaman dileklerinde (şu an değiştirmek istediğimiz şeyler) fiil bir derece geçmişe kayar: I wish I spoke French better. (Keşke şu an daha iyi konuşabilsem.)",
+        "Geçmiş pişmanlıklar için Past Perfect kullanılır: I wish I hadn't deleted that folder. (Keşke o klasörü silmeseydim.)",
+        "Başkasının değişmesini istediğimiz sinir bozucu alışkanlıklar için \"would\" gelir: I wish my neighbour would stop drilling at night. (Kendi kendimiz için \"I wish I would\" KULLANILMAZ!)",
+        "\"If only...\" yapısı \"I wish...\" ile aynı kurallara uyar ama duyguyu daha güçlü vurgular."
+      ],
+      "examples": [
+        {
+          "en": "I wish this city had wider shaded bike lanes.",
+          "tr": "Keşke bu şehirde daha geniş gölgeli bisiklet yolları olsaydı.",
+          "highlight": "wish ... had",
+          "explanationTr": "Şu anki durumdan memnuniyetsizlik için Past Simple (\"had\") kullanılmıştır."
+        },
+        {
+          "en": "If only I had exported the raw table before running the merge script.",
+          "tr": "Keşke birleştirme betiğini çalıştırmadan önce ham tabloyu dışa aktarsaydım.",
+          "highlight": "If only ... had exported",
+          "explanationTr": "Geçmişte yapılan bir hatadan duyulan güçlü pişmanlık Past Perfect (\"had exported\") gerektirir."
+        },
+        {
+          "en": "I wish meetings would start cleanly on time without five-minute chit-chat.",
+          "tr": "Keşke toplantılar beş dakikalık sohbet olmadan tam zamanında başlasa.",
+          "highlight": "wish ... would start",
+          "explanationTr": "Başkasının/ortamın değişmesi istendiğinde \"wish + would\" kalıbı kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I wish I would be taller.",
+          "right": "I wish I were / was taller.",
+          "whyTr": "Kendi değiştiremeyeceğimiz şimdiki durumlar için \"would\" değil Past Simple (\"were/was\") kullanılır."
+        },
+        {
+          "wrong": "I wish I didn't buy that noisy heater last winter.",
+          "right": "I wish I hadn't bought that noisy heater last winter.",
+          "whyTr": "Geçmişteki (\"last winter\") pişmanlıklarda \"didn't + V1\" değil Past Perfect (\"hadn't bought\") gerekir."
+        }
+      ],
+      "wordConnections": [
+        "frustration",
+        "deliberately",
+        "oversight",
+        "despair",
+        "hesitation"
+      ],
+      "quiz": [
+        {
+          "prompt": "She wishes she ___ more attention to phonetics back in college.",
+          "options": [
+            "paid",
+            "has paid",
+            "had paid",
+            "would pay"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Geçmişe yönelik (\"back in college\") pişmanlıkta \"wish + had + V3\" kullanılır."
+        },
+        {
+          "prompt": "I wish people ___ check their mute button before coughing on calls.",
+          "options": [
+            "will",
+            "would",
+            "had",
+            "were"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Başkalarının rahatsız edici bir alışkanlığını değiştirmesini dilerken \"wish + someone + would\" seçilir."
+        }
+      ]
+    },
+    {
+      "id": "gram-causative-b2",
+      "category": "passiveCausative",
+      "level": "B2",
+      "title": "Causatives (have / get something done & make / let / have sb do)",
+      "titleTr": "Ettirgen Yapılar (Bir İşi Başkasına Yaptırmak)",
+      "summaryTr": "Bir işi kendi elimizle değil profesyonel birine veya bir ekip arkadaşına yaptırdığımızı doğal İngilizceyle anlatma yolları.",
+      "formula": "have / get + [object] + V3 | have sb do sth | get sb TO do sth | make / let sb do sth",
+      "rulesTr": [
+        "Bir hizmeti başkasına yaptırdığımızda \"have/get + nesne + V3\" kurulur: I had my bike brakes adjusted yesterday. (\"get\" günlükte biraz daha yaygındır.)",
+        "Türkçedeki \"saçımı kestirdim\" mantığı burada da işler: asla \"I cut my hair\" demeyin (kendiniz kesmediyseniz!); \"I had my hair cut\" deyin.",
+        "Kişi belirttiğimizde edat farkına dikkat: \"have someone DO something\" (to yok!) vs \"get someone TO DO something\" (to var!).",
+        "\"make someone do\" zorlamayı/neden olmayı, \"let someone do\" izin vermeyi anlatır; ikisinde de \"to\" yoktur (ancak edilgende \"was made TO wait\" olur)."
+      ],
+      "examples": [
+        {
+          "en": "We had all app icons redesigned professionally before the update.",
+          "tr": "Güncellemeden önce tüm uygulama simgelerini profesyonelce yeniden tasarlattık.",
+          "highlight": "had all app icons redesigned",
+          "explanationTr": "Eylem profesyonel bir tasarımcıya yaptırıldığı için \"had + nesne + V3\" kullanılmıştır."
+        },
+        {
+          "en": "Could you get a senior editor to review the C1 idioms?",
+          "tr": "Kıdemli bir editörün C1 deyimlerini incelemesini sağlayabilir misin?",
+          "highlight": "get a senior editor to review",
+          "explanationTr": "\"get + kişi + TO + V1\" yapısında \"to\" mutlaka bulunur."
+        },
+        {
+          "en": "Automated validators make contributors fix broken keys immediately.",
+          "tr": "Otomatik doğrulayıcılar katkıda bulunanların bozuk anahtarları hemen düzeltmesini sağlar.",
+          "highlight": "make contributors fix",
+          "explanationTr": "Etken \"make + kişi + V1\" kalıbında \"to\" kullanılmaz."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I cut my hair at the barber's on Saturday.",
+          "right": "I had my hair cut at the barber's on Saturday.",
+          "whyTr": "Saçınızı berbere kestirdiyseniz \"have + object + V3\" gerekir; \"I cut my hair\" kendi makasınızla kestiğiniz anlamına gelir."
+        },
+        {
+          "wrong": "The delay made us to miss the ferry.",
+          "right": "The delay made us miss the ferry.",
+          "whyTr": "Etken cümlede \"make\" fiilinden sonra gelen fiil \"to\" almaz."
+        }
+      ],
+      "wordConnections": [
+        "overhaul",
+        "delegate",
+        "alteration",
+        "maintenance",
+        "authorize"
+      ],
+      "quiz": [
+        {
+          "prompt": "They are going to ___ their wooden shutters repainted next spring.",
+          "options": [
+            "have",
+            "make",
+            "let",
+            "cause"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Bir işi ustaya yaptırmak anlamında \"have/get + nesne + V3\" kalıbı kullanılır."
+        },
+        {
+          "prompt": "She finally got the courier company ___ refund the extra customs fee.",
+          "options": [
+            "refund",
+            "to refund",
+            "refunding",
+            "refunded"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"get + someone + TO + V1\" yapısında mastar \"to\" zorunludur."
+        }
+      ]
+    },
+    {
+      "id": "gram-cleft-emphasis-b2",
+      "category": "sentenceForms",
+      "level": "B2",
+      "title": "Cleft Sentences for Focus (It is ... that / What ... is)",
+      "titleTr": "Vurgu Cümleleri (It is ... that / What ... is)",
+      "summaryTr": "Resmî yazıda veya konuşmada cümlenin belirli bir öğesini (kişiyi, sebebi, zamanı) güçlü biçimde öne çıkarmak için bölünmüş yapılar.",
+      "formula": "It is/was [focused element] that/who ... | What [subject + verb] is/was [focused element]",
+      "rulesTr": [
+        "Normal bir cümleyi iki parçaya bölerek dinleyicinin dikkatini tek bir noktaya çekeriz: \"Consistency matters most\" -> \"What matters most is consistency.\"",
+        "\"It is/was X that...\" kalıbı özellikle yanlış anlaşılan bir noktayı düzeltirken çok etkilidir: It was the font size, not the icon shape, that looked blurry.",
+        "\"What I enjoy/need/hate is...\" kalıbı fikir savunurken konuşmaya anında B2–C1 akıcılığı katar.",
+        "Fiil öznedeki \"What...\" grubundan sonra genellikle tekil (\"is/was\") çekimlenir."
+      ],
+      "examples": [
+        {
+          "en": "What makes these notes stand out is the honest Turkish trap warning.",
+          "tr": "Bu notları öne çıkaran şey, dürüst Türkçe tuzak uyarısıdır.",
+          "highlight": "What makes ... is",
+          "explanationTr": "\"What + cümle + is...\" yapısı öznedeki vurguyu sondaki ana mesaja taşır."
+        },
+        {
+          "en": "It was only after speaking daily that her hesitation finally disappeared.",
+          "tr": "Tereddüdü ancak her gün konuştuktan sonra nihayet ortadan kalktı.",
+          "highlight": "It was only after ... that",
+          "explanationTr": "Zaman vurgusu için \"It was ... that\" bölünmüş yapısı kullanılmıştır."
+        },
+        {
+          "en": "It isn't grammar rules that scare adults; it is fear of looking foolish.",
+          "tr": "Yetişkinleri korkutan dilbilgisi kuralları değil; komik duruma düşme korkusudur.",
+          "highlight": "It isn't ... that",
+          "explanationTr": "İki fikri karşılaştırıp gerçeği öne çıkarmak için ideal vurgu kalıbıdır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "That I need is ten quiet minutes to review.",
+          "right": "What I need is ten quiet minutes to review.",
+          "whyTr": "İngilizcede \"ihtiyacım olan şey\" anlamında vurgulu cümle başında \"That\" değil \"What\" kullanılır."
+        },
+        {
+          "wrong": "It was John which fixed the broken script.",
+          "right": "It was John who / that fixed the broken script.",
+          "whyTr": "Vurgulanan öğe kişi (\"John\") olduğunda \"which\" kullanılamaz; \"who\" veya \"that\" seçilir."
+        }
+      ],
+      "wordConnections": [
+        "emphasize",
+        "highlight",
+        "clarify",
+        "precisely",
+        "distinction"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ keeps intermediate learners progressing is active daily output.",
+          "options": [
+            "That",
+            "Which",
+            "What",
+            "How"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "\"... olan şey\" anlamında bölünmüş vurgu cümlesi \"What\" ile başlar."
+        },
+        {
+          "prompt": "It was the subtle tone nuance, rather than vocabulary, ___ impressed the jury.",
+          "options": [
+            "who",
+            "what",
+            "that",
+            "where"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "\"It was [X] that...\" vurgulu cümle kalıbında cansız kavramlar için \"that\" kullanılır."
+        }
+      ]
+    }
+  ]
+}

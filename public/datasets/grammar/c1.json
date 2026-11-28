@@ -1,0 +1,467 @@
+{
+  "level": "C1",
+  "lessons": [
+    {
+      "id": "gram-complex-c1-inversion",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Inversion, Cleft Sentences & Participle Clauses",
+      "titleTr": "Devrik Vurgu Yapıları (Inversion) ve Participle Cümlecikleri",
+      "summaryTr": "C1–C2 seviyesinde yazı ve sunumlarda etkiyi artıran ileri cümle kurma teknikleri.",
+      "formula": "Never / Rarely / Not only + Auxiliary + Subject + Verb | It is X that ... | Having + V3, ...",
+      "rulesTr": [
+        "Olumsuz veya kısıtlayıcı zarflar cümle başına gelince devrik yapı (yardımcı fiil + özne) kurulur: Not only is it fast, but it is also reliable.",
+        "Participle Clauses ile uzun cümleler kısaltılır: Having verified the logs, we deployed the patch.",
+        "Cleft Sentence ile belirli bir öğe vurgulanır: What matters most is consistency."
+      ],
+      "examples": [
+        {
+          "en": "Not only did she solve the outage, but she also documented the root cause.",
+          "tr": "Kesintiyi çözmekle kalmadı, kök nedeni de belgeledi.",
+          "highlight": "Not only did she solve",
+          "explanationTr": "“Not only” cümle başında olunca “did she solve” devrik sıralaması gelir."
+        },
+        {
+          "en": "Having compared both options, we chose the more resilient architecture.",
+          "tr": "Her iki seçeneği karşılaştırdıktan sonra daha dirençli mimariyi seçtik.",
+          "highlight": "Having compared",
+          "explanationTr": "Önce yapılan eylem “Having + V3” ile kısaltılarak akıcı bir C1 cümlesi kurulur."
+        },
+        {
+          "en": "It was the caching layer that eliminated our database bottleneck.",
+          "tr": "Veritabanı darboğazımızı ortadan kaldıran şey önbellekleme katmanıydı.",
+          "highlight": "It was ... that",
+          "explanationTr": "Cleft cümlesi belirli bir özneyi veya nedeni odak noktasına taşır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Never I have seen such clean code.",
+          "right": "Never have I seen such clean code.",
+          "whyTr": "“Never” cümle başında vurgu için kullanıldığında yardımcı fiil öznenin önüne geçer."
+        },
+        {
+          "wrong": "Only after the release we noticed the memory leak.",
+          "right": "Only after the release did we notice the memory leak.",
+          "whyTr": "“Only after / Only when / Only by” ifadeleri cümle başındaysa ana cümlede devrik yapı zorunludur."
+        }
+      ],
+      "wordConnections": [
+        "resilient",
+        "consistent",
+        "unprecedented",
+        "albeit"
+      ],
+      "quiz": [
+        {
+          "prompt": "Seldom ___ such a coherent and concise presentation.",
+          "options": [
+            "I have heard",
+            "have I heard",
+            "did I heard",
+            "I heard"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“Seldom” cümle başında devrik yapı (auxiliary + subject + verb) gerektirir."
+        },
+        {
+          "prompt": "___ the unit tests, the team felt confident enough to merge the branch.",
+          "options": [
+            "Having passed",
+            "Passed",
+            "To pass",
+            "Pass"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Önceki eylemi tamamlama vurgusu için Perfect Participle (Having + V3) kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-subjunctive-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Subjunctive, Unreal Past & Inverted Conditionals",
+      "titleTr": "Mandative Subjunctive ve Devrik Koşul Yapıları (Were / Had / Should)",
+      "summaryTr": "Resmî öneri/talep cümlelerinde yalın fiil kullanımı (Subjunctive) ve 'if' kullanmadan kurulan C1 devrik koşul cümleleri.",
+      "formula": "Subjunctive: suggest/insist/vital + that + Subject + V1 (yalın) | Type 2 Devrik: Were + S + to V1 ... | Type 3 Devrik: Had + S + V3 ... | Olumsuz Devrik: Had + S + NOT + V3",
+      "rulesTr": [
+        "Resmî İngilizcede 'suggest, recommend, insist, demand, propose, vital, essential' ifadelerinden sonra gelen 'that' yan cümlesinde özne he/she/it bile olsa fiil -s veya -ed ALMAZ, yalın kalır: 'It is vital that the file be validated.'",
+        "Olumsuz Subjunctive için 'don't / doesn't' DEĞİL doğrudan 'not + V1' kullanılır: 'They recommended that he not deploy yet.'",
+        "Devrik 3. Tip Koşulda 'If we had checked...' yerine 'if' atılıp 'Had we checked earlier, we would have caught the bug.' denir.",
+        "Devrik 2. Tip Koşulda varsayımsal gelecek için 'Were we to launch today...' kalıbı kullanılır.",
+        "Olumsuz devrik koşulda KISALTMA YAPILMAZ: 'Hadn't he helped' YANLIŞ -> 'Had he not helped' DOĞRU!"
+      ],
+      "examples": [
+        {
+          "en": "The security lead insisted that every endpoint require explicit authentication.",
+          "tr": "Güvenlik lideri her uç noktanın açık kimlik doğrulama gerektirmesinde ısrar etti.",
+          "highlight": "endpoint require",
+          "explanationTr": "'endpoint' tekil olmasına rağmen Subjunctive olduğu için 'requires' değil yalın 'require' geldi."
+        },
+        {
+          "en": "Had it not been for automated tests, the regression would have reached users.",
+          "tr": "Otomatik testler olmasaydı gerileme hatası kullanıcılara ulaşacaktı.",
+          "highlight": "Had it not been for",
+          "explanationTr": "'If it hadn't been for...' yapısının C1 devrik hali; kısaltmasız 'not' ayrılır."
+        },
+        {
+          "en": "Should you encounter any discrepancy, please report it immediately.",
+          "tr": "Herhangi bir tutarsızlıkla karşılaşacak olursanız lütfen derhal bildirin.",
+          "highlight": "Should you encounter",
+          "explanationTr": "1. Tip olasılığı kibarlaştırmak için 'If you happen to...' yerine 'Should + Özne + V1' kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Hadn't we noticed the discrepancy, the build would have failed.",
+          "right": "Had we not noticed the discrepancy, the build would have failed.",
+          "whyTr": "Devrik koşul sorularında olumsuz ek asla yardımcı fiille bitişmez: 'Hadn't' YANLIŞ -> 'Had + Özne + not' DOĞRU!"
+        },
+        {
+          "wrong": "It is essential that every candidate submits their portfolio on time.",
+          "right": "It is essential that every candidate submit their portfolio on time.",
+          "whyTr": "Resmî C1 Subjunctive yapısında 'essential that + S + V1 (yalın)' veya İngiliz İngilizcesinde 'should submit' kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "stringent",
+        "discrepancy",
+        "essential",
+        "recommend"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ more time to test, we would have spotted the bottleneck earlier.",
+          "options": [
+            "Had we",
+            "Had we had",
+            "If we had",
+            "Were we have"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "3. Tip geçmiş gerçek dışı devrik koşul: 'If we had had' -> 'Had we had'."
+        },
+        {
+          "prompt": "The policy requires that every dataset ___ validated before release.",
+          "options": [
+            "is",
+            "be",
+            "was",
+            "to be"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Subjunctive: 'requires that + Subject + be + V3'."
+        }
+      ]
+    },
+    {
+      "id": "gram-discourse-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Formal Concession & Discourse Precision (Albeit / Notwithstanding / Insofar as)",
+      "titleTr": "İleri Düzey Ödün Verme ve Bağlaç Hassasiyeti (Albeit / Insofar as)",
+      "summaryTr": "C1 akademik ve profesyonel yazımda 'but' veya 'although' yerine anlamı daraltan veya yumuşatan zarif bağlaç yapıları ve isimleştirme (nominalization).",
+      "formula": "albeit + Adjective / Adverb / Prep. Phrase (tam fiilli cümle almaz!) | insofar as + Clause | Nominalization: 'decide' -> 'the decision to ...'",
+      "rulesTr": [
+        "'albeit' = '... olmakla birlikte / gerçi' demektir; ancak ardından ÖZNE + ÇEKİMLİ FİİL ALMAZ! Yalnızca sıfat, zarf veya edat öbeği alır: 'a slow, albeit reliable, process'.",
+        "'insofar as' = '-dığı ölçüde' anlamıyla bir kural veya görüşün geçerlilik sınırını çizer.",
+        "C1 yazımda fiilleri isme dönüştürmek (nominalization: 'We evaluated quickly' -> 'A rapid evaluation of...') anlatımı daha nesnel ve akademik kılar.",
+        "'No sooner ... than' ve 'Hardly / Scarcely ... when' ikililerinde eşleşen bağlaç karıştırılmamalıdır: No sooner + THAN, Hardly + WHEN!"
+      ],
+      "examples": [
+        {
+          "en": "The migration succeeded, albeit with a slightly higher memory footprint.",
+          "tr": "Taşıma başarılı oldu; gerçi bellek kullanımı biraz daha yüksekti.",
+          "highlight": "albeit with",
+          "explanationTr": "'albeit' arkasından tam cümle yerine edat öbeği ('with ...') aldı."
+        },
+        {
+          "en": "No sooner had we resolved one bottleneck than another emerged downstream.",
+          "tr": "Bir darboğazı çözer çözmez akışın devamında bir başkası ortaya çıktı.",
+          "highlight": "No sooner ... than",
+          "explanationTr": "Cümle başı devrik 'No sooner had + S + V3' ve devamında mutlaka 'than'!"
+        },
+        {
+          "en": "A thorough consolidation of overlapping modules significantly reduced maintenance.",
+          "tr": "Örtüşen modüllerin kapsamlı şekilde birleştirilmesi bakımı önemli ölçüde azalttı.",
+          "highlight": "thorough consolidation of",
+          "explanationTr": "Fiil yerine isimleştirme ('consolidate' -> 'consolidation of') akademik tonu güçlendirir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The plan worked, albeit it took longer than expected.",
+          "right": "The plan worked, albeit more slowly than expected.",
+          "whyTr": "'albeit' ardından tam cümle ('it took...') gelmez; tam cümle için 'although' kullanılmalıdır."
+        },
+        {
+          "wrong": "Hardly had I started speaking than the connection dropped.",
+          "right": "Hardly had I started speaking when the connection dropped.",
+          "whyTr": "'No sooner ... than', ancak 'Hardly / Scarcely ... WHEN' ile eşleşir."
+        }
+      ],
+      "wordConnections": [
+        "albeit",
+        "insofar as",
+        "consolidate",
+        "bottleneck"
+      ],
+      "quiz": [
+        {
+          "prompt": "She accepted the revised timeline, ___ with clear reservations about testing.",
+          "options": [
+            "although",
+            "albeit",
+            "whereas",
+            "despite"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Ardından çekimli fiil değil edat öbeği ('with...') geldiği için 'albeit' en doğal C1 bağlacıdır."
+        },
+        {
+          "prompt": "Scarcely had the feature gone live ___ users spotted a typo in the title.",
+          "options": [
+            "than",
+            "when",
+            "then",
+            "that"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "'Hardly / Scarcely ... WHEN' sabit eşleşmedir."
+        }
+      ]
+    },
+    {
+      "id": "gram-nominal-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Nominal Clauses, Extraposition & Wh-ever Structures",
+      "titleTr": "İsim Cümlecikleri (Nominal Clauses) ve Vurgu Odaklı Özne Kullanımı",
+      "summaryTr": "Tek bir isim yerine geçen yan cümlecikleri (\"What matters...\", \"Whether...\", \"That...\") özne veya nesne konumunda akıcı kullanma.",
+      "formula": "What + S + V + is/was ... | Whether + S + V + (or not) | It is questionable whether ... | Whoever / Whatever / Whichever + V",
+      "rulesTr": [
+        "“What” ile kurulan isim cümlecikleri “the thing(s) that” anlamını verir ve tekil/çoğul yüklem alabilir: “What concerns stakeholders is latency.”",
+        "Cümle başında “If” değil “Whether” kullanılır: “Whether the budget passes remains unclear.” (“If the budget passes remains...” YANLIŞ).",
+        "Uzun “that” cümlecikleri özne olunca sona atılıp başa “It” (extraposition) getirilir: “It is undeniable that automation reshapes labour.”",
+        "“Whoever / Whatever / However” yapıları belirsiz kapsamı zarifçe ifade eder: “Whatever path we choose, clarity is essential.”"
+      ],
+      "examples": [
+        {
+          "en": "What differentiates senior engineers is not syntax speed, but clarity under ambiguity.",
+          "tr": "Kıdemli mühendisleri ayırt eden şey sözdizimi hızı değil, belirsizlik altındaki netliktir.",
+          "highlight": "What differentiates",
+          "explanationTr": "“What + fiil” öbeği cümlenin tamamının öznesi olarak çalışır."
+        },
+        {
+          "en": "Whether the pilot launches in October depends entirely on regulatory sign-off.",
+          "tr": "Pilot uygulamanın Ekim ayında başlayıp başlamayacağı tamamen düzenleyici kurum onayına bağlıdır.",
+          "highlight": "Whether the pilot launches",
+          "explanationTr": "Özne konumunda “ikili olasılık” belirtmek için “If” yerine daima “Whether” kullanılır."
+        },
+        {
+          "en": "It is imperative that every stakeholder grasp the long-term ramifications.",
+          "tr": "Her paydaşın uzun vadeli sonuçları kavraması zorunludur.",
+          "highlight": "It is imperative that",
+          "explanationTr": "Uzun “that” yan cümlesi sona taşınarak cümle ağırlığı dengelenmiştir (extraposition)."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If they will sign the merger or not is still uncertain.",
+          "right": "Whether they will sign the merger or not is still uncertain.",
+          "whyTr": "Özne konumundaki isim cümleciklerinde ve “... or not” öncesinde “if” değil “whether” zorunludur."
+        },
+        {
+          "wrong": "That you told me yesterday surprised the whole board.",
+          "right": "What you told me yesterday surprised the whole board.",
+          "whyTr": "“Söylediğin şey” anlamında nesne eksikliğini karşılamak için “That” değil “What” kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "ambiguity",
+        "ramification",
+        "imperative",
+        "stakeholder"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ we invest in solar now or wait another year remains hotly debated.",
+          "options": [
+            "If",
+            "That",
+            "Whether",
+            "Which"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Cümle öznesi konumunda seçenek sunarken “Whether ... or ...” kullanılır."
+        },
+        {
+          "prompt": "___ makes this architecture resilient is its strict isolation of faults.",
+          "options": [
+            "That",
+            "What",
+            "Which",
+            "It"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“... yapan şey” anlamında özne isim cümleciği “What” ile kurulur."
+        }
+      ]
+    },
+    {
+      "id": "gram-passive-c1",
+      "category": "passiveCausative",
+      "level": "C1",
+      "title": "Advanced Passive Reporting & Passive Participles",
+      "titleTr": "İleri Edilgen Aktarım (It is thought / He is said to have) ve Edilgen Ortaklaşım",
+      "summaryTr": "Akademik ve haber dilinde kaynağı genelleştirerek nesnel aktarım yapma ve karmaşık edilgen kısaltmalar kurma.",
+      "formula": "It is believed/alleged that S + V | S + is/are thought to V1 / to have V3 | Having been + V3, ...",
+      "rulesTr": [
+        "Şimdiki/genel durum aktarılırken: “The protocol is thought to prevent memory leaks.”",
+        "Geçmişte tamamlanmış bir durum aktarılırken Perfect Infinitive kullanılır: “He is alleged to have forged the signatures.”",
+        "Edilgen Participle kısaltmalarıyla neden/zaman bağlanır: “Having been warned twice, the contractor upgraded the wiring.”",
+        "“Need / Require / Worth + V-ing” aktif görünse de edilgen anlam taşır: “This schema needs validating.” (= needs to be validated)."
+      ],
+      "examples": [
+        {
+          "en": "The early manuscripts are believed to have been copied by monastic scribes in the ninth century.",
+          "tr": "İlk el yazmalarının dokuzuncu yüzyılda manastır kâtipleri tarafından kopyalandığına inanılmaktadır.",
+          "highlight": "to have been copied",
+          "explanationTr": "Geçmişteki edilgen eylemi aktarmak için “to have been + V3” yapısı kullanılır."
+        },
+        {
+          "en": "Having been scrutinised by external auditors, the report was released to parliament.",
+          "tr": "Dış denetçiler tarafından mercek altına alındıktan sonra rapor parlamentoya sunuldu.",
+          "highlight": "Having been scrutinised",
+          "explanationTr": "Ana eylemden önce gerçekleşen edilgen süreci “Having been + V3” kısaltır."
+        },
+        {
+          "en": "It is widely acknowledged that transparent metrics foster trust across teams.",
+          "tr": "Şeffaf ölçütlerin ekipler arasında güveni beslediği yaygın biçimde kabul edilmektedir.",
+          "highlight": "It is widely acknowledged that",
+          "explanationTr": "Kişisel olmayan edilgen yapı, akademik metinlere nesnel bir ton kazandırır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The breach is believed to happen three months before discovery.",
+          "right": "The breach is believed to have happened three months before discovery.",
+          "whyTr": "İhlal şu an inanılan ama geçmişte gerçekleşmiş bir olay olduğundan “to have + V3” gerekir."
+        },
+        {
+          "wrong": "Having warned several times, the server still crashed.",
+          "right": "Having been warned several times, the operator still ignored the alert.",
+          "whyTr": "Özne eylemi alan (uyarılan) tarafta ise “Having V3” değil edilgen “Having been V3” kullanılmalıdır ve özne uyumlu olmalıdır."
+        }
+      ],
+      "wordConnections": [
+        "scrutinise",
+        "corroborate",
+        "foster",
+        "precedent"
+      ],
+      "quiz": [
+        {
+          "prompt": "The missing ledger is suspected ___ during last year’s office relocation.",
+          "options": [
+            "to be lost",
+            "to have been lost",
+            "having lost",
+            "to lose"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Geçen yıl gerçekleşmiş edilgen bir kayıp aktarılırken “to have been + V3” kullanılır."
+        },
+        {
+          "prompt": "___ by three independent labs, the vaccine moved into human trials.",
+          "options": [
+            "Having validated",
+            "Validating",
+            "Having been validated",
+            "To validate"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Aşı doğrulanan taraf olduğu için edilgen participle “Having been validated” gerekir."
+        }
+      ]
+    },
+    {
+      "id": "gram-modals-c1",
+      "category": "modals",
+      "level": "C1",
+      "title": "C1 Modals of Nuance, Past Deduction & Hedging",
+      "titleTr": "İleri Modal Nüansları: Geçmiş Çıkarım, Gereksiz Eylem ve Yumuşatma (Hedging)",
+      "summaryTr": "“Needn’t have” ile “didn’t need to” farkı, geçmişe dair olasılık çıkarımları ve akademik yumuşatma (may well / could arguably).",
+      "formula": "must/can’t/might + have + V3 | needn’t have V3 vs didn’t need to V1 | may well + V1 | would appear to",
+      "rulesTr": [
+        "“Needn’t have + V3”: Yaptın ama sonradan gerek olmadığı ortaya çıktı (“You needn’t have printed fifty copies—everyone has tablets”).",
+        "“Didn’t need to + V1”: Gerek yoktu (ve büyük ihtimalle yapmadın).",
+        "“May/Might well + V1”: Yüksek ihtimalle öyle olacaktır (“This policy may well curb inflation”).",
+        "“Can’t / Couldn’t have + V3”: Geçmişe dair güçlü imkânsızlık çıkarımı (“She can’t have overlooked such a glaring bug”)."
+      ],
+      "examples": [
+        {
+          "en": "You needn’t have stayed past midnight; the batch job finished automatically at ten.",
+          "tr": "Gece yarısından sonraya kadar kalmana hiç gerek yoktu; toplu iş saat onda kendiliğinden bitti.",
+          "highlight": "needn’t have stayed",
+          "explanationTr": "Eylem yapılmış ancak sonradan gereksiz olduğu anlaşılmış durumda “needn’t have + V3” kullanılır."
+        },
+        {
+          "en": "Tightening credit standards may well dampen speculative housing demand next quarter.",
+          "tr": "Kredi standartlarını sıkılaştırmak gelecek çeyrekte spekülatif konut talebini pekâlâ azaltabilir.",
+          "highlight": "may well dampen",
+          "explanationTr": "“may well”, salt “may”den daha güçlü ve ikna edici bir akademik olasılık bildirir."
+        },
+        {
+          "en": "The consultant can’t have reviewed the appendix, given the glaring factual error on page two.",
+          "tr": "İkinci sayfadaki bariz olgusal hata göz önüne alındığında danışman eki incelemiş olamaz.",
+          "highlight": "can’t have reviewed",
+          "explanationTr": "Kanıta dayalı geçmiş imkânsızlık çıkarımında “mustn’t have” değil daima “can’t / couldn’t have” kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He mustn’t have read the briefing because his questions missed the main point.",
+          "right": "He can’t have read the briefing because his questions missed the main point.",
+          "whyTr": "İngilizcede geçmişe dair olumsuz çıkarım (“yapmış olamaz”) için “mustn’t have” DEĞİL “can’t / couldn’t have” kullanılır."
+        },
+        {
+          "wrong": "We needn’t to carry cash anymore because contactless works everywhere.",
+          "right": "We don’t need to carry cash anymore / We needn’t carry cash anymore.",
+          "whyTr": "Modal “needn’t” doğrudan yalın fiil alır, araya “to” girmez."
+        }
+      ],
+      "wordConnections": [
+        "speculative",
+        "discrepancy",
+        "plausible",
+        "mitigate"
+      ],
+      "quiz": [
+        {
+          "prompt": "I bought an adapter at the airport, only to discover the hotel had USB-C sockets—I ___ one.",
+          "options": [
+            "didn’t need to buy",
+            "needn’t have bought",
+            "mustn’t have bought",
+            "couldn’t buy"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Adaptör fiilen satın alınmış ama gereksiz çıkmıştır; bu durumda “needn’t have + V3” gerekir."
+        },
+        {
+          "prompt": "Given the encrypted checksum mismatch, the archive ___ corrupted during download.",
+          "options": [
+            "mustn’t have been",
+            "can’t be",
+            "must have been",
+            "should have been"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Kanıta dayalı güçlü olumlu geçmiş çıkarımı “must have + V3” ile yapılır."
+        }
+      ]
+    }
+  ]
+}

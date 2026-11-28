@@ -1,0 +1,111 @@
+{
+  "level": "B2",
+  "texts": [
+    {
+      "id": "read-b2-01",
+      "level": "B2",
+      "title": "Working across time zones",
+      "titleTr": "Farklı saat dilimlerinde çalışmak",
+      "topic": "work",
+      "minutes": 5,
+      "paragraphs": [
+        "Distributed teams often struggle with meetings because colleagues work in different time zones. A good rule is to rotate the meeting hour so that nobody is always disadvantaged.",
+        "Written updates also help: a short summary before the call gives everyone time to prepare questions. If a decision must be made quickly, a shared document can record it and reduce confusion later."
+      ],
+      "translations": [
+        "Dağıtık ekipler, çalışanlar farklı saat dilimlerinde olduğu için toplantılarda zorlanabilir. İyi bir kural, kimsenin sürekli dezavantajlı olmaması için toplantı saatini döndürmektir.",
+        "Yazılı güncellemeler de yardımcı olur: görüşmeden önce kısa bir özet herkese soru hazırlama zamanı verir. Hızlı bir karar verilmesi gerekiyorsa paylaşılan bir belge kararı kaydedip sonraki karışıklığı azaltabilir."
+      ],
+      "focusWords": [
+        "colleague",
+        "meeting",
+        "decision",
+        "document",
+        "summary",
+        "prepare",
+        "record"
+      ],
+      "focusGrammar": [
+        "gram-cond-b1-second",
+        "gram-passive-b1-b2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Yazar toplantı saati için ne öneriyor?",
+          "optionsTr": [
+            "Sabit bir saat.",
+            "Saati döndürmek.",
+            "Toplantıyı iptal etmek."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"rotate the meeting hour\" öneridir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Paylaşılan belge neyi azaltır?",
+          "optionsTr": [
+            "Karışıklığı.",
+            "Maliyeti.",
+            "Uzunluğu."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"reduce confusion later\" ifadesi doğrudan verilmiştir."
+        }
+      ]
+    },
+    {
+      "id": "read-b2-02",
+      "level": "B2",
+      "title": "Sustainable cities",
+      "titleTr": "Sürdürülebilir şehirler",
+      "topic": "environment",
+      "minutes": 5,
+      "paragraphs": [
+        "Urban planners increasingly design neighbourhoods where people can walk to shops, schools and parks. This reduces traffic and makes the streets safer for children.",
+        "However, a sustainable city is not only about transport. It also needs affordable housing, green spaces and a reliable system for waste. If these parts are ignored, the project will not last."
+      ],
+      "translations": [
+        "Şehir plancıları, insanların dükkanlara, okullara ve parklara yürüyerek gidebileceği mahalleler tasarlıyor. Bu trafiği azaltır ve sokakları çocuklar için daha güvenli hale getirir.",
+        "Ancak sürdürülebilir bir şehir sadece ulaşımla ilgili değildir. Uygun fiyatlı konut, yeşil alanlar ve güvenilir bir atık sistemi de gerekir. Bu parçalar göz ardı edilirse proje uzun sürmez."
+      ],
+      "focusWords": [
+        "urban",
+        "sustainable",
+        "traffic",
+        "housing",
+        "waste",
+        "reliable",
+        "ignore"
+      ],
+      "focusGrammar": [
+        "gram-cond-a2-first",
+        "gram-complex-b2-relative"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Yürünebilir mahallelerin faydası nedir?",
+          "optionsTr": [
+            "Daha fazla araç.",
+            "Daha az trafik ve daha güvenli sokaklar.",
+            "Daha yüksek kiralar."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk paragrafta bu faydalar açıkça yazıyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Yazara göre projenin sürmesi için ne gerekir?",
+          "optionsTr": [
+            "Sadece ulaşım.",
+            "Konut, yeşil alan ve atık sistemi.",
+            "Büyük otoparklar."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İkinci paragrafta bu üç unsur sayılıyor."
+        }
+      ]
+    }
+  ]
+}

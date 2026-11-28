@@ -1,0 +1,552 @@
+{
+  "level": "B2",
+  "lessons": [
+    {
+      "id": "spk-meetings-b2",
+      "category": "meetingsDebate",
+      "level": "B2",
+      "title": "Expressing Opinions, Agreeing & Politely Disagreeing",
+      "titleTr": "Toplantıda Fikir Belirtme ve Nazikçe İtiraz Etme",
+      "contextTr": "Toplantılarda sadece “Yes / No” demek yerine diplomatik, ikna edici ve profesyonel ifadeler kullanma.",
+      "keyPhrases": [
+        {
+          "en": "From my perspective, reliability matters more than speed here.",
+          "tr": "Benim bakış açıma göre burada güvenilirlik hızdan daha önemli.",
+          "phonetic": "/frɒm maɪ pəˈspektɪv rɪˌlaɪəˈbɪləti ˈmætəz mɔː ðæn spiːd hɪər/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "I see your point; however, we also need to consider the deadline.",
+          "tr": "Noktanı anlıyorum; ancak son teslim tarihini de dikkate almalıyız.",
+          "phonetic": "/aɪ siː jɔː pɔɪnt haʊˈevər/",
+          "register": "formal",
+          "tipTr": "“You are wrong” yerine “I see your point; however...” kullan."
+        },
+        {
+          "en": "Just to clarify, are we targeting Q2 for the release?",
+          "tr": "Netleştirmek adına soruyorum, çıkış için 2. çeyreği mi hedefliyoruz?",
+          "phonetic": "/dʒʌst tuː ˈklærəfaɪ/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "Can we align on the top three priorities before wrapping up?",
+          "tr": "Bitirmeden önce ilk üç öncelik konusunda hemfikir olabilir miyiz?",
+          "phonetic": "/kæn wiː əˈlaɪn ɒn ðə tɒp θriː praɪˈɒrətiz/",
+          "register": "formal",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "PM",
+          "role": "partner",
+          "en": "Should we rebuild the whole dashboard before Friday’s demo?",
+          "tr": "Cuma günkü demoya kadar tüm kontrol panelini baştan mı yapmalıyız?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I understand why that would look great; however, it doesn't seem feasible in three days.",
+          "tr": "Bunun neden harika görüneceğini anlıyorum; ancak üç günde uygulanabilir görünmüyor.",
+          "noteTr": "Önce karşı tarafın fikrini onayla, sonra “however” ile sınırlamayı sun."
+        },
+        {
+          "speaker": "PM",
+          "role": "partner",
+          "en": "What alternative would you propose?",
+          "tr": "Ne gibi bir alternatif önerirsin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Let’s take a pragmatic approach: polish the core metrics screen now and schedule the full redesign for next sprint.",
+          "tr": "Pragmatik bir yaklaşım izleyelim: şimdi temel metrik ekranını cilalayalım ve tam yenilemeyi gelecek sprinte planlayalım.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Contrastive stress (HOWever / FROM my perspective)",
+        "ipa": "/haʊˈev.ər/ · /pəˈspek.tɪv/",
+        "tipTr": "Karşıtlık bildirirken “however” veya “on the other hand” üzerinde hafif bir vurgu ve ardından kısa duraklama yapın.",
+        "words": [
+          "perspective",
+          "however",
+          "feasible",
+          "pragmatic"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir ekip arkadaşının önerisine katılmadığını nazikçe söyle ve daha pratik bir alternatif sun.",
+          "sampleAnswerEn": "I see where you are coming from, though I worry about the extra complexity. What if we start with a simpler prototype first?",
+          "sampleAnswerTr": "Nereden baktığını anlıyorum, yine de ekstra karmaşıklık konusunda endişeliyim. Önce daha sade bir prototiple başlasak nasıl olur?"
+        },
+        {
+          "promptTr": "Toplantıyı kapatırken kararları ve bir sonraki adımı özetle.",
+          "sampleAnswerEn": "Just to recap before we wrap up: we agreed to prioritize bug fixes this week and revisit the redesign on Monday.",
+          "sampleAnswerTr": "Bitirmeden önce kısaca özetlemek gerekirse: bu hafta hata düzeltmelerine öncelik verip pazartesi günü yeniden tasarımı ele almaya karar verdik."
+        }
+      ]
+    },
+    {
+      "id": "spk-tech-b2",
+      "category": "techEngineering",
+      "level": "B2",
+      "title": "Technical Discussions, Trade-offs & Code Reviews",
+      "titleTr": "Teknik Tartışma, Trade-off ve Code Review",
+      "contextTr": "Yazılım mimarisi, hata ayıklama, performans ve teknik borç üzerine akıcı İngilizce konuşma.",
+      "keyPhrases": [
+        {
+          "en": "There is a clear trade-off between latency and consistency here.",
+          "tr": "Burada gecikme ile tutarlılık arasında belirgin bir dengeleme (trade-off) var.",
+          "phonetic": "/ðeər ɪz ə klɪər ˈtreɪdɒf bɪˈtwiːn ˈleɪtənsi ənd kənˈsɪstənsi/",
+          "register": "technical",
+          "tipTr": null
+        },
+        {
+          "en": "I left a few minor comments on your pull request.",
+          "tr": "Pull request’ine birkaç küçük yorum bıraktım.",
+          "phonetic": "/aɪ left ə fjuː ˈmaɪnər ˈkɒments/",
+          "register": "technical",
+          "tipTr": "Code review’de yumuşak bir ton için “minor comments” ifadesi çok kullanışlıdır."
+        },
+        {
+          "en": "Could you walk me through how this caching layer works?",
+          "tr": "Bu önbellekleme katmanının nasıl çalıştığını adım adım anlatabilir misin?",
+          "phonetic": "/kʊd juː wɔːk miː θruː haʊ ðɪs ˈkæʃɪŋ ˈleɪər wɜːks/",
+          "register": "technical",
+          "tipTr": "“walk someone through” = adım adım açıklamak."
+        },
+        {
+          "en": "Let’s err on the side of caution and roll out behind a feature flag.",
+          "tr": "Temkinli tarafta kalıp bir feature flag arkasında aşamalı yayınlayalım.",
+          "phonetic": "/lets ɜːr ɒn ðə saɪd ɒv ˈkɔːʃən/",
+          "register": "technical",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Lead",
+          "role": "partner",
+          "en": "Why did our API response time spike yesterday?",
+          "tr": "Dün API yanıt süremiz neden sıçrama yaptı?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "We traced the bottleneck to an unindexed query that runs on every login.",
+          "tr": "Darboğazın her girişte çalışan indekslenmemiş bir sorgu olduğunu tespit ettik.",
+          "noteTr": "“trace X to Y” = X’in kaynağını Y’ye kadar takip edip bulmak."
+        },
+        {
+          "speaker": "Lead",
+          "role": "partner",
+          "en": "And how did you mitigate it?",
+          "tr": "Ve bunu nasıl hafiflettiniz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "We added a composite index and cached the session profile in Redis, which cut latency by seventy percent.",
+          "tr": "Birleşik bir indeks ekledik ve oturum profilini Redis’te önbelleğe aldık; bu da gecikmeyi yüzde yetmiş düşürdü.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Tech terms pronunciation (cache, query, architecture, migration)",
+        "ipa": "/kæʃ/ · /ˈkwɪə.ri/ · /ˈɑː.kɪ.tek.tʃər/",
+        "tipTr": "“cache” /keş/ değil /kæʃ/ (keş/kaş arası kısa a) şeklinde; “archive” /ˈɑː.kaɪv/ şeklinde okunur.",
+        "words": [
+          "cache",
+          "query",
+          "architecture",
+          "latency"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yaptığın bir performans iyileştirmesini 3 cümlede anlat.",
+          "sampleAnswerEn": "We noticed the search filter was lagging on large lists. I memoized the search index and added lazy loading, which made scrolling instant.",
+          "sampleAnswerTr": "Arama filtresinin büyük listelerde geciktiğini fark ettik. Arama indeksini önbelleğe aldım ve tembel yükleme ekledim; bu da kaydırmayı anlık hâle getirdi."
+        },
+        {
+          "promptTr": "Bir arkadaşının pull request’inde küçük bir iyileştirme öner.",
+          "sampleAnswerEn": "Thanks for the clean PR! One minor suggestion: could we extract this repeated logic into a shared helper so it is easier to test?",
+          "sampleAnswerTr": "Temiz PR için teşekkürler! Küçük bir öneri: test etmesi daha kolay olsun diye bu tekrarlanan mantığı ortak bir yardımcı fonksiyona çıkarabilir miyiz?"
+        }
+      ]
+    },
+    {
+      "id": "spk-work-b2",
+      "category": "workInterviews",
+      "level": "B2",
+      "title": "Project Updates, Scope Changes & Negotiation",
+      "titleTr": "Proje Güncellemesi, Kapsam Değişikliği ve Müzakere",
+      "contextTr": "Uluslararası ekiplerde gecikmeleri şeffafça bildirme, kapsam (scope) müzakeresi yapma ve paydaşlarla orta yol bulma.",
+      "keyPhrases": [
+        {
+          "en": "To give you a quick status update, we are on track for most deliverables.",
+          "tr": "Hızlı bir durum güncellemesi vermek gerekirse, çoğu teslimatta plana uygun ilerliyoruz.",
+          "phonetic": "/tə ɡɪv juː ə kwɪk ˈsteɪtəs ˈʌpdeɪt wiː ɑːr ɒn træk/",
+          "register": "formal",
+          "tipTr": "'on track' = takvime/plana uygun gidiyor; 'behind schedule' = takvimin gerisinde."
+        },
+        {
+          "en": "Adding that requirement now would exceed our current scope and timeline.",
+          "tr": "Bu gereksinimi şimdi eklemek mevcut kapsamımızı ve takvimimizi aşacaktır.",
+          "phonetic": "/ˈædɪŋ ðæt rɪˈkwaɪəmənt naʊ wʊd ɪkˈsiːd aʊə ˈkʌrənt skəʊp/",
+          "register": "formal",
+          "tipTr": "Hayır demek yerine 'scope and timeline' etkisini göstermek profesyonel müzakeredir."
+        },
+        {
+          "en": "Would you be open to phasing that feature into the next release instead?",
+          "tr": "Bunun yerine o özelliği bir sonraki sürüme aşamalı olarak almaya açık olur musunuz?",
+          "phonetic": "/wʊd juː biː ˈəʊpən tə ˈfeɪzɪŋ ðæt ˈfiːtʃər/",
+          "register": "formal",
+          "tipTr": "'Would you be open to + V-ing?' B2/C1 iş İngilizcesinde en diplomatik teklif kalıplarındandır."
+        },
+        {
+          "en": "Just to clarify, provided that we lock the design today, Friday still looks viable.",
+          "tr": "Netleştirmek adına, tasarımı bugün kesinleştirmemiz şartıyla Cuma hâlâ uygulanabilir görünüyor.",
+          "phonetic": "/dʒʌst tə ˈklærəfaɪ prəˈvaɪdɪd ðæt wiː lɒk ðə dɪˈzaɪn/",
+          "register": "formal",
+          "tipTr": "Koşullu taahhüt vermek için 'provided that + Present Simple' kalıbı net sınır çizer."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Stakeholder",
+          "role": "partner",
+          "en": "Can we also include full CSV export before Friday's demo?",
+          "tr": "Cuma günkü demodan önce tam CSV dışa aktarımını da dahil edebilir miyiz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "We can definitely support CSV export, though adding it this week would put our core tests at risk.",
+          "tr": "CSV dışa aktarımını kesinlikle destekleyebiliriz, ancak bunu bu hafta eklemek temel testlerimizi riske atacaktır.",
+          "noteTr": "Önce olumlu yaklaş ('We can definitely...'), ardından riski objektif sun ('though...')."
+        },
+        {
+          "speaker": "Stakeholder",
+          "role": "partner",
+          "en": "That makes sense — stability is our top priority. What alternative would you propose?",
+          "tr": "Mantıklı — kararlılık en büyük önceliğimiz. Bunun yerine ne alternatif önerirsin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "If we keep Friday focused on the core workflow, we can roll out CSV export early next week.",
+          "tr": "Cuma gününü temel iş akışına odaklı tutarsak, CSV dışa aktarımını gelecek hafta başında yayınlayabiliriz.",
+          "noteTr": "Net alternatif sunarak konuşmayı çözüme bağlar."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Linking & Sentence Stress in Diplomatic Hedging",
+        "ipa": "/ˈklærəfaɪ/ · /ɪkˈsiːd/ · /ˈvaɪəbəl/",
+        "tipTr": "'viable' üç hecelidir: /ˈvaɪ-ə-bəl/. Diplomatik yumuşatmalarda ('Would you be open to...') tonlama cümle sonunda hafifçe yükselir.",
+        "words": [
+          "clarify",
+          "exceed",
+          "viable",
+          "prioritize",
+          "requirement"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Müşteri son dakikada yeni bir rapor ekranı istedi. Teslim tarihini aşmamak için bunu bir sonraki faza ertelemeyi kibar biçimde öner.",
+          "sampleAnswerEn": "We would love to build that report screen, though adding it now would exceed this sprint's scope. Would you be open to scheduling it for phase two next week?",
+          "sampleAnswerTr": "O rapor ekranını yapmayı çok isteriz ancak bunu şimdi eklemek bu sprintin kapsamını aşacaktır. Gelecek hafta ikinci faza planlamaya açık olur musunuz?"
+        },
+        {
+          "promptTr": "Bir gecikmenin nedenini veriyle açıkla ve nasıl telafi edeceğini özetle.",
+          "sampleAnswerEn": "To clarify, we ran into an unexpected migration issue, which consequently pushed testing back by one day. Provided that today's checks pass, we remain on track for Monday.",
+          "sampleAnswerTr": "Netleştirmek gerekirse beklenmedik bir taşıma sorunuyla karşılaştık ve bu da testleri bir gün geriye attı. Bugünkü kontrollerin geçmesi şartıyla Pazartesi için takvimdeyiz."
+        }
+      ]
+    },
+    {
+      "id": "spk-negotiation-b2",
+      "category": "workInterviews",
+      "level": "B2",
+      "title": "Negotiating Deadlines, Scope & Salary Calmly",
+      "titleTr": "Teslim Tarihi, Kapsam ve Maaş Müzakeresi",
+      "contextTr": "İş hayatında gerçekçi sınırlar koymak, karşılıklı fayda gözeterek ödün vermeden uzlaşmak.",
+      "keyPhrases": [
+        {
+          "en": "I'd be glad to take this on, provided we adjust Tuesday's deadline.",
+          "tr": "Salı günkü teslim tarihini esnetmemiz şartıyla bunu memnuniyetle üstlenirim.",
+          "phonetic": "/aɪd biː ɡlæd tuː teɪk ðɪs ɒn prəˈvaɪdɪd wiː əˈdʒʌst ˈtjuːzdeɪz ˈdedlaɪn/",
+          "register": "formal",
+          "tipTr": "\"provided (that)...\" şartlı evet demenin çok profesyonel bir yoludur."
+        },
+        {
+          "en": "Given current market benchmarks, I was aiming closer to sixty thousand.",
+          "tr": "Güncel piyasa kıstasları göz önüne alındığında altmış bine daha yakın bir rakam hedefliyordum.",
+          "phonetic": "/ˈɡɪvən ˈkʌrənt ˈmɑːkɪt ˈbentʃmɑːks aɪ wɒz ˈeɪmɪŋ ˈkləʊsə tuː ˈsɪksti ˈθaʊzənd/",
+          "register": "formal",
+          "tipTr": "\"Given [fact]...\" talebini kişisel kapris yerine veriye dayandırır."
+        },
+        {
+          "en": "Could we meet halfway by splitting the rollout into two phases?",
+          "tr": "Dağıtımı iki aşamaya bölerek orta noktada buluşabilir miyiz?",
+          "phonetic": "/kʊd wiː miːt ˌhɑːfˈweɪ baɪ ˈsplɪtɪŋ ðə ˈrəʊlaʊt ˈɪntuː tuː ˈfeɪzɪz/",
+          "register": "formal",
+          "tipTr": "\"meet halfway\" = orta yolda buluşmak."
+        },
+        {
+          "en": "To protect quality, let's defer extra animations until phase two.",
+          "tr": "Kaliteyi korumak adına ek animasyonları ikinci aşamaya erteleyelim.",
+          "phonetic": "/tuː prəˈtekt ˈkwɒləti lets dɪˈfɜːr ˈekstrə ˌænɪˈmeɪʃənz/",
+          "register": "formal",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Manager",
+          "role": "partner",
+          "en": "Marketing wants all four new landing pages live before Friday noon.",
+          "tr": "Pazarlama dört yeni açılış sayfasının da Cuma öğleden önce yayında olmasını istiyor.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "We can certainly deliver two pages cleanly by Friday, provided we hold the remaining two until Tuesday.",
+          "tr": "Diğer ikisini Salı gününe kadar bekletmemiz şartıyla Cuma günü iki sayfayı temiz biçimde kesinlikle teslim edebiliriz.",
+          "noteTr": "Sadece \"no\" demek yerine yapılabilir alternatifi sunmak güven verir."
+        },
+        {
+          "speaker": "Manager",
+          "role": "partner",
+          "en": "What if we cut the custom animations so all four ship faster?",
+          "tr": "Dördünün de daha hızlı çıkması için özel animasyonları çıkarsak nasıl olur?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "That sounds like a sensible compromise. Let's confirm the reduced scope in writing so both teams stay aligned.",
+          "tr": "Kulağa mantıklı bir uzlaşma gibi geliyor. İki ekibin de hizalı kalması için daraltılmış kapsamı yazılı teyit edelim.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Conditional stress & diplomatic rising-falling pitch",
+        "ipa": "/prəˈvaɪ.dɪd/ · /ˈkɒm.prə.maɪz/ · /ˈbentʃ.mɑːk/",
+        "tipTr": "Rakam veya tarih söylerken hızınızı hafif düşürüp her heceyi netleştirmek özgüven verir.",
+        "words": [
+          "provided",
+          "benchmark",
+          "compromise",
+          "deadline"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Sana sunulan başlangıç maaş teklifini piyasa verilerine ve önceki deneyimine dayanarak nazikçe yukarı müzakere et.",
+          "sampleAnswerEn": "Thank you sincerely for the offer—I'm genuinely excited about joining the engineering team. Given my five years leading mobile releases and current market benchmarks, would there be flexibility to move the base closer to fifty-five thousand?",
+          "sampleAnswerTr": "Teklif için içtenlikle teşekkür ederim; mühendislik ekibine katılacağım için gerçekten heyecanlıyım. Mobil sürümlere liderlik ettiğim beş yıllık deneyimim ve güncel piyasa kıstasları göz önüne alındığında taban maaşı elli beş bine yaklaştırma esnekliği olabilir mi?"
+        },
+        {
+          "promptTr": "Müşteri son gün projeye üç yeni ekran eklemek istiyor; kaliteyi koruyarak ikinci faza aktarmayı teklif et.",
+          "sampleAnswerEn": "I love those extra ideas, though adding three screens this week would compromise testing quality on Friday's release. Let's deliver the core flow reliably now and schedule those additions for phase two.",
+          "sampleAnswerTr": "O ekstra fikirler harika; ancak bu hafta üç ekran eklemek Cuma çıkışındaki test kalitesini riske atar. Şimdi çekirdek akışı güvenle teslim edelim ve bu eklemeleri ikinci aşamaya planlayalım."
+        }
+      ]
+    },
+    {
+      "id": "spk-presentation-b2",
+      "category": "meetingsDebate",
+      "level": "B2",
+      "title": "Structuring Clear Presentations & Handling Q&A",
+      "titleTr": "Etkili Sunum Akışı Kurma ve Soru-Cevap Yönetimi",
+      "contextTr": "Teknik veya iş sunumlarında dinleyiciyi yönlendirmek, grafik yorumlamak ve zor sorulara sakin yanıt vermek.",
+      "keyPhrases": [
+        {
+          "en": "Today I'll outline three key findings, starting with retention data.",
+          "tr": "Bugün akılda tutma verileriyle başlayarak üç temel bulguyu ana hatlarıyla sunacağım.",
+          "phonetic": "/təˈdeɪ aɪl ˈaʊtlaɪn θriː kiː ˈfaɪndɪŋz/",
+          "register": "formal",
+          "tipTr": "Açılışta 3 maddelik yol haritası vermek dinleyicinin dikkatini toplar."
+        },
+        {
+          "en": "Turning to the next chart, notice how daily recall outperforms cramming.",
+          "tr": "Bir sonraki grafiğe geçersek, günlük hatırlamanın ezberden nasıl üstün olduğuna dikkat edin.",
+          "phonetic": "/ˈtɜːnɪŋ tuː ðə nekst tʃɑːt ˈnəʊtɪs haʊ/",
+          "register": "formal",
+          "tipTr": "\"Turning to...\" bölümler arası pürüzsüz geçiş sağlar."
+        },
+        {
+          "en": "That's a great question—I don't have the exact breakdown here, yet I'll follow up tonight.",
+          "tr": "Harika bir soru; şu an elimde tam döküm yok ancak bu akşam geri dönüş yapacağım.",
+          "phonetic": "/ðæts ə ɡreɪt ˈkwestʃən aɪ dəʊnt hæv ði ɪɡˈzækt ˈbreɪkdaʊn/",
+          "register": "formal",
+          "tipTr": "Bilmediğin soruyu uydurmak yerine güvenle \"araştırıp döneceğim\" demek olgunluk gösterir."
+        },
+        {
+          "en": "To sum up briefly, clarity and steady feedback drive lasting adoption.",
+          "tr": "Kısaca özetlemek gerekirse, netlik ve düzenli geri bildirim kalıcı benimsenmeyi sağlar.",
+          "phonetic": "/tuː sʌm ʌp ˈbriːfli ˈklærəti ənd ˈstedi ˈfiːdbæk/",
+          "register": "formal",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Turning to slide four, you can see error rates dropped by half once Turkish trap notes went live.",
+          "tr": "Dördüncü slayta geçersek, Türkçe tuzak notları yayına girdiğinde hata oranlarının yarıya düştüğünü görebilirsiniz.",
+          "noteTr": "Görseli doğrudan işaret etmek dinleyiciyi aktif tutar."
+        },
+        {
+          "speaker": "Director",
+          "role": "partner",
+          "en": "Impressive drop. Did audio completions rise at the same rate across older phones?",
+          "tr": "Etkileyici düşüş. Eski telefonlarda da sesli tamamlamalar aynı oranda arttı mı?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Good question—honestly, I haven't segmented that metric by phone age yet. I'll pull those numbers and email everyone by four.",
+          "tr": "Güzel soru; açıkçası bu ölçütü henüz telefon yaşına göre ayırmadım. O rakamları çekip saat dörde kadar herkese e-posta atacağım.",
+          "noteTr": null
+        },
+        {
+          "speaker": "Director",
+          "role": "partner",
+          "en": "Appreciate the transparency. Please wrap up your final slide.",
+          "tr": "Şeffaflık için teşekkürler. Lütfen son slaytını tamamla.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Signposting pauses & clear number articulation",
+        "ipa": "/ˈaʊt.laɪn/ · /kənˈkluː.ʒən/ · /ˌkɒr.əˈleɪ.ʃən/",
+        "tipTr": "Geçiş cümlelerinden (\"Turning to...\", \"To sum up...\") önce ve sonra yarım saniye beklemek konuşmanıza ağırlık katar.",
+        "words": [
+          "outline",
+          "metric",
+          "transparent",
+          "conclusion"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Ekibe yeni bir çalışma alışkanlığı veya yazılım aracı öneren 60 saniyelik 3 maddeli sunum açılışı yap.",
+          "sampleAnswerEn": "Morning everyone. Today I'll briefly outline why migrating our validation checks saves us four hours a week. I'll cover three points: current error hotspots, our proposed clean script, and a safe Monday rollout plan.",
+          "sampleAnswerTr": "Herkese günaydın. Bugün doğrulama kontrollerimizi taşımanın bize haftada dört saat nasıl kazandıracağını kısaca özetleyeceğim. Üç noktaya değineceğim: mevcut hata odakları, önerdiğimiz temiz betik ve güvenli Pazartesi geçiş planı."
+        },
+        {
+          "promptTr": "Sunum sonunda zor ve elinde net verisi olmayan bir soruya profesyonelce yanıt ver.",
+          "sampleAnswerEn": "That's a really sharp point. I want to avoid guessing rough figures on the spot, so let me verify the exact seasonal numbers after this call and share a brief summary before five.",
+          "sampleAnswerTr": "Gerçekten keskin bir nokta. Burada tahmini rakamlar uydurmaktan kaçınmak istiyorum; bu yüzden görüşmeden sonra kesin mevsimlik rakamları doğrulayıp saat beşten önce kısa bir özet paylaşayım."
+        }
+      ]
+    },
+    {
+      "id": "spk-debate-b2",
+      "category": "meetingsDebate",
+      "level": "B2",
+      "title": "Evaluating Trade-offs & Counterarguments Fairly",
+      "titleTr": "Artı-Eksileri Tartma ve Karşı Görüşü Çürütme",
+      "contextTr": "IELTS/FCE tarzı tartışmalarda iki yönü de adilce tartıp dengeli, ikna edici bir sonuca bağlamak.",
+      "keyPhrases": [
+        {
+          "en": "Admittedly, shorter courses look appealing; nevertheless, depth builds real fluency.",
+          "tr": "Kabul etmek gerekir ki kısa kurslar cazip görünür; yine de gerçek akıcılığı derinlik kurar.",
+          "phonetic": "/ədˈmɪtɪdli ˈʃɔːtə ˈkɔːsɪz lʊk əˈpiːlɪŋ ˌnevəðəˈles/",
+          "register": "academic",
+          "tipTr": "\"Admittedly [X]; nevertheless [Y]\" dengeli B2–C1 argümanının altın kalıbıdır."
+        },
+        {
+          "en": "On the flip side, rigid rules can intimidate quiet beginners early.",
+          "tr": "Öte yandan, katı kurallar çekingen yeni başlayanların gözünü erkenden korkutabilir.",
+          "phonetic": "/ɒn ðə flɪp saɪd ˈrɪdʒɪd ruːlz kæn ɪnˈtɪmɪdeɪt/",
+          "register": "daily",
+          "tipTr": "\"On the flip side\" konuşma dilinde \"diğer yüzüne bakarsak\" anlamında çok doğaldır."
+        },
+        {
+          "en": "The potential benefits clearly outweigh the initial learning curve.",
+          "tr": "Olası faydalar başlangıçtaki öğrenme zahmetine açıkça ağır basıyor.",
+          "phonetic": "/ðə pəˈtenʃəl ˈbenɪfɪts ˈklɪəli aʊtˈweɪ/",
+          "register": "academic",
+          "tipTr": "\"outweigh\" (ağır basmak) artı-eksi özetlerinde vazgeçilmez fiildir."
+        },
+        {
+          "en": "To a large extent, remote success depends on clear written habits.",
+          "tr": "Büyük ölçüde uzaktan çalışma başarısı net yazılı alışkanlıklara bağlıdır.",
+          "phonetic": "/tuː ə lɑːdʒ ɪkˈstent/",
+          "register": "academic",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Panelist",
+          "role": "partner",
+          "en": "Don't AI translators make foreign-language learning unnecessary these days?",
+          "tr": "Yapay zekâ çevirmenleri bugünlerde yabancı dil öğrenmeyi gereksiz kılmıyor mu?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Admittedly, pocket translators solve quick menus and signs wonderfully. Nevertheless, trusting an automated screen cannot build genuine human rapport or catch subtle workplace irony.",
+          "tr": "Kabul etmek gerekir ki cep çevirmenleri hızlı menüleri ve tabelaları harika çözüyor. Yine de otomatik bir ekrana güvenmek gerçek insan yakınlığı kuramaz ve ince iş yeri ironisini yakalayamaz.",
+          "noteTr": "Karşı fikrin haklı kısmını kabul edip kendi ana fikrini öne çıkarma tekniği."
+        },
+        {
+          "speaker": "Panelist",
+          "role": "partner",
+          "en": "Still, mastering B2–C1 takes hundreds of hours.",
+          "tr": "Yine de B2–C1 düzeyinde ustalaşmak yüzlerce saat alıyor.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "True—yet the career and cultural rewards far outweigh that steady daily investment.",
+          "tr": "Doğru; ancak kariyer ve kültürel getiriler bu düzenli günlük yatırıma açık ara ağır basıyor.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Linking contrast clauses smoothly without choppy pauses",
+        "ipa": "/ədˈmɪt.ɪd.li/ · /ˌnev.ə.ðəˈles/ · /ˌaʊtˈweɪ/",
+        "tipTr": "\"Nevertheless\" ve \"admittedly\" kelimelerinde ses tonunu hafif düşürüp cümlenin devamına bağlayın.",
+        "words": [
+          "admittedly",
+          "nevertheless",
+          "outweigh",
+          "conversely"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Büyük şehirlerde özel otomobillerin merkezden yasaklanmasının artılarını ve eksilerini dengeli biçimde tartış.",
+          "sampleAnswerEn": "Admittedly, restricting cars in city centres creates inconvenience for suburban deliveries. Nevertheless, cleaner air, quieter café streets, and faster electric buses far outweigh those adjustment hurdles.",
+          "sampleAnswerTr": "Kabul etmek gerekir ki şehir merkezlerinde arabaları kısıtlamak banliyö teslimatları için zahmet yaratır. Yine de daha temiz hava, daha sakin kafe sokakları ve daha hızlı elektrikli otobüsler bu uyum zorluklarına açık ara ağır basar."
+        },
+        {
+          "promptTr": "Üniversite derslerinin tamamen çevrimiçi mi yoksa hibrit mi olması gerektiğini savun.",
+          "sampleAnswerEn": "To a large extent, theory lectures work well online because learners can pause and replay complex explanations. However, laboratory teamwork and live seminar debates still belong in shared physical rooms, making a hybrid model ideal.",
+          "sampleAnswerTr": "Büyük ölçüde teori dersleri öğrenciler karmaşık açıklamaları durdurup tekrar izleyebildiği için çevrimiçinde iyi işler. Ancak laboratuvar ekip çalışması ve canlı seminer tartışmaları hâlâ ortak fiziksel odalara aittir; bu da hibrit modeli ideal kılar."
+        }
+      ]
+    }
+  ]
+}

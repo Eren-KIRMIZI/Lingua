@@ -1,0 +1,77 @@
+{
+  "level": "C1",
+  "mistakes": [
+    {
+      "id": "mk-14",
+      "category": "grammar",
+      "level": "C1",
+      "userText": "Not only the latency dropped, but error rates also decreased.",
+      "correction": "Not only did the latency drop, but error rates also decreased.",
+      "turkishEquivalent": "Sadece gecikme düşmekle kalmadı, hata oranları da azaldı.",
+      "explanationTr": "“Not only” cümle başına geldiğinde ilk cümlecik devrik yapı (did + özne + yalın fiil) gerektirir."
+    },
+    {
+      "id": "mk-c1-01",
+      "category": "grammar",
+      "level": "C1",
+      "userText": "It is vital that the team validates every schema before release.",
+      "correction": "It is vital that the team validate every schema before release.",
+      "turkishEquivalent": "Ekibin yayımdan önce her şemayı doğrulaması hayati önem taşır.",
+      "explanationTr": "Resmî Mandative Subjunctive kuralı: 'vital / essential / insist / recommend + that' yapısından sonra tekil öznelerde bile fiil '-s' takısı almaz, yalın (bare infinitive) kalır."
+    },
+    {
+      "id": "mk-c1-02",
+      "category": "grammar",
+      "level": "C1",
+      "userText": "The migration worked well, albeit it required manual cleanup.",
+      "correction": "The migration worked well, albeit requiring / with manual cleanup.",
+      "turkishEquivalent": "Taşıma iyi çalıştı; gerçi elle temizlik gerektirdi.",
+      "explanationTr": "'albeit' bağlacı 'although' gibi özne+çekimli fiil içeren tam cümle ALMAZ; sadece sıfat, zarf, -ing veya edat öbeğiyle bağlanır."
+    },
+    {
+      "id": "mk-c1-03",
+      "category": "collocation",
+      "level": "C1",
+      "userText": "Hardly had we launched the update than a critical bug appeared.",
+      "correction": "Hardly had we launched the update when a critical bug appeared.",
+      "turkishEquivalent": "Güncellemeyi yayınlar yayınlamaz kritik bir hata ortaya çıktı.",
+      "explanationTr": "'No sooner ... than' ile eşleşirken, 'Hardly / Scarcely ... WHEN' ile eşleşir; ikisini karıştırmak C1 sınavlarında en yaygın devrik cümle hatasıdır."
+    },
+    {
+      "id": "mk-c1-04",
+      "category": "vocabulary",
+      "level": "C1",
+      "userText": "Many talented graduates pretend to lead engineering teams within two years.",
+      "correction": "Many talented graduates aspire / aim to lead engineering teams within two years.",
+      "turkishEquivalent": "Pek çok yetenekli mezun, iki yıl içinde mühendislik ekiplerine liderlik etmeyi hedefler.",
+      "explanationTr": "Klasik False Friend: İngilizcede “pretend” (hak iddia etmek / istemek DEĞİL) “mış gibi yapmak, numara yapmak” demektir; hedeflemek/arzulamak için “aspire to” veya “aim to” kullanılır."
+    },
+    {
+      "id": "mk-c1-05",
+      "category": "preposition",
+      "level": "C1",
+      "userText": "Notwithstanding of the initial resistance, the remote policy boosted retention.",
+      "correction": "Notwithstanding the initial resistance, the remote policy boosted retention.",
+      "turkishEquivalent": "Başlangıçtaki dirence rağmen uzaktan çalışma politikası elde tutma oranını artırdı.",
+      "explanationTr": "“Despite” gibi “Notwithstanding” edatı da asla ardından “of” almaz; doğrudan isim öbeğine bağlanır."
+    },
+    {
+      "id": "mk-c1-06",
+      "category": "grammar",
+      "level": "C1",
+      "userText": "Recent empirical researches demonstrate a correlation between sleep and memory.",
+      "correction": "Recent empirical research demonstrates / recent studies demonstrate a correlation between sleep and memory.",
+      "turkishEquivalent": "Son deneysel araştırmalar, uyku ile hafıza arasında bir ilişki olduğunu göstermektedir.",
+      "explanationTr": "“research” (ve “evidence”, “guidance”, “feedback”) İngilizcede sayılamayan (uncountable) isimdir; çoğul “researches” yapılmaz, saymak için “studies” kullanılır."
+    },
+    {
+      "id": "mk-c1-07",
+      "category": "collocation",
+      "level": "C1",
+      "userText": "The quarterly compliance audit comprises of five independent verification stages.",
+      "correction": "The quarterly compliance audit comprises five independent verification stages.",
+      "turkishEquivalent": "Üç aylık uyum denetimi, beş bağımsız doğrulama aşamasından oluşmaktadır.",
+      "explanationTr": "“consist of” edat alırken “comprise” kendi içinde “-den oluşmak / kapsamak” anlamını taşır; aktif yapıda arkasına asla “of” almaz!"
+    }
+  ]
+}

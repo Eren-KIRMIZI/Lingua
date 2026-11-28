@@ -1,0 +1,370 @@
+{
+  "level": "C1",
+  "lessons": [
+    {
+      "id": "spk-fluency-c1",
+      "category": "fluencyPronunciation",
+      "level": "C1",
+      "title": "Executive Nuance, Hedging & Rhetorical Fluency",
+      "titleTr": "C1–C2 Akıcılık, Nüans ve İkna Stratejileri",
+      "contextTr": "Keskin veya kaba görünmeden güçlü fikirler savunma, belirsizlik durumlarını zarifçe yönetme (hedging) ve konuşma ritmi.",
+      "keyPhrases": [
+        {
+          "en": "To put it concisely, the benefits outweigh the short-term costs.",
+          "tr": "Özlü ifade etmek gerekirse, faydalar kısa vadeli maliyetlerden ağır basıyor.",
+          "phonetic": "/tuː pʊt ɪt kənˈsaɪsli/",
+          "register": "academic",
+          "tipTr": null
+        },
+        {
+          "en": "With one important caveat, I fully endorse this direction.",
+          "tr": "Önemli bir şerh düşmek kaydıyla bu yönelimi tamamen destekliyorum.",
+          "phonetic": "/wɪð wʌn ɪmˈpɔːtənt ˈkæviæt/",
+          "register": "formal",
+          "tipTr": "“caveat” bir onaya eklenen önemli çekince/şerh anlamına gelir."
+        },
+        {
+          "en": "In retrospect, we underestimated the integration complexity.",
+          "tr": "Geriye dönüp bakıldığında entegrasyon karmaşıklığını hafife almışız.",
+          "phonetic": "/ɪn ˈretrəspekt/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "By and large, the evidence corroborates our initial hypothesis.",
+          "tr": "Genel olarak kanıtlar başlangıçtaki hipotezimizi doğruluyor.",
+          "phonetic": "/baɪ ənd lɑːdʒ/",
+          "register": "academic",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Director",
+          "role": "partner",
+          "en": "Do you think the new framework will remain viable three years from now?",
+          "tr": "Yeni çatının üç yıl sonra da geçerliliğini koruyacağını düşünüyor musun?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "By and large, yes—with one caveat: we must avoid tightly coupling our core business logic to third-party APIs.",
+          "tr": "Genel olarak evet—tek bir şerhle: çekirdek iş mantığımızı üçüncü taraf API’lara sıkı sıkıya bağlamaktan kaçınmalıyız.",
+          "noteTr": "Önce ana cevabı ver, ardından şartı netleştir."
+        },
+        {
+          "speaker": "Director",
+          "role": "partner",
+          "en": "That is a fair point. Could you elaborate on how you would decouple it?",
+          "tr": "Bu yerinde bir nokta. Bunu nasıl ayrıştıracağını biraz açabilir misin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Certainly. By introducing an adapter layer, we can swap providers without rewriting our domain code.",
+          "tr": "Elbette. Bir adaptör katmanı ekleyerek alan kodumuzu yeniden yazmadan sağlayıcı değiştirebiliriz.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Thought Groups & Pauses (Chunking)",
+        "ipa": "/ˈkæv.i.æt/ · /ɪˈlæb.ə.reɪt/",
+        "tipTr": "Akıcı konuşmak hızlı konuşmak değil, anlam öbeklerini doğru yerde duraklayarak söylemektir: “By and large, / yes — / with one caveat:”",
+        "words": [
+          "caveat",
+          "elaborate",
+          "corroborate",
+          "albeit"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir kararı geriye dönük değerlendir ve “in retrospect” ile “caveat” ifadelerinden birini kullan.",
+          "sampleAnswerEn": "In retrospect, launching early gave us valuable user feedback, with the caveat that we had to refactor quickly afterward.",
+          "sampleAnswerTr": "Geriye dönüp bakıldığında erken çıkış yapmak bize değerli kullanıcı geri bildirimi sağladı; ancak sonrasında hızlıca yeniden düzenleme yapmamız gerekti."
+        },
+        {
+          "promptTr": "Zorlu bir mimari geçişi savunurken faydaların maliyetlerden ağır bastığını akademik ve dengeli bir üslupla anlat.",
+          "sampleAnswerEn": "To put it concisely, while the upfront engineering effort is nontrivial, the long-term maintainability gains far outweigh the short-term costs.",
+          "sampleAnswerTr": "Özlü ifade etmek gerekirse, başlangıçtaki mühendislik emeği azımsanacak gibi olmasa da uzun vadeli sürdürülebilirlik kazanımları kısa vadeli maliyetlerden açıkça ağır basmaktadır."
+        }
+      ]
+    },
+    {
+      "id": "spk-tech-c1",
+      "category": "techEngineering",
+      "level": "C1",
+      "title": "Architecture Trade-offs, Post-Mortems & Strategic Pushback",
+      "titleTr": "Mimari Ödünleşimler, Olay Sonrası Analiz ve Stratejik İtiraz",
+      "contextTr": "Kıdemli mühendislik ve ürün liderliği toplantılarında suçlayıcı olmadan kök neden analizi sunma ve büyük teknik risklere stratejik itiraz etme.",
+      "keyPhrases": [
+        {
+          "en": "What this really boils down to is a trade-off between latency and strict consistency.",
+          "tr": "Meselenin özü aslında gecikme süresi ile sıkı tutarlılık arasındaki bir ödünleşime dayanıyor.",
+          "phonetic": "/wɒt ðɪs ˈrɪəli bɔɪlz daʊn tuː ɪz ə ˈtreɪd ɒf/",
+          "register": "technical",
+          "tipTr": "'boil down to' tartışmayı dağıtmadan çekirdeğe indirmek için harikadır."
+        },
+        {
+          "en": "Had we caught the schema discrepancy in CI, the outage would have been avoided entirely.",
+          "tr": "Şema tutarsızlığını CI aşamasında yakalamış olsaydık, kesinti tamamen önlenebilirdi.",
+          "phonetic": "/hæd wiː kɔːt ðə ˈskiːmə dɪˈskrepənsi/",
+          "register": "formal",
+          "tipTr": "Suçlayıcı olmayan post-mortem dilinde kişi yerine süreç odaklı 3. tip devrik koşul çok profesyoneldir."
+        },
+        {
+          "en": "It is a tempting shortcut, albeit one that could undermine long-term maintainability.",
+          "tr": "Cazip bir kestirme yol, gerçi uzun vadeli sürdürülebilirliği baltalayabilecek bir seçenek.",
+          "phonetic": "/ˈtemptɪŋ ˈʃɔːtkʌt ɔːlˈbiːɪt wʌn ðæt kʊd ˌʌndəˈmaɪn/",
+          "register": "formal",
+          "tipTr": "'albeit one that...' yapısı C1 konuşmada anında dikkat çeker."
+        },
+        {
+          "en": "Let's iron out the edge cases before we commit to a migration window.",
+          "tr": "Bir geçiş zaman aralığına söz vermeden önce uç senaryolardaki pürüzleri giderelim.",
+          "phonetic": "/lets ˈaɪən aʊt ði edʒ ˈkeɪsɪz/",
+          "register": "technical",
+          "tipTr": "'edge cases' = nadir ama kritik uç durumlar."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "VP of Engineering",
+          "role": "partner",
+          "en": "Should we circumvent the manual review gate for hotfixes to ship faster?",
+          "tr": "Acil yamaları daha hızlı çıkarmak için manuel inceleme kapısının etrafından dolaşmalı mıyız?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I understand the urgency; however, bypassing reviews entirely could undermine system integrity.",
+          "tr": "Aciliyeti anlıyorum; ancak incelemeleri tamamen atlamak sistem bütünlüğünü zedeleyebilir.",
+          "noteTr": "'circumvent / bypass' yerine riski net ama saygılı ifade etme."
+        },
+        {
+          "speaker": "VP of Engineering",
+          "role": "partner",
+          "en": "Fair point. How do we reconcile speed with safety here?",
+          "tr": "Haklı bir nokta. Burada hız ile güvenliği nasıl bağdaştırabiliriz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "We can streamline the path by keeping automated tests stringent while allowing single-approver fast tracks for low-risk fixes.",
+          "tr": "Otomatik testleri sıkı tutarken düşük riskli yamalar için tek onaylı hızlı hat izni vererek süreci sadeleştirebiliriz.",
+          "noteTr": "Pragmatik ve çift yönlü çözüm önerisi."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Complex Multisyllabic Stress (discrepancy / ambiguity / resilience)",
+        "ipa": "/dɪˈskrepənsi/ · /ˌæmbɪˈɡjuːəti/ · /rɪˈzɪliəns/",
+        "tipTr": "Latince kökenli C1 kelimelerde vurgu genelde sondan 3. hecededir: dis-CREP-an-cy, am-bi-GU-i-ty, re-SIL-ience.",
+        "words": [
+          "discrepancy",
+          "ambiguity",
+          "resilience",
+          "unanimously",
+          "stringent"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yönetimin baskısıyla testleri atlamak isteyen ekibe bunun kısa vadede hızlı ama uzun vadede riskli olduğunu C1 düzeyinde açıkla.",
+          "sampleAnswerEn": "Skipping tests is certainly a faster path, albeit one that could severely undermine release resilience. Had we automated those regression checks earlier, we wouldn't be facing this trade-off now.",
+          "sampleAnswerTr": "Testleri atlamak kesinlikle daha hızlı bir yol, gerçi sürüm dayanıklılığını ciddi şekilde zayıflatabilecek bir adım. Bu gerileme kontrollerini daha önce otomatikleştirmiş olsaydık şu an bu ödünleşimle karşılaşmazdık."
+        },
+        {
+          "promptTr": "Yaşanan bir hatadan sonra suçlama yapmadan iki somut önleyici iyileştirme öner.",
+          "sampleAnswerEn": "The issue inadvertently crept in due to a gap in schema validation. Going forward, I propose that every update pass stringent automated checks before deployment so we alleviate this risk permanently.",
+          "sampleAnswerTr": "Sorun, şema doğrulamasındaki bir boşluk nedeniyle farkında olmadan içeri sızdı. İleriye dönük olarak, bu riski kalıcı biçimde hafifletmek için her güncellemenin yayından önce sıkı otomatik kontrollerden geçmesini öneriyorum."
+        }
+      ]
+    },
+    {
+      "id": "spk-debate-c1",
+      "category": "meetingsDebate",
+      "level": "C1",
+      "title": "Academic & Policy Debate: Challenging Assumptions Gracefully",
+      "titleTr": "Akademik ve Politika Tartışması: Varsayımları Zarifçe Sorgulama",
+      "contextTr": "Seminer, panel veya strateji toplantılarında karşı tarafın kanıtını incelikle sorgulama, nüanslı itiraz etme ve uzlaşı zemini kurma.",
+      "keyPhrases": [
+        {
+          "en": "While I grant the premise, the empirical evidence remains somewhat mixed.",
+          "tr": "Öncülü kabul etmekle birlikte, deneysel kanıtlar hâlâ biraz karmaşık görünüyor.",
+          "phonetic": "/waɪl aɪ ɡrɑːnt ðə ˈpremɪs/",
+          "register": "academic",
+          "tipTr": "“Grant the premise” karşı tarafın başlangıç noktasını saygıyla onaylayıp tartışmayı veriye çekmenizi sağlar."
+        },
+        {
+          "en": "Are we perhaps conflating correlation with causation here?",
+          "tr": "Acaba burada korelasyon ile nedenselliği birbirine karıştırıyor olabilir miyiz?",
+          "phonetic": "/ɑː wiː pəˈhæps kənˈfleɪtɪŋ/",
+          "register": "academic",
+          "tipTr": "Soru formunda itiraz etmek (“Are we perhaps...?”) savunmacı tepkiyi önler."
+        },
+        {
+          "en": "That hinges on an assumption that may no longer hold true.",
+          "tr": "Bu durum, artık geçerliliğini yitirmiş olabilecek bir varsayıma dayanıyor.",
+          "phonetic": "/ðæt ˈhɪndʒɪz ɒn/",
+          "register": "formal",
+          "tipTr": "“Hinge on” bir sonucun tamamen belirli bir koşula bağlı olduğunu vurgular."
+        },
+        {
+          "en": "To play devil’s advocate briefly, what happens if adoption stalls?",
+          "tr": "Kısa bir süreliğine şeytanın avukatlığını yaparsak, benimsenme durursa ne olur?",
+          "phonetic": "/tuː pleɪ ˈdevəlz ˈædvəkət/",
+          "register": "daily",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Panelist",
+          "role": "partner",
+          "en": "Cities that expanded bike lanes saw retail revenue rise, so cycling directly boosts local shops.",
+          "tr": "Bisiklet şeritlerini genişleten şehirlerde perakende gelirleri arttı; demek ki bisiklet yerel dükkânları doğrudan canlandırıyor.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "While I grant that foot traffic increased, are we perhaps conflating correlation with causation? Those corridors also renovated pavements and lighting simultaneously.",
+          "tr": "Yaya trafiğinin arttığını kabul etmekle birlikte korelasyonla nedenselliği birbirine karıştırıyor olabilir miyiz? O koridorlarda aynı anda kaldırımlar ve aydınlatma da yenilendi.",
+          "noteTr": "Önce kabul edip (“While I grant...”) sonra alternatif değişkeni sun."
+        },
+        {
+          "speaker": "Panelist",
+          "role": "partner",
+          "en": "Fair challenge—multiple streetscape upgrades did happen together. Would you recommend isolated pilots instead?",
+          "tr": "Yerinde bir itiraz—birden fazla sokak düzenlemesi gerçekten aynı anda yapıldı. Bunun yerine izole pilot projeler mi önerirsiniz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Precisely. Staggered rollouts with matched control streets would isolate the true impact without halting investment.",
+          "tr": "Kesinlikle. Eşleştirilmiş kontrol sokaklarıyla kademeli uygulamalar, yatırımı durdurmadan gerçek etkiyi ayrıştıracaktır.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Contrastive Stress in Concession & Rebuttal",
+        "ipa": "/ˈkɒrəleɪʃən/ vs /kɔːˈzeɪʃən/ · /ˈpremɪs/",
+        "tipTr": "Zıt iki kavramı vurgularken tonu belirginleştirin: “CORrelation with CAUsation” ve “GRANT the premise, BUT...”.",
+        "words": [
+          "correlation",
+          "causation",
+          "premise",
+          "empirical"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir meslektaşının aşırı iyimser satış tahminini “hinge on” ve “albeit” kullanarak nazikçe sorgula.",
+          "sampleAnswerEn": "The forecast looks compelling, albeit somewhat optimistic—it hinges on retention holding above ninety percent through winter.",
+          "sampleAnswerTr": "Tahmin ikna edici görünüyor, gerçi biraz iyimser—kış boyunca elde tutma oranının yüzde doksanın üzerinde kalmasına dayanıyor."
+        },
+        {
+          "promptTr": "Riskleri görmek için kısa süreliğine karşıt görüşü savun (“play devil’s advocate”).",
+          "sampleAnswerEn": "To play devil’s advocate for a moment, what contingency do we have if our primary cloud supplier raises prices by twenty percent?",
+          "sampleAnswerTr": "Bir anlığına şeytanın avukatlığını yaparsak, birincil bulut sağlayıcımız fiyatları yüzde yirmi artırırsa nasıl bir acil durum planımız var?"
+        }
+      ]
+    },
+    {
+      "id": "spk-work-c1",
+      "category": "workInterviews",
+      "level": "C1",
+      "title": "High-Stakes Negotiation, Contract Escalation & Scope Protection",
+      "titleTr": "Üst Düzey Müzakere, Eskalasyon ve Kapsam Koruma",
+      "contextTr": "Müşteri veya üst yönetimle bütçe, teslim tarihi veya kapsam genişlemesi (scope creep) pazarlığını profesyonelce yürütme.",
+      "keyPhrases": [
+        {
+          "en": "We are happy to accommodate the extra scope, provided we recalibrate the delivery window.",
+          "tr": "Teslimat takvimini yeniden ayarlamamız kaydıyla ek kapsamı karşılamaktan memnuniyet duyarız.",
+          "phonetic": "/prəˈvaɪdɪd wiː ˌriːˈkælɪbreɪt/",
+          "register": "formal",
+          "tipTr": "“Hayır” demek yerine “Evet, şu şartla...” (Yes, provided...) formülü müzakereyi yapıcı tutar."
+        },
+        {
+          "en": "With full transparency, compressing testing raises unacceptable regression risks.",
+          "tr": "Tam şeffaflıkla ifade etmek gerekirse, test süresini sıkıştırmak kabul edilemez gerileme riskleri doğurur.",
+          "phonetic": "/wɪð fʊl trænsˈpærənsi/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "Is there any flexibility on our end if we phase the compliance module into milestone two?",
+          "tr": "Uyum modülünü ikinci aşamaya alırsak bizim tarafımızda esneklik sağlanabilir mi?",
+          "phonetic": "/ɪf wiː feɪz/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "Let us formalise these trade-offs in writing so both teams stay aligned.",
+          "tr": "Her iki ekibin de hizada kalması için bu ödünleşimleri yazılı olarak resmîleştirelim.",
+          "phonetic": "/ˈfɔːməlaɪz ðiːz ˈtreɪd ɒfs/",
+          "register": "formal",
+          "tipTr": "Sözlü mutabakatı mutlaka yazılı özetle (“in writing”) kilitleyin."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Client VP",
+          "role": "partner",
+          "en": "Can your team squeeze in custom SSO integration before next Friday’s launch without pushing the date?",
+          "tr": "Ekibiniz tarihi ertelemeden gelecek Cuma’nın lansmanından önce özel SSO entegrasyonunu sıkıştırabilir mi?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "With full transparency, building and auditing custom SSO in five days carries serious security risk. We can accommodate it cleanly, provided we phase it into milestone two right after launch.",
+          "tr": "Tam şeffaflıkla söylemek gerekirse, beş günde özel SSO kurup denetlemek ciddi güvenlik riski taşır. Bunu lansmanın hemen ardından ikinci aşamaya almamız kaydıyla temiz biçimde karşılayabiliriz.",
+          "noteTr": "Riski şeffafça açıkla, ardından güvenli alternatifi sun."
+        },
+        {
+          "speaker": "Client VP",
+          "role": "partner",
+          "en": "Our board really wants single sign-on live for enterprise demos next week.",
+          "tr": "Yönetim kurulumuz gelecek haftaki kurumsal demolarda tek oturum açmanın gerçekten canlı olmasını istiyor.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "That makes total sense. If SSO is paramount for Friday, we could defer the secondary analytics dashboard by one week so security testing stays uncompromised.",
+          "tr": "Bu tamamen anlaşılır. Eğer Cuma için SSO en kritik öncelikse, güvenlik testlerinden ödün vermemek adına ikincil analiz panelini bir hafta erteleyebiliriz.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Calm Pitch & Conditional Linking (Provided we / If we)",
+        "ipa": "/əˈkɒmədeɪt/ · /ˌriːˈkælɪbreɪt/ · /ˈpærəmaʊnt/",
+        "tipTr": "Müzakerede ses tonunuzu düşürmeden sakin ve ölçülü tutun; şart kelimesini (“proVIDed”) net vurgulayın.",
+        "words": [
+          "accommodate",
+          "recalibrate",
+          "paramount",
+          "transparency"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Müşteri son dakikada ek rapor istiyor; kaliteyi düşürmeden takvimi veya kapsamı takas et.",
+          "sampleAnswerEn": "We can certainly accommodate the custom export format, provided we defer the automated email digest to sprint four.",
+          "sampleAnswerTr": "Özel dışa aktarma formatını elbette karşılayabiliriz; yeter ki otomatik e-posta özetini dördüncü sprinte erteleyelim."
+        },
+        {
+          "promptTr": "Üzerinde anlaşılan kapsam değişikliğini nazikçe yazılı onaya bağla.",
+          "sampleAnswerEn": "Let me summarise these revised priorities in writing right after our call so stakeholders have complete clarity.",
+          "sampleAnswerTr": "Görüşmemizin hemen ardından bu güncellenmiş öncelikleri yazılı olarak özetleyeyim ki tüm paydaşlar tam netliğe sahip olsun."
+        }
+      ]
+    }
+  ]
+}

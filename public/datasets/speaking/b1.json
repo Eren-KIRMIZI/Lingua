@@ -1,0 +1,551 @@
+{
+  "level": "B1",
+  "lessons": [
+    {
+      "id": "spk-health-b1",
+      "category": "healthOfficial",
+      "level": "B1",
+      "title": "Doctor Appointment & Official Offices",
+      "titleTr": "Doktor Randevusu ve Resmî Kurum İletişimi",
+      "contextTr": "Sağlık sorununu net anlatma, randevu alma ve banka/belediye/vize işlemlerinde evrak sorma.",
+      "keyPhrases": [
+        {
+          "en": "I've had a sore throat and a mild fever since yesterday.",
+          "tr": "Dünden beri boğaz ağrım ve hafif ateşim var.",
+          "phonetic": "/aɪv hæd ə sɔː θrəʊt ənd ə maɪld ˈfiːvər sɪns ˈjestədeɪ/",
+          "register": "daily",
+          "tipTr": "Dünden beri süren şikâyetlerde “I’ve had ... since” kalıbı kullanılır."
+        },
+        {
+          "en": "Am I allergic to any medication? No, none that I know of.",
+          "tr": "Herhangi bir ilaca alerjim var mı? Bildiğim kadarıyla hayır.",
+          "phonetic": "/ˈnʌn ðæt aɪ nəʊ ɒv/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "Which documents do I need to bring for registration?",
+          "tr": "Kayıt için hangi belgeleri getirmem gerekiyor?",
+          "phonetic": "/wɪtʃ ˈdɒkjəmənts duː aɪ niːd tuː brɪŋ fɔː ˌredʒɪˈstreɪʃən/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "Could you write that down or send it by email?",
+          "tr": "Bunu yazabilir misiniz ya da e-posta ile gönderebilir misiniz?",
+          "phonetic": "/kʊd juː raɪt ðæt daʊn ɔː send ɪt baɪ ˈiːmeɪl/",
+          "register": "formal",
+          "tipTr": "Resmî memurlardan adres/evrak listesini yazılı istemek yanlış anlamaları önler."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Clerk",
+          "role": "partner",
+          "en": "Good morning, how can I help you today?",
+          "tr": "Günaydın, bugün size nasıl yardımcı olabilirim?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Hello. I recently relocated here and I need to register my address.",
+          "tr": "Merhaba. Yakın zamanda buraya taşındım ve adres kaydımı yaptırmam gerekiyor.",
+          "noteTr": null
+        },
+        {
+          "speaker": "Clerk",
+          "role": "partner",
+          "en": "Sure. Do you have your passport and signed lease agreement?",
+          "tr": "Tabii. Pasaportunuz ve imzalı kira sözleşmeniz yanınızda mı?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Yes, I brought both. Is there any other form I need to fill out?",
+          "tr": "Evet, ikisini de getirdim. Doldurmam gereken başka bir form var mı?",
+          "noteTr": "Form doldurmak için “fill out” (US) veya “fill in” (UK) kullanılır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Clear articulation of numbers, dates & spellings",
+        "ipa": "/ˈpɑːs.pɔːt/ · /əˈɡriː.mənt/",
+        "tipTr": "Resmî işlemlerde tarih ve telefon numaralarını ikişerli veya tek tek net duraklamalarla söyleyin.",
+        "words": [
+          "appointment",
+          "prescription",
+          "registration",
+          "certificate"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Doktora iki gündür uyuyamadığını ve baş ağrın olduğunu anlat.",
+          "sampleAnswerEn": "I've been having a persistent headache for two days, and it's making it hard to sleep.",
+          "sampleAnswerTr": "İki gündür geçmeyen bir baş ağrım var ve uyumamı zorlaştırıyor."
+        },
+        {
+          "promptTr": "Bankada hesap açmak için gerekli belgeleri ve işlem süresini sor.",
+          "sampleAnswerEn": "Could you let me know which documents are required to open an account and how long the verification takes?",
+          "sampleAnswerTr": "Hesap açmak için hangi belgelerin gerektiğini ve doğrulamanın ne kadar sürdüğünü söyleyebilir misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "spk-work-b1",
+      "category": "workInterviews",
+      "level": "B1",
+      "title": "Job Interview: Strengths, Experience & STAR Method",
+      "titleTr": "İş Görüşmesi: Deneyim ve Başarılarını Anlatma",
+      "contextTr": "A2’den B1–B2’ye geçerken mülakatta kendini güçlü ve somut örneklerle anlatma (Situation, Task, Action, Result).",
+      "keyPhrases": [
+        {
+          "en": "In my previous role, I was responsible for maintaining the API.",
+          "tr": "Önceki rolümde API’ın bakımından sorumluydum.",
+          "phonetic": "/ɪn maɪ ˈpriːviəs rəʊl aɪ wɒz rɪˈspɒnsəbl fɔː meɪnˈteɪnɪŋ ði ˌeɪpiːˈaɪ/",
+          "register": "formal",
+          "tipTr": "“responsible for” sonrası gelen fiil daima -ing alır."
+        },
+        {
+          "en": "One challenge we faced was slow page load times.",
+          "tr": "Karşılaştığımız zorluklardan biri yavaş sayfa yükleme süreleriydi.",
+          "phonetic": "/wʌn ˈtʃælɪndʒ wiː feɪst wɒz sləʊ peɪdʒ ləʊd taɪmz/",
+          "register": "formal",
+          "tipTr": null
+        },
+        {
+          "en": "As a result, we reduced latency by forty percent.",
+          "tr": "Sonuç olarak gecikmeyi yüzde kırk azalttık.",
+          "phonetic": "/æz ə rɪˈzʌlt wiː rɪˈdjuːst ˈleɪtənsi baɪ ˈfɔːti pəˈsent/",
+          "register": "formal",
+          "tipTr": "Oran azalış/artışında “by + yüzde” kullanılır."
+        },
+        {
+          "en": "Could you tell me more about the team structure?",
+          "tr": "Ekip yapısı hakkında biraz daha bilgi verebilir misiniz?",
+          "phonetic": "/kʊd juː tel miː mɔːr əˈbaʊt ðə tiːm ˈstrʌktʃər/",
+          "register": "formal",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Interviewer",
+          "role": "partner",
+          "en": "Tell me about a difficult bug or project you handled recently.",
+          "tr": "Yakın zamanda çözdüğün zor bir hatadan veya yönettiğin bir projeden bahseder misin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Sure. Earlier this year, our mobile app started experiencing random crashes after an update.",
+          "tr": "Elbette. Bu yılın başında mobil uygulamamız bir güncellemeden sonra rastgele çökmeler yaşamaya başladı.",
+          "noteTr": "STAR: Önce Situation (durumu) net biçimde özetle."
+        },
+        {
+          "speaker": "Interviewer",
+          "role": "partner",
+          "en": "How did you diagnose the root cause?",
+          "tr": "Kök nedeni nasıl teşhis ettin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I analyzed the error logs, reproduced the issue locally, and added automated tests so it would not happen again.",
+          "tr": "Hata kayıtlarını analiz ettim, sorunu yerelde tekrar oluşturdum ve bir daha yaşanmaması için otomatik testler ekledim.",
+          "noteTr": "Action + Result: Ne yaptığını kısa fiil serisiyle anlat."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Past tense -ed endings (/t/, /d/, /ɪd/)",
+        "ipa": "/ˈæn.ə.laɪzd/ · /rɪˈdjuːst/ · /ˈɪm.plɪ.men.tɪd/",
+        "tipTr": "“reduced” /t/ ile, “analyzed” /d/ ile, “implemented” ise /ɪd/ hecesiyle biter.",
+        "words": [
+          "reduced",
+          "analyzed",
+          "implemented",
+          "collaborated"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "“Kendinden ve güçlü yönlerinden bahset” sorusuna STAR mantığıyla yanıt ver.",
+          "sampleAnswerEn": "I have three years of experience building web and mobile apps. Recently, I migrated a legacy project to TypeScript, which significantly reduced production bugs.",
+          "sampleAnswerTr": "Web ve mobil uygulama geliştirme alanında üç yıllık deneyimim var. Yakın zamanda eski bir projeyi TypeScript’e taşıdım ve bu, canlıdaki hataları önemli ölçüde azalttı."
+        },
+        {
+          "promptTr": "Mülakatın sonunda işe alım yöneticisine şirket kültürü veya geliştirme süreci hakkında bir soru sor.",
+          "sampleAnswerEn": "Could you walk me through how the team handles code reviews and releases on a typical sprint?",
+          "sampleAnswerTr": "Ekibin tipik bir sprintte kod incelemelerini ve yayınları nasıl yönettiğini kısaca anlatabilir misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "spk-meetings-b1",
+      "category": "meetingsDebate",
+      "level": "B1",
+      "title": "Sharing Opinions & Disagreeing Politely",
+      "titleTr": "Fikir Belirtme ve Kibar Şekilde Karşı Çıkma",
+      "contextTr": "Ekip toplantılarında veya arkadaş sohbetlerinde görüşünü net ifade etme, katıldığını belirtme ve kırmadan itiraz etme.",
+      "keyPhrases": [
+        {
+          "en": "From my point of view, we should focus on quality before speed.",
+          "tr": "Benim bakış açıma göre hızdan önce kaliteye odaklanmalıyız.",
+          "phonetic": "/frɒm maɪ pɔɪnt əv vjuː wiː ʃʊd ˈfəʊkəs ɒn ˈkwɒləti/",
+          "register": "formal",
+          "tipTr": "'According to me' YANLIŞTIR; yerine 'In my opinion' veya 'From my point of view' kullanın."
+        },
+        {
+          "en": "I see what you mean, but on the other hand, we have a tight deadline.",
+          "tr": "Ne demek istediğini anlıyorum ama öte yandan sıkı bir teslim tarihimiz var.",
+          "phonetic": "/aɪ siː wɒt juː miːn bʌt ɒn ði ˈʌðə hænd/",
+          "register": "daily",
+          "tipTr": "Doğrudan 'You are wrong' demek yerine önce karşı tarafı anladığını göstermek iletişimi yumuşatır."
+        },
+        {
+          "en": "That's a great point — I completely agree with you.",
+          "tr": "Bu harika bir nokta — sana tamamen katılıyorum.",
+          "phonetic": "/ðæts ə ɡreɪt pɔɪnt aɪ kəmˈpliːtli əˈɡriː wɪð juː/",
+          "register": "daily",
+          "tipTr": "'I am agree' değil, 'I completely agree'!"
+        },
+        {
+          "en": "To be honest, I'm not sure whether that approach will work here.",
+          "tr": "Dürüst olmak gerekirse bu yaklaşımın burada işe yarayıp yaramayacağından emin değilim.",
+          "phonetic": "/tə biː ˈɒnɪst aɪm nɒt ʃʊə ˈweðər ðæt əˈprəʊtʃ wɪl wɜːk hɪər/",
+          "register": "formal",
+          "tipTr": "Kibar şüphecilik için 'I'm not sure whether...' çok doğal bir B1 kalıbıdır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Colleague",
+          "role": "partner",
+          "en": "I think we should launch the mobile update this Friday even if some tests aren't finished.",
+          "tr": "Bence bazı testler bitmemiş olsa bile mobil güncellemeyi bu Cuma yayınlamalıyız.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I understand why you want to launch early, but in my opinion, shipping untested code is risky.",
+          "tr": "Neden erken yayınlamak istediğini anlıyorum ama bence test edilmemiş kod göndermek riskli.",
+          "noteTr": "Önce empati ('I understand why...'), sonra kendi fikri ('in my opinion')."
+        },
+        {
+          "speaker": "Colleague",
+          "role": "partner",
+          "en": "Fair enough. What do you suggest we do instead?",
+          "tr": "Haklısın. Bunun yerine ne yapmamızı önerirsin?",
+          "noteTr": "'Fair enough' = Haklısın / Makul."
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I'd recommend waiting until Monday so we can verify everything properly.",
+          "tr": "Her şeyi düzgünce doğrulayabilmemiz için Pazartesiye kadar beklememizi öneririm.",
+          "noteTr": "'recommend + V-ing' yapısına dikkat."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Word Stress & Thought Groups in Polite Disagreement",
+        "ipa": "/əˈɡriː/ · /əˈpɪnjən/ · /ˈprɒpəli/",
+        "tipTr": "'opinion' (/əˈpɪnjən/) ve 'agree' (/əˈɡriː/) kelimelerinde ilk hece zayıf schwa (/ə/) ile başlar, vurgu ikinci hecededir.",
+        "words": [
+          "opinion",
+          "agree",
+          "recommend",
+          "properly"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir arkadaşın 'Gramer çalışmaya gerek yok, sadece dizi izleyerek İngilizce öğrenilir' dedi. Ona kısmen katılıp kibar şekilde karşı çık.",
+          "sampleAnswerEn": "I see your point, and watching series definitely helps with listening. On the other hand, in my opinion, learning basic grammar helps you avoid common mistakes.",
+          "sampleAnswerTr": "Noktanı anlıyorum ve dizi izlemek kesinlikle dinlemeye yardımcı oluyor. Öte yandan bence temel gramer öğrenmek yaygın hatalardan kaçınmanı sağlar."
+        },
+        {
+          "promptTr": "Ekibine yeni bir araç denemek yerine mevcut araçta kalmayı öner ve nedenini açıkla.",
+          "sampleAnswerEn": "From my point of view, we should stick with our current tool for now because switching takes time and the team is already familiar with it.",
+          "sampleAnswerTr": "Benim bakış açıma göre şimdilik mevcut aracımızda kalmalıyız çünkü geçiş yapmak zaman alır ve ekip buna zaten aşina."
+        }
+      ]
+    },
+    {
+      "id": "spk-problem-solving-b1",
+      "category": "dailySituations",
+      "level": "B1",
+      "title": "Describing Problems & Asking for Help",
+      "titleTr": "Sorun Tarif Etme ve Çözüm İsteme",
+      "contextTr": "Teknik bir arıza, hatalı sipariş veya beklenmedik bir aksaklık yaşandığında sorunu net anlatıp yardım istemek.",
+      "keyPhrases": [
+        {
+          "en": "I'm having trouble with my internet connection since this morning.",
+          "tr": "Bu sabahtan beri internet bağlantımla ilgili sorun yaşıyorum.",
+          "phonetic": "/aɪm ˈhævɪŋ ˈtrʌbəl wɪð maɪ ˈɪntənet kəˈnekʃən sɪns ðɪs ˈmɔːnɪŋ/",
+          "register": "daily",
+          "tipTr": "\"have trouble with + noun\" günlük sorun anlatımının en doğal kalıbıdır."
+        },
+        {
+          "en": "It doesn't seem to be working properly even after a restart.",
+          "tr": "Yeniden başlattıktan sonra bile düzgün çalışıyor gibi görünmüyor.",
+          "phonetic": "/ɪt ˈdʌzənt siːm tuː biː ˈwɜːkɪŋ ˈprɒpəli/",
+          "register": "daily",
+          "tipTr": "\"doesn't seem to...\" yumuşak ve net bir gözlem ifadesidir."
+        },
+        {
+          "en": "Could you walk me through the steps to fix this?",
+          "tr": "Bunu düzeltmek için adımları bana tek tek gösterebilir misiniz?",
+          "phonetic": "/kʊd juː wɔːk miː θruː ðə steps tuː fɪks ðɪs/",
+          "register": "formal",
+          "tipTr": "\"walk someone through\" adım adım anlatmak anlamına gelen çok yaygın bir iş/destek kalıbıdır."
+        },
+        {
+          "en": "What do you suggest we do in the meantime?",
+          "tr": "Bu arada ne yapmamızı önerirsiniz?",
+          "phonetic": "/wɒt duː juː səˈdʒest wiː duː ɪn ðə ˈmiːntaɪm/",
+          "register": "formal",
+          "tipTr": "\"in the meantime\" = bu arada / o sırada."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Hi, I'm having trouble with the room key card. It won't open the door.",
+          "tr": "Merhaba, oda anahtar kartıyla sorun yaşıyorum. Kapıyı açmıyor.",
+          "noteTr": "Cihaz/kart inatla çalışmadığında \"It won't open\" kullanılır."
+        },
+        {
+          "speaker": "Receptionist",
+          "role": "partner",
+          "en": "I'm sorry about that. Did you keep it near your phone or wallet magnet?",
+          "tr": "Bunun için üzgünüm. Telefonunuzun veya cüzdan mıknatısınızın yanında mı tuttunuz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Yes, it was in the same pocket. Could you reset it for me, please?",
+          "tr": "Evet, aynı cepteydi. Benim için sıfırlayabilir misiniz lütfen?",
+          "noteTr": null
+        },
+        {
+          "speaker": "Receptionist",
+          "role": "partner",
+          "en": "Of course, all done! Here is a spare card too, just in case.",
+          "tr": "Elbette, halloldu! Her ihtimale karşı burada bir de yedek kart var.",
+          "noteTr": "\"just in case\" = ne olur ne olmaz / her ihtimale karşı."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Clear consonant clusters in problem verbs (-st, -pt, -sk)",
+        "ipa": "/ˈprɒb.ləm/ · /ˈprɒp.ə.li/ · /rɪˈset/",
+        "tipTr": "\"properly\" ve \"trouble\" gibi kelimelerde \"r\" ve \"l\" seslerini yutmadan net söyleyin.",
+        "words": [
+          "trouble",
+          "properly",
+          "connection",
+          "temporary"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Oteldeki klimanın garip bir ses çıkardığını ve soğutmadığını resepsiyona anlat.",
+          "sampleAnswerEn": "Excuse me, I'm having trouble with the air conditioning in room 402. It's making a loud noise and doesn't seem to be cooling properly.",
+          "sampleAnswerTr": "Afedersiniz, 402 numaralı odadaki klimayla ilgili sorun yaşıyorum. Yüksek bir ses çıkarıyor ve düzgün soğutuyor gibi görünmüyor."
+        },
+        {
+          "promptTr": "Online siparişinde yanlış ürün geldiğini müşteri hizmetlerine nazikçe bildir.",
+          "sampleAnswerEn": "Hello, my delivery arrived today, but one item is missing and another seems to be the wrong size. Could you let me know how to exchange it?",
+          "sampleAnswerTr": "Merhaba, siparişim bugün ulaştı ancak bir ürün eksik ve diğeri de yanlış beden gibi görünüyor. Nasıl değiştirebileceğimi söyleyebilir misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "spk-opinion-b1",
+      "category": "meetingsDebate",
+      "level": "B1",
+      "title": "Expressing & Defending Opinions Politely",
+      "titleTr": "Görüş Bildirme ve Nazikçe Karşı Çıkma",
+      "contextTr": "Bir toplantı ya da sohbette fikrini gerekçeyle sunmak ve karşıt görüşe saygılı biçimde yanıt vermek.",
+      "keyPhrases": [
+        {
+          "en": "From my perspective, consistency matters far more than speed.",
+          "tr": "Benim bakış açıma göre istikrar hızdan çok daha önemlidir.",
+          "phonetic": "/frɒm maɪ pəˈspektɪv kənˈsɪstənsi ˈmætəz fɑː mɔː ðæn spiːd/",
+          "register": "formal",
+          "tipTr": "\"In my opinion\" yerine \"From my perspective\" kullanmak B1–B2 geçişinde çok profesyonel duyulur."
+        },
+        {
+          "en": "I see what you mean; however, we also need to consider the budget.",
+          "tr": "Ne demek istediğini anlıyorum; ancak bütçeyi de göz önünde bulundurmamız gerekiyor.",
+          "phonetic": "/aɪ siː wɒt juː miːn haʊˈevər wiː ˈɔːlsəʊ niːd tuː kənˈsɪdər ðə ˈbʌdʒɪt/",
+          "register": "formal",
+          "tipTr": "Önce karşı tarafı anladığını göstermek (\"I see what you mean\") tartışmayı yumuşatır."
+        },
+        {
+          "en": "That's a fair point, though I'd argue that users prefer simplicity.",
+          "tr": "Bu haklı bir nokta, gerçi ben kullanıcıların sadeliği tercih ettiğini savunurum.",
+          "phonetic": "/ðæts ə feə pɔɪnt ðəʊ aɪd ˈɑːɡjuː ðæt ˈjuːzəz prɪˈfɜː sɪmˈplɪsəti/",
+          "register": "formal",
+          "tipTr": "\"I'd argue that...\" = ... olduğunu savunurum."
+        },
+        {
+          "en": "One strong reason for this is that shorter sessions reduce burnout.",
+          "tr": "Bunun güçlü bir nedeni, kısa oturumların tükenmişliği azaltmasıdır.",
+          "phonetic": "/wʌn strɒŋ ˈriːzən fɔː ðɪs ɪz ðæt ˈʃɔːtə ˈseʃənz rɪˈdjuːs ˈbɜːnaʊt/",
+          "register": "academic",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Colleague",
+          "role": "partner",
+          "en": "I think we should add ten extra buttons to the main dashboard.",
+          "tr": "Bence ana panele on tane ekstra düğme eklemeliyiz.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I see what you mean about quick access, however, too many icons might confuse new users.",
+          "tr": "Hızlı erişim konusunda ne demek istediğini anlıyorum; ancak çok fazla simge yeni kullanıcıların kafasını karıştırabilir.",
+          "noteTr": "Doğrudan \"You are wrong\" demeden yumuşak geçiş yapılıyor."
+        },
+        {
+          "speaker": "Colleague",
+          "role": "partner",
+          "en": "That's a fair point. What would you suggest instead?",
+          "tr": "Haklı bir nokta. Bunun yerine ne önerirsin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "From my perspective, grouping advanced tools under one clean menu works much better.",
+          "tr": "Benim bakış açıma göre gelişmiş araçları tek bir temiz menü altında toplamak çok daha iyi işler.",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Contrast stress on connectors (HOWever, alTHOUGH, perSPEC-tive)",
+        "ipa": "/haʊˈev.ər/ · /pəˈspek.tɪv/ · /ˈɑː.ɡjuː/",
+        "tipTr": "\"However\" ve \"therefore\" gibi geçiş kelimelerinden sonra kısa bir nefes duraklaması vermek cümleyi netleştirir.",
+        "words": [
+          "perspective",
+          "however",
+          "evidence",
+          "argument"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Uzaktan çalışmanın verimliliği artırıp artırmadığı konusunda iki sebeple görüşünü belirt.",
+          "sampleAnswerEn": "From my perspective, flexible remote work improves focus because it eliminates long daily commutes. However, teams still need regular calls to stay connected.",
+          "sampleAnswerTr": "Benim bakış açıma göre esnek uzaktan çalışma uzun günlük yolculukları ortadan kaldırdığı için odağı artırır. Ancak ekiplerin bağlantıda kalmak için yine de düzenli görüşmelere ihtiyacı vardır."
+        },
+        {
+          "promptTr": "Bir arkadaşın kitap okumak yerine sadece kısa video izlemenin yeterli olduğunu söylüyor; nazikçe katılmadığını anlat.",
+          "sampleAnswerEn": "I understand why videos feel convenient, yet I would argue that reading builds deeper vocabulary and patience over time.",
+          "sampleAnswerTr": "Videoların neden pratik hissettirdiğini anlıyorum; yine de okumanın zamanla daha derin kelime dağarcığı ve sabır geliştirdiğini savunurum."
+        }
+      ]
+    },
+    {
+      "id": "spk-narrating-b1",
+      "category": "dailySituations",
+      "level": "B1",
+      "title": "Narrating Past Events & Unexpected Turns",
+      "titleTr": "Yaşanan Bir Olayı Akıcı Biçimde Anlatma",
+      "contextTr": "Bir seyahat anısını veya işte yaşanan beklenmedik bir olayı giriş-gelişme-sonuç sırasıyla anlatmak.",
+      "keyPhrases": [
+        {
+          "en": "It all started when our morning train got delayed by snow.",
+          "tr": "Her şey sabah trenimizin kar yüzünden gecikmesiyle başladı.",
+          "phonetic": "/ɪt ɔːl ˈstɑːtɪd wen aʊə ˈmɔːnɪŋ treɪn ɡɒt dɪˈleɪd baɪ snəʊ/",
+          "register": "daily",
+          "tipTr": "Hikâye açılışında \"It all started when...\" dinleyiciyi anında içine çeker."
+        },
+        {
+          "en": "By the time we reached the pier, the ferry had already left.",
+          "tr": "İskeleye vardığımızda feribot çoktan ayrılmıştı.",
+          "phonetic": "/baɪ ðə taɪm wiː riːtʃt ðə pɪər ðə ˈferi hæd ɔːlˈredi left/",
+          "register": "daily",
+          "tipTr": "Önce gerçekleşen olay için Past Perfect (\"had already left\") kullanılır."
+        },
+        {
+          "en": "Luckily, we managed to find a friendly local driver.",
+          "tr": "Şans eseri güler yüzlü yerel bir şoför bulmayı başardık.",
+          "phonetic": "/ˈlʌkəli wiː ˈmænɪdʒd tuː faɪnd ə ˈfrendli ˈləʊkəl ˈdraɪvər/",
+          "register": "daily",
+          "tipTr": "\"Luckily / Fortunately / Suddenly\" hikâyeye ritim katar."
+        },
+        {
+          "en": "Looking back, it turned into the funniest memory of the trip.",
+          "tr": "Geriye dönüp baktığımda gezinin en komik anısına dönüştü.",
+          "phonetic": "/ˈlʊkɪŋ bæk ɪt tɜːnd ˈɪntuː ðə ˈfʌniɪst ˈmeməri əv ðə trɪp/",
+          "register": "daily",
+          "tipTr": "\"Looking back\" hikâyeyi özetleyip kapatmak için harikadır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Friend",
+          "role": "partner",
+          "en": "How was your presentation in Izmir yesterday? You look relieved!",
+          "tr": "Dün İzmir'deki sunumun nasıl geçti? Rahatlamış görünüyorsun!",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Honestly, it was dramatic! It all started when the hotel Wi-Fi crashed ten minutes before I went on stage.",
+          "tr": "Dürüst olmak gerekirse epey heyecanlıydı! Sahneye çıkmamdan on dakika önce otelin Wi-Fi'ı çöktüğünde başladı her şey.",
+          "noteTr": null
+        },
+        {
+          "speaker": "Friend",
+          "role": "partner",
+          "en": "Oh no! Had you saved an offline copy of your slides?",
+          "tr": "Hayır ya! Slaytlarının çevrimdışı bir kopyasını kaydetmiş miydin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Luckily, I had exported a PDF onto a USB drive the night before, so the talk went smoothly after all.",
+          "tr": "Şans eseri bir önceki gece bir USB belleğe PDF aktarmıştım, bu yüzden konuşma yine de sorunsuz geçti.",
+          "noteTr": "\"after all\" = her şeye rağmen / neticede."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Past tense -ed endings (/t/, /d/, /ɪd/) & story pauses",
+        "ipa": "/ˈlʌk.ə.li/ · /ˈsʌd.ən.li/ · /ɪˈven.tʃu.ə.li/",
+        "tipTr": "\"eventually\" ve \"fortunately\" gibi zarflardan sonra hafifçe duraklamak hikâye gerilimini artırır.",
+        "words": [
+          "suddenly",
+          "eventually",
+          "fortunately",
+          "managed"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yolculukta yanlış otobüse bindiğin veya son anda yetiştiğin bir anıyı kronolojik olarak anlat.",
+          "sampleAnswerEn": "It all started when I misread the platform sign at the bus terminal. By the time I realized the mistake, the coach had already left the city. Luckily, a helpful attendant switched my ticket onto the next express bus.",
+          "sampleAnswerTr": "Her şey otobüs terminalindeki peron tabelasını yanlış okumamla başladı. Hatayı fark ettiğimde otobüs şehirden çoktan ayrılmıştı. Neyse ki yardımsever bir görevli biletimi bir sonraki ekspres otobüse aktardı."
+        },
+        {
+          "promptTr": "Zor görünen bir sınavı veya iş görüşmesini nasıl başarıyla atlattığını anlat.",
+          "sampleAnswerEn": "At first I felt quite anxious because the interviewer asked unexpected questions. Eventually, I slowed down, took a breath, and gave concrete examples from my past work.",
+          "sampleAnswerTr": "Başlangıçta görüşmeci beklenmedik sorular sorduğu için oldukça kaygılı hissettim. Sonunda yavaşladım, nefes aldım ve geçmiş işimden somut örnekler verdim."
+        }
+      ]
+    }
+  ]
+}

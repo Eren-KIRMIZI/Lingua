@@ -1,0 +1,125 @@
+/* ---------- onboarding ---------- */
+.onboard {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: calc(1.8rem + var(--sat)) 1.4rem calc(1.6rem + env(safe-area-inset-bottom, 0px));
+}
+
+.onboard-logo {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 1rem;
+  background: var(--primary);
+  color: var(--on-primary);
+  display: grid;
+  place-items: center;
+}
+
+.onboard-step {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-3);
+  text-transform: uppercase;
+  margin-top: 1.5rem;
+}
+
+.onboard-title {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-top: 0.5rem;
+  line-height: 1.22;
+}
+
+.onboard-desc {
+  font-size: 0.88rem;
+  color: var(--text-2);
+  line-height: 1.6;
+  margin-top: 0.6rem;
+}
+
+.onboard-body {
+  flex: 1;
+  margin-top: 1.4rem;
+}
+
+.onboard-dots {
+  display: flex;
+  gap: 0.4rem;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+.onboard-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--border);
+  transition: all 0.2s ease;
+}
+
+.onboard-dot.on {
+  width: 1.4rem;
+  background: var(--primary);
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  padding: 0.95rem 1.1rem;
+  border-radius: var(--r-lg);
+  margin-bottom: 0.6rem;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  font-size: 0.94rem;
+  font-weight: 700;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+
+.lang-option.on {
+  border-color: var(--primary);
+  background: var(--tint);
+}
+
+.lang-option .flag {
+  font-size: 1.35rem;
+}
+
+.lang-option .check {
+  margin-left: auto;
+  color: var(--primary);
+}
+
+.goal-big {
+  text-align: center;
+  padding: 1.4rem 0;
+}
+
+.goal-big .n {
+  font-family: var(--font-serif);
+  font-size: 3.4rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: -0.03em;
+}
+
+.goal-big .l {
+  font-size: 0.85rem;
+  color: var(--text-2);
+  font-weight: 600;
+}
+
+.goal-presets {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}

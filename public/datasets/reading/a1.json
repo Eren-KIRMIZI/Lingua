@@ -1,0 +1,110 @@
+{
+  "level": "A1",
+  "texts": [
+    {
+      "id": "read-a1-01",
+      "level": "A1",
+      "title": "A day in the countryside",
+      "titleTr": "Kırda bir gün",
+      "topic": "daily life",
+      "minutes": 2,
+      "paragraphs": [
+        "Every morning, Emma walks through the countryside and visits her grandmother. She lives in a small house near a garden.",
+        "The garden has tomatoes, onions and flowers. Emma helps her grandmother in the morning and reads a book in the afternoon."
+      ],
+      "translations": [
+        "Her sabah Emma kırsal bölgede yürür ve büyükannesini ziyaret eder. Büyükannesi bir bahçenin yakınındaki küçük bir evde yaşar.",
+        "Bahçede domatesler, soğanlar ve çiçekler var. Emma sabahları büyükannesine yardım eder, öğleden sonra bir kitap okur."
+      ],
+      "focusWords": [
+        "walk",
+        "grandmother",
+        "garden",
+        "house",
+        "book",
+        "morning"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a1-present",
+        "gram-prep-a1-time-place"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Emma öğleden sonra ne yapar?",
+          "optionsTr": [
+            "Kitap okur.",
+            "Domates satın alır.",
+            "Trenle şehre gider."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"reads a book in the afternoon\" ifadesi öğleden sonraki eylemi anlatır."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Büyükannesi nerede oturuyor?",
+          "optionsTr": [
+            "Bir otelde.",
+            "Bir bahçenin yakınındaki küçük evde.",
+            "Bir okulda."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"a small house near a garden\" ifadesi yeri belirtir."
+        }
+      ]
+    },
+    {
+      "id": "read-a1-02",
+      "level": "A1",
+      "title": "At the station",
+      "titleTr": "İstasyonda",
+      "topic": "travel",
+      "minutes": 2,
+      "paragraphs": [
+        "Tom is at the station with his ticket. The train to London is at ten o’clock. He has a small bag and a cup of coffee.",
+        "His friend is on the platform. They talk about the weather and the journey. Then the train arrives and they say goodbye."
+      ],
+      "translations": [
+        "Tom biletle birlikte istasyonda. Londra’ya giden tren saat onda. Elinde küçük bir çanta ve bir fincan kahve var.",
+        "Arkadaşı peronda. Hava ve yolculuk hakkında konuşuyorlar. Sonra tren gelir ve vedalaşırlar."
+      ],
+      "focusWords": [
+        "station",
+        "ticket",
+        "train",
+        "bag",
+        "coffee",
+        "friend",
+        "journey"
+      ],
+      "focusGrammar": [
+        "gram-tobe-a1",
+        "gram-prep-a1-time-place"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Tren saat kaçta?",
+          "optionsTr": [
+            "Saat sekizde.",
+            "Saat onda.",
+            "Saat ikide."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"at ten o’clock\" zamanı belirtir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Tom arkadaşıyla ne hakkında konuşuyor?",
+          "optionsTr": [
+            "Hava ve yolculuk.",
+            "Yemek ve fiyatlar.",
+            "Kitap ve müzik."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"talk about the weather and the journey\" cümlesi konuyu verir."
+        }
+      ]
+    }
+  ]
+}

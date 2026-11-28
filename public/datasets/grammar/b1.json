@@ -1,0 +1,778 @@
+{
+  "level": "B1",
+  "lessons": [
+    {
+      "id": "gram-verbs-b1",
+      "category": "verbsAuxiliaries",
+      "level": "B1",
+      "title": "Gerund (-ing) vs Infinitive (to + V1)",
+      "titleTr": "İsim-Fiil (-ing) ve Mastar (to + fiil) Kullanımı",
+      "summaryTr": "İki fiil yan yana geldiğinde ikinci fiilin -ing mi yoksa to + V1 mi alacağını bilmek akıcı cümle kurmanın temelidir.",
+      "formula": "enjoy / avoid / mind / suggest + V-ing | decide / afford / promise / expect + to V1",
+      "rulesTr": [
+        "avoid, enjoy, suggest, consider, mind, keep, finish fiillerinden sonra gelen fiil -ing alır: avoid making mistakes.",
+        "decide, afford, expect, manage, promise, refuse, hope fiillerinden sonra to + V1 gelir: manage to finish.",
+        "Edatlardan (in, on, at, about, for, without, look forward to) sonra fiil DAİMA -ing alır: look forward to meeting you.",
+        "remember / stop / try gibi fiillerde anlam değişir: stop smoking (sigarayı bırakmak) vs stop to smoke (sigara içmek için durmak)."
+      ],
+      "examples": [
+        {
+          "en": "I look forward to working with your team.",
+          "tr": "Ekibinizle çalışmayı dört gözle bekliyorum.",
+          "highlight": "to working",
+          "explanationTr": "“look forward to” kalıbındaki “to” edattır, bu yüzden fiil -ing alır."
+        },
+        {
+          "en": "We managed to solve the bug before deployment.",
+          "tr": "Canlıya almadan önce hatayı çözmeyi başardık.",
+          "highlight": "managed to solve",
+          "explanationTr": "“manage” fiili doğrudan “to + V1” mastar yapısı alır."
+        },
+        {
+          "en": "She suggested reviewing the contract once more.",
+          "tr": "Sözleşmeyi bir kez daha gözden geçirmeyi önerdi.",
+          "highlight": "suggested reviewing",
+          "explanationTr": "“suggest” ardından gerund (-ing) alır, asla “to review” almaz."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I look forward to hear from you.",
+          "right": "I look forward to hearing from you.",
+          "whyTr": "Buradaki “to” mastar değil edattır; bu nedenle ardından fiil -ing alır."
+        },
+        {
+          "wrong": "She suggested to go by train.",
+          "right": "She suggested going by train.",
+          "whyTr": "“suggest” doğrudan to-infinitive almaz; V-ing veya that-clause alır."
+        }
+      ],
+      "wordConnections": [
+        "avoid",
+        "afford",
+        "manage",
+        "look forward to",
+        "suggest"
+      ],
+      "quiz": [
+        {
+          "prompt": "He avoided ___ any promises before checking the budget.",
+          "options": [
+            "to make",
+            "making",
+            "make",
+            "made"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“avoid” fiili kendisinden sonra daima Gerund (-ing) alır."
+        },
+        {
+          "prompt": "I am really looking forward to ___ you next Monday.",
+          "options": [
+            "meet",
+            "to meet",
+            "meeting",
+            "met"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "“look forward to” kalıbındaki “to” bir edat olduğu için fiil -ing alır."
+        }
+      ]
+    },
+    {
+      "id": "gram-tenses-b1-perfect",
+      "category": "tenses",
+      "level": "B1",
+      "title": "Present Perfect vs Past Simple",
+      "titleTr": "Present Perfect (have/has + V3) ile Past Simple Ayrımı",
+      "summaryTr": "Türkçede ikisi de “-di” ile çevrilebildiği için A2’den B1’e geçişin en kritik konusudur. Zamanın bitip bitmediğine bakılır.",
+      "formula": "have/has + V3 (etkisi şimdiye uzanan / belirsiz zaman) vs V2 (bitmiş geçmiş zaman)",
+      "rulesTr": [
+        "Zaman belirtilmemiş yaşam deneyimleri (ever, never), henüz yeni olmuş olaylar (just, already, yet) ve geçmişte başlayıp hâlâ süren durumlar (for, since) için Present Perfect kullanılır.",
+        "Bitmiş bir zaman zarfı varsa (yesterday, two days ago, in 2020, last year) DAİMA Past Simple kullanılır.",
+        "“for” süre uzunluğu (for 3 years), “since” başlangıç noktası (since 2023) bildirir."
+      ],
+      "examples": [
+        {
+          "en": "I have worked here since 2022.",
+          "tr": "2022’den beri burada çalışıyorum.",
+          "highlight": "have worked ... since",
+          "explanationTr": "2022’de başlayıp bugün de devam ettiği için Present Perfect + since kullanılır."
+        },
+        {
+          "en": "I joined this company in 2022.",
+          "tr": "Bu şirkete 2022’de katıldım.",
+          "highlight": "joined ... in 2022",
+          "explanationTr": "“in 2022” geçmişte kapanmış net bir tarih olduğundan Past Simple gerekir."
+        },
+        {
+          "en": "Have you deployed the update yet?",
+          "tr": "Güncellemeyi henüz canlıya aldın mı?",
+          "highlight": "Have ... deployed ... yet",
+          "explanationTr": "Şu ana kadar gerçekleşip gerçekleşmediğini sorarken “yet” ile Present Perfect kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have seen him yesterday.",
+          "right": "I saw him yesterday.",
+          "whyTr": "“yesterday” geçmişte bitmiş kesin bir zaman olduğu için Present Perfect kullanılmaz."
+        },
+        {
+          "wrong": "I am living here since five years.",
+          "right": "I have lived / have been living here for five years.",
+          "whyTr": "Geçmişten bugüne süren sürelerde Present Simple/Continuous değil Perfect ve “for” kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "achieve",
+        "experience",
+        "deploy",
+        "improve"
+      ],
+      "quiz": [
+        {
+          "prompt": "She ___ three interviews last week, and she ___ an offer yet.",
+          "options": [
+            "has had / didn’t get",
+            "had / hasn’t received",
+            "has / hasn’t received",
+            "had / didn’t received"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“last week” için Past Simple (had), “yet” ile bugüne uzanan durum için Present Perfect (hasn’t received) kullanılır."
+        },
+        {
+          "prompt": "We have collaborated with this client ___ nearly four years.",
+          "options": [
+            "since",
+            "for",
+            "during",
+            "from"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“four years” bir süre uzunluğu belirttiği için “since” değil “for” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-modals-b1",
+      "category": "modals",
+      "level": "B1",
+      "title": "Obligation, Advice & Possibility: must, have to, should, might",
+      "titleTr": "Zorunluluk, Tavsiye ve Olasılık Kipleri",
+      "summaryTr": "“mustn’t” ile “don’t have to” arasındaki büyük anlam farkını öğrenmek iş ve günlük konuşmada hayati önem taşır.",
+      "formula": "Subject + modal + V1 (yalın fiil, to yok, -s yok)",
+      "rulesTr": [
+        "mustn’t = YASAKTIR (yapmamalısın). don’t have to = GEREKLİ DEĞİLDİR (istersen yaparsın, zorunlu değil).",
+        "should / ought to = Tavsiye ve beklenti bildirir.",
+        "may / might / could = Olasılık bildirir (belki olur)."
+      ],
+      "examples": [
+        {
+          "en": "You mustn’t share API keys in public repositories.",
+          "tr": "Herkese açık depolarda API anahtarlarını kesinlikle paylaşmamalısın.",
+          "highlight": "mustn’t share",
+          "explanationTr": "Güvenlik açısından kesin yasak bildirdiği için “mustn’t” kullanılır."
+        },
+        {
+          "en": "You don’t have to wear a suit to the office.",
+          "tr": "Ofise takım elbise giymek zorunda değilsin.",
+          "highlight": "don’t have to wear",
+          "explanationTr": "Zorunluluk olmadığını, tercihe bağlı olduğunu gösterir."
+        },
+        {
+          "en": "We might need to extend the deadline if QA finds more issues.",
+          "tr": "QA daha fazla hata bulursa teslim tarihini uzatmamız gerekebilir.",
+          "highlight": "might need",
+          "explanationTr": "Kesin olmayan gelecek olasılığı için “might” kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "You must to confirm your email.",
+          "right": "You must confirm your email.",
+          "whyTr": "Modal fiillerden sonra “to” gelmez (ought to hariç)."
+        },
+        {
+          "wrong": "Tomorrow is Sunday, so I mustn’t wake up early.",
+          "right": "Tomorrow is Sunday, so I don’t have to wake up early.",
+          "whyTr": "Zorunlu olmamak için “mustn’t” (yasak) değil “don’t have to” kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "confirm",
+        "prioritize",
+        "verify"
+      ],
+      "quiz": [
+        {
+          "prompt": "Entry is free for students, so you ___ buy a ticket.",
+          "options": [
+            "mustn’t",
+            "don’t have to",
+            "shouldn’t to",
+            "can’t"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Bilet almak yasak değil, sadece zorunlu olmadığı için “don’t have to” kullanılır."
+        },
+        {
+          "prompt": "Visitors ___ smoke anywhere inside the hospital building.",
+          "options": [
+            "don’t have to",
+            "mustn’t",
+            "might not",
+            "needn’t"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Hastane içinde sigara içmek kesin yasak olduğu için “mustn’t” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-questions-b1",
+      "category": "sentenceForms",
+      "level": "B1",
+      "title": "Direct vs Indirect Questions (Polite English)",
+      "titleTr": "Doğrudan ve Dolaylı (Nazik) Soru Cümleleri",
+      "summaryTr": "Yurt dışında resmî kurumlarda veya iş görüşmelerinde kibar soru sormanın anahtarı: Do you know / Could you tell me...",
+      "formula": "Could you tell me + Question Word + Subject + Verb? (Düz cümle sırası!)",
+      "rulesTr": [
+        "Dolaylı sorularda (Could you tell me..., Do you know..., I wonder...) ilk kısımdan sonra soru sırası DEĞİL, düz cümle sırası (Özne + Fiil) gelir ve do/does/did düşer.",
+        "Evet/Hayır sorularını dolaylı yaparken “if” veya “whether” eklenir: Do you know if the office is open?",
+        "“I wonder / I was wondering if...” kalıbı özellikle resmî taleplerde çok kibar bir açılıştır."
+      ],
+      "examples": [
+        {
+          "en": "Could you tell me where the HR office is?",
+          "tr": "İK ofisinin nerede olduğunu söyleyebilir misiniz?",
+          "highlight": "where the HR office is",
+          "explanationTr": "“is the HR office” değil, özne (the HR office) + fiil (is) düz cümle sırasıyla gelir."
+        },
+        {
+          "en": "Do you know whether the train has arrived yet?",
+          "tr": "Trenin henüz gelip gelmediğini biliyor musun?",
+          "highlight": "whether the train has arrived",
+          "explanationTr": "Evet/Hayır sorusu “whether/if” ile dolaylı soruya dönüştürülür."
+        },
+        {
+          "en": "I was wondering if you could send me the updated contract.",
+          "tr": "Güncellenmiş sözleşmeyi bana gönderip gönderemeyeceğinizi merak ediyordum.",
+          "highlight": "if you could send",
+          "explanationTr": "“I was wondering if...” dolaylı talepler için en kibar kalıplardan biridir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Could you tell me where is the station?",
+          "right": "Could you tell me where the station is?",
+          "whyTr": "Dolaylı sorularda fiil öznenin önüne geçmez; düz cümle sırası kullanılır."
+        },
+        {
+          "wrong": "Do you know what time does the bank open?",
+          "right": "Do you know what time the bank opens?",
+          "whyTr": "Dolaylı soruda “does” düşer ve geniş zaman -s takısı fiile eklenir."
+        }
+      ],
+      "wordConnections": [
+        "station",
+        "available",
+        "clarify"
+      ],
+      "quiz": [
+        {
+          "prompt": "Excuse me, do you happen to know what time ___?",
+          "options": [
+            "does the pharmacy close",
+            "closes the pharmacy",
+            "the pharmacy closes",
+            "is the pharmacy closing"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "“do you know” ile başlayan dolaylı soruda yardımcı fiil “does” düşer ve Özne + Fiil sırası kullanılır."
+        },
+        {
+          "prompt": "Could you let me know ___ this position is still open?",
+          "options": [
+            "that",
+            "whether",
+            "what",
+            "which"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Evet/Hayır anlamındaki dolaylı sorularda “if” veya “whether” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-passive-b1-b2",
+      "category": "passiveCausative",
+      "level": "B1",
+      "title": "Passive Voice & Causatives (have something done)",
+      "titleTr": "Edilgen Çatı (Passive) ve Ettirgen Yapı",
+      "summaryTr": "İşi yapan değil yapılan iş önemli olduğunda Passive Voice; bir işi başkasına yaptırdığımızda ise Causative kullanılır.",
+      "formula": "Passive: be (zamana göre) + V3 | Causative: have/get + object + V3",
+      "rulesTr": [
+        "Akademik yazıda, haberlerde ve teknik raporlarda Passive Voice çok yaygındır: The bug was fixed. All data is encrypted.",
+        "İşi kendin değil bir uzmana/başkasına yaptırıyorsan: I had my laptop repaired (Dizüstü bilgisayarımı tamir ettirdim).",
+        "Eylemi kimin yaptığını belirtmek gerekirse cümlenin sonuna “by + kişi/sistem” eklenir."
+      ],
+      "examples": [
+        {
+          "en": "All passwords must be encrypted before being stored.",
+          "tr": "Tüm şifreler saklanmadan önce şifrelenmelidir.",
+          "highlight": "must be encrypted",
+          "explanationTr": "Modal sonrası edilgen yapı “modal + be + V3” biçiminde kurulur."
+        },
+        {
+          "en": "We need to have the contract translated officially.",
+          "tr": "Sözleşmeyi resmî olarak tercüme ettirmemiz gerekiyor.",
+          "highlight": "have the contract translated",
+          "explanationTr": "İşi başka bir uzmana yaptırma anlamında Causative (have + nesne + V3) kullanılır."
+        },
+        {
+          "en": "The legacy endpoint was deprecated by the platform team last month.",
+          "tr": "Eski uç nokta geçen ay platform ekibi tarafından kullanımdan kaldırıldı.",
+          "highlight": "was deprecated by",
+          "explanationTr": "Geçmiş zaman edilgen yapıda “was/were + V3” kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The update deployed yesterday.",
+          "right": "The update was deployed yesterday.",
+          "whyTr": "Güncelleme kendi kendine yayınlanmadığı için edilgen (was deployed) olmalıdır."
+        },
+        {
+          "wrong": "I repaired my hair at the barber.",
+          "right": "I had my hair cut at the barber.",
+          "whyTr": "Başkasına yaptırılan işlerde etken fiil yerine “have + nesne + V3” kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "verify",
+        "deploy",
+        "deprecated"
+      ],
+      "quiz": [
+        {
+          "prompt": "Every pull request ___ by at least two engineers before merging.",
+          "options": [
+            "reviews",
+            "is reviewed",
+            "has reviewed",
+            "reviewing"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Pull request kendi incelemez, incelenir; bu yüzden Present Simple Passive (is reviewed) gerekir."
+        },
+        {
+          "prompt": "We are going to ___ our office network ___ over the weekend.",
+          "options": [
+            "have / upgrade",
+            "have / upgraded",
+            "make / upgraded",
+            "be / upgrading"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Ağı bir uzmana yükselttirme anlamında “have + nesne + V3” (have ... upgraded) kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-used-to-b1",
+      "category": "tenses",
+      "level": "B1",
+      "title": "Used to vs Be used to vs Get used to",
+      "titleTr": "Eskiden Yapardım (used to) vs Alışkın Olmak (be/get used to)",
+      "summaryTr": "Türk öğrencilerin en çok karıştırdığı üçlü: geçmişteki alışkanlıklar ('used to + V1') ile şu an bir duruma alışkın olmak / alışmak ('be/get used to + -ing / isim') arasındaki hayati fark.",
+      "formula": "Geçmiş alışkanlık: Subject + used to + V1 | Alışkın olmak (durum): Subject + am/is/are used to + Noun / V-ing | Alışmak (süreç): Subject + get used to + Noun / V-ing",
+      "rulesTr": [
+        "'used to + V1' yalnızca geçmişte düzenli yapılan ama artık yapılmayan eylemler veya durumlar için kullanılır ('I used to live in Izmir'). Şimdiki zamanı yoktur!",
+        "'used to' yapısının olumsuzu 'didn't use to + V1', sorusu ise 'Did you use to + V1?' şeklindedir (did geldiği için 'd' harfi düşer).",
+        "'be used to + İSİM / V-ing' = bir şeye alışkın olmak ('I am used to waking up early'). Buradaki 'to' mastar değil EDATTIR, bu yüzden ardından DAİMA isim veya -ing gelir!",
+        "'get used to + İSİM / V-ing' = yeni bir şeye alışma sürecini anlatır ('It takes time to get used to living abroad')."
+      ],
+      "examples": [
+        {
+          "en": "I used to drink five cups of coffee a day, but now I only drink one.",
+          "tr": "Eskiden günde beş fincan kahve içerdim ama şimdi sadece bir tane içiyorum.",
+          "highlight": "used to drink",
+          "explanationTr": "Artık geçerli olmayan geçmiş alışkanlık: 'used to + V1'."
+        },
+        {
+          "en": "After six months in London, she is used to driving on the left.",
+          "tr": "Londra'daki altı ayın ardından soldan araba sürmeye artık alışkın.",
+          "highlight": "is used to driving",
+          "explanationTr": "'be used to' ardından fiil geldiği için '-ing' aldı: 'driving'."
+        },
+        {
+          "en": "It took me a few weeks to get used to working remotely.",
+          "tr": "Uzaktan çalışmaya alışmam birkaç hafta sürdü.",
+          "highlight": "get used to working",
+          "explanationTr": "Alışma süreci: 'get used to + V-ing'."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I use to go to the gym every Friday now.",
+          "right": "I usually go to the gym every Friday now.",
+          "whyTr": "'used to' sadece GEÇMİŞ zaman içindir; şimdiki alışkanlıklar için 'usually' + Present Simple kullanılır."
+        },
+        {
+          "wrong": "I am used to wake up at 6 a.m.",
+          "right": "I am used to waking up at 6 a.m.",
+          "whyTr": "'am/is/are used to' kalıbında 'to' edat olduğu için arkasından V1 değil '-ing' gelir!"
+        },
+        {
+          "wrong": "Did you used to play football?",
+          "right": "Did you use to play football?",
+          "whyTr": "Soruda 'Did' bulunduğu için 'used' değil yalın 'use' yazılır."
+        }
+      ],
+      "wordConnections": [
+        "habit",
+        "adapt",
+        "usually",
+        "experience"
+      ],
+      "quiz": [
+        {
+          "prompt": "Don't worry about the noise — you will soon ___ living near the station.",
+          "options": [
+            "used to",
+            "be use to",
+            "get used to",
+            "use to"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Gelecekteki alışma süreci + V-ing ('living') -> 'get used to'."
+        },
+        {
+          "prompt": "When I was a student, I ___ stay up late studying before exams.",
+          "options": [
+            "am used to",
+            "used to",
+            "get used to",
+            "was used"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "'stay' yalın fiil (V1) ve geçmiş alışkanlık olduğu için -> 'used to'."
+        }
+      ]
+    },
+    {
+      "id": "gram-relative-b1",
+      "category": "complexStructures",
+      "level": "B1",
+      "title": "Defining Relative Clauses (who, which, that, where)",
+      "titleTr": "Tanımlayıcı İlgi Cümleleri (who, which, that, where)",
+      "summaryTr": "İki kısa cümleyi tek bir akıcı cümlede birleştirerek bir ismi veya yeri net biçimde tanımlamayı sağlar.",
+      "formula": "[Noun] + who (kişi) / which (nesne) / that (kişi veya nesne) / where (yer) + [Clause]",
+      "rulesTr": [
+        "Kişileri tanımlarken \"who\" veya \"that\" kullanılır: The colleague who helped me works in Berlin.",
+        "Nesneleri ve kavramları tanımlarken \"which\" veya \"that\" kullanılır: The app that tracks mistakes saves time.",
+        "Yer isimlerinden sonra \"içinde/orada\" anlamı varsa \"where\" gelir: The café where we met closed down.",
+        "Relative pronoun cümlenin nesnesi konumundaysa gündelik İngilizcede atılabilir: The book (that) I lent you."
+      ],
+      "examples": [
+        {
+          "en": "The engineer who fixed the bug left an insightful note.",
+          "tr": "Hatayı düzelten mühendis aydınlatıcı bir not bıraktı.",
+          "highlight": "who fixed",
+          "explanationTr": "Özneyi (\"engineer\") tanımlayan kişi zamiri olarak \"who\" kullanılmıştır."
+        },
+        {
+          "en": "This is the hotel where we stayed during the conference.",
+          "tr": "Konferans boyunca kaldığımız otel burası.",
+          "highlight": "where we stayed",
+          "explanationTr": "Otelin içinde konaklandığı için yer bildiren \"where\" seçilmiştir."
+        },
+        {
+          "en": "Words that carry Turkish trap notes stick much faster.",
+          "tr": "Türkçe tuzak notu taşıyan kelimeler çok daha hızlı akılda kalır.",
+          "highlight": "that carry",
+          "explanationTr": "Cansız/soyut özne (\"Words\") için \"that\" veya \"which\" kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The woman which called you left a message.",
+          "right": "The woman who called you left a message.",
+          "whyTr": "İnsanlar için \"which\" kullanılmaz; her zaman \"who\" veya \"that\" seçilir."
+        },
+        {
+          "wrong": "The city where I visited last spring was Prague.",
+          "right": "The city that/which I visited last spring was Prague.",
+          "whyTr": "\"visit\" fiili yer zarfı değil doğrudan nesne alır (\"visit a city\"); bu yüzden \"where\" yerine \"which/that\" kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "identify",
+        "describe",
+        "mention",
+        "insight",
+        "factor"
+      ],
+      "quiz": [
+        {
+          "prompt": "The candidate ___ answered every question calmly got the offer.",
+          "options": [
+            "which",
+            "who",
+            "where",
+            "what"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Kişi öznesi (\"The candidate\") için \"who\" kullanılır."
+        },
+        {
+          "prompt": "That is the quiet library ___ I prepare for all my interviews.",
+          "options": [
+            "which",
+            "who",
+            "where",
+            "whose"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "İçinde çalışma yapılan yeri belirttiği için \"where\" doğrudur."
+        }
+      ]
+    },
+    {
+      "id": "gram-reported-b1",
+      "category": "reportedSpeech",
+      "level": "B1",
+      "title": "Reported Speech Basics (say vs tell & Tense Shift)",
+      "titleTr": "Dolaylı Anlatım Temelleri (say / tell ve Zaman Kaydırma)",
+      "summaryTr": "Bir başkasının söylediğini kelimesi kelimesine aktarmadan kendi cümlemizle anlatma kuralları.",
+      "formula": "say (that) + clause | tell + [person] + (that) + clause (V1 -> V2, will -> would)",
+      "rulesTr": [
+        "\"say\" arkasına doğrudan kişi nesnesi almaz (\"She said she was ready\"); kişi varsa \"tell me/us\" kullanılır (\"She told me she was ready\").",
+        "Aktarım fiili geçmiş zamandaysa (said/told), aktarılan cümle bir derece geçmişe kayar: am/is -> was, work -> worked, will -> would, can -> could.",
+        "Emir ve ricalar \"told/asked + person + (not) to + V1\" yapısıyla aktarılır: He asked me to wait.",
+        "Zaman ve yer ifadeleri mantığa göre değişir: today -> that day, tomorrow -> the next day, here -> there."
+      ],
+      "examples": [
+        {
+          "en": "She told me that she worked remotely on Fridays.",
+          "tr": "Bana Cuma günleri uzaktan çalıştığını söyledi.",
+          "highlight": "told me ... worked",
+          "explanationTr": "Kişi (\"me\") bulunduğu için \"told\" kullanılmış ve \"work\" fiili \"worked\" olarak bir derece geçmişe kaydırılmıştır."
+        },
+        {
+          "en": "The manager said that the team would launch the update soon.",
+          "tr": "Yönetici ekibin güncellemeyi yakında yayımlayacağını söyledi.",
+          "highlight": "said ... would launch",
+          "explanationTr": "\"will launch\" ifadesi dolaylı anlatımda \"would launch\" biçimine döner."
+        },
+        {
+          "en": "The guard asked us not to take photos inside the hall.",
+          "tr": "Güvenlik görevlisi bizden salon içinde fotoğraf çekmememizi istedi.",
+          "highlight": "asked us not to",
+          "explanationTr": "Olumsuz rica/talimatlarda \"not to + V1\" kalıbı kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She said me that she was exhausted.",
+          "right": "She told me that she was exhausted.",
+          "whyTr": "\"say\" fiilinin hemen ardından kişi gelmez; kişi varsa \"tell\" seçilir (veya \"said to me\")."
+        },
+        {
+          "wrong": "He told that the train was delayed.",
+          "right": "He said that the train was delayed.",
+          "whyTr": "\"tell\" mutlaka bir kişi nesnesi ister (\"told us that...\"); kişi yoksa \"said\" kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "mention",
+        "confirm",
+        "explain",
+        "insist",
+        "assure"
+      ],
+      "quiz": [
+        {
+          "prompt": "Anna ___ everyone that the schedule had changed.",
+          "options": [
+            "said",
+            "told",
+            "spoke",
+            "talked"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Hemen ardından kişi (\"everyone\") geldiği için \"told\" kullanılır."
+        },
+        {
+          "prompt": "\"I will send the file tonight.\" -> He said he ___ send the file that night.",
+          "options": [
+            "will",
+            "would",
+            "can",
+            "is"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Dolaylı anlatımda \"will\" geçmişe kayarak \"would\" olur."
+        }
+      ]
+    },
+    {
+      "id": "gram-cond-b1-second",
+      "category": "conditionals",
+      "level": "B1",
+      "title": "Second Conditional (Imaginary Present & Future)",
+      "titleTr": "2. Tip Koşul Cümlesi (Hayali / Varsayımsal Durumlar)",
+      "summaryTr": "Şu an gerçek olmayan veya gerçekleşme olasılığı düşük hayali durumları ve sonuçlarını anlatır.",
+      "formula": "If + Subject + Past Simple (V2 / were), Subject + would / could / might + V1",
+      "rulesTr": [
+        "If yan cümlesinde Past Simple kullanılsa da anlam GEÇMİŞ DEĞİL, şimdiki veya gelecekteki hayali bir durumdur.",
+        "Resmî ve standart İngilizcede \"If I were you\" kalıbında tüm özneler için \"were\" tercih edilir (\"was\" gündelikte duyulsa da \"were\" en doğrusudur).",
+        "Sonuç cümlesinde kesinlik için \"would\", yetenek/olasılık için \"could\" veya \"might\" kullanılır.",
+        "Tavsiye verirken \"If I were you, I would...\" en doğal İngilizce kalıptır."
+      ],
+      "examples": [
+        {
+          "en": "If I lived closer to the office, I would cycle every day.",
+          "tr": "Ofise daha yakın yaşasaydım her gün bisikletle giderdim.",
+          "highlight": "If I lived ... would cycle",
+          "explanationTr": "Şu an yakın yaşamıyor; hayali bugünkü durum için If + V2, ana cümlede would + V1 kullanılır."
+        },
+        {
+          "en": "If I were you, I would review these ten words before bed.",
+          "tr": "Senin yerinde olsam uyumadan önce bu on kelimeyi tekrar ederdim.",
+          "highlight": "If I were you",
+          "explanationTr": "Varsayımsal tavsiye kalıbında I öznesiyle \"were\" kullanılır."
+        },
+        {
+          "en": "We could expand faster if we automated the boring checks.",
+          "tr": "Sıkıcı kontrolleri otomatikleştirseydik daha hızlı büyüyebilirdik.",
+          "highlight": "could expand ... automated",
+          "explanationTr": "\"could + V1\" hayali durumda \"yapabilirdik\" olasılığını verir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If I would have more time, I would learn Italian.",
+          "right": "If I had more time, I would learn Italian.",
+          "whyTr": "\"If\" yan cümlesinin içinde \"would\" kullanılmaz; orada Past Simple (\"had\") yer alır."
+        },
+        {
+          "wrong": "If I have a million dollars, I would buy a sailboat.",
+          "right": "If I had a million dollars, I would buy a sailboat.",
+          "whyTr": "Ana cümle \"would\" iken gerçek dışı koşul cümlesi Present (\"have\") değil Past (\"had\") olmalıdır."
+        }
+      ],
+      "wordConnections": [
+        "imagine",
+        "adapt",
+        "expand",
+        "opportunity",
+        "option"
+      ],
+      "quiz": [
+        {
+          "prompt": "If I ___ fluent in Japanese, I would work in Tokyo for a year.",
+          "options": [
+            "am",
+            "will be",
+            "were",
+            "would be"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "2. tip hayali koşul cümlesinde \"If I were...\" kullanılır."
+        },
+        {
+          "prompt": "What ___ you do if your flight were cancelled overnight?",
+          "options": [
+            "will",
+            "would",
+            "did",
+            "had"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Varsayımsal sonuç sorusu \"would + V1\" ile kurulur."
+        }
+      ]
+    },
+    {
+      "id": "gram-prepositions-b1",
+      "category": "prepositions",
+      "level": "B1",
+      "title": "Dependent Prepositions (Verb / Adjective + Preposition)",
+      "titleTr": "Kelimeye Bağlı Sabit Edatlar (interested in, depend on, accuse of)",
+      "summaryTr": "Türkçeden birebir çeviri yapıldığında en çok hata üretilen sabit fiil/sıfat + edat eşleşmeleri.",
+      "formula": "interested IN | depend ON | responsible FOR | capable OF | accuse sb OF",
+      "rulesTr": [
+        "Edatlar kelime ezberinden ayrı değil, kelimeyle birlikte bir bütün olarak öğrenilmelidir (\"depend on\", \"insist on\").",
+        "Bir edattan sonra fiil gelirse her zaman -ing alır: capable of solving, apologize for being late.",
+        "Türkçedeki \"-e/-a\" veya \"-den\" ekleri İngilizce edatla birebir eşleşmez: \"married to\" (ile evli), \"interested in\" (ilgili).",
+        "\"discuss\", \"approach\", \"enter\", \"marry\" gibi bazı fiiller Türkçenin aksine HİÇ edat almaz."
+      ],
+      "examples": [
+        {
+          "en": "Our success depends on consistent daily habits.",
+          "tr": "Başarımız istikrarlı günlük alışkanlıklara bağlıdır.",
+          "highlight": "depends on",
+          "explanationTr": "\"depend\" her zaman \"on\" (veya \"upon\") ile kullanılır."
+        },
+        {
+          "en": "She is responsible for reviewing all new B1 modules.",
+          "tr": "Tüm yeni B1 modüllerini incelemekten o sorumlu.",
+          "highlight": "responsible for reviewing",
+          "explanationTr": "\"responsible for\" + V-ing kalıbı görev alanını belirtir."
+        },
+        {
+          "en": "He apologized for arriving ten minutes after the call began.",
+          "tr": "Görüşme başladıktan on dakika sonra geldiği için özür diledi.",
+          "highlight": "apologized for arriving",
+          "explanationTr": "Sebep belirtirken \"apologize for + V-ing\" kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I am very interested at modern architecture.",
+          "right": "I am very interested in modern architecture.",
+          "whyTr": "\"interested\" sıfatı daima \"in\" edatıyla eşleşir, \"at\" veya \"with\" almaz."
+        },
+        {
+          "wrong": "She is capable to solve complex problems alone.",
+          "right": "She is capable of solving complex problems alone.",
+          "whyTr": "\"capable\" ardından \"to + V1\" değil \"of + V-ing\" alır."
+        }
+      ],
+      "wordConnections": [
+        "depend",
+        "accuse",
+        "capable",
+        "relevant",
+        "benefit"
+      ],
+      "quiz": [
+        {
+          "prompt": "Final delivery dates depend ___ customs clearance.",
+          "options": [
+            "from",
+            "of",
+            "on",
+            "with"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "\"depend\" fiili sabit olarak \"on\" edatıyla kullanılır."
+        },
+        {
+          "prompt": "Keep your comments relevant ___ the agenda item.",
+          "options": [
+            "with",
+            "to",
+            "about",
+            "at"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"relevant to something\" doğru eşleşmedir."
+        }
+      ]
+    }
+  ]
+}

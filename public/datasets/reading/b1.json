@@ -1,0 +1,111 @@
+{
+  "level": "B1",
+  "texts": [
+    {
+      "id": "read-b1-01",
+      "level": "B1",
+      "title": "A changing neighbourhood",
+      "titleTr": "Değişen bir mahalle",
+      "topic": "community",
+      "minutes": 4,
+      "paragraphs": [
+        "The neighbourhood has changed a lot in the last ten years. New families have moved in, and several old shops have become offices.",
+        "Residents say that the streets are cleaner now, but they also worry about rising rents. A community group has started a small garden where children learn about plants."
+      ],
+      "translations": [
+        "Mahalle son on yılda çok değişti. Yeni aileler taşındı ve birkaç eski dükkan ofise dönüştü.",
+        "Sakinler sokakların artık daha temiz olduğunu söylüyor, ancak artan kiralar konusunda endişeleniyorlar. Bir topluluk grubu, çocukların bitkileri öğrendiği küçük bir bahçe kurdu."
+      ],
+      "focusWords": [
+        "community",
+        "resident",
+        "rent",
+        "street",
+        "family",
+        "plant",
+        "change"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b1-perfect",
+        "gram-adj-adv-a2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Sakinlerin endişesi nedir?",
+          "optionsTr": [
+            "Artan kiralar.",
+            "Temiz sokaklar.",
+            "Yeni bahçe."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"worry about rising rents\" ifadesi endişeyi belirtir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Topluluk grubu ne yaptı?",
+          "optionsTr": [
+            "Ofis açtı.",
+            "Küçük bir bahçe kurdu.",
+            "Dükkatları kapattı."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"has started a small garden\" doğru cevaptır."
+        }
+      ]
+    },
+    {
+      "id": "read-b1-02",
+      "level": "B1",
+      "title": "Energy at home",
+      "titleTr": "Evde enerji",
+      "topic": "environment",
+      "minutes": 4,
+      "paragraphs": [
+        "Our family wanted to reduce energy costs, so we changed a few habits. We switched off the lights when we left a room and washed clothes in cold water.",
+        "The biggest difference came from the heating system. A technician checked the boiler and explained how to use less gas without feeling cold."
+      ],
+      "translations": [
+        "Ailemiz enerji maliyetlerini azaltmak istedi, bu yüzden birkaç alışkanlığımızı değiştirdik. Bir odadan çıkarken ışıkları kapatıyor ve çamaşırları soğuk suda yıkıyorduk.",
+        "En büyük fark ısıtma sisteminden geldi. Bir teknisyen kazanı kontrol etti ve üşümeden daha az gaz kullanmayı anlattı."
+      ],
+      "focusWords": [
+        "energy",
+        "cost",
+        "habit",
+        "light",
+        "heating",
+        "system",
+        "gas"
+      ],
+      "focusGrammar": [
+        "gram-cond-a2-first",
+        "gram-adj-adv-a2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "En büyük fark nereden geldi?",
+          "optionsTr": [
+            "Işıklardan.",
+            "Isıtma sisteminden.",
+            "Çamaşır makinesinden."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Metinde \"The biggest difference came from the heating system.\" deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Teknisyen ne yaptı?",
+          "optionsTr": [
+            "Kazanı kontrol etti.",
+            "Yeni bir ev aldı.",
+            "Işıkları değiştirdi."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"checked the boiler\" ifadesi teknisyenin işini anlatır."
+        }
+      ]
+    }
+  ]
+}

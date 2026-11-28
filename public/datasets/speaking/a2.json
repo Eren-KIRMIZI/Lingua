@@ -1,0 +1,552 @@
+{
+  "level": "A2",
+  "lessons": [
+    {
+      "id": "spk-daily-a2",
+      "category": "dailySituations",
+      "level": "A2",
+      "title": "Ordering Food & Shopping Polite Requests",
+      "titleTr": "Restoran, Kafe ve Alışverişte Nazik İstekler",
+      "contextTr": "Sipariş verirken, hesap isterken veya mağazada ürün değiştirirken “Can I have / Could I / I’d like” kalıplarını kullanma.",
+      "keyPhrases": [
+        {
+          "en": "Could I have an oat flat white, please?",
+          "tr": "Yulaf sütlü bir flat white alabilir miyim lütfen?",
+          "phonetic": "/kʊd aɪ hæv ən əʊt flæt waɪt pliːz/",
+          "register": "daily",
+          "tipTr": "“I want” yerine “Could I have / I’d like” çok daha kibardır."
+        },
+        {
+          "en": "Does this dish contain nuts?",
+          "tr": "Bu yemekte kuruyemiş var mı?",
+          "phonetic": "/dʌz ðɪs dɪʃ kənˈteɪn nʌts/",
+          "register": "daily",
+          "tipTr": null
+        },
+        {
+          "en": "Could we have the bill, please?",
+          "tr": "Hesabı alabilir miyiz lütfen?",
+          "phonetic": "/kʊd wiː hæv ðə bɪl pliːz/",
+          "register": "daily",
+          "tipTr": "ABD’de “bill” yerine çoğunlukla “check” kullanılır."
+        },
+        {
+          "en": "Do you have this in a medium size?",
+          "tr": "Bunun orta (M) bedeni var mı?",
+          "phonetic": "/duː juː hæv ðɪs ɪn ə ˈmiːdiəm saɪz/",
+          "register": "daily",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Server",
+          "role": "partner",
+          "en": "Are you ready to order, or do you need a few more minutes?",
+          "tr": "Sipariş vermeye hazır mısınız, yoksa birkaç dakika daha ister misiniz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I'm ready, thanks. I'd like the grilled salmon, please.",
+          "tr": "Hazırım, teşekkürler. Izgara somon almak istiyorum lütfen.",
+          "noteTr": "“I’d like” sipariş verirken en doğal kalıptır."
+        },
+        {
+          "speaker": "Server",
+          "role": "partner",
+          "en": "Sure. Would you like anything to drink with that?",
+          "tr": "Tabii. Yanında içecek bir şey ister misiniz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Just sparkling water with lemon, please. Also, could I pay by card later?",
+          "tr": "Sadece limonlu maden suyu lütfen. Ayrıca daha sonra kartla ödeyebilir miyim?",
+          "noteTr": "Ödeme yöntemlerinde “by card” veya “in cash” denir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Silent letters & polite rising intonation (Could / Would / Salmon)",
+        "ipa": "/kʊd/ · /ˈsæm.ən/",
+        "tipTr": "“could”, “would” ve “salmon” kelimelerindeki “l” harfi okunmaz.",
+        "words": [
+          "could",
+          "would",
+          "salmon",
+          "receipt"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Aldığın bir ürünü büyük bedenle değiştirmek ve fişini göstermek istediğini söyle.",
+          "sampleAnswerEn": "Excuse me, I bought this yesterday and I have the receipt. Could I exchange it for a larger size?",
+          "sampleAnswerTr": "Afedersiniz, bunu dün aldım ve fişim var. Daha büyük bir bedenle değiştirebilir miyim?"
+        },
+        {
+          "promptTr": "Garsondan hesabı ayrı ayrı (split) ödeyip ödeyemeyeceğinizi nazikçe sor.",
+          "sampleAnswerEn": "Excuse me, could we get the bill and split it by card, please?",
+          "sampleAnswerTr": "Afedersiniz, hesabı alıp kartla ayrı ayrı ödeyebilir miyiz lütfen?"
+        }
+      ]
+    },
+    {
+      "id": "spk-travel-a2",
+      "category": "travelHousing",
+      "level": "A2",
+      "title": "Airport, Hotel & Renting an Apartment",
+      "titleTr": "Seyahat, Otel ve Ev Kiralama Görüşmeleri",
+      "contextTr": "Uçuş gecikmesi, otel check-in ve yurt dışında ev kiralarken kira/depozito/fatura sorularını sorma.",
+      "keyPhrases": [
+        {
+          "en": "Does the monthly rent include utilities?",
+          "tr": "Aylık kiraya faturalar dâhil mi?",
+          "phonetic": "/dʌz ðə ˈmʌnθli rent ɪnˈkluːd juːˈtɪlətiz/",
+          "register": "daily",
+          "tipTr": "“utilities” elektrik, su, ısınma gibi temel giderleri kapsar."
+        },
+        {
+          "en": "When is the earliest I could move in?",
+          "tr": "En erken ne zaman taşınabilirim?",
+          "phonetic": "/wen ɪz ði ˈɜːliɪst aɪ kʊd muːv ɪn/",
+          "register": "daily",
+          "tipTr": null
+        },
+        {
+          "en": "My luggage did not arrive on the belt.",
+          "tr": "Bagajım bagaj bandına gelmedi.",
+          "phonetic": "/maɪ ˈlʌɡɪdʒ dɪd nɒt əˈraɪv ɒn ðə belt/",
+          "register": "daily",
+          "tipTr": "“luggage” sayılamayan isimdir; “my luggages” denmez."
+        },
+        {
+          "en": "Could you tell me which platform the train leaves from?",
+          "tr": "Trenin hangi perondan kalktığını söyleyebilir misiniz?",
+          "phonetic": "/kʊd juː tel miː wɪtʃ ˈplætfɔːm ðə treɪn liːvz frɒm/",
+          "register": "daily",
+          "tipTr": null
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Landlord",
+          "role": "partner",
+          "en": "Thanks for coming to view the apartment. What do you think?",
+          "tr": "Daireyi görmeye geldiğiniz için teşekkürler. Ne düşünüyorsunuz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "It is very bright and quiet. Does the rent include heating and water?",
+          "tr": "Çok aydınlık ve sakin. Kiraya ısınma ve su dâhil mi?",
+          "noteTr": null
+        },
+        {
+          "speaker": "Landlord",
+          "role": "partner",
+          "en": "Water is included, but electricity and internet are separate.",
+          "tr": "Su dâhil, ancak elektrik ve internet ayrı.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Got it. How much is the security deposit, and how long is the lease?",
+          "tr": "Anladım. Güvence depozitosu ne kadar ve kira sözleşmesi ne kadar süreli?",
+          "noteTr": "Kira kontratı için “lease” veya “rental agreement” kullanılır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Stress in compound travel/housing nouns",
+        "ipa": "/ˈlʌɡ.ɪdʒ/ · /dɪˈpɒz.ɪt/",
+        "tipTr": "“luggage” kelimesinde vurgu ilk hecededir; “deposit” kelimesinde ikinci hecededir.",
+        "words": [
+          "luggage",
+          "deposit",
+          "utilities",
+          "neighborhood"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Ev sahibine faturaları, depozitoyu ve taşınma tarihini sor.",
+          "sampleAnswerEn": "Could you clarify whether utilities are included, how much the deposit is, and when the lease starts?",
+          "sampleAnswerTr": "Faturaların dâhil olup olmadığını, depozitonun ne kadar olduğunu ve sözleşmenin ne zaman başladığını netleştirebilir misiniz?"
+        },
+        {
+          "promptTr": "Otel resepsiyonunda erken check-in ve kahvaltı saatlerini sor.",
+          "sampleAnswerEn": "Hi, I have a reservation under my name. Is early check-in available, and what time is breakfast served?",
+          "sampleAnswerTr": "Merhaba, adıma bir rezervasyon var. Erken giriş mümkün mü ve kahvaltı saat kaçta veriliyor?"
+        }
+      ]
+    },
+    {
+      "id": "spk-health-a2",
+      "category": "healthOfficial",
+      "level": "A2",
+      "title": "At the Pharmacy & Doctor's Clinic",
+      "titleTr": "Eczanede ve Klinikte",
+      "contextTr": "Eczanede ilaç alırken, randevu ayartırken veya sağlık şikayetini anlatırken gerekli günlük ifadeler.",
+      "keyPhrases": [
+        {
+          "en": "I have a sore throat and a slight fever since yesterday.",
+          "tr": "Dünden beri boğaz ağrım ve hafif ateşim var.",
+          "phonetic": "/aɪ hæv ə sɔː θrəʊt ənd ə slaɪt ˈfiːvər sɪns ˈjestədeɪ/",
+          "register": "daily",
+          "tipTr": "Şikayeti anlatmak için 'I have + belirti' en temel kalıptır."
+        },
+        {
+          "en": "Could I make an appointment with a doctor for tomorrow?",
+          "tr": "Yarın için doktorla randevu alabilir miyim?",
+          "phonetic": "/kʊd aɪ meɪk ən əˈpɔɪntmənt wɪð ə ˈdɒktər fɔː təˈmɒrəʊ/",
+          "register": "daily",
+          "tipTr": "'make an appointment' = randevu almak; 'book an appointment' de yaygın kullanılan bir alternatiftir."
+        },
+        {
+          "en": "Do I need a prescription for this medication?",
+          "tr": "Bu ilaç için reçete gerekli mi?",
+          "phonetic": "/duː aɪ niːd ə prɪˈskrɪpʃən fɔː ðɪs ˌmedɪˈkeɪʃən/",
+          "register": "daily",
+          "tipTr": "Eczanede reçetesiz ilaçlar 'over-the-counter' olarak geçer."
+        },
+        {
+          "en": "How often should I take this, and are there any side effects?",
+          "tr": "Bunu ne sıklıkla almalıyım ve yan etkisi var mı?",
+          "phonetic": "/haʊ ˈɒfən ʃʊd aɪ teɪk ðɪs ənd ɑː ðeə ˈsaɪd ɪˈfekts/",
+          "register": "daily",
+          "tipTr": "Doz sorusunda 'How often?' zarfına dikkat edin; 'How much?' değil."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Hello, I have a headache and I feel quite tired. Do you have something for that?",
+          "tr": "Merhaba, baş ağrım var ve oldukça yorgun hissediyorum. Bunun için bir şeyiniz var mı?",
+          "noteTr": "'Do you have something for...?' = Bu sorun için ürününüz var mı?"
+        },
+        {
+          "speaker": "Pharmacist",
+          "role": "partner",
+          "en": "Yes, we have paracetamol. Take one tablet every six hours. Do you have any allergies?",
+          "tr": "Evet, parasetamolümüz var. Her altı saatte bir tablet alın. Herhangi bir alerjiniz var mı?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "No, I don't. How many tablets should I take each day?",
+          "tr": "Hayır, yok. Günde kaç tablet almalıyım?",
+          "noteTr": "'each day' = every day; her ikisi de doğrudur."
+        },
+        {
+          "speaker": "Pharmacist",
+          "role": "partner",
+          "en": "Up to four tablets a day, but stop if you feel better. If the headache continues, see a doctor.",
+          "tr": "Günde en fazla dört tablet, ama kendinizi iyi hissederseniz durabilirsiniz. Baş ağrısı devam ederse doktora gidin.",
+          "noteTr": "'Up to' = en fazla, -e kadar."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "th sound + connected speech (sore throat / with a doctor)",
+        "ipa": "/θrəʊt/ · /ðɪs/ · /ˈdɒktər/",
+        "tipTr": "İngilizce 'th' Türkçede yoktur: dilini üst dişlerin arkasına koy. 'sore throat' /sɔː θrəʊt/ — iki ayrı sözcük ama bağlantılı söylenir.",
+        "words": [
+          "throat",
+          "through",
+          "this",
+          "that",
+          "breathe"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Eczacıya öksürük ve ateş şikayetini anlat ve reçetesiz ilaç olup olmadığını sor.",
+          "sampleAnswerEn": "Hi, I have a cough and a slight fever. Is there anything I can get without a prescription?",
+          "sampleAnswerTr": "Merhaba, öksürüğüm ve hafif ateşim var. Reçetesiz alabileceğim bir şey var mı?"
+        },
+        {
+          "promptTr": "Kliniği arayarak yarın için randevu al ve sabah saatini tercih ettiğini söyle.",
+          "sampleAnswerEn": "Hello, I would like to make an appointment for tomorrow if possible. I prefer a morning slot.",
+          "sampleAnswerTr": "Merhaba, mümkünse yarın için randevu almak istiyorum. Sabah saatlerini tercih ederim."
+        }
+      ]
+    },
+    {
+      "id": "spk-invitations-a2",
+      "category": "dailySituations",
+      "level": "A2",
+      "title": "Making Invitations & Weekend Plans",
+      "titleTr": "Davet Etme, Kabul Etme ve Kibar Reddetme",
+      "contextTr": "Arkadaşlarınla veya iş arkadaşlarınla hafta sonu planı yaparken öneri sunma, kabul etme ya da bahaneyle kibar reddetme.",
+      "keyPhrases": [
+        {
+          "en": "Are you free this Saturday afternoon?",
+          "tr": "Bu cumartesi öğleden sonra müsait misin?",
+          "phonetic": "/ɑː juː friː ðɪs ˈsætədeɪ ˌɑːftəˈnuːn/",
+          "register": "daily",
+          "tipTr": "Plan yapmaya başlamadan önce karşı tarafın uygunluğunu sormanın en doğal yoludur."
+        },
+        {
+          "en": "Would you like to join us for dinner?",
+          "tr": "Akşam yemeğinde bize katılmak ister misin?",
+          "phonetic": "/wʊd juː laɪk tə dʒɔɪn ʌs fə ˈdɪnər/",
+          "register": "daily",
+          "tipTr": "\"Do you want...?\" yerine \"Would you like to...?\" çok daha kibar bir davettir."
+        },
+        {
+          "en": "That sounds great — count me in!",
+          "tr": "Kulağa harika geliyor — beni de sayın / varım!",
+          "phonetic": "/ðæt saʊndz ɡreɪt kaʊnt miː ɪn/",
+          "register": "daily",
+          "tipTr": "\"Count me in!\" davet kabul etmede kullanılan çok canlı ve doğal bir ifadedir."
+        },
+        {
+          "en": "I’d love to, but I’m afraid I already have plans.",
+          "tr": "Çok isterdim ama korkarım zaten planım var.",
+          "phonetic": "/aɪd lʌv tuː bət aɪm əˈfreɪd aɪ ɔːlˈredi hæv plænz/",
+          "register": "daily",
+          "tipTr": "Kırıcı olmadan reddetmek için önce \"I’d love to, but...\" deyip kısa bir sebep eklenir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Mert",
+          "role": "partner",
+          "en": "Hey! Are you doing anything special this Sunday morning?",
+          "tr": "Selam! Bu pazar sabahı özel bir şey yapıyor musun?",
+          "noteTr": "Plan sormak için Present Continuous kullanılmış."
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Not really. Why do you ask?",
+          "tr": "Pek sayılmaz. Neden sordun?",
+          "noteTr": "\"Not really\" = Pek değil / pek bir şey yok."
+        },
+        {
+          "speaker": "Mert",
+          "role": "partner",
+          "en": "A few of us are going hiking in the forest. Would you like to join us?",
+          "tr": "Birkaçımız ormanda doğa yürüyüşüne gidiyoruz. Bize katılmak ister misin?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "That sounds wonderful! What time are we meeting, and what should I bring?",
+          "tr": "Kulağa harika geliyor! Saat kaçta buluşuyoruz ve yanımda ne getirmeliyim?",
+          "noteTr": "\"That sounds wonderful!\" ile olumlu tepki verilmiş."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Would you / Could you Linking (/wʊdʒuː/)",
+        "ipa": "/wʊdʒuː laɪk/ · /saʊndz ɡreɪt/",
+        "tipTr": "Akıcı konuşmada \"Would you\" iki ayrı kelime gibi değil, yumuşak şekilde \"wud-ju\" gibi bağlanır.",
+        "words": [
+          "invitation",
+          "available",
+          "weekend",
+          "together"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir arkadaşını cumartesi akşamı yeni açılan bir restorana veya konsere davet et.",
+          "sampleAnswerEn": "Are you free on Saturday evening? Would you like to come to a jazz concert with me?",
+          "sampleAnswerTr": "Cumartesi akşamı müsait misin? Benimle bir caz konserine gelmek ister misin?"
+        },
+        {
+          "promptTr": "Gelen bir daveti işin çıktığı için nazikçe reddet ve başka bir gün öner.",
+          "sampleAnswerEn": "I would love to come, but I’m afraid I have to finish a report tonight. How about Friday instead?",
+          "sampleAnswerTr": "Gelmeyi çok isterdim ama korkarım bu akşam bir raporu bitirmem gerekiyor. Onun yerine cumaya ne dersin?"
+        }
+      ]
+    },
+    {
+      "id": "spk-airport-a2",
+      "category": "travelHousing",
+      "level": "A2",
+      "title": "At the Airport: Check-in, Bag Drop & Gate",
+      "titleTr": "Havalimanında Check-in, Bagaj ve Biniş Kapısı",
+      "contextTr": "Havalimanında valiz teslimi, koltuk seçimi, aktarma ve uçuş gecikmesi sorularını rahatça yönetme.",
+      "keyPhrases": [
+        {
+          "en": "Could I have a window seat, if possible?",
+          "tr": "Mümkünse pencere kenarı bir koltuk alabilir miyim?",
+          "phonetic": "/kʊd aɪ hæv ə ˈwɪndəʊ siːt ɪf ˈpɒsəbəl/",
+          "register": "daily",
+          "tipTr": "\"window seat\" (cam kenarı) veya \"aisle seat\" (koridor kenarı — /aɪl/, s okunmaz!)."
+        },
+        {
+          "en": "Where do I drop off my luggage?",
+          "tr": "Bagajımı nereye teslim ediyorum?",
+          "phonetic": "/weər duː aɪ drɒp ɒf maɪ ˈlʌɡɪdʒ/",
+          "register": "daily",
+          "tipTr": "\"luggage\" sayılamazdır (\"luggages\" denmez)."
+        },
+        {
+          "en": "Which gate does the flight to Berlin leave from?",
+          "tr": "Berlin uçuşu hangi kapıdan kalkıyor?",
+          "phonetic": "/wɪtʃ ɡeɪt dʌz ðə flaɪt tə bɜːˈlɪn liːv frɒm/",
+          "register": "daily",
+          "tipTr": null
+        },
+        {
+          "en": "Excuse me, is my flight on time or delayed?",
+          "tr": "Afedersiniz, uçuşum zamanında mı yoksa rötarlı mı?",
+          "phonetic": "/ɪz maɪ flaɪt ɒn taɪm ɔː dɪˈleɪd/",
+          "register": "daily",
+          "tipTr": "\"on time\" = tam zamanında; \"delayed\" = gecikmeli / rötarlı."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Agent",
+          "role": "partner",
+          "en": "Good morning! May I see your passport and booking confirmation, please?",
+          "tr": "Günaydın! Pasaportunuzu ve rezervasyon onayınızı görebilir miyim lütfen?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Here you are. I have one suitcase to check in and this small backpack.",
+          "tr": "Buyurun. Bagaja vereceğim bir valizim ve bu küçük sırt çantam var.",
+          "noteTr": "\"Here you are\" = Buyurun (bir şey uzatırken standart kalıp)."
+        },
+        {
+          "speaker": "Agent",
+          "role": "partner",
+          "en": "Thank you. Put your suitcase on the scale, please. Window or aisle seat?",
+          "tr": "Teşekkürler. Lütfen valizinizi tartıya koyun. Cam kenarı mı koridor mu?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "A window seat, please. What time does boarding start at the gate?",
+          "tr": "Cam kenarı lütfen. Kapıda uçağa biniş saat kaçta başlıyor?",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Silent Letters in Travel Words (aisle / receipt / island)",
+        "ipa": "/aɪl/ · /ˈlʌɡɪdʒ/ · /ˈbɔːdɪŋ/",
+        "tipTr": "\"aisle\" (koridor) kelimesindeki \"s\" hiç okunmaz, tıpkı \"island\" gibi \"/aɪl/\" şeklinde telaffuz edilir.",
+        "words": [
+          "luggage",
+          "passport",
+          "flight",
+          "seat"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Check-in görevlisine pasaportunu uzatıp koridor kenarı bir koltuk istediğini söyle.",
+          "sampleAnswerEn": "Here is my passport. Could I have an aisle seat, please?",
+          "sampleAnswerTr": "Pasaportum burada. Koridor kenarı bir koltuk alabilir miyim lütfen?"
+        },
+        {
+          "promptTr": "Havalimanı görevlisine pasaport kontrolünden sonra 14 numaralı kapıya nasıl gideceğini sor.",
+          "sampleAnswerEn": "Excuse me, which way is gate fourteen after passport control?",
+          "sampleAnswerTr": "Afedersiniz, pasaport kontrolünden sonra 14 numaralı kapı ne tarafta?"
+        }
+      ]
+    },
+    {
+      "id": "spk-work-routine-a2",
+      "category": "workInterviews",
+      "level": "A2",
+      "title": "Talking About Your Job & Daily Work Routine",
+      "titleTr": "İşini ve Günlük Çalışma Düzenini Anlatma",
+      "contextTr": "Yeni tanıştığın kişilere veya küçük sohbetlerde ne iş yaptığını, ekibini ve günlük iş akışını anlatma.",
+      "keyPhrases": [
+        {
+          "en": "I work as a developer for a tech company.",
+          "tr": "Bir teknoloji şirketinde geliştirici olarak çalışıyorum.",
+          "phonetic": "/aɪ wɜːk æz ə dɪˈveləpər fər ə tek ˈkʌmpəni/",
+          "register": "daily",
+          "tipTr": "Meslek söylerken \"work as a/an + meslek\" yapısı kullanılır."
+        },
+        {
+          "en": "My main responsibility is building mobile features.",
+          "tr": "Ana sorumluluğum mobil özellikler geliştirmektir.",
+          "phonetic": "/maɪ meɪn rɪˌspɒnsəˈbɪləti ɪz ˈbɪldɪŋ/",
+          "register": "formal",
+          "tipTr": "\"is + V-ing\" ile işi tarif etmek oldukça profesyonel ve doğal duyulur."
+        },
+        {
+          "en": "We usually have a quick team meeting at nine.",
+          "tr": "Genellikle saat dokuzda hızlı bir ekip toplantısı yaparız.",
+          "phonetic": "/wiː ˈjuːʒuəli hæv ə kwɪk tiːm ˈmiːtɪŋ/",
+          "register": "daily",
+          "tipTr": null
+        },
+        {
+          "en": "I mostly work from home, but I go to the office twice a week.",
+          "tr": "Çoğunlukla evden çalışıyorum ama haftada iki kez ofise gidiyorum.",
+          "phonetic": "/aɪ ˈməʊstli wɜːk frəm həʊm/",
+          "register": "daily",
+          "tipTr": "\"evden çalışmak\" = \"work from home\" (\"work at home\" da anlaşılır ama \"work from home\" iş dünyasında standarttır)."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "role": "partner",
+          "en": "So, what kind of company do you work for?",
+          "tr": "Peki, nasıl bir şirkette çalışıyorsun?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I work for a small software company. We create mobile learning apps.",
+          "tr": "Küçük bir yazılım şirketinde çalışıyorum. Mobil öğrenme uygulamaları üretiyoruz.",
+          "noteTr": null
+        },
+        {
+          "speaker": "Claire",
+          "role": "partner",
+          "en": "That sounds really interesting! Do you work in a big team?",
+          "tr": "Kulağa gerçekten ilginç geliyor! Büyük bir ekipte mi çalışıyorsun?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Not too big — there are eight of us, and we share ideas every morning.",
+          "tr": "Çok büyük değil — sekiz kişiyiz ve her sabah fikir alışverişi yapıyoruz.",
+          "noteTr": "\"there are eight of us\" = sekiz kişiyiz."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Job & Office Word Stress (com-PA-ny vs MAN-a-ger vs re-spon-si-BIL-i-ty)",
+        "ipa": "/ˈkʌmpəni/ · /ˈmænɪdʒər/ · /ˈsæləri/",
+        "tipTr": "\"company\" ve \"salary\" kelimelerinde vurgu her zaman ilk hecededir.",
+        "words": [
+          "company",
+          "manager",
+          "salary",
+          "meeting"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Ne iş yaptığını, nerede çalıştığını ve günlük en önemli görevini 3 cümleyle anlat.",
+          "sampleAnswerEn": "I work as a software engineer in Istanbul. I work from home three days a week. My main job is designing user-friendly mobile features.",
+          "sampleAnswerTr": "İstanbul’da yazılım mühendisi olarak çalışıyorum. Haftada üç gün evden çalışıyorum. Ana görevim kullanıcı dostu mobil özellikler tasarlamak."
+        },
+        {
+          "promptTr": "Bir arkadaşına işini sevip sevmediğini ve iş saatlerinin nasıl olduğunu sor.",
+          "sampleAnswerEn": "Do you enjoy your new job, and what are your normal working hours?",
+          "sampleAnswerTr": "Yeni işinden memnun musun ve normal çalışma saatlerin nasıl?"
+        }
+      ]
+    }
+  ]
+}

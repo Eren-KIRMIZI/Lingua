@@ -1,0 +1,635 @@
+{
+  "level": "A1",
+  "lessons": [
+    {
+      "id": "gram-nouns-a1",
+      "category": "nounsArticles",
+      "level": "A1",
+      "title": "Articles: a, an, the & Zero Article",
+      "titleTr": "Belirli ve Belirsiz Tanımlıklar (a / an / the)",
+      "summaryTr": "Türkçede “bir” dışında artikel olmadığı için en sık hata yapılan konulardan biridir. Sesli harf değil sesli OKUNUŞ esas alınır.",
+      "formula": "a + ünsüz ses | an + ünlü ses | the + bilinen/tekil/çoğul belirli isim",
+      "rulesTr": [
+        "İlk kez bahsedilen sayılabilir tekil isimlerde “a/an” kullanılır: a book, an umbrella, an hour (h okunmaz), a university (/juː/ ünsüz sesiyle başlar).",
+        "Konuşan ve dinleyenin bildiği belirli bir şeyden veya dünyada tek olan şeylerden bahsederken “the” kullanılır: the sun, the door.",
+        "Genel anlamdaki çoğul ve sayılamayan isimlerde artikel kullanılmaz (Zero Article): Coffee is popular. Engineers solve problems."
+      ],
+      "examples": [
+        {
+          "en": "I bought a laptop yesterday. The laptop is very light.",
+          "tr": "Dün bir dizüstü bilgisayar aldım. Bilgisayar çok hafif.",
+          "highlight": "a laptop / The laptop",
+          "explanationTr": "İlk bahiste belirsiz olduğu için “a”, ikinci bahiste bilindiği için “the” gelir."
+        },
+        {
+          "en": "She waited for an hour outside the station.",
+          "tr": "İstasyonun dışında bir saat bekledi.",
+          "highlight": "an hour / the station",
+          "explanationTr": "“hour” /aʊər/ ünlü sesiyle başladığından “an” alır; istasyon ise bilinen belirli yerdir."
+        },
+        {
+          "en": "Water is essential for life.",
+          "tr": "Su yaşam için vazgeçilmezdir.",
+          "highlight": "Water (zero article)",
+          "explanationTr": "Genel anlamdaki sayılamayan isimlerin önünde tanımlık kullanılmaz."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I am software engineer.",
+          "right": "I am a software engineer.",
+          "whyTr": "Mesleklerden bahsederken tekil isimlerin önünde mutlaka a/an kullanılır."
+        },
+        {
+          "wrong": "It took a hour.",
+          "right": "It took an hour.",
+          "whyTr": "Harfe değil okunuşa bakılır: “hour” ünlü sesle (/aʊər/) başlar."
+        }
+      ],
+      "wordConnections": [
+        "appointment",
+        "engineer",
+        "station",
+        "water"
+      ],
+      "quiz": [
+        {
+          "prompt": "She has ___ honest face and ___ university degree.",
+          "options": [
+            "a / an",
+            "an / a",
+            "an / an",
+            "the / an"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“honest” kelimesinde h okunmadığı için “an”, “university” /y/ ünsüz sesiyle başladığı için “a” alır."
+        },
+        {
+          "prompt": "___ information you sent me was very helpful.",
+          "options": [
+            "An",
+            "A",
+            "The",
+            "— (boş)"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Gönderdiğin belirli bir bilgiden bahsedildiği için “The” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-tenses-a1-present",
+      "category": "tenses",
+      "level": "A1",
+      "title": "Present Simple vs Present Continuous",
+      "titleTr": "Geniş Zaman ve Şimdiki Zaman Farkı",
+      "summaryTr": "Alışkanlıklar ve genel doğrular (Present Simple) ile şu an veya geçici dönemde olanlar (Present Continuous) arasındaki ayrım.",
+      "formula": "Simple: S + V1(s) | Continuous: S + am/is/are + V-ing",
+      "rulesTr": [
+        "Present Simple: rutinler (every day, usually), genel gerçekler ve çalışma programları için kullanılır. He/she/it öznelerinde fiil -s alır.",
+        "Present Continuous: konuşma anında olanlar (right now) ve bu günlerde geçici olarak süren durumlar (this week, currently) için kullanılır.",
+        "know, believe, want, prefer, understand, own gibi durum fiilleri (stative verbs) genellikle -ing almaz."
+      ],
+      "examples": [
+        {
+          "en": "I usually commute by bus, but this week I am working from home.",
+          "tr": "Genellikle otobüsle işe giderim ama bu hafta evden çalışıyorum.",
+          "highlight": "usually commute / am working",
+          "explanationTr": "Rutin alışkanlıkta geniş zaman, bu haftaya özgü geçici durumda şimdiki zaman kullanılır."
+        },
+        {
+          "en": "Do you understand what the documentation means?",
+          "tr": "Dokümantasyonun ne demek istediğini anlıyor musun?",
+          "highlight": "understand (stative)",
+          "explanationTr": "“understand” zihinsel bir durum fiili olduğu için geniş zamanda sorulur."
+        },
+        {
+          "en": "The train departs at 08:15 every morning.",
+          "tr": "Tren her sabah 08.15’te hareket eder.",
+          "highlight": "departs",
+          "explanationTr": "Tarife ve sabit programlar için Present Simple kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I am knowing the answer.",
+          "right": "I know the answer.",
+          "whyTr": "“know” bir durum fiilidir, şimdiki zamanda -ing ile kullanılmaz."
+        },
+        {
+          "wrong": "She work in an office.",
+          "right": "She works in an office.",
+          "whyTr": "3. tekil şahısta olumlu cümlede -s takısı unutulmamalıdır."
+        }
+      ],
+      "wordConnections": [
+        "commute",
+        "understand",
+        "usually",
+        "schedule"
+      ],
+      "quiz": [
+        {
+          "prompt": "Right now, our engineers ___ the new server configuration.",
+          "options": [
+            "test",
+            "are testing",
+            "tests",
+            "testing"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“Right now” şu anda devam eden bir eylem bildirdiği için Present Continuous kullanılır."
+        },
+        {
+          "prompt": "My brother ___ coffee; he prefers herbal tea.",
+          "options": [
+            "isn’t liking",
+            "doesn’t like",
+            "don’t like",
+            "not like"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“like” durum fiilidir ve 3. tekil şahıs olumsuzda “doesn’t like” olur."
+        }
+      ]
+    },
+    {
+      "id": "gram-tobe-a1",
+      "category": "verbsAuxiliaries",
+      "level": "A1",
+      "title": "To Be: am / is / are",
+      "titleTr": "To Be Fiili: am / is / are (Türkçe'deki '-dır / -dir' yapısı)",
+      "summaryTr": "İngilizcenin en temel fiili: kim olduğunu, nasıl hissettiğini ve nerede olduğunu söylemek için kullanılır. Türkçe'de bu anlamda ayrı bir fiil yoktur; yerine '-dır/-dir' eki cümleye yapıştırılır.",
+      "formula": "I am · He/She/It is · You/We/They are | Olumlu: [Özne] + am/is/are | Olumsuz: [Özne] + am not / isn't / aren't | Soru: Am/Is/Are + [Özne]?",
+      "rulesTr": [
+        "Birinci tekil şahısla (I) yalnızca 'am' kullanılır; 'I is' veya 'I are' KESİNLİKLE YANLIŞTIR.",
+        "He, she, it ve tekil isimlerle daima 'is' gelir. You, we, they ve çoğul isimlerle 'are' kullanılır.",
+        "Olumsuzu 'am not / is not (isn't) / are not (aren't)' şeklindedir; 'I amn't' diye bir form yoktur.",
+        "Soru yaparken am/is/are öznenin ÖNÜNE geçer: 'You are ready.' → 'Are you ready?'",
+        "Türkçede 'Ben yorgunum' cümlesinde ayrı bir fiil yoktur; İngilizcede 'I am tired.' şeklinde 'am' zorunludur."
+      ],
+      "examples": [
+        {
+          "en": "I am a software engineer from Turkey.",
+          "tr": "Ben Türkiye'den bir yazılım mühendisiyim.",
+          "highlight": "I am",
+          "explanationTr": "Birinci tekil şahısla her zaman 'am' kullanılır."
+        },
+        {
+          "en": "The office is on the third floor.",
+          "tr": "Ofis üçüncü katta.",
+          "highlight": "office is",
+          "explanationTr": "Tekil isimle 'is' gelir; Türkçede '-da/-de' anlamı da 'is' ile kurulur."
+        },
+        {
+          "en": "Are you ready for the meeting?",
+          "tr": "Toplantı için hazır mısın?",
+          "highlight": "Are you",
+          "explanationTr": "Soru cümlesinde 'are' öne geçer; cevap 'Yes, I am.' veya 'No, I'm not.' olur."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I is happy to meet you.",
+          "right": "I am happy to meet you.",
+          "whyTr": "'I' ile yalnızca 'am' kullanılır."
+        },
+        {
+          "wrong": "She are my teacher.",
+          "right": "She is my teacher.",
+          "whyTr": "He/She/It → daima is."
+        },
+        {
+          "wrong": "They is at home.",
+          "right": "They are at home.",
+          "whyTr": "They → daima are."
+        }
+      ],
+      "wordConnections": [
+        "friend",
+        "teacher",
+        "student",
+        "work",
+        "school"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ your brother also a student?",
+          "options": [
+            "Am",
+            "Is",
+            "Are",
+            "Be"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "'your brother' = tekil 3. şahıs → 'is'."
+        },
+        {
+          "prompt": "We ___ not ready for the exam yet.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "'We' → 'are'; olumsuzda 'are not / aren't'."
+        }
+      ]
+    },
+    {
+      "id": "gram-pronouns-a1",
+      "category": "pronounsDeterminers",
+      "level": "A1",
+      "title": "Subject & Object Pronouns + Possessives",
+      "titleTr": "Kişi Zamirleri, Nesne Zamirleri ve İyelik Sıfatları",
+      "summaryTr": "İngilizce özne/nesne/iyelik zamirlerinin tamamı ve Türk öğrencilerin sık karıştırdığı he/she ayrımı.",
+      "formula": "Subject: I, you, he, she, it, we, they | Object: me, you, him, her, it, us, them | Possessive adjective: my, your, his, her, its, our, their | Possessive pronoun: mine, yours, his, hers, its, ours, theirs",
+      "rulesTr": [
+        "İngilizcede cansız nesneler için 'it' kullanılır; Türkçedeki 'o' kişi veya nesne fark etmeksizin kullanılırken İngilizcede kişi → he/she, nesne/hayvan → it ayrımı yapılır.",
+        "'He' erkek, 'she' kadın için kullanılır. Türkçe'de bu ayrım yoktur; bu yüzden Türk öğrenciler ikisini sıkça karıştırır.",
+        "Fiilden önce özne zamiri, fiilden sonra nesne zamiri gelir: 'She likes him.' (She: özne, him: nesne).",
+        "İyelik sıfatı ismin önünde gelir ve hiçbir zaman 'a/an/the' ile birlikte kullanılmaz: 'my a book' YANLIŞ → 'my book' DOĞRU.",
+        "'it's' (it is) ile 'its' (iyelik, apostrofsuz) karıştırılmamalıdır."
+      ],
+      "examples": [
+        {
+          "en": "She is my colleague and I work with her every day.",
+          "tr": "O benim meslektaşım ve onunla her gün çalışıyorum.",
+          "highlight": "She ... her",
+          "explanationTr": "Özne konumunda 'she', nesne konumunda 'her' kullanılır."
+        },
+        {
+          "en": "This is my phone. Where is yours?",
+          "tr": "Bu benim telefonum. Seninki nerede?",
+          "highlight": "my ... yours",
+          "explanationTr": "'my' iyelik sıfatıdır (isimden önce); 'yours' iyelik zamiridir (tek başına)."
+        },
+        {
+          "en": "The company updated its website last week.",
+          "tr": "Şirket geçen hafta web sitesini güncelledi.",
+          "highlight": "its website",
+          "explanationTr": "Cansız için iyelik: 'its' (apostrof yok!). 'It's' = 'it is'."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "My sister, he is a doctor.",
+          "right": "My sister, she is a doctor.",
+          "whyTr": "Türkçede 'o' hem erkek hem kadın; İngilizcede kadın için 'she', erkek için 'he' zorunludur."
+        },
+        {
+          "wrong": "I gave the book to she.",
+          "right": "I gave the book to her.",
+          "whyTr": "Edattan sonra nesne zamiri gelir: 'to her', 'for him', 'with us'."
+        },
+        {
+          "wrong": "It's tail is very long.",
+          "right": "Its tail is very long.",
+          "whyTr": "İyelik 'its' apostrof içermez; 'it's' = 'it is' anlamındadır."
+        }
+      ],
+      "wordConnections": [
+        "mother",
+        "father",
+        "friend",
+        "teacher",
+        "colleague"
+      ],
+      "quiz": [
+        {
+          "prompt": "I sent ___ an email but ___ did not reply.",
+          "options": [
+            "her / she",
+            "she / her",
+            "him / she",
+            "her / her"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Birinci boşluk nesne (sent ___ → her), ikinci boşluk özne (___ didn't reply → she)."
+        },
+        {
+          "prompt": "That bag is ___ — I bought it yesterday.",
+          "options": [
+            "my",
+            "mine",
+            "me",
+            "I"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İsimden sonra tek başına kullanılan iyelik zamiri 'mine' gerekir."
+        }
+      ]
+    },
+    {
+      "id": "gram-there-is-a1",
+      "category": "sentenceForms",
+      "level": "A1",
+      "title": "There is / There are & Basic Prepositions of Place",
+      "titleTr": "There is / There are ve Yer Bildiren Temel Edatlar",
+      "summaryTr": "Varlık ve yokluk ifade etmek için 'there is/are' ve yer anlatmak için 'in, on, at, next to, opposite' edatlarının doğru kullanımı.",
+      "formula": "Tekil/Sayılamaz: There is (a/an) ... | Çoğul: There are (some) ... | Olumsuz: There isn't / There aren't any ... | Soru: Is there a ...? / Are there any ...?",
+      "rulesTr": [
+        "'There is' tekil ve sayılamayan isimlerle, 'There are' çoğul isimlerle kullanılır.",
+        "'There are a book' YANLIŞ → 'There is a book' veya 'There are some books' DOĞRU.",
+        "Olumsuzda 'There isn't a ...' veya 'There aren't any ...' kalıbı kullanılır.",
+        "'on' düz yüzeyin üzerini (on the table), 'in' bir mekân/kap içini (in the room / in the bag), 'at' bir konum noktasını (at the airport / at the station) belirtir.",
+        "'next to' = yanında, 'opposite' = karşısında, 'between ... and ...' = arasında."
+      ],
+      "examples": [
+        {
+          "en": "There is a coffee shop next to the library.",
+          "tr": "Kütüphanenin yanında bir kafe var.",
+          "highlight": "There is ... next to",
+          "explanationTr": "Tekil nesne → 'There is'; yer edatı 'next to' yanını belirtir."
+        },
+        {
+          "en": "Are there any seats available on the train?",
+          "tr": "Trende müsait koltuk var mı?",
+          "highlight": "Are there any seats",
+          "explanationTr": "Çoğul soru: 'Are there any + çoğul isim?'"
+        },
+        {
+          "en": "My phone is on the desk, in the black bag.",
+          "tr": "Telefonum masanın üzerinde, siyah çantanın içinde.",
+          "highlight": "on the desk, in the black bag",
+          "explanationTr": "'on' = düz yüzey üstü, 'in' = iç."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "There are a restaurant near the hotel.",
+          "right": "There is a restaurant near the hotel.",
+          "whyTr": "'a restaurant' tekil → 'There is' kullanılır."
+        },
+        {
+          "wrong": "The keys are in the table.",
+          "right": "The keys are on the table.",
+          "whyTr": "Düz yüzeyin üstü 'in' değil 'on' ile ifade edilir."
+        }
+      ],
+      "wordConnections": [
+        "restaurant",
+        "school",
+        "hospital",
+        "office",
+        "between"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ any supermarkets in this neighborhood?",
+          "options": [
+            "Is there",
+            "Are there",
+            "There are",
+            "There is"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "'supermarkets' çoğul → soru kalıbı 'Are there any'."
+        },
+        {
+          "prompt": "My passport is ___ my bag, ___ the small pocket.",
+          "options": [
+            "on / at",
+            "in / in",
+            "at / in",
+            "on / in"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Çanta içi → 'in my bag'; cep içi → 'in the pocket'."
+        }
+      ]
+    },
+    {
+      "id": "gram-modals-a1-can",
+      "category": "modals",
+      "level": "A1",
+      "title": "Can & Can't: Ability and Polite Requests",
+      "titleTr": "Can & Can’t: Yetenek ve Kibar Rica",
+      "summaryTr": "Bir şeyi yapabilme yeteneğini (yüzmek, araç sürmek) ve günlük kibar izin/rica ifadelerini kurmanın en temel yoludur.",
+      "formula": "S + can / can’t + V1 (yalın fiil) | Can + S + V1?",
+      "rulesTr": [
+        "\"can\" tüm öznelerde (I, you, he, she, they) aynı kalır; he/she/it için -s almaz (\"He cans\" yanlıştır).",
+        "\"can\" ve \"can’t\" sonrasında gelen ana fiil daima yalın (V1) hâldedir; araya \"to\" konmaz (\"can to swim\" değil, \"can swim\").",
+        "Kibar rica veya izin isterken \"Can I have...?\" veya \"Can you help me?\" kalıpları kullanılır."
+      ],
+      "examples": [
+        {
+          "en": "She can speak three languages, but she cannot drive a car.",
+          "tr": "Üç dil konuşabiliyor ama araba süremiyor.",
+          "highlight": "can speak / cannot drive",
+          "explanationTr": "Yetenek bildirirken \"can + V1\", olumsuzlukta \"can’t / cannot + V1\" kullanılır."
+        },
+        {
+          "en": "Can I pay by credit card here?",
+          "tr": "Burada kredi kartıyla ödeyebilir miyim?",
+          "highlight": "Can I pay",
+          "explanationTr": "Soru formunda \"Can\" öznenin başına alınır."
+        },
+        {
+          "en": "Can you speak a little slower, please?",
+          "tr": "Biraz daha yavaş konuşabilir misiniz lütfen?",
+          "highlight": "Can you speak",
+          "explanationTr": "Günlük yaşamda karşımızdakinden bir şey rica ederken çok pratik bir kalıptır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He can to swim very fast.",
+          "right": "He can swim very fast.",
+          "whyTr": "\"can\" modal fiilinden sonra gelen fiil \"to\" almaz."
+        },
+        {
+          "wrong": "She cans cook Turkish food.",
+          "right": "She can cook Turkish food.",
+          "whyTr": "Modal fiiller üçüncü tekil şahısta -s takısı almaz."
+        }
+      ],
+      "wordConnections": [
+        "speak",
+        "drive",
+        "swim",
+        "pay",
+        "help"
+      ],
+      "quiz": [
+        {
+          "prompt": "My sister ___ play the guitar really well.",
+          "options": [
+            "cans",
+            "can",
+            "can to",
+            "is can"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"can\" özneden bağımsız değişmez ve ardından \"to\" almadan yalın fiil gelir."
+        },
+        {
+          "prompt": "___ you help me carry this heavy box, please?",
+          "options": [
+            "Do",
+            "Are",
+            "Can",
+            "Does"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Kibar rica cümleleri \"Can you + V1...?\" ile kurulur."
+        }
+      ]
+    },
+    {
+      "id": "gram-prep-a1-time-place",
+      "category": "prepositions",
+      "level": "A1",
+      "title": "Prepositions of Time & Place: in, on, at",
+      "titleTr": "Zaman ve Yer Edatları: in / on / at",
+      "summaryTr": "Türkçedeki \"-de / -da\" ekinin İngilizcedeki üç karşılığı olan in, on ve at edatlarının temel ayrımı.",
+      "formula": "AT (saat/nokta) | ON (gün/yüzey) | IN (ay-yıl-mevsim/kapalı alan)",
+      "rulesTr": [
+        "Zaman için: \"at\" kesin saatlerde (at 08:30, at night); \"on\" günlerde ve tarihlerde (on Monday, on my birthday); \"in\" ay, mevsim, yıl ve günün bölümlerinde (in May, in summer, in the morning) kullanılır.",
+        "Yer için: \"at\" belirli bir nokta/adres için (at the door, at the bus stop, at home); \"on\" bir yüzey için (on the table, on the wall); \"in\" kapalı veya sınırları olan bir alan için (in the room, in Istanbul) kullanılır.",
+        "\"in the morning / afternoon / evening\" istisnasının yanında \"at night\" ve \"at the weekend\" (UK) sabit kalıplardır."
+      ],
+      "examples": [
+        {
+          "en": "The class starts at nine o’clock on Monday morning.",
+          "tr": "Ders pazartesi sabahı saat dokuzda başlıyor.",
+          "highlight": "at nine o’clock / on Monday morning",
+          "explanationTr": "Saatlerde \"at\", gün adı içeren ifadelerde (Monday morning dahil) \"on\" kullanılır."
+        },
+        {
+          "en": "My keys are in my bag, and my phone is on the table.",
+          "tr": "Anahtarlarım çantamın içinde, telefonum ise masanın üstünde.",
+          "highlight": "in my bag / on the table",
+          "explanationTr": "Kapalı alan içi \"in\", açık yüzey üstü \"on\" ister."
+        },
+        {
+          "en": "We always visit our family in summer.",
+          "tr": "Yazın her zaman ailemizi ziyaret ederiz.",
+          "highlight": "in summer",
+          "explanationTr": "Mevsim ve ay isimlerinden önce \"in\" gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I go to the gym in Monday.",
+          "right": "I go to the gym on Monday.",
+          "whyTr": "Haftanın günlerinden önce daima \"on\" kullanılır."
+        },
+        {
+          "wrong": "She wakes up early in night.",
+          "right": "She wakes up early at night.",
+          "whyTr": "\"in the morning/evening\" denir ama gece için sabit kalıp \"at night\" şeklindedir."
+        }
+      ],
+      "wordConnections": [
+        "morning",
+        "night",
+        "summer",
+        "table",
+        "station"
+      ],
+      "quiz": [
+        {
+          "prompt": "The train arrives ___ 14:30 ___ Friday.",
+          "options": [
+            "in / on",
+            "at / on",
+            "on / at",
+            "at / in"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Saatlerle \"at\", günlerle \"on\" kullanılır."
+        },
+        {
+          "prompt": "I left my jacket ___ the chair ___ the kitchen.",
+          "options": [
+            "on / in",
+            "in / on",
+            "at / on",
+            "on / at"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Sandalyenin üstü (yüzey) \"on\", mutfağın içi (kapalı oda) \"in\" alır."
+        }
+      ]
+    },
+    {
+      "id": "gram-sentence-a1-wh",
+      "category": "sentenceForms",
+      "level": "A1",
+      "title": "Wh- Questions & Everyday Imperatives",
+      "titleTr": "Soru Kelimeleri (Wh-) ve Emir Kipleri",
+      "summaryTr": "Bilgi sorma soruları (What, Where, When, Who, Why, How) ile günlük talimat/rica cümlelerinin (Open, Don’t forget) kuruluşu.",
+      "formula": "Wh- + do/does/is/are + S + ...? | Emir: (Don’t) + V1",
+      "rulesTr": [
+        "Wh- soru kelimesi daima cümlenin en başında yer alır ve ardından yardımcı fiil (do/does veya am/is/are) gelir: \"Where do you live?\"",
+        "\"How much\" sayılamayan miktar ve fiyat sorarken (\"How much is this?\"), \"How many\" sayılabilir çoğul isimlerin sayısını sorar (\"How many brothers do you have?\").",
+        "Emir kipi (Imperatives) özne olmadan doğrudan fiilin yalın hâliyle kurulur: \"Turn right.\" Olumsuz emir için başına \"Don’t\" konur: \"Don’t be late!\""
+      ],
+      "examples": [
+        {
+          "en": "Where does your sister work?",
+          "tr": "Kız kardeşin nerede çalışıyor?",
+          "highlight": "Where does ... work",
+          "explanationTr": "3. tekil şahıs sorusunda yardımcı fiil \"does\" gelir ve ana fiil yalın kalır."
+        },
+        {
+          "en": "How much is this blue shirt?",
+          "tr": "Bu mavi gömlek ne kadar?",
+          "highlight": "How much",
+          "explanationTr": "Fiyat sorarken daima \"How much is/are...?\" kalıbı kullanılır."
+        },
+        {
+          "en": "Please open the window, and don’t forget your keys.",
+          "tr": "Lütfen pencereyi aç ve anahtarlarını unutma.",
+          "highlight": "open / don’t forget",
+          "explanationTr": "Talimat ve hatırlatma cümlelerinde özne düşer; \"please\" cümleyi kibarlaştırır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Where you live?",
+          "right": "Where do you live?",
+          "whyTr": "İngilizcede normal fiilli sorularda yardımcı fiil (\"do/does\") atlanamaz."
+        },
+        {
+          "wrong": "How many money do you need?",
+          "right": "How much money do you need?",
+          "whyTr": "\"money\" sayılamayan bir isim olduğu için \"How much\" ile sorulur."
+        }
+      ],
+      "wordConnections": [
+        "where",
+        "what",
+        "how",
+        "open",
+        "forget"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ languages can your friend speak?",
+          "options": [
+            "How much",
+            "How many",
+            "What time",
+            "Who"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"languages\" sayılabilir çoğul olduğu için \"How many\" kullanılır."
+        },
+        {
+          "prompt": "___ your shoes inside — the floor is wet.",
+          "options": [
+            "Don't wear",
+            "Not wear",
+            "No wear",
+            "Doesn't wear"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Olumsuz emir cümleleri \"Don’t + V1\" ile kurulur."
+        }
+      ]
+    }
+  ]
+}

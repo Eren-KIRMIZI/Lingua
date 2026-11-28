@@ -1,0 +1,243 @@
+/* ---------- learn ---------- */
+.learn-summary {
+  margin-top: 0.9rem;
+  padding: 1.1rem;
+  background: var(--surface);
+}
+
+.learn-summary-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  color: var(--text-3);
+  text-transform: uppercase;
+}
+
+.learn-summary-title {
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-top: 0.25rem;
+}
+
+.learn-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.55rem;
+  margin: 0.9rem 0;
+}
+
+.learn-stat {
+  border-radius: var(--r-md);
+  padding: 0.65rem 0.4rem;
+  text-align: center;
+  border: 1px solid;
+}
+
+.learn-stat .n {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.learn-stat .l {
+  font-size: 0.65rem;
+  font-weight: 600;
+  margin-top: 0.1rem;
+}
+
+.learn-stat.indigo {
+  background: var(--tint);
+  border-color: var(--tint-2);
+  color: var(--primary);
+}
+
+.learn-stat.indigo .l {
+  color: var(--text-2);
+}
+
+.learn-stat.green {
+  background: var(--green-tint);
+  border-color: var(--green-border);
+  color: var(--green-text);
+}
+
+.learn-stat.green .l {
+  color: var(--text-2);
+}
+
+.learn-stat.rose {
+  background: var(--rose-tint);
+  border-color: var(--rose-border);
+  color: var(--rose-text);
+}
+
+.learn-stat.rose .l {
+  color: var(--text-2);
+}
+
+.mode-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.mode-card {
+  padding: 0.95rem;
+  text-align: left;
+  position: relative;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.mode-card:active {
+  transform: scale(0.97);
+}
+
+.mode-card:hover {
+  border-color: var(--primary);
+}
+
+.mode-icon {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.65rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid;
+}
+
+.mode-arrow {
+  position: absolute;
+  top: 1rem;
+  right: 0.9rem;
+  color: var(--text-3);
+}
+
+.mode-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  margin-top: 0.7rem;
+}
+
+.mode-desc {
+  font-size: 0.72rem;
+  color: var(--text-2);
+  margin-top: 0.25rem;
+  line-height: 1.45;
+}
+
+.mode-icon.indigo {
+  background: var(--tint);
+  color: var(--primary);
+  border-color: var(--tint-2);
+}
+
+.mode-icon.violet {
+  background: var(--violet-tint);
+  color: var(--violet);
+  border-color: var(--violet-border);
+}
+
+.mode-icon.green {
+  background: var(--green-tint);
+  color: var(--green);
+  border-color: var(--green-border);
+}
+
+.mode-icon.blue {
+  background: var(--blue-tint);
+  color: var(--blue);
+  border-color: var(--blue-border);
+}
+
+.mode-icon.magenta {
+  background: var(--magenta-tint);
+  color: var(--magenta);
+  border-color: var(--magenta-border);
+}
+
+.mode-icon.rose {
+  background: var(--rose-tint);
+  color: var(--rose);
+  border-color: var(--rose-border);
+}
+
+.custom-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 0.85rem;
+  padding: 0.95rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  width: 100%;
+  text-align: left;
+  transition: transform 0.12s ease;
+}
+
+.custom-banner:active {
+  transform: scale(0.98);
+}
+
+.custom-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.7rem;
+  background: var(--primary);
+  color: var(--on-primary);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.custom-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.custom-desc {
+  font-size: 0.72rem;
+  color: var(--text-2);
+  margin-top: 0.15rem;
+  line-height: 1.4;
+}
+
+.custom-banner>svg {
+  margin-left: auto;
+  color: var(--text-3);
+  flex-shrink: 0;
+}
+
+.session-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 0.95rem;
+  margin-bottom: 0.55rem;
+}
+
+.session-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.session-meta {
+  font-size: 0.72rem;
+  color: var(--text-3);
+  font-weight: 600;
+  margin-top: 0.15rem;
+}
+
+.session-row .chip {
+  margin-left: auto;
+  flex-shrink: 0;
+}

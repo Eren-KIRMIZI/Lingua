@@ -1,0 +1,589 @@
+import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
+import {
+  Collection, MistakeEntry, Rating, ReviewLog, SessionRecord, Settings, StudyMode, Word, uid,
+} from './types';
+import { freshSrs, scheduleNext } from './srs';
+import { buildSeed } from './seed';
+import { DEFAULT_TURKISH_MISTAKES } from './mistakesSeed';
+import { idbStorage } from './idbStorage';
+import { computeStreak, todayProgress } from './selectors';
+import { FARM_CATALOG_MAP, FarmAmbience, getUnlockedFarmTier, isItemUnlocked } from '../features/farm/farmCatalog';
+
+export interface FarmPlacedItem {
+  uid: string;
+  itemId: string;
+  x: number; // 6..94 (% of meadow width)
+  y: number; // 24..92 (% of meadow height)
+  flip?: boolean;
+}
+
+export interface FarmState {
+  coins: number;
+  totalEarned: number;
+  ambience: FarmAmbience;
+  items: FarmPlacedItem[];
+  rewardCooldowns: Record<string, number>;
+  lastDailyGoalBonusDate: string | null;
+  awardedStreakMilestones: number[];
+}
+
+const STARTER_MEADOW_ITEMS: FarmPlacedItem[] = [
+  { uid: 'starter-home', itemId: 'starter_cottage', x: 50, y: 52 },
+  { uid: 'starter-path', itemId: 'stone_path', x: 50, y: 61 },
+  { uid: 'starter-bush-l', itemId: 'bush', x: 43, y: 55 },
+  { uid: 'starter-bush-r', itemId: 'bush', x: 58, y: 52 },
+  { uid: 'starter-flower', itemId: 'flowerpot', x: 55, y: 58 },
+];
+
+const WORD_REWARD_COOLDOWN_MS = 4 * 60 * 60 * 1000; // Prevent infinite coin farming on same word
+
+export const defaultFarmState: FarmState = {
+  coins: 60,
+  totalEarned: 60,
+  ambience: 'noon',
+  items: STARTER_MEADOW_ITEMS,
+  rewardCooldowns: {},
+  lastDailyGoalBonusDate: null,
+  awardedStreakMilestones: [],
+};
+
+export const defaultSettings: Settings = {
+  uiLang: 'tr',
+  meaningLang: 'tr',
+  dailyGoal: 10,
+  currentLevel: 'A2',
+  targetLevel: 'B2',
+  learningGoals: [],
+  theme: 'light',
+  palette: 'lingua',
+  fontScale: 1,
+  density: 'comfortable',
+  ttsRate: 0.9,
+  ttsAccent: 'en-US',
+  soundOn: true,
+  reduceMotion: false,
+  writingTolerance: 'case',
+  onboarded: false,
+  notificationsOn: false,
+  notificationInterval: 60,
+  notificationContent: 'wordMeaning',
+  notificationTimesOn: false,
+  notificationTimes: ['20:00'],
+  notifyOnOpen: false,
+  quietHoursOn: false,
+  quietStart: '22:00',
+  quietEnd: '08:00',
+  widgets: [{
+    id: 'w-default',
+    name: 'Widget 1',
+    config: {
+      type: 'word', size: 'medium',
+      bg: '#F4F1E8', text: '#18231F', accent: '#D6F36A',
+      border: '#D8D5CB', borderWidth: 0, font: 'serif', fontScale: 1,
+      radius: 16, align: 'left',
+      detailed: true, showLevel: true, showMeaning: true, showExample: false,
+      source: 'all', collectionId: null, refreshMinutes: 60,
+    },
+  }],
+  updateRepo: '',
+  updateChannel: 'stable',
+  learnLevels: [],
+};
+
+interface UndoBuffer {
+  words: Word[];
+  logs: ReviewLog[];
+  collections: Collection[];
+}
+
+export interface BackupFile {
+  app: 'lingua';
+  version: 1;
+  exportedAt: number;
+  words: Word[];
+  collections: Collection[];
+  reviewLogs: ReviewLog[];
+  sessions: SessionRecord[];
+  settings: Settings;
+  farm?: FarmState;
+}
+
+interface AppState {
+  words: Word[];
+  collections: Collection[];
+  reviewLogs: ReviewLog[];
+  sessions: SessionRecord[];
+  settings: Settings;
+  sampleData: boolean;
+  installedPacks: string[];
+  mistakes: MistakeEntry[];
+  completedLessonIds: string[];
+  farm: FarmState;
+  undoBuffer: UndoBuffer | null;
+
+  addWord: (w: Word) => void;
+  updateWord: (w: Word) => void;
+  deleteWords: (ids: string[]) => void;
+  undoDelete: () => void;
+  clearUndo: () => void;
+  toggleFavorite: (id: string) => void;
+  setFavoriteBulk: (ids: string[], fav: boolean) => void;
+  addMeaning: (wordId: string, tr: string, en?: string) => void;
+  review: (wordId: string, rating: Rating, mode: StudyMode, correct: boolean) => void;
+  addToReviewList: (ids: string[]) => void;
+  addSession: (s: SessionRecord) => void;
+  toggleMistakeResolved: (id: string) => void;
+  addMistake: (m: Omit<MistakeEntry, 'id' | 'count' | 'lastSeenAt' | 'resolved'>) => void;
+  markLessonCompleted: (lessonId: string) => void;
+  buyAndPlaceFarmItem: (itemId: string, x: number, y: number) => string | null;
+  moveFarmItem: (placedUid: string, x: number, y: number) => void;
+  flipFarmItem: (placedUid: string) => void;
+  removeFarmItem: (placedUid: string) => number;
+  setFarmAmbience: (ambience: FarmAmbience) => void;
+
+  saveCollection: (c: Collection) => void;
+  deleteCollection: (id: string) => void;
+  setCollectionWords: (id: string, wordIds: string[]) => void;
+  assignToCollection: (collectionId: string, wordIds: string[]) => void;
+
+  updateSettings: (patch: Partial<Settings>) => void;
+  seedSample: () => void;
+  removeSample: () => void;
+  installBuiltInPack: (packId: string, packWords: Word[], packCollections: Collection[]) => number;
+  resetAll: () => void;
+  exportBackup: () => BackupFile;
+  importBackup: (b: BackupFile, mode: 'merge' | 'replace') => number;
+}
+
+export const useStore = create<AppState>()(
+  persist(
+    (set, get) => ({
+      words: [],
+      collections: [],
+      reviewLogs: [],
+      sessions: [],
+      settings: defaultSettings,
+      sampleData: false,
+      installedPacks: [],
+      mistakes: DEFAULT_TURKISH_MISTAKES,
+      completedLessonIds: [],
+      farm: defaultFarmState,
+      undoBuffer: null,
+
+      addWord: (w) => set((s) => ({ words: [w, ...s.words] })),
+      updateWord: (w) => set((s) => ({ words: s.words.map((x) => (x.id === w.id ? w : x)) })),
+
+      deleteWords: (ids) => {
+        const s = get();
+        const idSet = new Set(ids);
+        set({
+          undoBuffer: {
+            words: s.words.filter((w) => idSet.has(w.id)),
+            logs: s.reviewLogs.filter((l) => idSet.has(l.wordId)),
+            collections: s.collections,
+          },
+          words: s.words.filter((w) => !idSet.has(w.id)),
+          reviewLogs: s.reviewLogs.filter((l) => !idSet.has(l.wordId)),
+          collections: s.collections.map((c) => ({ ...c, wordIds: c.wordIds.filter((id) => !idSet.has(id)) })),
+        });
+      },
+      undoDelete: () => {
+        const s = get();
+        if (!s.undoBuffer) return;
+        const existing = new Set(s.words.map((w) => w.id));
+        set({
+          words: [...s.undoBuffer.words.filter((w) => !existing.has(w.id)), ...s.words],
+          reviewLogs: [...s.reviewLogs, ...s.undoBuffer.logs],
+          collections: s.undoBuffer.collections,
+          undoBuffer: null,
+        });
+      },
+      clearUndo: () => set({ undoBuffer: null }),
+
+      toggleFavorite: (id) =>
+        set((s) => ({ words: s.words.map((w) => (w.id === id ? { ...w, favorite: !w.favorite } : w)) })),
+      setFavoriteBulk: (ids, fav) => {
+        const idSet = new Set(ids);
+        set((s) => ({ words: s.words.map((w) => (idSet.has(w.id) ? { ...w, favorite: fav } : w)) }));
+      },
+      addMeaning: (wordId, tr, en) =>
+        set((s) => ({
+          words: s.words.map((w) =>
+            w.id === wordId ? { ...w, meanings: [...w.meanings, { id: uid(), tr, en }] } : w),
+        })),
+
+      review: (wordId, rating, mode, correct) => {
+        const now = Date.now();
+        set((s) => {
+          let earned = 0;
+          const lastWordReward = s.farm.rewardCooldowns?.[wordId] ?? 0;
+          const canRewardWord = now - lastWordReward >= WORD_REWARD_COOLDOWN_MS;
+          let updatedCooldowns = s.farm.rewardCooldowns ?? {};
+
+          const nextWords = s.words.map((w) => {
+            if (w.id !== wordId) return w;
+            const nextSrs = scheduleNext(w.srs, rating, now);
+            if (correct && canRewardWord) {
+              earned += rating >= 2 ? 4 : 2;
+              updatedCooldowns = { ...updatedCooldowns, [wordId]: now };
+            }
+            if (w.srs.state !== 'learned' && nextSrs.state === 'learned') {
+              earned += 15;
+            }
+            return {
+              ...w,
+              srs: nextSrs,
+              stats: {
+                reviews: w.stats.reviews + 1,
+                correct: w.stats.correct + (correct ? 1 : 0),
+                wrong: w.stats.wrong + (correct ? 0 : 1),
+              },
+            };
+          });
+
+          const nextLogs = [...s.reviewLogs, { id: uid(), wordId, ts: now, mode, rating, correct }];
+          const todayKey = new Date(now).toISOString().slice(0, 10);
+          let nextDailyBonusDate = s.farm.lastDailyGoalBonusDate;
+          if (
+            nextDailyBonusDate !== todayKey
+            && s.settings.dailyGoal > 0
+            && todayProgress(nextLogs, now) >= s.settings.dailyGoal
+          ) {
+            earned += 30;
+            nextDailyBonusDate = todayKey;
+          }
+
+          const streak = computeStreak(nextLogs, now);
+          let nextMilestones = s.farm.awardedStreakMilestones ?? [];
+          if (streak >= 7 && streak % 7 === 0 && !nextMilestones.includes(streak)) {
+            earned += 100;
+            nextMilestones = [...nextMilestones, streak];
+          }
+
+          return {
+            words: nextWords,
+            reviewLogs: nextLogs,
+            farm: {
+              ...s.farm,
+              coins: s.farm.coins + earned,
+              totalEarned: s.farm.totalEarned + earned,
+              rewardCooldowns: updatedCooldowns,
+              lastDailyGoalBonusDate: nextDailyBonusDate,
+              awardedStreakMilestones: nextMilestones,
+            },
+          };
+        });
+      },
+      addToReviewList: (ids) => {
+        const idSet = new Set(ids);
+        const now = Date.now();
+        set((s) => ({
+          words: s.words.map((w) =>
+            idSet.has(w.id) ? { ...w, srs: { ...w.srs, due: now, state: w.srs.state === 'new' ? 'learning' : w.srs.state } } : w),
+        }));
+      },
+      addSession: (sess) =>
+        set((s) => {
+          const bonus = sess.correct > 0 ? Math.min(20, Math.max(5, Math.round((sess.correct / Math.max(1, sess.total)) * 15))) : 0;
+          return {
+            sessions: [sess, ...s.sessions],
+            farm: bonus > 0
+              ? { ...s.farm, coins: s.farm.coins + bonus, totalEarned: s.farm.totalEarned + bonus }
+              : s.farm,
+          };
+        }),
+      toggleMistakeResolved: (id) =>
+        set((s) => ({
+          mistakes: s.mistakes.map((m) => (m.id === id ? { ...m, resolved: !m.resolved } : m)),
+        })),
+      addMistake: (entry) =>
+        set((s) => ({
+          mistakes: [
+            { ...entry, id: uid(), count: 1, lastSeenAt: Date.now(), resolved: false },
+            ...s.mistakes,
+          ],
+        })),
+      markLessonCompleted: (lessonId) =>
+        set((s) => {
+          if (s.completedLessonIds.includes(lessonId)) return s;
+          return {
+            completedLessonIds: [...s.completedLessonIds, lessonId],
+            farm: { ...s.farm, coins: s.farm.coins + 20, totalEarned: s.farm.totalEarned + 20 },
+          };
+        }),
+      buyAndPlaceFarmItem: (itemId, x, y) => {
+        const s = get();
+        const item = FARM_CATALOG_MAP[itemId];
+        if (!item) return null;
+        const tier = getUnlockedFarmTier(s.words, s.settings.currentLevel);
+        if (!isItemUnlocked(item, tier.level)) return null;
+        if (s.farm.coins < item.cost) return null;
+        const placedUid = uid();
+        const clampedX = Math.max(6, Math.min(94, Math.round(x * 10) / 10));
+        const clampedY = Math.max(26, Math.min(93, Math.round(y * 10) / 10));
+        set({
+          farm: {
+            ...s.farm,
+            coins: s.farm.coins - item.cost,
+            items: [...s.farm.items, { uid: placedUid, itemId: item.id, x: clampedX, y: clampedY }],
+          },
+        });
+        return placedUid;
+      },
+      moveFarmItem: (placedUid, x, y) => {
+        const clampedX = Math.max(6, Math.min(94, Math.round(x * 10) / 10));
+        const clampedY = Math.max(26, Math.min(93, Math.round(y * 10) / 10));
+        set((s) => ({
+          farm: {
+            ...s.farm,
+            items: s.farm.items.map((it) => (it.uid === placedUid ? { ...it, x: clampedX, y: clampedY } : it)),
+          },
+        }));
+      },
+      flipFarmItem: (placedUid) =>
+        set((s) => ({
+          farm: {
+            ...s.farm,
+            items: s.farm.items.map((it) => (it.uid === placedUid ? { ...it, flip: !it.flip } : it)),
+          },
+        })),
+      removeFarmItem: (placedUid) => {
+        const s = get();
+        const existing = s.farm.items.find((it) => it.uid === placedUid);
+        if (!existing) return 0;
+        const item = FARM_CATALOG_MAP[existing.itemId];
+        if (item?.starter) return 0;
+        const refund = Math.round((item?.cost ?? 0) * 0.7);
+        set({
+          farm: {
+            ...s.farm,
+            coins: s.farm.coins + refund,
+            items: s.farm.items.filter((it) => it.uid !== placedUid),
+          },
+        });
+        return refund;
+      },
+      setFarmAmbience: (ambience) =>
+        set((s) => ({ farm: { ...s.farm, ambience } })),
+
+      saveCollection: (c) =>
+        set((s) => {
+          const exists = s.collections.some((x) => x.id === c.id);
+          return { collections: exists ? s.collections.map((x) => (x.id === c.id ? c : x)) : [...s.collections, c] };
+        }),
+      deleteCollection: (id) => set((s) => ({ collections: s.collections.filter((c) => c.id !== id) })),
+      setCollectionWords: (id, wordIds) =>
+        set((s) => ({ collections: s.collections.map((c) => (c.id === id ? { ...c, wordIds } : c)) })),
+      assignToCollection: (collectionId, wordIds) =>
+        set((s) => ({
+          collections: s.collections.map((c) =>
+            c.id === collectionId ? { ...c, wordIds: [...new Set([...c.wordIds, ...wordIds])] } : c),
+        })),
+
+      updateSettings: (patch) => set((s) => ({ settings: { ...s.settings, ...patch } })),
+
+      seedSample: () => {
+        const seed = buildSeed(Date.now());
+        set({ ...seed, sampleData: true });
+      },
+      removeSample: () => {
+        const s = get();
+        const seedIds = new Set(s.words.filter((w) => w.id.startsWith('seed-')).map((w) => w.id));
+        set({
+          words: s.words.filter((w) => !seedIds.has(w.id)),
+          reviewLogs: s.reviewLogs.filter((l) => !seedIds.has(l.wordId)),
+          collections: s.collections
+            .filter((c) => !c.id.startsWith('col-'))
+            .map((c) => ({ ...c, wordIds: c.wordIds.filter((id) => !seedIds.has(id)) })),
+          sessions: [],
+          sampleData: false,
+        });
+      },
+
+      installBuiltInPack: (packId, packWords, packCollections) => {
+        const s = get();
+        if (s.installedPacks.includes(packId)) return 0;
+
+        const existingIds = new Set(s.words.map((w) => w.id));
+        const existingByKey = new Map<string, string>();
+        for (const w of s.words) {
+          existingByKey.set(`${w.word.normalize('NFC').toLocaleLowerCase('en-US')}|${w.partOfSpeech}`, w.id);
+        }
+
+        const idRemap = new Map<string, string>();
+        const packById = new Map<string, Word>();
+        const toAdd: Word[] = [];
+        for (const pw of packWords) {
+          if (existingIds.has(pw.id)) {
+            idRemap.set(pw.id, pw.id);
+            packById.set(pw.id, pw);
+            continue;
+          }
+          const key = `${pw.word.normalize('NFC').toLocaleLowerCase('en-US')}|${pw.partOfSpeech}`;
+          const matchId = existingByKey.get(key);
+          if (matchId) {
+            idRemap.set(pw.id, matchId);
+            packById.set(matchId, pw);
+            continue;
+          }
+          idRemap.set(pw.id, pw.id);
+          toAdd.push(pw);
+        }
+
+        const updatedWords = s.words.map((w) => {
+          const pw = packById.get(w.id);
+          if (!pw) return w;
+          // Refresh pack metadata (meanings/examples/grammar/usageNotes) while preserving user SRS & favorites
+          return {
+            ...w,
+            phonetic: pw.phonetic ?? w.phonetic,
+            meanings: pw.meanings.length >= w.meanings.length ? pw.meanings : w.meanings,
+            examples: pw.examples.length >= w.examples.length ? pw.examples : w.examples,
+            synonyms: pw.synonyms.length >= w.synonyms.length ? pw.synonyms : w.synonyms,
+            antonyms: pw.antonyms.length >= w.antonyms.length ? pw.antonyms : w.antonyms,
+            collocations: pw.collocations.length >= w.collocations.length ? pw.collocations : w.collocations,
+            relatedWords: pw.relatedWords.length >= w.relatedWords.length ? pw.relatedWords : w.relatedWords,
+            grammar: pw.grammar ?? w.grammar,
+            usageNotes: pw.usageNotes ?? w.usageNotes,
+          };
+        });
+
+        const existingColMap = new Map(s.collections.map((c) => [c.id, c]));
+        const nextCols = [...s.collections];
+        for (const pc of packCollections) {
+          const mappedWordIds = [...new Set(pc.wordIds.map((wid) => idRemap.get(wid) ?? wid))];
+          const existingCol = existingColMap.get(pc.id);
+          if (existingCol) {
+            const idx = nextCols.findIndex((c) => c.id === pc.id);
+            if (idx >= 0) {
+              nextCols[idx] = {
+                ...existingCol,
+                wordIds: [...new Set([...existingCol.wordIds, ...mappedWordIds])],
+              };
+            }
+          } else {
+            nextCols.push({ ...pc, wordIds: mappedWordIds });
+          }
+        }
+
+        set({
+          words: [...updatedWords, ...toAdd],
+          collections: nextCols,
+          installedPacks: [...s.installedPacks, packId],
+        });
+        return toAdd.length;
+      },
+
+      resetAll: () =>
+        set({
+          words: [], collections: [], reviewLogs: [], sessions: [],
+          sampleData: false, installedPacks: [], undoBuffer: null,
+          settings: { ...get().settings, onboarded: true },
+        }),
+
+      exportBackup: () => {
+        const s = get();
+        return {
+          app: 'lingua', version: 1, exportedAt: Date.now(),
+          words: s.words, collections: s.collections,
+          reviewLogs: s.reviewLogs, sessions: s.sessions, settings: s.settings, farm: s.farm,
+        };
+      },
+      importBackup: (b, mode) => {
+        if (mode === 'replace') {
+          set({
+            words: b.words, collections: b.collections,
+            reviewLogs: b.reviewLogs ?? [], sessions: b.sessions ?? [],
+            farm: b.farm ? { ...defaultFarmState, ...b.farm } : get().farm,
+            sampleData: false,
+          });
+          return b.words.length;
+        }
+        const s = get();
+        const existing = new Set(s.words.map((w) => w.id));
+        const newWords = b.words.filter((w) => !existing.has(w.id));
+        const existingColsMap = new Map(s.collections.map((c) => [c.id, c]));
+        const mergedCols = [...s.collections];
+        for (const c of b.collections ?? []) {
+          const ex = existingColsMap.get(c.id);
+          if (ex) {
+            const idx = mergedCols.findIndex((x) => x.id === c.id);
+            if (idx >= 0) mergedCols[idx] = { ...ex, wordIds: [...new Set([...ex.wordIds, ...c.wordIds])] };
+          } else {
+            mergedCols.push(c);
+          }
+        }
+        const existingLogs = new Set(s.reviewLogs.map((l) => l.id));
+        set({
+          words: [...newWords, ...s.words],
+          collections: mergedCols,
+          reviewLogs: [...s.reviewLogs, ...(b.reviewLogs ?? []).filter((l) => !existingLogs.has(l.id))],
+          sessions: [...(b.sessions ?? []), ...s.sessions],
+          farm: b.farm && b.farm.totalEarned > s.farm.totalEarned ? { ...defaultFarmState, ...b.farm } : s.farm,
+        });
+        return newWords.length;
+      },
+    }),
+    {
+      name: 'lingua-studio-v1',
+      storage: createJSONStorage(() => idbStorage),
+      merge: (persisted, current) => {
+        const p = (persisted ?? {}) as Partial<AppState>;
+        const learnedCount = Array.isArray(p.words) ? p.words.filter((w) => w.srs?.state === 'learned').length : 0;
+        const reviewCount = Array.isArray(p.reviewLogs) ? p.reviewLogs.length : 0;
+        const retroactive = 60 + learnedCount * 10 + reviewCount * 2;
+        const farm: FarmState = p.farm
+          ? {
+              ...defaultFarmState,
+              ...p.farm,
+              items: Array.isArray(p.farm.items) && p.farm.items.length > 0
+                ? p.farm.items
+                : defaultFarmState.items,
+              rewardCooldowns: p.farm.rewardCooldowns ?? {},
+              lastDailyGoalBonusDate: p.farm.lastDailyGoalBonusDate ?? null,
+              awardedStreakMilestones: Array.isArray(p.farm.awardedStreakMilestones)
+                ? p.farm.awardedStreakMilestones
+                : [],
+            }
+          : { ...defaultFarmState, coins: retroactive, totalEarned: retroactive };
+
+        return {
+          ...current,
+          ...p,
+          installedPacks: Array.isArray(p.installedPacks) ? p.installedPacks : [],
+          mistakes: Array.isArray(p.mistakes) && p.mistakes.length > 0 ? p.mistakes : DEFAULT_TURKISH_MISTAKES,
+          completedLessonIds: Array.isArray(p.completedLessonIds) ? p.completedLessonIds : [],
+          settings: { ...defaultSettings, ...(p.settings ?? {}) },
+          farm,
+        };
+      },
+      partialize: (s) => ({
+        words: s.words, collections: s.collections, reviewLogs: s.reviewLogs,
+        sessions: s.sessions, settings: s.settings, sampleData: s.sampleData,
+        installedPacks: s.installedPacks, mistakes: s.mistakes,
+        completedLessonIds: s.completedLessonIds, farm: s.farm,
+      }),
+    },
+  ),
+);
+
+/** Creates a blank new English vocabulary word entry. */
+export const newWord = (): Word => ({
+  id: uid(),
+  word: '',
+  phonetic: '',
+  level: 'A2',
+  partOfSpeech: 'noun',
+  meanings: [{ id: uid(), tr: '', en: '' }],
+  examples: [],
+  synonyms: [],
+  antonyms: [],
+  collocations: [],
+  relatedWords: [],
+  tags: [],
+  favorite: false,
+  createdAt: Date.now(),
+  srs: freshSrs(),
+  stats: { reviews: 0, correct: 0, wrong: 0 },
+});

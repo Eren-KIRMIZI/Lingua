@@ -1,0 +1,770 @@
+{
+  "level": "A2",
+  "lessons": [
+    {
+      "id": "gram-nouns-a2",
+      "category": "nounsArticles",
+      "level": "A2",
+      "title": "Countable vs Uncountable Nouns",
+      "titleTr": "Sayılabilir ve Sayılamayan İsimler",
+      "summaryTr": "İngilizcede information, advice, luggage, furniture gibi isimler Türkçe mantığıyla çoğul yapılmaz!",
+      "formula": "Uncountable: singular verb + much / little / a piece of ...",
+      "rulesTr": [
+        "information, advice, luggage, furniture, feedback, evidence, equipment kelimeleri sayılamaz; asla -s takısı almaz ve “is” ile kullanılır.",
+        "Miktar belirtmek için “a piece of advice”, “two pieces of luggage” gibi yapılar kullanılır.",
+        "Bazı kelimeler anlama göre değişir: experience (genel deneyim = sayılamaz; başından geçen tekil olay = a great experience)."
+      ],
+      "examples": [
+        {
+          "en": "He gave me some very useful advice.",
+          "tr": "Bana çok faydalı tavsiyeler verdi.",
+          "highlight": "some ... advice",
+          "explanationTr": "“advice” sayılamayan isim olduğu için “some” ile ve tekil biçimde kullanılır."
+        },
+        {
+          "en": "Your luggage is already at the hotel.",
+          "tr": "Bagajın zaten otelde.",
+          "highlight": "luggage is",
+          "explanationTr": "Sayılamayan isimler özne olduğunda tekil fiil (is/was) alır."
+        },
+        {
+          "en": "Let me give you a piece of practical advice before the interview.",
+          "tr": "Mülakattan önce sana pratik bir tavsiye vereyim.",
+          "highlight": "a piece of ... advice",
+          "explanationTr": "Tek bir birimden söz etmek için “a piece of” sayma kalıbı eklenir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I need many informations about the visa.",
+          "right": "I need some information about the visa.",
+          "whyTr": "“information” sayılamayan isimdir; many ve -s almaz."
+        },
+        {
+          "wrong": "The furnitures are expensive.",
+          "right": "The furniture is expensive.",
+          "whyTr": "“furniture” daima tekil fiille kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "luggage",
+        "furniture",
+        "feedback",
+        "evidence"
+      ],
+      "quiz": [
+        {
+          "prompt": "Thank you for ___ you gave me yesterday.",
+          "options": [
+            "the advices",
+            "an advice",
+            "the advice",
+            "many advice"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "“advice” sayılamayan bir isimdir; a/an veya -s almaz, belirli olduğunda “the advice” olur."
+        },
+        {
+          "prompt": "How ___ equipment do we need for the studio?",
+          "options": [
+            "many",
+            "much",
+            "a few",
+            "several"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“equipment” sayılamayan isim olduğu için miktar sorusunda “much” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-pronouns-a2",
+      "category": "pronounsDeterminers",
+      "level": "A2",
+      "title": "Quantifiers: some, any, much, many, few, little",
+      "titleTr": "Miktar Belirteçleri (some, any, much, many, a few, a little)",
+      "summaryTr": "Olumlu, olumsuz, soru cümleleri ve sayılabilirlik ayrımına göre doğru miktar belirtecini seçme.",
+      "formula": "a few / many + Countable Plural | a little / much + Uncountable",
+      "rulesTr": [
+        "“a few” (birkaç, yeterli) olumlu bir ton taşırken “few” (neredeyse hiç, yetersiz) olumsuz vurgu taşır. Aynı fark “a little” ve “little” için de geçerlidir.",
+        "Günlük olumlu cümlelerde “much” yerine çoğunlukla “a lot of / lots of” tercih edilir.",
+        "Rica ve ikram sorularında “any” yerine “some” kullanılır: Would you like some coffee?"
+      ],
+      "examples": [
+        {
+          "en": "I have a few questions about the contract.",
+          "tr": "Sözleşmeyle ilgili birkaç sorum var.",
+          "highlight": "a few questions",
+          "explanationTr": "“questions” sayılabilir çoğul isimdir; “a few” birkaç anlamında kullanılır."
+        },
+        {
+          "en": "There is little time left before the deadline.",
+          "tr": "Son teslim tarihine çok az zaman kaldı (neredeyse yok).",
+          "highlight": "little time",
+          "explanationTr": "“a” olmadan “little”, zamanın yetersiz olduğunu vurgular."
+        },
+        {
+          "en": "Would you like some water while you wait?",
+          "tr": "Beklerken biraz su ister misiniz?",
+          "highlight": "some water",
+          "explanationTr": "Teklif ve ikram sorularında “any” yerine kibarlık gereği “some” kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have much friends in London.",
+          "right": "I have many / a lot of friends in London.",
+          "whyTr": "“friends” sayılabilir çoğuldur; “much” yalnızca sayılamayan isimlerle kullanılır."
+        },
+        {
+          "wrong": "She has a little coins in her pocket.",
+          "right": "She has a few coins in her pocket.",
+          "whyTr": "“coins” sayılabilir çoğul olduğu için “a little” değil “a few” gerekir."
+        }
+      ],
+      "wordConnections": [
+        "deadline",
+        "schedule",
+        "budget"
+      ],
+      "quiz": [
+        {
+          "prompt": "We still have ___ minutes before the train leaves, so don’t rush.",
+          "options": [
+            "a little",
+            "few",
+            "a few",
+            "much"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "“minutes” sayılabilir çoğuldur ve olumlu/yeterli anlam taşıdığı için “a few” kullanılır."
+        },
+        {
+          "prompt": "There isn’t ___ traffic on Sunday mornings.",
+          "options": [
+            "many",
+            "much",
+            "a few",
+            "several"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“traffic” sayılamayan bir isimdir ve olumsuz cümlede “much” ile kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-tenses-a2-past",
+      "category": "tenses",
+      "level": "A2",
+      "title": "Past Simple vs Past Continuous",
+      "titleTr": "Geçmiş Zaman ve Geçmişte Süreklilik",
+      "summaryTr": "Geçmişte tamamlanmış tekil olaylar ile o sırada arka planda devam etmekte olan eylemleri birleştirme.",
+      "formula": "was/were + V-ing (arka plan) + when + V2 (kesen eylem)",
+      "rulesTr": [
+        "Past Simple (V2 / did): Geçmişte belirli bir zamanda başlamış ve bitmiş olaylar (yesterday, last week, in 2022).",
+        "Past Continuous (was/were + V-ing): Geçmişte belirli bir anda devam etmekte olan eylem.",
+        "İkisi birlikte hikâye anlatırken çok sık kullanılır: Uzun süren eylem kesintiye uğrar."
+      ],
+      "examples": [
+        {
+          "en": "I was writing an email when the power went out.",
+          "tr": "Elektrik kesildiğinde bir e-posta yazıyordum.",
+          "highlight": "was writing / went out",
+          "explanationTr": "Arka planda süren yazma eylemi, ani elektrik kesintisi (went out) tarafından bölündü."
+        },
+        {
+          "en": "Did you attend yesterday’s meeting?",
+          "tr": "Dünkü toplantıya katıldın mı?",
+          "highlight": "Did ... attend",
+          "explanationTr": "“Did” yardımcı fiili geçmişi taşıdığı için ana fiil yalın (attend) kalır."
+        },
+        {
+          "en": "At 9 p.m. last night, we were still debugging the payment service.",
+          "tr": "Dün gece saat 9’da hâlâ ödeme servisinin hatasını ayıklıyorduk.",
+          "highlight": "were still debugging",
+          "explanationTr": "Geçmişte belirli bir saatte devam eden eylem için Past Continuous kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Did you went to the office?",
+          "right": "Did you go to the office?",
+          "whyTr": "Soru ve olumsuz cümlelerde “did” geldiğinde ana fiil yalın (V1) hâlde kalır."
+        },
+        {
+          "wrong": "I watched TV when she was calling me.",
+          "right": "I was watching TV when she called me.",
+          "whyTr": "Uzun süren eylem (TV izlemek) was/were + V-ing, kesen kısa eylem (aramak) V2 olmalıdır."
+        }
+      ],
+      "wordConnections": [
+        "decide",
+        "arrive",
+        "notice"
+      ],
+      "quiz": [
+        {
+          "prompt": "While we ___ the metrics, a strange error appeared in the logs.",
+          "options": [
+            "checked",
+            "were checking",
+            "are checking",
+            "check"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“While” ile devam eden arka plan eylemi anlatıldığı için Past Continuous (were checking) kullanılır."
+        },
+        {
+          "prompt": "He ___ the email because his internet connection dropped.",
+          "options": [
+            "didn’t sent",
+            "didn’t send",
+            "wasn’t send",
+            "not sent"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Geçmiş zaman olumsuz cümlesinde “didn’t + V1” (didn’t send) yapısı kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-adj-adv-a2",
+      "category": "adjectivesAdverbs",
+      "level": "A2",
+      "title": "Adjectives vs Adverbs & Comparatives",
+      "titleTr": "Sıfat / Zarf Farkı (beautiful vs beautifully) ve Karşılaştırma",
+      "summaryTr": "İsmi niteleyen sıfatlar ile fiili veya sıfatı niteleyen zarfları ayırt etme ve kelime ailelerini doğru kullanma.",
+      "formula": "Adjective + Noun | Verb + Adverb (-ly) | -er than / more ... than / the most ...",
+      "rulesTr": [
+        "Sıfatlar (beautiful, fluent, careful) isimleri niteler ve be/seem/feel/look fiillerinden sonra gelir: She is fluent.",
+        "Zarflar (beautifully, fluently, carefully) eylemin nasıl yapıldığını anlatır: She speaks fluently.",
+        "Düzensiz zarflara dikkat: good -> well, fast -> fast, hard -> hard (hardly “neredeyse hiç” demektir!).",
+        "“-ed” (duygu hisseden: interested, bored) vs “-ing” (duyguyu veren: interesting, boring)."
+      ],
+      "examples": [
+        {
+          "en": "She is a fluent speaker; she speaks English fluently.",
+          "tr": "O akıcı bir konuşmacıdır; İngilizceyi akıcı bir şekilde konuşur.",
+          "highlight": "fluent / fluently",
+          "explanationTr": "“fluent” ismi (speaker), “fluently” ise fiili (speaks) niteler."
+        },
+        {
+          "en": "This architecture is far more scalable than the legacy version.",
+          "tr": "Bu mimari eski sürümden çok daha ölçeklenebilir.",
+          "highlight": "more scalable than",
+          "explanationTr": "Çok heceli sıfatlarda karşılaştırma “more ... than” ile kurulur."
+        },
+        {
+          "en": "Our new onboarding guide is really helpful for fresh hires.",
+          "tr": "Yeni uyum rehberimiz işe yeni başlayanlar için gerçekten faydalı.",
+          "highlight": "helpful",
+          "explanationTr": "“be” fiilinden sonra nesneyi niteleyen sıfat kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He explained the rule very good.",
+          "right": "He explained the rule very well.",
+          "whyTr": "Fiili nitelemek için “good” sıfatı değil “well” zarfı kullanılır."
+        },
+        {
+          "wrong": "I am very boring in this meeting.",
+          "right": "I am very bored in this meeting.",
+          "whyTr": "Sıkılan kişiyseniz -ed (bored), sıkıcı olan şeyse -ing (boring) kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "beautiful",
+        "beautifully",
+        "fluency",
+        "accurate",
+        "scalable"
+      ],
+      "quiz": [
+        {
+          "prompt": "The team handled the unexpected outage remarkably ___.",
+          "options": [
+            "calm",
+            "calmly",
+            "calmer",
+            "calmness"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“handled” fiilinin nasıl yapıldığını nitelediği için zarf (calmly) gerekir."
+        },
+        {
+          "prompt": "Everyone was ___ by how clear the speaker’s examples were.",
+          "options": [
+            "impressing",
+            "impressed",
+            "impress",
+            "impressive"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Duyguyu yaşayan kişiler (Everyone) için -ed sıfatı (impressed) kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-prep-a2",
+      "category": "prepositions",
+      "level": "A2",
+      "title": "Prepositions of Time & Place: at, on, in + Dependent Prepositions",
+      "titleTr": "Zaman/Yer Edatları (at, on, in) ve Fiil+Edat Kalıpları",
+      "summaryTr": "at (nokta/saat), on (yüzey/gün), in (kapalı alan/ay-yıl) mantığı ve İngilizcede kalıplaşmış edat eşleşmeleri.",
+      "formula": "at 9:00 / at the office | on Monday / on May 5 | in 2026 / in Istanbul",
+      "rulesTr": [
+        "Zaman: at (saatler, at night, at the weekend), on (günler, tarihler), in (aylar, mevsimler, yıllar, in the morning).",
+        "Sabit fiil + edat eşleşmelerini birlikte ezberle: depend on, rely on, focus on, apply for, apologize for, consist of, be responsible for, be interested in.",
+        "arrive IN (şehir/ülke: arrive in Berlin), arrive AT (bina/nokta: arrive at the station)."
+      ],
+      "examples": [
+        {
+          "en": "The success of the project depends on clear communication.",
+          "tr": "Projenin başarısı açık iletişime bağlıdır.",
+          "highlight": "depends on",
+          "explanationTr": "“depend” fiili sabit olarak “on” edatıyla birlikte kullanılır."
+        },
+        {
+          "en": "Our interview is on Tuesday at 10:30 in the morning.",
+          "tr": "Mülakatımız salı günü sabah 10.30’da.",
+          "highlight": "on Tuesday at 10:30 in",
+          "explanationTr": "Günlerde “on”, saatlerde “at”, günün bölümlerinde (morning/afternoon) “in” gelir."
+        },
+        {
+          "en": "I must apologize for the delay in answering your message.",
+          "tr": "Mesajınızı yanıtlamadaki gecikme için özür dilemeliyim.",
+          "highlight": "apologize for",
+          "explanationTr": "Bir şey için özür dilerken “apologize for + noun/V-ing” kalıbı kurulur."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "It depends of the budget.",
+          "right": "It depends on the budget.",
+          "whyTr": "“depend” daima “on” edatıyla kullanılır."
+        },
+        {
+          "wrong": "I arrived to Istanbul last night.",
+          "right": "I arrived in Istanbul last night.",
+          "whyTr": "“arrive” asla “to” almaz; şehir/ülke için “in”, küçük yerler için “at” alır."
+        }
+      ],
+      "wordConnections": [
+        "arrive",
+        "apologize",
+        "budget",
+        "consistent"
+      ],
+      "quiz": [
+        {
+          "prompt": "We rely ___ automated tests to catch regressions ___ Friday releases.",
+          "options": [
+            "in / at",
+            "on / during",
+            "of / on",
+            "to / in"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“rely on” kalıbı ve “esnasında” anlamındaki “during” doğru seçimdir."
+        },
+        {
+          "prompt": "She is responsible ___ onboarding all new engineers ___ our team.",
+          "options": [
+            "of / at",
+            "for / in",
+            "about / on",
+            "to / with"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“responsible for” ve ekip içinde bulunma anlamında “in our team” kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-tenses-a2-future",
+      "category": "tenses",
+      "level": "A2",
+      "title": "Future Forms: Will vs Be Going To",
+      "titleTr": "Gelecek Zaman: Will ve Be Going To Farkı",
+      "summaryTr": "Anlık kararlar ve tahminler için \"will\", önceden yapılmış planlar ve güçlü kanıtlı öngörüler için \"be going to\" kullanılır.",
+      "formula": "will + V1 (anlık karar/söz) | am/is/are + going to + V1 (önceden plan/kanıt)",
+      "rulesTr": [
+        "Konuşma anında verilen kararlarda, söz verirken ve tekliflerde \"will\" kullanılır: \"Oh, the phone is ringing — I’ll answer it.\"",
+        "Konuşmadan önce verilmiş kararlar ve niyetler için \"be going to\" kullanılır: \"I am going to start a course next week.\"",
+        "Şu anda gözle görülür bir kanıt varsa (kara bulutlar gibi) \"be going to\" tercih edilir: \"Look at those clouds — it’s going to rain!\""
+      ],
+      "examples": [
+        {
+          "en": "I have already bought the ticket — I am going to fly to Izmir on Friday.",
+          "tr": "Bileti çoktan aldım — cuma günü İzmir’e uçacağım.",
+          "highlight": "am going to fly",
+          "explanationTr": "Bilet alınmış olduğu için önceden planlanmış kesin bir niyet söz konusudur."
+        },
+        {
+          "en": "Forgot your pen? Wait a second, I will lend you mine.",
+          "tr": "Kalemini mi unuttun? Bir saniye bekle, benimkini ödünç vereyim.",
+          "highlight": "will lend",
+          "explanationTr": "Konuşma anında ortaya çıkan anlık yardım teklifi \"will\" ile kurulur."
+        },
+        {
+          "en": "Slow down! You are going to drop those plates!",
+          "tr": "Yavaşla! Şu tabakları düşüreceksin!",
+          "highlight": "are going to drop",
+          "explanationTr": "Şu anki durumdan doğan yakın tehlike/kanıt için \"be going to\" kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I will going to visit my uncle tomorrow.",
+          "right": "I am going to visit my uncle tomorrow.",
+          "whyTr": "\"will\" ve \"going to\" aynı anda kullanılmaz; \"going to\" daima \"am/is/are\" ile kurulur."
+        },
+        {
+          "wrong": "Look at the dark clouds — it will rain in two minutes.",
+          "right": "Look at the dark clouds — it is going to rain in two minutes.",
+          "whyTr": "Gözle görülür fiziksel kanıta dayalı tahminlerde \"be going to\" çok daha doğaldır."
+        }
+      ],
+      "wordConnections": [
+        "plan",
+        "flight",
+        "cloud",
+        "rain",
+        "lend"
+      ],
+      "quiz": [
+        {
+          "prompt": "A: \"We don’t have any milk left.\"  B: \"Don’t worry, I ___ buy some on my way home.\"",
+          "options": [
+            "am going to",
+            "will",
+            "going to",
+            "am buy"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Konuşma anında alınan anlık karar için \"will\" kullanılır."
+        },
+        {
+          "prompt": "Why did you buy paint? — Because we ___ paint the living room this weekend.",
+          "options": [
+            "will",
+            "are going to",
+            "painted",
+            "going to"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Boya zaten alınmış; yani önceden yapılmış bir plan var -> \"are going to\"."
+        }
+      ]
+    },
+    {
+      "id": "gram-tenses-a2-prescont-future",
+      "category": "tenses",
+      "level": "A2",
+      "title": "Present Continuous for Fixed Future Arrangements",
+      "titleTr": "Kesinleşmiş Gelecek Planlar İçin Şimdiki Zaman",
+      "summaryTr": "Saat, yer veya kişiyle kesinleşmiş yakın gelecek randevularında (tıpkı Türkçedeki \"yarın buluşuyoruz\" gibi) \"am/is/are + V-ing\" kullanılır.",
+      "formula": "S + am/is/are + V-ing + gelecek zaman zarfı (tomorrow, next Monday)",
+      "rulesTr": [
+        "Bir tarih, saat veya başka bir kişiyle kararlaştırılmış randevularda \"going to\" yerine bile sıkça Present Continuous kullanılır.",
+        "Anlamın gelecek zaman olduğunu netleştirmek için \"tonight\", \"tomorrow\", \"at 4 p.m.\" gibi zaman ifadesi eklenir.",
+        "Yalnızca niyet/hayal ise \"going to\", takvime yazılmış somut düzenleme ise \"V-ing\" tercih edilir."
+      ],
+      "examples": [
+        {
+          "en": "I am meeting my manager at ten tomorrow morning.",
+          "tr": "Yarın sabah saat onda müdürümle buluşuyorum.",
+          "highlight": "am meeting ... tomorrow",
+          "explanationTr": "Saat ve kişi belli olduğu için kesinleşmiş bir randevu vardır."
+        },
+        {
+          "en": "We are flying to London next Saturday.",
+          "tr": "Gelecek cumartesi Londra’ya uçuyoruz.",
+          "highlight": "are flying ... next Saturday",
+          "explanationTr": "Bilet/program kesinleştiği için şimdiki zaman gelecek anlamında kullanılır."
+        },
+        {
+          "en": "What are you doing this weekend?",
+          "tr": "Bu hafta sonu ne yapıyorsun?",
+          "highlight": "are you doing",
+          "explanationTr": "Karşı tarafın kesinleşmiş hafta sonu planını sormanın en doğal kalıbıdır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I meet the dentist at 3 p.m. tomorrow.",
+          "right": "I am meeting / seeing the dentist at 3 p.m. tomorrow.",
+          "whyTr": "Kişisel randevularda Present Simple değil Present Continuous kullanılır."
+        },
+        {
+          "wrong": "It is raining tomorrow according to the forecast.",
+          "right": "It is going to rain / will rain tomorrow according to the forecast.",
+          "whyTr": "Hava durumu insan planı olmadığı için Present Continuous ile gelecek zaman yapılamaz."
+        }
+      ],
+      "wordConnections": [
+        "meeting",
+        "manager",
+        "fly",
+        "weekend",
+        "tomorrow"
+      ],
+      "quiz": [
+        {
+          "prompt": "Sara and I ___ dinner together at eight tonight — we already booked a table.",
+          "options": [
+            "have",
+            "are having",
+            "will having",
+            "had"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Masa ayırtılmış, saat belli -> kesin plan: \"are having\"."
+        },
+        {
+          "prompt": "Hangi cümle YANLIŞTIR?",
+          "options": [
+            "I am seeing the doctor on Monday.",
+            "They are leaving for Rome tonight.",
+            "It is snowing tomorrow afternoon.",
+            "What are you doing after work?"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Doğa olayları planlanamadığı için Present Continuous gelecek zaman olarak kullanılmaz."
+        }
+      ]
+    },
+    {
+      "id": "gram-modals-a2-obligation",
+      "category": "modals",
+      "level": "A2",
+      "title": "Obligation & Advice: Must, Have to, Should",
+      "titleTr": "Zorunluluk ve Tavsiye: Must / Have to / Should",
+      "summaryTr": "\"Should\" tavsiye verir; \"must\" ve \"have to\" zorunluluk bildirir. Olumsuzlukta \"mustn’t\" (yasak) ile \"don’t have to\" (gerek yok) tamamen farklıdır!",
+      "formula": "should + V1 (tavsiye) | mustn’t + V1 (yasak) | don’t have to + V1 (gerek yok)",
+      "rulesTr": [
+        "Tavsiye ve doğru olanı önerirken: \"You should sleep earlier.\" / \"You shouldn’t skip breakfast.\"",
+        "Zorunlulukta olumlu cümlede \"must\" (içsel/yazılı kural) ve \"have to\" (dış kural) birbirine yakındır; geçmiş zaman için mutlaka \"had to\" kullanılır (\"musted\" yoktur!).",
+        "KRİTİK FARK: \"You mustn’t smoke here\" = Burada sigara içmek YASAKTIR. \"You don’t have to pay\" = Ödemene GEREK YOK (ücretsiz, istersen ödeme)."
+      ],
+      "examples": [
+        {
+          "en": "You don’t have to bring a towel — the hotel provides them.",
+          "tr": "Havlu getirmene gerek yok — otel sağlıyor.",
+          "highlight": "don't have to bring",
+          "explanationTr": "Yasak değil, yalnızca zorunluluk olmadığını anlatır."
+        },
+        {
+          "en": "Passengers mustn’t cross the yellow safety line.",
+          "tr": "Yolcular sarı güvenlik çizgisini kesinlikle geçmemelidir.",
+          "highlight": "mustn't cross",
+          "explanationTr": "Açık bir yasak ve kural ihlalini bildirir."
+        },
+        {
+          "en": "You look tired — you should take a short break.",
+          "tr": "Yorgun görünüyorsun — kısa bir mola vermelisin.",
+          "highlight": "should take",
+          "explanationTr": "Zorunluluk değil dostça bir tavsiyedir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Entrance is free, so you mustn’t buy a ticket.",
+          "right": "Entrance is free, so you don’t have to buy a ticket.",
+          "whyTr": "\"mustn’t\" yasak demektir; \"gerek yok\" anlamında daima \"don’t have to\" kullanılır."
+        },
+        {
+          "wrong": "Yesterday I must work until nine.",
+          "right": "Yesterday I had to work until nine.",
+          "whyTr": "\"must\" geçmiş zamanda kullanılmaz; yerine \"had to\" gelir."
+        }
+      ],
+      "wordConnections": [
+        "rule",
+        "advice",
+        "passenger",
+        "ticket",
+        "hotel"
+      ],
+      "quiz": [
+        {
+          "prompt": "Tomorrow is a public holiday, so I ___ wake up at six.",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "shouldn't",
+            "has to"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Yasal bir yasak değil, erken kalkma zorunluluğu olmaması söz konusudur."
+        },
+        {
+          "prompt": "You ___ use your phone while driving — it is against the law.",
+          "options": [
+            "don't have to",
+            "mustn't",
+            "doesn't have to",
+            "should"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Kanunen yasak olan durumlarda \"mustn’t\" kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-tenses-a2-presperf",
+      "category": "tenses",
+      "level": "A2",
+      "title": "Present Perfect Intro: Ever, Never, Just, Already & Yet",
+      "titleTr": "Present Perfect Giriş: Deneyimler ve Yakın Geçmiş (Ever / Never / Just / Yet)",
+      "summaryTr": "Zamanı belli olmayan yaşam deneyimleri ile etkisi şimdi devam eden yakın geçmiş eylemleri anlatma.",
+      "formula": "Özne + have / has + V3 (Past Participle) | Have you ever + V3?",
+      "rulesTr": [
+        "Kesin bir geçmiş zaman (yesterday, in 2020, two days ago) belirtilmediğinde yaşam deneyimlerini anlatmak için Present Perfect (have/has + V3) kullanılır.",
+        "\"ever\" sorularda (\"Hiç ... yaptın mı?\"), \"never\" olumlu cümle yapısında ama olumsuz anlamda (\"Hiç ... yapmadım\") fiilden hemen önce gelir.",
+        "\"just\" (az önce) ve \"already\" (çoktan) olumlu cümlede have/has ile V3 arasına; \"yet\" (henüz) ise soru ve olumsuz cümlenin sonuna konur."
+      ],
+      "examples": [
+        {
+          "en": "Have you ever visited London?",
+          "tr": "Hiç Londra’yı ziyaret ettin mi?",
+          "highlight": "Have you ever visited",
+          "explanationTr": "Hayat boyu deneyim soruluyor, kesin bir zaman yok -> Present Perfect + ever."
+        },
+        {
+          "en": "She has just finished her presentation.",
+          "tr": "Sunumunu az önce bitirdi.",
+          "highlight": "has just finished",
+          "explanationTr": "\"just\", eylemin birkaç dakika önce tamamlandığını gösterir."
+        },
+        {
+          "en": "I haven’t packed my suitcase yet.",
+          "tr": "Bavulumu henüz hazırlamadım.",
+          "highlight": "haven’t packed ... yet",
+          "explanationTr": "Olumsuz cümle sonunda \"henüz\" anlamında \"yet\" kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Did you ever eat sushi in your life?",
+          "right": "Have you ever eaten sushi in your life?",
+          "whyTr": "Tüm yaşamı kapsayan \"hiç\" (ever) sorularında Past Simple değil Present Perfect tercih edilir."
+        },
+        {
+          "wrong": "I have finished already my homework.",
+          "right": "I have already finished my homework.",
+          "whyTr": "\"already\" ve \"just\" yardımcı fiil (have/has) ile ana fiil (V3) arasına yerleşir."
+        }
+      ],
+      "wordConnections": [
+        "visit",
+        "finish",
+        "travel",
+        "decide",
+        "forget"
+      ],
+      "quiz": [
+        {
+          "prompt": "A: Would you like something to eat?  B: No thanks, I’ve ___ had lunch.",
+          "options": [
+            "yet",
+            "ever",
+            "just",
+            "never"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Tok olduğunu söylemek için \"az önce yedim\" -> \"just\" kullanılır."
+        },
+        {
+          "prompt": "Has the train arrived ___?",
+          "options": [
+            "already",
+            "never",
+            "just",
+            "yet"
+          ],
+          "answerIndex": 3,
+          "explanationTr": "Soru cümlesinin sonunda \"henüz / şimdiye kadar\" anlamında \"yet\" kullanılır."
+        }
+      ]
+    },
+    {
+      "id": "gram-cond-a2-first",
+      "category": "conditionals",
+      "level": "A2",
+      "title": "Zero & First Conditional (Real Conditions)",
+      "titleTr": "Gerçek Koşul Cümleleri (Type 0 & Type 1)",
+      "summaryTr": "Genel doğa gerçekleri için Type 0 (If + Geniş, Geniş), gelecekte gerçekleşmesi muhtemel durumlar için Type 1 (If + Geniş, will + V1) kullanılır.",
+      "formula": "Type 0: If + V1, V1 | Type 1: If + Present Simple, will/can + V1",
+      "rulesTr": [
+        "Type 1 gelecek zaman anlatsa bile \"if\" olan kısımda ASLA \"will\" kullanılmaz: \"If it rains, I’ll take a taxi\" (\"If it will rain\" yanlıştır!).",
+        "Ana cümlede \"will\" yerine tavsiye veya olasılık için \"can\", \"may\" ya da emir kipi de gelebilir: \"If you feel sick, call a doctor.\"",
+        "\"If\" cümleciği başa gelirse iki cümle arasına virgül konur; ortaya gelirse virgül gerekmez."
+      ],
+      "examples": [
+        {
+          "en": "If water reaches zero degrees, it freezes.",
+          "tr": "Su sıfır dereceye ulaşırsa donar.",
+          "highlight": "reaches / freezes",
+          "explanationTr": "Bilimsel ve değişmez doğa kuralı olduğu için her iki taraf da geniş zamandır (Type 0)."
+        },
+        {
+          "en": "If we miss the 08:15 train, we will catch the next one.",
+          "tr": "08.15 trenini kaçırırsak bir sonrakine yetişiriz.",
+          "highlight": "If we miss ... we will catch",
+          "explanationTr": "Geleceğe dönük gerçek olasılık: \"If\" tarafında geniş zaman, sonuçta \"will\" kullanılır."
+        },
+        {
+          "en": "Remind me if I forget to lock the back door.",
+          "tr": "Arka kapıyı kilitlemeyi unutursam bana hatırlat.",
+          "highlight": "Remind me if I forget",
+          "explanationTr": "\"if\" ortada olduğu için virgül yok; sonuç cümlesinde emir kipi kullanılmış."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If it will snow tomorrow, we will stay at home.",
+          "right": "If it snows tomorrow, we will stay at home.",
+          "whyTr": "\"If\" koşul cümleciğinin içinde gelecek zaman için \"will\" kullanılmaz; geniş zaman kullanılır."
+        },
+        {
+          "wrong": "If you will practise daily, your speaking improves.",
+          "right": "If you practise daily, your speaking will improve.",
+          "whyTr": "\"will\" yalnızca sonuç cümlesinde yer alır."
+        }
+      ],
+      "wordConnections": [
+        "freeze",
+        "catch",
+        "miss",
+        "remind",
+        "lock"
+      ],
+      "quiz": [
+        {
+          "prompt": "If she ___ hard, she ___ the exam easily.",
+          "options": [
+            "will study / passes",
+            "studies / will pass",
+            "studied / will pass",
+            "studies / pass"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Type 1 kuralı: If + Present Simple (\"studies\"), sonuçta \"will + V1\" (\"will pass\")."
+        },
+        {
+          "prompt": "We won’t reach the airport on time ___ we leave right now.",
+          "options": [
+            "unless",
+            "if",
+            "until",
+            "during"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"unless\" = \"-mezse / -madıkça\" (hemen çıkmazsak yetişemeyeceğiz)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "level": "C2",
+  "texts": [
+    {
+      "id": "read-c2-01",
+      "level": "C2",
+      "title": "The architecture of memory",
+      "titleTr": "Hafızanın mimarisi",
+      "topic": "literature",
+      "minutes": 7,
+      "paragraphs": [
+        "Memory is less a repository than a reconstruction. Each time we recall an event, we reassemble it from fragments, and the act of reassembly subtly alters what we believe we stored.",
+        "This is why two witnesses of the same incident can recount it with equal conviction yet irreconcilable detail. The mind favours coherence over accuracy, smoothing gaps with inferences it later mistakes for fact."
+      ],
+      "translations": [
+        "Hafıza bir depo değil, daha çok bir yeniden kurmadır. Bir olayı her hatırlayışımızda onu parçalardan yeniden birleştiririz ve bu birleştirme eylemi sakladığımızı sandığımız şeyi incelikle değiştirir.",
+        "Bu yüzden aynı olaya tanık olan iki kişi aynı kesinlikle ama uzlaştırılamayacak ayrıntılarla anlatabilir. Zihin doğruluk yerine tutarlılığı tercih eder, boşlukları sonradan gerçek sanacağı çıkarımlarla doldurur."
+      ],
+      "focusWords": [
+        "repository",
+        "reconstruction",
+        "fragment",
+        "witness",
+        "coherence",
+        "accuracy",
+        "inference"
+      ],
+      "focusGrammar": [
+        "gram-cleft-emphasis-b2",
+        "gram-participle-b2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Zihin neyi tercih eder?",
+          "optionsTr": [
+            "Doğruluğu.",
+            "Tutarlılığı.",
+            "Kısalığı."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"favours coherence over accuracy\" ifadesi kesindir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "İki tanığın anlatımı neden farklılaşabilir?",
+          "optionsTr": [
+            "Yalan söyledikleri için.",
+            "Yeniden kurma sırasında ayrıntıların değişmesi nedeniyle.",
+            "Aynı olayı görmedikleri için."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk paragraftaki yeniden kurma açıklaması buna dayanak oluşturur."
+        }
+      ]
+    },
+    {
+      "id": "read-c2-02",
+      "level": "C2",
+      "title": "Technology and attention",
+      "titleTr": "Teknoloji ve dikkat",
+      "topic": "technology",
+      "minutes": 7,
+      "paragraphs": [
+        "The claim that technology has destroyed attention is too sweeping to be useful. What has changed is the economics of interruption: every notification is designed to be cheap to send and costly to ignore.",
+        "Rather than resisting tools altogether, a more promising approach is to redesign the conditions in which we use them. Attention is not a fixed resource; it is a practice shaped by environment, habit and intention."
+      ],
+      "translations": [
+        "Teknolojinin dikkati yok ettiği iddiası, faydalı olmayacak kadar geneldir. Değişen şey kesintinin ekonomisidir: her bildirim gönderilmesi ucuz, göz ardı edilmesi pahalı olacak şekilde tasarlanır.",
+        "Araçlara tamamen direnmek yerine daha umut verici bir yaklaşım, onları kullanma koşullarını yeniden tasarlamaktır. Dikkat sabit bir kaynak değil; çevre, alışkanlık ve niyetle şekillenen bir uygulamadır."
+      ],
+      "focusWords": [
+        "claim",
+        "interruption",
+        "notification",
+        "resist",
+        "redesign",
+        "intention",
+        "resource"
+      ],
+      "focusGrammar": [
+        "gram-cond-b2-third-mixed",
+        "gram-wish-b2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Yazara göre değişen şey nedir?",
+          "optionsTr": [
+            "Dikkatin kendisi.",
+            "Kesintinin ekonomisi.",
+            "İnsanların zekâsı."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"the economics of interruption\" doğrudan belirtilmiştir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Dikkat nasıl tanımlanıyor?",
+          "optionsTr": [
+            "Sabit bir kaynak.",
+            "Şekillenen bir uygulama.",
+            "Doğuştaki bir yetenek."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"a practice shaped by environment, habit and intention\" tanımdır."
+        }
+      ]
+    }
+  ]
+}

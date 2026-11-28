@@ -1,0 +1,54 @@
+{
+  "id": "lingua-speaking-a1-c2",
+  "version": 2,
+  "levels": [
+    "a1",
+    "a2",
+    "b1",
+    "b2",
+    "c1",
+    "c2"
+  ],
+  "categories": [
+    {
+      "id": "introductions",
+      "name": "Introductions & Small Talk",
+      "nameTr": "Tanışma & Günlük Sohbet"
+    },
+    {
+      "id": "dailySituations",
+      "name": "Daily Situations",
+      "nameTr": "Restoran, Kafe & Alışveriş"
+    },
+    {
+      "id": "travelHousing",
+      "name": "Travel & Housing",
+      "nameTr": "Seyahat, Havalimanı & Ev Kiralama"
+    },
+    {
+      "id": "healthOfficial",
+      "name": "Health & Official",
+      "nameTr": "Doktor & Resmî İşlemler"
+    },
+    {
+      "id": "workInterviews",
+      "name": "Work & Interviews",
+      "nameTr": "İş Görüşmesi & Kariyer"
+    },
+    {
+      "id": "meetingsDebate",
+      "name": "Meetings & Debate",
+      "nameTr": "Toplantı, Fikir & İtiraz"
+    },
+    {
+      "id": "techEngineering",
+      "name": "Tech & Engineering",
+      "nameTr": "Yazılım & Teknik İletişim"
+    },
+    {
+      "id": "fluencyPronunciation",
+      "name": "Fluency & Pronunciation",
+      "nameTr": "C1–C2 Akıcılık & Telaffuz"
+    }
+  ]
+}

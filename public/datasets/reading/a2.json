@@ -1,0 +1,111 @@
+{
+  "level": "A2",
+  "texts": [
+    {
+      "id": "read-a2-01",
+      "level": "A2",
+      "title": "Borrowing a book",
+      "titleTr": "Kitap ödünç almak",
+      "topic": "daily life",
+      "minutes": 3,
+      "paragraphs": [
+        "Last Saturday, Anna went to the library because she wanted to borrow a book about plants. The librarian helped her find a good one.",
+        "She took the book home and read two chapters before dinner. Her neighbour grows vegetables in a small garden and asked Anna for advice."
+      ],
+      "translations": [
+        "Geçen cumartesi Anna bitkiler hakkında bir kitap ödünç almak için kütüphaneye gitti. Kütüphaneci ona iyi bir kitap bulmasında yardım etti.",
+        "Kitabı eve götürdü ve akşam yemeğinden önce iki bölüm okudu. Komşusu küçük bir bahçede sebze yetiştiriyordu ve Anna’dan tavsiye istedi."
+      ],
+      "focusWords": [
+        "library",
+        "borrow",
+        "plant",
+        "neighbour",
+        "garden",
+        "dinner",
+        "advice"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-verbs-b1"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Anna neden kütüphaneye gitti?",
+          "optionsTr": [
+            "Bir kitap ödünç almak için.",
+            "Arkadaşını ziyaret etmek için.",
+            "Bir toplantıya katılmak için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"wanted to borrow a book\" sebep cümlesidir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Komşusu Anna’dan ne istedi?",
+          "optionsTr": [
+            "Bir bilet.",
+            "Tavsiye.",
+            "Bir fincan çay."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"asked Anna for advice\" ifadesi isteği gösterir."
+        }
+      ]
+    },
+    {
+      "id": "read-a2-02",
+      "level": "A2",
+      "title": "A trip to the market",
+      "titleTr": "Pazara yolculuk",
+      "topic": "food",
+      "minutes": 3,
+      "paragraphs": [
+        "Every Sunday, Mehmet and his sister walk to the market. They buy bread, cheese and fresh fruit. The market is crowded, but the prices are good.",
+        "This week they also bought eggs and tried a new recipe for dinner. Their mother was happy because the kitchen smelled wonderful."
+      ],
+      "translations": [
+        "Her pazar Mehmet ve kız kardeşi pazara yürürler. Ekmek, peynir ve taze meyve alırlar. Pazar kalabalıktır ama fiyatlar iyidir.",
+        "Bu hafta yumurta da aldılar ve akşam yemeği için yeni bir tarif denediler. Mutfağın harika kokması annelerini mutlu etti."
+      ],
+      "focusWords": [
+        "market",
+        "bread",
+        "cheese",
+        "fruit",
+        "price",
+        "recipe",
+        "kitchen"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a1-present",
+        "gram-adj-adv-a2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Pazar nasıl?",
+          "optionsTr": [
+            "Sessiz ve boş.",
+            "Kalabalık ama fiyatlar iyi.",
+            "Çok uzakta."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"crowded, but the prices are good\" ifadesi açıkça belirtilmiş."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Bu hafta neyi denediler?",
+          "optionsTr": [
+            "Yeni bir tarif.",
+            "Yeni bir iş.",
+            "Yeni bir oyun."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"tried a new recipe for dinner\" doğru cevabı verir."
+        }
+      ]
+    }
+  ]
+}

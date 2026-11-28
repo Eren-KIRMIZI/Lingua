@@ -1,0 +1,67 @@
+{
+  "timestamp": "2026-11-28T09:48:19.035Z",
+  "schemaVersion": "1.0",
+  "layout": "split-by-cefr-level",
+  "passed": true,
+  "summary": {
+    "vocab": {
+      "total": 3054,
+      "byLevel": {
+        "A1": 321,
+        "A2": 527,
+        "B1": 751,
+        "B2": 820,
+        "C1": 407,
+        "C2": 228
+      }
+    },
+    "grammar": {
+      "total": 48,
+      "byLevel": {
+        "A1": 8,
+        "A2": 10,
+        "B1": 10,
+        "B2": 10,
+        "C1": 6,
+        "C2": 4
+      }
+    },
+    "speaking": {
+      "total": 30,
+      "byLevel": {
+        "A1": 5,
+        "A2": 6,
+        "B1": 6,
+        "B2": 6,
+        "C1": 4,
+        "C2": 3
+      }
+    },
+    "mistakes": {
+      "total": 58,
+      "byLevel": {
+        "A1": 10,
+        "A2": 12,
+        "B1": 12,
+        "B2": 10,
+        "C1": 8,
+        "C2": 6
+      }
+    },
+    "reading": {
+      "total": 12,
+      "byLevel": {
+        "A1": 2,
+        "A2": 2,
+        "B1": 2,
+        "B2": 2,
+        "C1": 2,
+        "C2": 2
+      }
+    }
+  },
+  "errorCount": 0,
+  "warningCount": 0,
+  "errors": [],
+  "warnings": []
+}

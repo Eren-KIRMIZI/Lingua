@@ -1,0 +1,312 @@
+{
+  "level": "C2",
+  "lessons": [
+    {
+      "id": "gram-complex-c2-nuance",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Subjunctive, Ellipsis & Fronting for Rhetorical Precision",
+      "titleTr": "Mandative Subjunctive, Eksiltme (Ellipsis) ve Vurgu Öne Çekme",
+      "summaryTr": "C2 düzeyinde resmî yazışma, hukuk ve akademik tartışmalarda doğal otorite ve zarif üslup kazandıran ileri sözdizimi.",
+      "formula": "insist/recommend/vital + (that) + S + V1 (bare) | Were it not for + N, ... | So + adj + be + S that ...",
+      "rulesTr": [
+        "Mandative Subjunctive: insist, demand, recommend, propose ve essential/vital gibi yapılardan sonra gelen yan cümlede kişi/zaman ayrımı olmadan yalın fiil (V1) veya “be” kullanılır: The board insisted that he resign.",
+        "Koşul devriği (Inverted Conditionals): “If” atılıp “Were / Had / Should” başa alınır: Were we to overlook this caveat, costs would escalate.",
+        "So / Such + başa çekme (Fronting): “So severe was the outage that all services stalled.” yapısı dramatik vurgu sağlar."
+      ],
+      "examples": [
+        {
+          "en": "The committee recommended that the policy be revised immediately.",
+          "tr": "Komite politikanın derhâl gözden geçirilmesini tavsiye etti.",
+          "highlight": "recommended that ... be revised",
+          "explanationTr": "Subjunctive yapıda “is revised” değil yalın “be revised” kullanılır."
+        },
+        {
+          "en": "Were it not for automated monitoring, the bottleneck would have gone unnoticed.",
+          "tr": "Otomatik izleme olmasaydı darboğaz fark edilmeden kalırdı.",
+          "highlight": "Were it not for",
+          "explanationTr": "“If it were not for” ifadesinin resmî C2 devrik biçimidir."
+        },
+        {
+          "en": "So ubiquitous have smartphones become that offline workflows often feel foreign.",
+          "tr": "Akıllı telefonlar o kadar her yerde bulunur hâle geldi ki çevrimdışı iş akışları artık yabancı geliyor.",
+          "highlight": "So ubiquitous have smartphones become",
+          "explanationTr": "“So + sıfat” cümle başına taşındığında yardımcı fiil öznenin önüne geçer."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "It is imperative that she submits the report before noon.",
+          "right": "It is imperative that she submit the report before noon.",
+          "whyTr": "“It is imperative that” sonrası subjunctive yapıda 3. tekil şahıs -s takısı almaz (Amerikan ve resmî uluslararası İngilizce standardı)."
+        },
+        {
+          "wrong": "If we wouldn’t have this safeguard, errors would multiply.",
+          "right": "Were we not to have this safeguard, errors would multiply.",
+          "whyTr": "Koşul yan cümlesinde “would” kullanılmaz; C2 üslubunda “Were + S + not to + V1” tercih edilir."
+        }
+      ],
+      "wordConnections": [
+        "caveat",
+        "ubiquitous",
+        "corroborate",
+        "substantiate"
+      ],
+      "quiz": [
+        {
+          "prompt": "Legal counsel insisted that every contract clause ___ scrutinized before signing.",
+          "options": [
+            "is",
+            "be",
+            "was",
+            "to be"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“insist that” ardından gelen mandative subjunctive yalın “be” gerektirir."
+        },
+        {
+          "prompt": "___ the team to ignore this latency spike, user retention would drop sharply.",
+          "options": [
+            "If",
+            "Were",
+            "Should be",
+            "Had"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“Were + S + to V1” gelecek/hayalî koşulun devrik C2 kalıbıdır."
+        }
+      ]
+    },
+    {
+      "id": "gram-hedging-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Rhetorical Hedging, Litotes & Register Shifting",
+      "titleTr": "Retorik Yumuşatma (Hedging), Litotes ve Üslup Kaydırma",
+      "summaryTr": "C2 düzeyinde iddiaları aşırı genellemeden uzak tutup akademik kesinlik kazandırma, çift olumsuzlukla ölçülü övgü (Litotes) ve bağlama göre üslup (register) değiştirme.",
+      "formula": "Hedging: tends to / may well / ostensibly / not necessarily | Litotes: not uncommon / by no means negligible | Negative Inversion: Seldom / Rarely / Little + Aux + S + V",
+      "rulesTr": [
+        "Akademik C2 yazımda kesin genellemeler ('always, proves 100%') yerine 'tends to', 'may well', 'is by no means insignificant' gibi hedging (yumuşatma) kalıpları kullanılır.",
+        "Litotes (çift olumsuzluk ile ölçülü vurgu): 'not uncommon' = oldukça yaygın; 'no small feat' = azımsanmayacak başarı; 'not without merit' = kayda değer haklılık payı taşıyan.",
+        "'Seldom', 'Rarely', 'Little', 'At no time', 'Under no circumstances' gibi olumsuz/kısıtlayıcı zarflar cümle başına gelince devrik yapı zorunludur: 'Seldom have we seen...'",
+        "'notwithstanding' tek başına birleşik edattır; 'despite' gibi asla 'of' almaz ve resmî dilde isimden sonra bile konumlanabilir ('The caveats notwithstanding...')."
+      ],
+      "examples": [
+        {
+          "en": "It is by no means uncommon for legacy interfaces to obfuscate underlying business rules.",
+          "tr": "Eski arayüzlerin altta yatan iş kurallarını bulanıklaştırması hiç de nadir değildir.",
+          "highlight": "by no means uncommon",
+          "explanationTr": "'by no means + un-' çift olumsuzluk (litotes) ile 'son derece yaygın' vurgusunu zarifçe yapar."
+        },
+        {
+          "en": "Seldom does an architectural shortcut come without long-term maintenance ramifications.",
+          "tr": "Mimari bir kestirme yol nadiren uzun vadeli bakım sonuçları olmadan gelir.",
+          "highlight": "Seldom does",
+          "explanationTr": "Cümle başı olumsuz zarf ('Seldom') -> yardımcı fiil ('does') öznenin önüne geçer."
+        },
+        {
+          "en": "The tight deadline notwithstanding, every schema requirement was corroborated by automated checks.",
+          "tr": "Sıkı teslim tarihine rağmen, her şema gereksinimi otomatik kontrollerle doğrulandı.",
+          "highlight": "deadline notwithstanding",
+          "explanationTr": "İsimden sonra yerleştirilen resmî 'notwithstanding' C2 üslubunun imzasıdır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Rarely such an engineering anomaly goes unnoticed in production.",
+          "right": "Rarely does such an engineering anomaly go unnoticed in production.",
+          "whyTr": "'Rarely' cümle başına geldiğinde mutlaka yardımcı fiil başa alınarak devrik cümle kurulur."
+        },
+        {
+          "wrong": "Irregardless of the caveats, we decided to proceed.",
+          "right": "Regardless of the caveats, we decided to proceed.",
+          "whyTr": "'irregardless' standart İngilizcede hatalı bir karma kelimedir; doğrusu 'Regardless of' veya 'Notwithstanding'dir."
+        }
+      ],
+      "wordConnections": [
+        "anomaly",
+        "obfuscate",
+        "ramification",
+        "notwithstanding"
+      ],
+      "quiz": [
+        {
+          "prompt": "Seldom ___ such compelling evidence corroborated across three independent studies.",
+          "options": [
+            "we have seen",
+            "have we seen",
+            "saw we",
+            "we saw"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Cümle başı 'Seldom' devrik yapı gerektirir: 'Seldom + have + we + seen'."
+        },
+        {
+          "prompt": "The committee offered ___ approval, praising the proposal's precision while noting two caveats.",
+          "options": [
+            "equivocal",
+            "qualified",
+            "disinterested",
+            "unprecedented"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "'qualified approval' = koşullu/kayıtlı onay (C2'de 'qualified' burada 'sınırlı/şartlı' anlamındadır)."
+        }
+      ]
+    },
+    {
+      "id": "gram-fronting-so-such-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "So/Such Inversion, Pied-Piping & Stylistic Fronting",
+      "titleTr": "So/Such Devrik Yapısı, Resmî Edat Taşıma (Pied-Piping) ve Üslupsal Öne Çekme",
+      "summaryTr": "C2 düzeyinde edebi ve hukuki/akademik metinlerde ritim, ağırlık ve kesinlik sağlayan üst düzey söz dizimi kalıpları.",
+      "formula": "So + Adj + Aux + S + that ... | Such + be + N + that ... | Prep + whom/which ... | Adj + as/though + S + be",
+      "rulesTr": [
+        "“So + sıfat/zarf” veya “Such + be + isim” cümle başına çekildiğinde yardımcı fiil veya “be” öznenin önüne geçer: “So compelling was the evidence that the panel voted unanimously.”",
+        "Resmî metinlerde edat ilgi zamirinin önüne taşınır (Pied-Piping): “the premise upon which this theory rests” (“on” sona atılmaz).",
+        "“Sıfat + as/though + Özne + Fiil” yapısı “Although”dan daha zarif bir zıtlık kurar: “Exhausting though the ordeal was, morale held.”",
+        "Nesne veya yüklem tamamlaması vurgu için öne çekilebilir: “Little did regulators suspect the scale of the leak.”"
+      ],
+      "examples": [
+        {
+          "en": "So lucid was her exposition that even non-specialists grasped the topological proof.",
+          "tr": "Anlatımı o kadar berraktı ki uzman olmayanlar bile topolojik kanıtı kavradı.",
+          "highlight": "So lucid was",
+          "explanationTr": "“So + sıfat” cümle başında olduğu için “was her exposition” şeklinde devrik dizilim kurulmuştur."
+        },
+        {
+          "en": "Such was the public outcry that the ministry rescinded the surcharge within forty-eight hours.",
+          "tr": "Kamuoyu tepkisi o denli büyüktü ki bakanlık ek vergiyi kırk sekiz saat içinde geri çekti.",
+          "highlight": "Such was the public outcry",
+          "explanationTr": "“Such + be + isim” kalıbı yoğunluk ve etki vurgusu yapar."
+        },
+        {
+          "en": "Scrupulous though the external audit was, subtle collusion went undetected.",
+          "tr": "Dış denetim ne kadar kılı kırk yaran olursa olsun, ince gizli anlaşma fark edilemedi.",
+          "highlight": "Scrupulous though the external audit was",
+          "explanationTr": "C2 düzeyinde zarif zıtlık yapısıdır (“Although the external audit was scrupulous” yerine)."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "So acute the shortage became that rationing was introduced.",
+          "right": "So acute did the shortage become / became the shortage that rationing was introduced.",
+          "whyTr": "“So + sıfat” başa geldiğinde ana fiil öznenin arkasına değil, yardımcı fiil/be öznenin önüne gelir."
+        },
+        {
+          "wrong": "The evidence on that the ruling rests remains classified.",
+          "right": "The evidence on which the ruling rests remains classified.",
+          "whyTr": "Edat öne taşındığında (Pied-Piping) asla “that” kullanılamaz; “which” veya “whom” zorunludur."
+        }
+      ],
+      "wordConnections": [
+        "lucid",
+        "scrupulous",
+        "rescind",
+        "collusion"
+      ],
+      "quiz": [
+        {
+          "prompt": "So cogent ___ that even sceptical committee members endorsed the proposal.",
+          "options": [
+            "his defence was",
+            "was his defence",
+            "did his defence",
+            "it was his defence"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“So + adj” öne çekildiğinde “be” fiili öznenin önüne geçer: “So cogent was his defence...”."
+        },
+        {
+          "prompt": "The principle ___ these privacy safeguards are built has become axiomatic.",
+          "options": [
+            "upon that",
+            "which upon",
+            "upon which",
+            "whereby on"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Edat + ilgi zamiri (Pied-Piping) kalıbında “that” değil “which” kullanılır: “upon which”."
+        }
+      ]
+    },
+    {
+      "id": "gram-nominalisation-c2",
+      "category": "nounsArticles",
+      "level": "C2",
+      "title": "Nominalisation, Grammatical Metaphor & Academic Conciseness",
+      "titleTr": "Adlaştırma (Nominalisation) ve C2 Akademik Yoğunluk",
+      "summaryTr": "Fiil ve sıfat öbeklerini soyut isim öbeklerine dönüştürerek neden-sonuç ilişkilerini yoğun, nesnel ve yayın kalitesinde kurma.",
+      "formula": "Clause → Noun Phrase (e.g. \"Because data proliferated rapidly...\" → \"The rapid proliferation of data...\") + Strong Relational Verb",
+      "rulesTr": [
+        "Akademik C2 düzyazısında olaylar “isim öbeği”ne dönüştürülür; böylece fiil artık “neden olur / gösterir / zayıflatır” gibi analitik bir ilişki kurabilir.",
+        "Örnek dönüşüm: “Because teams failed to communicate clearly, deadlines slipped.” → “A failure in cross-team clarity precipitated missed deadlines.”",
+        "Aşırı “passive + zayıf fiil” yığını yerine adlaştırma + keskin geçişli fiil (precipitate, obviate, vitiate, underpin) tercih edilir.",
+        "Ancak denge şarttır: Her cümleyi aşırı adlaştırmak metni “ponderous” (ağır) yapar; fikirleri birbirine bağlarken en etkili yerde kullanın."
+      ],
+      "examples": [
+        {
+          "en": "The sudden proliferation of unvetted plugins vitiated earlier security guarantees.",
+          "tr": "Denetlenmemiş eklentilerin aniden çoğalması, önceki güvenlik garantilerini geçersiz kıldı.",
+          "highlight": "The sudden proliferation of ... vitiated",
+          "explanationTr": "Yan cümle yerine soyut ad öbeği + keskin C2 fiili (“vitiated”) kullanılarak yüksek bilgi yoğunluğu sağlanmıştır."
+        },
+        {
+          "en": "Reluctance to deprecate legacy endpoints entrenched unnecessary complexity.",
+          "tr": "Eski uç noktaları kullanımdan kaldırma konusundaki isteksizlik, gereksiz karmaşıklığı kökleştirdi.",
+          "highlight": "Reluctance to deprecate",
+          "explanationTr": "Sıfat (“reluctant”) isme dönüştürülerek ana cümlenin öznesi haline getirilmiştir."
+        },
+        {
+          "en": "Automation obviates the need for repetitive manual reconciliation.",
+          "tr": "Otomasyon, tekrarlayıcı manuel mutabakata duyulan ihtiyacı ortadan kaldırır.",
+          "highlight": "the need for",
+          "explanationTr": "“So we don’t need to...” demek yerine adlaştırma + “obviate” ile tek cümlede netlik kurulmuştur."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The making of a decision about relocating took three months.",
+          "right": "The decision to relocate / Reaching a relocation decision took three months.",
+          "whyTr": "Yapay “the + V-ing + of” (nominal gerund zinciri) İngilizcede hantal durur; yerleşik isim (“decision”) veya sade isim öbeği tercih edilir."
+        },
+        {
+          "wrong": "Rapidly proliferation of algorithms created new bottlenecks.",
+          "right": "The rapid proliferation of algorithms created new bottlenecks.",
+          "whyTr": "Adlaştırılmış isim zarf (“rapidly”) değil sıfat (“rapid”) ve gerekli artikel (“The”) ile nitelenir."
+        }
+      ],
+      "wordConnections": [
+        "proliferation",
+        "vitiate",
+        "obviate",
+        "entrench"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which revision best exemplifies concise C2 academic nominalisation?",
+          "options": [
+            "Because people used single passwords too much, accounts got hacked.",
+            "The widespread reuse of passwords facilitated unauthorised account access.",
+            "The reusing of passwords very widely made accounts hackable.",
+            "Passswords being reused everywhere caused bad hacking outcomes."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“The widespread reuse of passwords” sıfat+soyut isim öbeği ve “facilitated” geçişli fiiliyle tam C2 akademik standarttadır."
+        },
+        {
+          "prompt": "The ___ calibration of acoustic sensors precluded distortion during recording.",
+          "options": [
+            "meticulously",
+            "meticulous",
+            "meticulousnessly",
+            "more meticulously"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İsim (“calibration”) öncesi niteleyici daima sıfat (“meticulous”) olmalıdır, zarf değil."
+        }
+      ]
+    }
+  ]
+}

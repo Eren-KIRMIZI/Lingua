@@ -1,0 +1,86 @@
+{
+  "id": "lingua-grammar-a1-c2",
+  "version": 2,
+  "levels": [
+    "a1",
+    "a2",
+    "b1",
+    "b2",
+    "c1",
+    "c2"
+  ],
+  "categories": [
+    {
+      "id": "nounsArticles",
+      "name": "Nouns & Articles",
+      "nameTr": "İsimler & Artikeller",
+      "icon": "book"
+    },
+    {
+      "id": "pronounsDeterminers",
+      "name": "Pronouns & Determiners",
+      "nameTr": "Zamirler & Belirteçler",
+      "icon": "shapes"
+    },
+    {
+      "id": "verbsAuxiliaries",
+      "name": "Verbs & Gerund/Infinitive",
+      "nameTr": "Fiiller, Gerund & Infinitive",
+      "icon": "zap"
+    },
+    {
+      "id": "tenses",
+      "name": "Tenses (A1–C1)",
+      "nameTr": "Zamanlar Sistemi",
+      "icon": "clock"
+    },
+    {
+      "id": "modals",
+      "name": "Modal Verbs",
+      "nameTr": "Modal Fiiller & Çıkarım",
+      "icon": "shield"
+    },
+    {
+      "id": "adjectivesAdverbs",
+      "name": "Adjectives & Adverbs",
+      "nameTr": "Sıfatlar, Zarflar & Dereceler",
+      "icon": "sparkles"
+    },
+    {
+      "id": "prepositions",
+      "name": "Prepositions",
+      "nameTr": "Edatlar & Kalıp Eşleşmeler",
+      "icon": "compass"
+    },
+    {
+      "id": "sentenceForms",
+      "name": "Sentence Forms & Questions",
+      "nameTr": "Cümle Yapıları & Dolaylı Sorular",
+      "icon": "help"
+    },
+    {
+      "id": "conditionals",
+      "name": "Conditionals & Wishes",
+      "nameTr": "Koşul Cümleleri",
+      "icon": "gitbranch"
+    },
+    {
+      "id": "passiveCausative",
+      "name": "Passive & Causatives",
+      "nameTr": "Edilgen & Ettirgen Yapılar",
+      "icon": "layers"
+    },
+    {
+      "id": "reportedSpeech",
+      "name": "Reported Speech",
+      "nameTr": "Dolaylı Anlatım",
+      "icon": "quote"
+    },
+    {
+      "id": "complexStructures",
+      "name": "Complex Structures (B2–C2)",
+      "nameTr": "Relative, Inversion & İleri Yapılar",
+      "icon": "award"
+    }
+  ]
+}

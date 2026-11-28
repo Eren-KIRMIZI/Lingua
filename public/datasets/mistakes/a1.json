@@ -1,0 +1,95 @@
+{
+  "level": "A1",
+  "mistakes": [
+    {
+      "id": "mk-1",
+      "category": "grammar",
+      "level": "A1",
+      "userText": "I am agree with you.",
+      "correction": "I agree with you.",
+      "turkishEquivalent": "Sana katılıyorum.",
+      "explanationTr": "“agree” bir sıfat değil fiildir; Türkçedeki “katılıyorum / aynı fikirdeyim” yapısından dolayı önüne “am/is/are” gelmez."
+    },
+    {
+      "id": "mk-11",
+      "category": "grammar",
+      "level": "A1",
+      "userText": "I am software engineer.",
+      "correction": "I am a software engineer.",
+      "turkishEquivalent": "Ben bir yazılım mühendisiyim.",
+      "explanationTr": "Türkçede meslek söylerken “bir” denmese bile İngilizcede tekil meslek isimlerinden önce mutlaka “a / an” artikeli gelir."
+    },
+    {
+      "id": "mk-a1-01",
+      "category": "grammar",
+      "level": "A1",
+      "userText": "I have 25 years old.",
+      "correction": "I am 25 years old.",
+      "turkishEquivalent": "25 yaşındayım.",
+      "explanationTr": "İngilizcede yaş belirtirken “have” (sahip olmak) değil, daima “to be” (am / is / are) fiili kullanılır."
+    },
+    {
+      "id": "mk-a1-02",
+      "category": "preposition",
+      "level": "A1",
+      "userText": "I am going to home now.",
+      "correction": "I am going home now.",
+      "turkishEquivalent": "Şimdi eve gidiyorum.",
+      "explanationTr": "“home” yön zarfı olarak kullanıldığında önüne “to” edatı almaz (“go home”, “arrive home”, “come home”)."
+    },
+    {
+      "id": "mk-a1-03",
+      "category": "preposition",
+      "level": "A1",
+      "userText": "I listen music while I work.",
+      "correction": "I listen to music while I work.",
+      "turkishEquivalent": "Çalışırken müzik dinlerim.",
+      "explanationTr": "“listen” fiilinden sonra dinlenen şey geliyorsa araya mutlaka “to” edatı eklenir; sadece “listen!” tek başına kullanılırken “to” konmaz."
+    },
+    {
+      "id": "mk-a1-04",
+      "category": "grammar",
+      "level": "A1",
+      "userText": "There are a book on the desk.",
+      "correction": "There is a book on the desk.",
+      "turkishEquivalent": "Masanın üstünde bir kitap var.",
+      "explanationTr": "“There is” tekil ve sayılamayan isimler için, “There are” ise yalnızca çoğul isimler için kullanılır."
+    },
+    {
+      "id": "mk-a1-05",
+      "category": "grammar",
+      "level": "A1",
+      "userText": "He can to swim very fast.",
+      "correction": "He can swim very fast.",
+      "turkishEquivalent": "Çok hızlı yüzebiliyor.",
+      "explanationTr": "\"can\", \"must\", \"should\" gibi modal fiillerden sonra gelen fiil yalın (V1) kullanılır; araya \"to\" eklenmez."
+    },
+    {
+      "id": "mk-a1-06",
+      "category": "preposition",
+      "level": "A1",
+      "userText": "I go to the gym in Monday.",
+      "correction": "I go to the gym on Monday.",
+      "turkishEquivalent": "Pazartesi günleri spor salonuna giderim.",
+      "explanationTr": "Haftanın günlerinden ve belirli tarihlerden önce \"in\" değil, daima \"on\" edatı kullanılır."
+    },
+    {
+      "id": "mk-a1-07",
+      "category": "vocabulary",
+      "level": "A1",
+      "userText": "I like watching TV with my family at the evening.",
+      "correction": "I like watching TV with my family in the evening.",
+      "turkishEquivalent": "Akşamları ailemle televizyon izlemeyi severim.",
+      "explanationTr": "\"morning\", \"afternoon\" ve \"evening\" ile daima \"in the...\" kullanılır; yalnızca \"night\" kelimesi \"at night\" kalıbını alır."
+    },
+    {
+      "id": "mk-a1-08",
+      "category": "grammar",
+      "level": "A1",
+      "userText": "She have two sisters and a dog.",
+      "correction": "She has two sisters and a dog.",
+      "turkishEquivalent": "Onun iki kız kardeşi ve bir köpeği var.",
+      "explanationTr": "Geniş zamanda üçüncü tekil şahıslar (he / she / it) için \"have\" yerine mutlaka \"has\" kullanılır."
+    }
+  ]
+}

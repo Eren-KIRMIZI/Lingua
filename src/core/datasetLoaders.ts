@@ -1,0 +1,191 @@
+import type {
+  CEFRLevel, GrammarCategory, GrammarLesson, MistakeCategory, MistakeEntry, SpeakingCategory, SpeakingLesson,
+} from './linguaTypes';
+
+export interface GrammarDataset {
+  id: string;
+  version: number;
+  categories: { id: GrammarCategory; name: string; nameTr: string; icon: string }[];
+  lessons: GrammarLesson[];
+}
+
+export interface SpeakingDataset {
+  id: string;
+  version: number;
+  categories: { id: SpeakingCategory; name: string; nameTr: string }[];
+  lessons: SpeakingLesson[];
+}
+
+export interface MistakesDataset {
+  id: string;
+  version: number;
+  categories: { id: MistakeCategory; nameTr: string }[];
+  mistakes: MistakeEntry[];
+}
+
+export interface ReadingQuestion {
+  id: string;
+  promptTr: string;
+  optionsTr: string[];
+  answerIndex: number;
+  explanationTr: string;
+}
+
+export interface ReadingText {
+  id: string;
+  level: CEFRLevel;
+  title: string;
+  titleTr: string;
+  topic: string;
+  minutes: number;
+  paragraphs: string[];
+  translations: string[];
+  focusWords: string[];
+  focusGrammar: string[];
+  questions: ReadingQuestion[];
+}
+
+export interface ReadingDataset {
+  id: string;
+  version: number;
+  levels: string[];
+  texts: ReadingText[];
+}
+
+interface GrammarIndex {
+  id: string;
+  version: number;
+  levels: string[];
+  categories: GrammarDataset['categories'];
+}
+
+interface SpeakingIndex {
+  id: string;
+  version: number;
+  levels: string[];
+  categories: SpeakingDataset['categories'];
+}
+
+interface MistakesIndex {
+  id: string;
+  version: number;
+  levels: string[];
+  categories: MistakesDataset['categories'];
+}
+
+let grammarCache: GrammarDataset | null = null;
+let speakingCache: SpeakingDataset | null = null;
+let mistakesCache: MistakesDataset | null = null;
+let readingCache: ReadingDataset | null = null;
+
+async function fetchShards<T>(basePath: string, levels: string[], extract: (data: Record<string, unknown>) => T[]): Promise<T[]> {
+  const results = await Promise.all(
+    levels.map(async (lvl) => {
+      try {
+        const res = await fetch(`${basePath}/${lvl.toLowerCase()}.json`);
+        if (!res.ok) return [] as T[];
+        const parsed = (await res.json()) as Record<string, unknown>;
+        return extract(parsed);
+      } catch {
+        return [] as T[];
+      }
+    }),
+  );
+  return results.flat();
+}
+
+/** Loads and caches the A1-C2 English grammar curriculum from split level files. */
+export async function loadGrammarDataset(): Promise<GrammarDataset | null> {
+  if (grammarCache) return grammarCache;
+  try {
+    const idxRes = await fetch('/datasets/grammar/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as GrammarIndex;
+    const levels = index.levels?.length ? index.levels : ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+    const lessons = await fetchShards<GrammarLesson>(
+      '/datasets/grammar',
+      levels,
+      (d) => (Array.isArray(d.lessons) ? (d.lessons as GrammarLesson[]) : []),
+    );
+    grammarCache = { id: index.id, version: index.version, categories: index.categories, lessons };
+    return grammarCache;
+  } catch {
+    return null;
+  }
+}
+
+/** Loads a single CEFR level shard for grammar lessons. */
+export async function loadGrammarLevel(level: CEFRLevel): Promise<GrammarLesson[]> {
+  try {
+    const res = await fetch(`/datasets/grammar/${level.toLowerCase()}.json`);
+    if (!res.ok) return [];
+    const data = (await res.json()) as { lessons?: GrammarLesson[] };
+    return Array.isArray(data.lessons) ? data.lessons : [];
+  } catch {
+    return [];
+  }
+}
+
+/** Loads and caches the A1-C2 English speaking & dialogues dataset from split level files. */
+export async function loadSpeakingDataset(): Promise<SpeakingDataset | null> {
+  if (speakingCache) return speakingCache;
+  try {
+    const idxRes = await fetch('/datasets/speaking/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as SpeakingIndex;
+    const levels = index.levels?.length ? index.levels : ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+    const lessons = await fetchShards<SpeakingLesson>(
+      '/datasets/speaking',
+      levels,
+      (d) => (Array.isArray(d.lessons) ? (d.lessons as SpeakingLesson[]) : []),
+    );
+    speakingCache = { id: index.id, version: index.version, categories: index.categories, lessons };
+    return speakingCache;
+  } catch {
+    return null;
+  }
+}
+
+/** Loads and caches the level-graded Reading Studio texts. */
+export async function loadReadingDataset(): Promise<ReadingDataset | null> {
+  if (readingCache) return readingCache;
+  try {
+    const idxRes = await fetch('/datasets/reading/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as { id: string; version: number; levels?: string[] };
+    const levels = index.levels?.length ? index.levels : ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+    const texts = await fetchShards<ReadingText>('/datasets/reading', levels, (d) =>
+      Array.isArray(d.texts) ? (d.texts as ReadingText[]) : [],
+    );
+    readingCache = { id: index.id, version: index.version, levels, texts };
+    return readingCache;
+  } catch {
+    return null;
+  }
+}
+
+/** Loads and caches the A1-C2 Turkish-English mistakes dataset from split level files. */
+export async function loadMistakesDataset(): Promise<MistakesDataset | null> {
+  if (mistakesCache) return mistakesCache;
+  try {
+    const idxRes = await fetch('/datasets/mistakes/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as MistakesIndex;
+    const levels = index.levels?.length ? index.levels : ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+    const rawItems = await fetchShards<Omit<MistakeEntry, 'count' | 'lastSeenAt' | 'resolved'>>(
+      '/datasets/mistakes',
+      levels,
+      (d) => (Array.isArray(d.mistakes) ? (d.mistakes as Omit<MistakeEntry, 'count' | 'lastSeenAt' | 'resolved'>[]) : []),
+    );
+    const mistakes: MistakeEntry[] = rawItems.map((m) => ({
+      ...m,
+      count: 1,
+      lastSeenAt: 0,
+      resolved: false,
+    }));
+    mistakesCache = { id: index.id, version: index.version, categories: index.categories, mistakes };
+    return mistakesCache;
+  } catch {
+    return null;
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "level": "C2",
+  "mistakes": [
+    {
+      "id": "mk-15",
+      "category": "grammar",
+      "level": "C2",
+      "userText": "Legal counsel insisted that the clause is revised.",
+      "correction": "Legal counsel insisted that the clause be revised.",
+      "turkishEquivalent": "Hukuk müşaviri maddenin gözden geçirilmesinde ısrar etti.",
+      "explanationTr": "Mandative Subjunctive yapısında “insist / recommend / demand that” sonrası çekimli fiil değil yalın “be / V1” kullanılır."
+    },
+    {
+      "id": "mk-c2-01",
+      "category": "grammar",
+      "level": "C2",
+      "userText": "Rarely such an architectural flaw goes unnoticed in peer review.",
+      "correction": "Rarely does such an architectural flaw go unnoticed in peer review.",
+      "turkishEquivalent": "Böyle bir mimari kusur meslektaş incelemesinde nadiren gözden kaçar.",
+      "explanationTr": "'Rarely / Seldom / Never / Little / Not only' gibi olumsuz veya kısıtlayıcı zarflar cümle başına geldiğinde soru sırası (devrik yapı: does + özne + yalın fiil) zorunludur."
+    },
+    {
+      "id": "mk-c2-02",
+      "category": "vocabulary",
+      "level": "C2",
+      "userText": "We need a disinterested reviewer because the current one is very bored and doesn't care.",
+      "correction": "We need an unbiased / disinterested reviewer (uninterested = bored).",
+      "turkishEquivalent": "Tarafsız (çıkar gözetmeyen) bir inceleyiciye ihtiyacımız var.",
+      "explanationTr": "İnce C2 anlam farkı: 'uninterested' = ilgisiz, sıkılmış, umursamaz; 'disinterested' = kişisel çıkarı olmayan, tarafsız ve yansız demektir!"
+    },
+    {
+      "id": "mk-c2-03",
+      "category": "collocation",
+      "level": "C2",
+      "userText": "Irregardless of the caveats, the new module will supercede the legacy API.",
+      "correction": "Regardless of the caveats, the new module will supersede the legacy API.",
+      "turkishEquivalent": "Şerhlere rağmen yeni modül eski API'nin yerini alacaktır.",
+      "explanationTr": "İki C2 tuzağı: 1) 'irregardless' standart İngilizcede yanlış bir kullanımdır; doğrusu 'regardless of' veya 'notwithstanding'dir. 2) 'supersede' kelimesi '-cede' ile değil '-sede' ile yazılır!"
+    },
+    {
+      "id": "mk-c2-04",
+      "category": "grammar",
+      "level": "C2",
+      "userText": "The main criteria for promotion in this fellowship is peer-reviewed publication.",
+      "correction": "The main criterion for promotion in this fellowship is peer-reviewed publication.",
+      "turkishEquivalent": "Bu burs programında terfi için temel ölçüt hakemli yayındır.",
+      "explanationTr": "Yunanca kökenli sözcüklerde tekil-çoğul ayrımı C2 seviyesinde kusursuz olmalıdır: “criterion” (tekil) → “criteria” (çoğul); “phenomenon” → “phenomena”. Tekil “The main ... is” yapısında “criterion” şarttır."
+    },
+    {
+      "id": "mk-c2-05",
+      "category": "grammar",
+      "level": "C2",
+      "userText": "So persuasive his closing argument was that even opposing counsel nodded.",
+      "correction": "So persuasive was his closing argument that even opposing counsel nodded.",
+      "turkishEquivalent": "Kapanış savunması o kadar ikna ediciydi ki karşı avukat bile başını sallayarak onayladı.",
+      "explanationTr": "“So + sıfat” vurgu amacıyla cümle başına çekildiğinde yardımcı fiil veya “be” fiili mutlaka öznenin önüne geçer (devrik yapı): “So persuasive was his closing argument...”."
+    }
+  ]
+}

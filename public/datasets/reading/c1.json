@@ -1,0 +1,111 @@
+{
+  "level": "C1",
+  "texts": [
+    {
+      "id": "read-c1-01",
+      "level": "C1",
+      "title": "The paradox of choice",
+      "titleTr": "Seçim paradoksu",
+      "topic": "psychology",
+      "minutes": 6,
+      "paragraphs": [
+        "More options do not necessarily make people happier. When a decision offers too many alternatives, shoppers often delay it or choose the safest option, then wonder whether they made the right one.",
+        "Researchers describe this as a paradox: abundance creates anxiety rather than freedom. A modest, well-curated selection can be more satisfying because it reduces the mental effort of comparison."
+      ],
+      "translations": [
+        "Daha fazla seçenek insanları mutlu etmek zorunda değildir. Bir karar çok fazla alternatif sunduğunda, alıcılar genellikle kararı erteler veya en güvenli seçeneği seçer, sonra doğru yapıp yapmadıklarını merak ederler.",
+        "Araştırmacılar bunu bir paradoks olarak tanımlar: bolluk özgürlük değil kaygı yaratır. Özenle seçilmiş küçük bir seçki, karşılaştırma zihinsel çabasını azalttığı için daha tatmin edici olabilir."
+      ],
+      "focusWords": [
+        "paradox",
+        "alternative",
+        "abundance",
+        "anxiety",
+        "satisfying",
+        "comparison",
+        "modest"
+      ],
+      "focusGrammar": [
+        "gram-participle-b2",
+        "gram-cleft-emphasis-b2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Bolluk ne yaratır?",
+          "optionsTr": [
+            "Özgürlük.",
+            "Kaygı.",
+            "Kesinlik."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"abundance creates anxiety rather than freedom\" cümlesi açıktır."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Küçük bir seçki neden tatmin edicidir?",
+          "optionsTr": [
+            "Karşılaştırma çabasını azalttığı için.",
+            "Daha ucuz olduğu için.",
+            "Daha fazla seçenek sunduğu için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"reduces the mental effort of comparison\" gerekçedir."
+        }
+      ]
+    },
+    {
+      "id": "read-c1-02",
+      "level": "C1",
+      "title": "Evidence in public debate",
+      "titleTr": "Kamu tartışmasında kanıt",
+      "topic": "academic",
+      "minutes": 6,
+      "paragraphs": [
+        "Public debate frequently treats a striking statistic as proof, although a single figure rarely establishes a general pattern. Reliable conclusions depend on context, method and the quality of the underlying data.",
+        "For that reason, journalists and teachers increasingly emphasise evidence literacy: the ability to ask where a number came from, what it measures and which questions it leaves unanswered."
+      ],
+      "translations": [
+        "Kamu tartışması çarpıcı bir istatistiği sık sık kanıt olarak ele alır, oysa tek bir rakam genel bir örüntüyü nadiren ortaya koyar. Güvenilir sonuçlar bağlama, yönteme ve temel verinin niteliğine bağlıdır.",
+        "Bu nedenle gazeteciler ve öğretmenler kanıt okuryazarlığını giderek daha fazla vurguluyor: bir sayının nereden geldiğini, neyi ölçtüğünü ve hangi soruları yanıtsız bıraktığını sorma becerisi."
+      ],
+      "focusWords": [
+        "evidence",
+        "statistic",
+        "reliable",
+        "conclusion",
+        "method",
+        "quality",
+        "measure"
+      ],
+      "focusGrammar": [
+        "gram-reported-b2",
+        "gram-complex-b2-relative"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Güvenilir sonuçlar neye bağlıdır?",
+          "optionsTr": [
+            "Tek bir çarpıcı rakama.",
+            "Bağlam, yöntem ve veri niteliğine.",
+            "Kamuoyu görüşüne."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk paragrafın son cümlesi bu unsurları sıralar."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Kanıt okuryazarlığı nedir?",
+          "optionsTr": [
+            "Sayıları ezberlemek.",
+            "Sorular sorma becerisi.",
+            "Tartışmadan kaçınmak."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İkinci paragrafta beceri olarak tanımlanıyor."
+        }
+      ]
+    }
+  ]
+}

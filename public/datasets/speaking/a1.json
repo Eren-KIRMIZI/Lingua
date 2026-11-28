@@ -1,0 +1,460 @@
+{
+  "level": "A1",
+  "lessons": [
+    {
+      "id": "spk-intro-a1",
+      "category": "introductions",
+      "level": "A1",
+      "title": "Introducing Yourself & Daily Routine",
+      "titleTr": "Kendini Tanıtma ve Günlük Rutin",
+      "contextTr": "Yeni tanıştığın komşularla, kursta veya sosyal bir ortamda kendini rahat ve doğal ifade etme.",
+      "keyPhrases": [
+        {
+          "en": "Hi, I'm Eren. Nice to meet you.",
+          "tr": "Merhaba, ben Eren. Tanıştığımıza memnun oldum.",
+          "phonetic": "/haɪ aɪm ˈerən naɪs tuː miːt juː/",
+          "register": "daily",
+          "tipTr": null
+        },
+        {
+          "en": "I moved here recently from Turkey.",
+          "tr": "Yakın zamanda Türkiye’den buraya taşındım.",
+          "phonetic": "/aɪ muːvd hɪər ˈriːsəntli frɒm ˈtɜːki/",
+          "register": "daily",
+          "tipTr": "“I came from” yerine kalıcı yerleşme için “moved here” daha doğaldır."
+        },
+        {
+          "en": "I work in software development.",
+          "tr": "Yazılım geliştirme alanında çalışıyorum.",
+          "phonetic": "/aɪ wɜːk ɪn ˈsɒftweər dɪˈveləpmənt/",
+          "register": "daily",
+          "tipTr": null
+        },
+        {
+          "en": "What brings you here?",
+          "tr": "Seni buraya ne getirdi? / Burada ne yapıyorsun?",
+          "phonetic": "/wɒt brɪŋz juː hɪər/",
+          "register": "daily",
+          "tipTr": "Sohbet başlatmak için “Why are you here?” yerine çok daha sıcak bir sorudur."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Hey! Are you new in the neighborhood? I'm Alex.",
+          "tr": "Selam! Mahallede yeni misin? Ben Alex.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Hi Alex, I'm Eren. Yes, I moved in last week. Nice to meet you!",
+          "tr": "Selam Alex, ben Eren. Evet, geçen hafta taşındım. Memnun oldum!",
+          "noteTr": "Eve yerleşmek anlamında “move in” kullanılır."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Welcome! What do you do for a living?",
+          "tr": "Hoş geldin! Ne iş yapıyorsun?",
+          "noteTr": "“What do you do for a living?” = Mesleğin nedir?"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I'm a software engineer. I mostly work remotely.",
+          "tr": "Yazılım mühendisiyim. Çoğunlukla uzaktan çalışıyorum.",
+          "noteTr": "Mesleklerden önce mutlaka “a/an” artikeli konur."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Linking & Contractions (I’m / What’s / Nice to)",
+        "ipa": "/aɪm/ · /wɒts/",
+        "tipTr": "Günlük konuşmada “I am” yerine daima “I’m” kullanmak konuşmanı anında daha doğal kılar.",
+        "words": [
+          "I'm",
+          "What's",
+          "Nice to meet you",
+          "recently"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Adını, nereli olduğunu ve ne iş yaptığını 2–3 cümleyle söyle.",
+          "sampleAnswerEn": "Hi, I'm Eren and I'm from Turkey. I work as a developer and I'm currently improving my English.",
+          "sampleAnswerTr": "Merhaba, ben Eren ve Türkiyeliyim. Geliştirici olarak çalışıyorum ve şu an İngilizcemi geliştiriyorum."
+        },
+        {
+          "promptTr": "Yeni tanıştığın birine burada ne zamandır yaşadığını ve işini sor.",
+          "sampleAnswerEn": "How long have you lived in this neighborhood, and what do you do for a living?",
+          "sampleAnswerTr": "Bu mahallede ne zamandır yaşıyorsun ve ne iş yapıyorsun?"
+        }
+      ]
+    },
+    {
+      "id": "spk-daily-cafe-a1",
+      "category": "dailySituations",
+      "level": "A1",
+      "title": "Ordering at a Café & Restaurant",
+      "titleTr": "Kafede ve Restoranda Sipariş Verme",
+      "contextTr": "Kafede kahve veya restoranda yemek sipariş ederken kibar, net ve doğal kalıpları kullanma.",
+      "keyPhrases": [
+        {
+          "en": "Can I have a black coffee and a bottle of still water, please?",
+          "tr": "Bir sade kahve ve bir şişe gazsız su alabilir miyim, lütfen?",
+          "phonetic": "/kæn aɪ hæv ə blæk ˈkɒfi ənd ə ˈbɒtəl əv stɪl ˈwɔːtər pliːz/",
+          "register": "daily",
+          "tipTr": "Siparişte “I want” yerine “Can I have...?” veya “I’d like...” çok daha kibardır."
+        },
+        {
+          "en": "Would you like anything else?",
+          "tr": "Başka bir şey ister misiniz?",
+          "phonetic": "/wʊd juː laɪk ˈeniθɪŋ els/",
+          "register": "daily",
+          "tipTr": "Kasiyer veya garsonların en sık sorduğu sorudur; istemiyorsan “No, that’s all, thanks.” diyebilirsin."
+        },
+        {
+          "en": "For here or to go?",
+          "tr": "Burada mı içeceksiniz yoksa paket mi olsun?",
+          "phonetic": "/fɔː hɪər ɔː tə ɡəʊ/",
+          "register": "daily",
+          "tipTr": "İngiltere'de aynı anlamda “Eat in or take away?” kalıbını duyabilirsin."
+        },
+        {
+          "en": "Can we pay by card, please?",
+          "tr": "Kartla ödeyebilir miyiz, lütfen?",
+          "phonetic": "/kæn wiː peɪ baɪ kɑːd pliːz/",
+          "register": "daily",
+          "tipTr": "Ödeme yönteminde “with card” değil “by card” / “in cash” kullanılır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Barista",
+          "role": "partner",
+          "en": "Hi there! What can I get for you today?",
+          "tr": "Merhaba! Bugün sizin için ne hazırlayabilirim?",
+          "noteTr": "“What can I get for you?” = Ne alırdınız?"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Hi! I'd like a large coffee and a cheese sandwich, please.",
+          "tr": "Merhaba! Büyük boy bir kahve ve bir peynirli sandviç rica ediyorum.",
+          "noteTr": "“I'd like” günlük siparişte en güvenli ve kibar kalıptır."
+        },
+        {
+          "speaker": "Barista",
+          "role": "partner",
+          "en": "Sure. Is that for here or to go?",
+          "tr": "Tabii. Burada mı yiyeceksiniz yoksa paket mi olsun?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "For here, please. Can I pay by card?",
+          "tr": "Burada, lütfen. Kartla ödeyebilir miyim?",
+          "noteTr": "“Could I get the bill?” ise restoranda hesap isterken kullanılır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Polite Softening (I'd like / Can I have / Would you)",
+        "ipa": "/aɪd laɪk/ · /kæn aɪ hæv/",
+        "tipTr": "“I'd” içindeki d sesi çok hafif söylenir ve “like” ile birleşir; “Could you” ise /ˈkʊdʒuː/ gibi yumuşak bağlanır.",
+        "words": [
+          "I'd like",
+          "Can I have",
+          "still water",
+          "to go"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir kafede kendin ve arkadaşın için kahve ile su sipariş et ve pakette istediğini söyle.",
+          "sampleAnswerEn": "Hi, can we have two black coffees and a bottle of water to go, please?",
+          "sampleAnswerTr": "Merhaba, paket olarak iki sade kahve ve bir şişe su alabilir miyiz, lütfen?"
+        },
+        {
+          "promptTr": "Restoranda yemeğin sonunda hesabı iste ve kartla ödeyip ödeyemeyeceğini sor.",
+          "sampleAnswerEn": "Excuse me, could we have the bill, please? Can we pay by card?",
+          "sampleAnswerTr": "Afedersiniz, hesabı alabilir miyiz, lütfen? Kartla ödeyebilir miyiz?"
+        }
+      ]
+    },
+    {
+      "id": "spk-directions-a1",
+      "category": "travelHousing",
+      "level": "A1",
+      "title": "Asking for Directions & Public Transport",
+      "titleTr": "Yol Tarifi Sorma ve Toplu Taşıma",
+      "contextTr": "Yabancı bir şehirde istasyon, eczane veya otel yolunu sorma ve verilen basit yön tarifini anlama.",
+      "keyPhrases": [
+        {
+          "en": "Excuse me, where is the nearest train station?",
+          "tr": "Afedersiniz, en yakın tren istasyonu nerede?",
+          "phonetic": "/ɪkˈskjuːz miː weər ɪz ðə ˈnɪərɪst treɪn ˈsteɪʃən/",
+          "register": "daily",
+          "tipTr": "Sokakta birini durdururken her zaman “Excuse me” ile başlamak kibarlık gereğidir."
+        },
+        {
+          "en": "Go straight ahead and turn left at the traffic lights.",
+          "tr": "Dümdüz ileri gidin ve trafik ışıklarından sola dönün.",
+          "phonetic": "/ɡəʊ streɪt əˈhed ənd tɜːn left æt ðə ˈtræfɪk laɪts/",
+          "register": "daily",
+          "tipTr": "Sağa dönmek “turn right”, sola dönmek “turn left” şeklindedir."
+        },
+        {
+          "en": "It is between the bank and the pharmacy.",
+          "tr": "Banka ile eczanenin arasında.",
+          "phonetic": "/ɪt ɪz bɪˈtwiːn ðə bæŋk ənd ðə ˈfɑːməsi/",
+          "register": "daily",
+          "tipTr": "“between A and B” kalıbında “and” kullanılır."
+        },
+        {
+          "en": "How long does it take on foot?",
+          "tr": "Yürüyerek ne kadar sürer?",
+          "phonetic": "/haʊ lɒŋ dʌz ɪt teɪk ɒn fʊt/",
+          "register": "daily",
+          "tipTr": "Araçla “by bus / by train”, yürüyerek ise “on foot” denir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Excuse me, is there a pharmacy near here?",
+          "tr": "Afedersiniz, buralarda yakın bir eczane var mı?",
+          "noteTr": "“Is there ... near here?” bilinmeyen bir yeri sormanın en pratik yoludur."
+        },
+        {
+          "speaker": "Local",
+          "role": "partner",
+          "en": "Yes, walk down this street and turn right at the corner.",
+          "tr": "Evet, bu sokaktan aşağı yürüyün ve köşeden sağa dönün.",
+          "noteTr": "“at the corner” = köşede."
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Thank you! How long does it take to walk there?",
+          "tr": "Teşekkürler! Oraya yürümek ne kadar sürer?",
+          "noteTr": null
+        },
+        {
+          "speaker": "Local",
+          "role": "partner",
+          "en": "Only about five minutes. It's opposite the post office.",
+          "tr": "Sadece yaklaşık beş dakika. Postanenin karşısında.",
+          "noteTr": "“opposite” = tam karşısında (önüne “to” almaz)."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Silent Letters & Direction Stress (straight / right / corner)",
+        "ipa": "/streɪt/ · /raɪt/",
+        "tipTr": "“straight” ve “right” kelimelerindeki “gh” harfleri kesinlikle okunmaz.",
+        "words": [
+          "straight",
+          "turn left",
+          "between",
+          "station"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yoldan geçen birine en yakın otobüs durağının veya tren istasyonunun nerede olduğunu sor.",
+          "sampleAnswerEn": "Excuse me, could you tell me where the nearest bus stop is?",
+          "sampleAnswerTr": "Afedersiniz, en yakın otobüs durağının nerede olduğunu söyleyebilir misiniz?"
+        },
+        {
+          "promptTr": "Yürüyerek kaç dakika sürdüğünü sor ve teşekkür et.",
+          "sampleAnswerEn": "How long does it take on foot? Thank you very much for your help.",
+          "sampleAnswerTr": "Yürüyerek ne kadar sürer? Yardımınız için çok teşekkür ederim."
+        }
+      ]
+    },
+    {
+      "id": "spk-shopping-a1",
+      "category": "dailySituations",
+      "level": "A1",
+      "title": "Shopping for Clothes & Asking Prices",
+      "titleTr": "Alışveriş Yapma, Beden ve Fiyat Sorma",
+      "contextTr": "Bir giyim mağazasında veya markette fiyat, beden ve renk sorup ödeme yaparken kullanılan temel kalıplar.",
+      "keyPhrases": [
+        {
+          "en": "How much is this blue jacket?",
+          "tr": "Bu mavi ceket ne kadar?",
+          "phonetic": "/haʊ mʌtʃ ɪz ðɪs bluː ˈdʒækɪt/",
+          "register": "daily",
+          "tipTr": "Tekil eşyalarda \"How much is this?\", çoğullarda (ayakkabı, pantolon) \"How much are these?\" sorulur."
+        },
+        {
+          "en": "Do you have this in a medium size?",
+          "tr": "Bunun orta (M) bedeni var mı?",
+          "phonetic": "/duː juː hæv ðɪs ɪn ə ˈmiːdiəm saɪz/",
+          "register": "daily",
+          "tipTr": "Bedenlerden önce \"in\" edatı kullanılır: \"in small / medium / large\"."
+        },
+        {
+          "en": "Can I try it on, please?",
+          "tr": "Bunu deneyebilir miyim lütfen?",
+          "phonetic": "/kæn aɪ traɪ ɪt ɒn pliːz/",
+          "register": "daily",
+          "tipTr": "Kıyafet denemek için \"try on\" phrasal verb’ü kullanılır."
+        },
+        {
+          "en": "I will take it. Can I pay by card?",
+          "tr": "Alıyorum. Kartla ödeyebilir miyim?",
+          "phonetic": "/aɪl teɪk ɪt kæn aɪ peɪ baɪ kɑːd/",
+          "register": "daily",
+          "tipTr": "\"with card\" değil \"by card\" (veya nakit için \"in cash\") denir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Assistant",
+          "role": "partner",
+          "en": "Hello! Can I help you find anything today?",
+          "tr": "Merhaba! Bugün bir şey bulmanıza yardımcı olabilir miyim?",
+          "noteTr": "Mağaza görevlilerinin standart karşılama cümlesidir."
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Yes, please. How much are these black shoes?",
+          "tr": "Evet lütfen. Bu siyah ayakkabılar ne kadar?",
+          "noteTr": "\"shoes\" çoğul olduğu için \"are these\" kullanılır."
+        },
+        {
+          "speaker": "Assistant",
+          "role": "partner",
+          "en": "They are forty-five pounds. What size do you wear?",
+          "tr": "Kırk beş pound. Kaç numara giyiyorsunuz?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Size forty-two. Can I try them on?",
+          "tr": "42 numara. Deneyebilir miyim?",
+          "noteTr": "Çoğul eşyalar için \"try it on\" değil \"try them on\" kullanılır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Linking in Questions (How much is / try it on)",
+        "ipa": "/haʊ mʌtʃ ɪz/ · /traɪ ɪt ɒn/",
+        "tipTr": "\"try it on\" derken kelimeleri tek tek kesmek yerine \"tray-yi-ton\" gibi birbirine bağlamak daha akıcı duyulur.",
+        "words": [
+          "price",
+          "size",
+          "cheap",
+          "expensive"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Mağazada beğendiğin bir gömleğin farklı bir rengini ve fiyatını sor.",
+          "sampleAnswerEn": "Excuse me, how much is this shirt, and do you have it in white?",
+          "sampleAnswerTr": "Afedersiniz, bu gömlek ne kadar ve beyaz rengi var mı?"
+        },
+        {
+          "promptTr": "Kıyafeti denemek istediğini söyle ve kartla ödemek istediğini belirt.",
+          "sampleAnswerEn": "Can I try it on? Great, it fits well. I will pay by card, please.",
+          "sampleAnswerTr": "Deneyebilir miyim? Harika, tam oldu. Kartla ödeyeceğim lütfen."
+        }
+      ]
+    },
+    {
+      "id": "spk-hotel-a1",
+      "category": "travelHousing",
+      "level": "A1",
+      "title": "Checking In at a Hotel",
+      "titleTr": "Otele Giriş Yapma (Check-in)",
+      "contextTr": "Tatile veya iş gezisine gittiğinde otel resepsiyonunda oda kaydı yaptırma, kahvaltı saatini ve Wi-Fi’ı sorma.",
+      "keyPhrases": [
+        {
+          "en": "Hello, I have a reservation under the name Kaya.",
+          "tr": "Merhaba, Kaya adına bir rezervasyonum var.",
+          "phonetic": "/aɪ hæv ə ˌrezəˈveɪʃən ˈʌndər ðə neɪm/",
+          "register": "daily",
+          "tipTr": "\"under the name...\" = \"... adına\" anlamında en yaygın resepsiyon kalıbıdır."
+        },
+        {
+          "en": "What time is breakfast served?",
+          "tr": "Kahvaltı saat kaçta servis ediliyor?",
+          "phonetic": "/wɒt taɪm ɪz ˈbrekfəst sɜːvd/",
+          "register": "daily",
+          "tipTr": null
+        },
+        {
+          "en": "Could I have the Wi-Fi password, please?",
+          "tr": "Wi-Fi şifresini alabilir miyim lütfen?",
+          "phonetic": "/kʊd aɪ hæv ðə ˈwaɪfaɪ ˈpɑːswɜːd/",
+          "register": "daily",
+          "tipTr": "\"Could I have...?\" \"Can I have...?\" kalıbının bir tık daha kibar hâlidir."
+        },
+        {
+          "en": "Which floor is my room on?",
+          "tr": "Odam hangi katta?",
+          "phonetic": "/wɪtʃ flɔːr ɪz maɪ ruːm ɒn/",
+          "register": "daily",
+          "tipTr": "Katlarla her zaman \"on\" edatı kullanılır: \"on the third floor\"."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Receptionist",
+          "role": "partner",
+          "en": "Good evening! Welcome to Horizon Hotel. How can I help you?",
+          "tr": "İyi akşamlar! Horizon Otel’e hoş geldiniz. Nasıl yardımcı olabilirim?",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Good evening. I have a reservation for two nights under the name Demir.",
+          "tr": "İyi akşamlar. Demir adına iki gecelik rezervasyonum var.",
+          "noteTr": "\"for two nights\" = iki gecelik."
+        },
+        {
+          "speaker": "Receptionist",
+          "role": "partner",
+          "en": "Yes, I see it here. Your room is 304, on the third floor. Here is your key card.",
+          "tr": "Evet, burada görüyorum. Odanız üçüncü katta 304. İşte oda kartınız.",
+          "noteTr": null
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Thank you! What time is breakfast, and is there free Wi-Fi in the room?",
+          "tr": "Teşekkürler! Kahvaltı saat kaçta ve odada ücretsiz Wi-Fi var mı?",
+          "noteTr": null
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Hotel Vocabulary Stress (re-ser-VA-tion / BREAK-fast)",
+        "ipa": "/ˌrezəˈveɪʃən/ · /ˈbrekfəst/",
+        "tipTr": "\"breakfast\" kelimesi \"break + fast\" gibi okunmaz; ilk hecesi kısa \"/brek-fəst/\" şeklinde telaffuz edilir.",
+        "words": [
+          "hotel",
+          "reservation",
+          "breakfast",
+          "floor"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Otel resepsiyonuna adını verip üç gecelik rezervasyonun olduğunu söyle.",
+          "sampleAnswerEn": "Hello, I have a reservation for three nights under my full name.",
+          "sampleAnswerTr": "Merhaba, tam adım üzerine üç gecelik bir rezervasyonum var."
+        },
+        {
+          "promptTr": "Çıkış (check-out) saatini ve bavulunu resepsiyona bırakıp bırakamayacağını sor.",
+          "sampleAnswerEn": "What time is check-out tomorrow, and can I leave my bag here after that?",
+          "sampleAnswerTr": "Yarın çıkış saat kaçta ve sonrasında çantamı burada bırakabilir miyim?"
+        }
+      ]
+    }
+  ]
+}
