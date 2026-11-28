@@ -5,7 +5,7 @@ import type {
   WordFamilyMeta, WordGrammar, WordMeaning, WordUsageNotes,
 } from './types';
 
-export const CORE_PACK_ID = 'lingua-en-core-v16';
+export const CORE_PACK_ID = 'lingua-en-core-v17';
 
 interface RawPackWord {
   id: string;

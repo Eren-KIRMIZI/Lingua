@@ -101,6 +101,7 @@ Sıklık bandı `wordfreq` üst-N listeleri ve Zipf eşikleriyle üretilir; CEFR
 ### `WordGrammar` Blokları (`partOfSpeech`'e göre)
 - **`noun`**: `{ "noun": { "plural": "...", "countable": true } }`
 - **`verb` / `phrasal`**: `{ "verb": { "base": "...", "thirdPerson": "...", "pastSimple": "...", "pastParticiple": "...", "gerund": "...", "irregular": false, "phrasal": false } }`
+  - Modal yardımcı fiillerde (`can`, `might`, `must`, `ought to` vb.) şema alanları yine doldurulur; kullanılmayan participle/gerund formları `—` ile işaretlenir, thirdPerson/pastSimple yalnızca gerçekten kullanılan biçimleri taşır.
 - **`adjective`**: `{ "adjective": { "comparative": "...", "superlative": "..." } }`
 - **`adverb`**: `{ "adverb": { "derivedFrom": "...|null", "position": "front|mid|end|flexible" } }`
 - **`preposition` / `conjunction` / `pronoun` / `determiner` / `phrase` / `other`**: `{ "other": { "patternTr": "Kullanım kalıbı (Türkçe açıklama + kısa örnek)" } }`

@@ -39,6 +39,14 @@ Beş bağımsız A1–C2 veri yolu bulunur: `vocab`, `grammar`, `speaking`, `mis
 node scripts/build_and_validate_dataset.mjs
 ```
 
+Kelime içeriği kalitesini (tanım, anlam, örnek, IPA, collocation, yineleme) denetlemek için:
+
+```bash
+node scripts/audit_vocab_quality.mjs
+```
+
+Rapor `data/quality-audit.json` dosyasına yazılır; şema doğrulamasından bağımsız, üretim zamanında kullanılan bir içerik kontrolüdür.
+
 Müfredat referans dosyaları `data/reference/` altında, kaynak attribution bilgisi `docs/CURRICULUM_ATTRIBUTION.md` içindedir.
 
 ## Mobil (Capacitor / Android)
