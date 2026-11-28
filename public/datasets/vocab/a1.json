@@ -1040,7 +1040,8 @@
         "root": "family",
         "role": "root",
         "members": [
-          "family"
+          "family",
+          "familial"
         ]
       },
       "usageGoal": "productive",
@@ -3099,11 +3100,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-live",
-        "root": "live",
-        "role": "root",
+        "id": "fam-liv",
+        "root": "liv",
+        "role": "inflection",
         "members": [
           "live",
+          "liv",
           "lively",
           "liver",
           "lives",
@@ -3621,11 +3623,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-write",
-        "root": "write",
-        "role": "root",
+        "id": "fam-writ",
+        "root": "writ",
+        "role": "inflection",
         "members": [
           "write",
+          "writ",
           "writer",
           "writing",
           "wrote"
@@ -4919,12 +4922,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-brother",
-        "root": "brother",
-        "role": "root",
+        "id": "fam-broth",
+        "root": "broth",
+        "role": "derivation",
         "members": [
           "brother",
-          "brotherhood"
+          "broth"
         ]
       },
       "usageGoal": "productive",
@@ -5653,7 +5656,8 @@
         "root": "boy",
         "role": "root",
         "members": [
-          "boy"
+          "boy",
+          "boyhood"
         ]
       },
       "usageGoal": "productive",
@@ -6363,6 +6367,7 @@
         "role": "root",
         "members": [
           "arm",
+          "armament",
           "armed",
           "armory",
           "arms",
@@ -6788,7 +6793,8 @@
         "role": "derivation",
         "members": [
           "floor",
-          "floe"
+          "floe",
+          "floss"
         ]
       },
       "usageGoal": "productive",
@@ -8654,11 +8660,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-morning",
-        "root": "morning",
-        "role": "root",
+        "id": "fam-morn",
+        "root": "morn",
+        "role": "derivation",
         "members": [
-          "morning"
+          "morning",
+          "morn"
         ]
       },
       "usageGoal": "productive",
@@ -12308,6 +12315,7 @@
         "role": "root",
         "members": [
           "love",
+          "lovable",
           "lovely",
           "lover",
           "lovingly"
@@ -14820,15 +14828,13 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-happy",
-        "root": "happy",
-        "role": "root",
+        "id": "fam-hap",
+        "root": "hap",
+        "role": "derivation",
         "members": [
           "happy",
-          "hapless",
-          "happier",
-          "happily",
-          "happiness"
+          "hap",
+          "hapless"
         ]
       },
       "usageGoal": "productive",
@@ -15365,15 +15371,17 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-late",
-        "root": "late",
-        "role": "root",
+        "id": "fam-lat",
+        "root": "lat",
+        "role": "derivation",
         "members": [
           "late",
+          "lat",
           "lately",
           "latency",
           "later",
           "latest",
+          "latte",
           "latter"
         ]
       },
@@ -15743,13 +15751,13 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-very",
-        "root": "very",
-        "role": "root",
+        "id": "fam-ver",
+        "root": "ver",
+        "role": "derivation",
         "members": [
           "very",
+          "ver",
           "verify",
-          "verily",
           "verse",
           "version"
         ]
@@ -19351,7 +19359,8 @@
         "root": "size",
         "role": "root",
         "members": [
-          "size"
+          "size",
+          "sizable"
         ]
       },
       "usageGoal": "productive",
@@ -20321,7 +20330,8 @@
         "root": "compute",
         "role": "derivation",
         "members": [
-          "computer"
+          "computer",
+          "computation"
         ]
       },
       "usageGoal": "productive",
@@ -24869,12 +24879,13 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-body",
-        "root": "body",
-        "role": "root",
+        "id": "fam-bod",
+        "root": "bod",
+        "role": "derivation",
         "members": [
           "body",
-          "bodily"
+          "bod",
+          "bode"
         ]
       },
       "usageGoal": "productive",
@@ -26317,11 +26328,13 @@
       "domain": "academic",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-paper",
-        "root": "paper",
-        "role": "root",
+        "id": "fam-pap",
+        "root": "pap",
+        "role": "derivation",
         "members": [
-          "paper"
+          "paper",
+          "pap",
+          "papal"
         ]
       },
       "usageGoal": "productive",
@@ -30073,6 +30086,7 @@
         "role": "root",
         "members": [
           "bone",
+          "boner",
           "bony"
         ]
       },
@@ -32510,7 +32524,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "yumuşak mavimsi beyaz, sünek, dövülebilir toksik iki değerlikli metalik element;",
+          "tr": "yumuşak mavimsi beyaz, sünek, dövülebilir toksik iki değerlikli metalik element; çinko cevherleriyle birlikte oluşur.",
           "en": "a soft bluish-white ductile malleable toxic bivalent metallic element; occurs in association with zinc ores.",
           "register": "daily",
           "context": null
@@ -32520,14 +32534,14 @@
         {
           "id": "e1",
           "en": "Cd is discussed in this context.",
-          "tr": "çinko cevherleriyle birlikte oluşur.",
+          "tr": "Cd bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Cd"
         },
         {
           "id": "e2",
           "en": "This is a clear example of cd.",
-          "tr": "Cd bu bağlamda tartışılmaktadır.",
+          "tr": "Bu açık bir cd örneğidir.",
           "register": "daily",
           "highlight": "cd"
         }
@@ -32733,7 +32747,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Merkez bu bağlamda tartışılıyor.",
+          "tr": "(genetik) bir gen veya gen grubu tarafından belirlenen bir özellik (yapısal veya işlevsel).",
           "en": "(genetics) an attribute (structural or functional) that is determined by a gene or group of genes.",
           "register": "daily",
           "context": null
@@ -32743,14 +32757,14 @@
         {
           "id": "e1",
           "en": "she is the main character in the novel",
-          "tr": "(genetik) bir gen veya gen grubu tarafından belirlenen bir özellik (yapısal veya işlevsel).",
+          "tr": "o romanın ana karakteridir",
           "register": "daily",
           "highlight": "character"
         },
         {
           "id": "e2",
           "en": "the radical character of our demands",
-          "tr": "o romanın ana karakteridir",
+          "tr": "taleplerimizin radikal karakteri",
           "register": "daily",
           "highlight": "character"
         }
@@ -33788,7 +33802,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Koç bu bağlamda tartışılıyor.",
+          "tr": "kömürün damıtılmasıyla elde edilen karbon yakıtı.",
           "en": "carbon fuel produced by distillation of coal.",
           "register": "daily",
           "context": null
@@ -33798,7 +33812,7 @@
         {
           "id": "e1",
           "en": "Coke is discussed in this context.",
-          "tr": "kömürün damıtılmasıyla elde edilen karbon yakıtı.",
+          "tr": "Kola bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Coke"
         },
@@ -35799,11 +35813,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-doll",
-        "root": "doll",
-        "role": "root",
+        "id": "fam-dole",
+        "root": "dole",
+        "role": "derivation",
         "members": [
-          "doll"
+          "doll",
+          "dole"
         ]
       },
       "usageGoal": "receptive",
@@ -37485,7 +37500,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "olayların olağan akışında bulunan;",
+          "tr": "olayların olağan akışında bulunan; ; ; - Anita Diamant.",
           "en": "found in the ordinary course of events; ; ; - Anita Diamant.",
           "register": "daily",
           "context": null
@@ -37705,7 +37720,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "tanıdık gündelik dünya",
+          "tr": "açıkça eşcinsel olan bir adam için kullanılan saldırgan terim.",
           "en": "offensive term for an openly homosexual man.",
           "register": "daily",
           "context": null
@@ -37715,14 +37730,14 @@
         {
           "id": "e1",
           "en": "Fairy is discussed in this context.",
-          "tr": "Fast food mağazalarını her yerde bulabilirsiniz",
+          "tr": "Peri bu bağlamda ele alınmaktadır.",
           "register": "daily",
           "highlight": "Fairy"
         },
         {
           "id": "e2",
           "en": "This is a clear example of fairy.",
-          "tr": "kalmak için bahaneler bulmaya devam etti",
+          "tr": "Bu perinin açık bir örneğidir.",
           "register": "daily",
           "highlight": "fairy"
         }
@@ -38073,7 +38088,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Fan bu bağlamda tartışılıyor.",
+          "tr": "duygusal ve duygusal durumların deneyimlenmesi.",
           "en": "the experiencing of affective and emotional states.",
           "register": "daily",
           "context": null
@@ -38083,14 +38098,14 @@
         {
           "id": "e1",
           "en": "she had a feeling of euphoria",
-          "tr": "onun ne kadar şişman olduğunu hatırlamamıştı",
+          "tr": "bir mutluluk duygusu vardı",
           "register": "daily",
           "highlight": "feeling"
         },
         {
           "id": "e2",
           "en": "he had terrible feelings of guilt",
-          "tr": "Yem bu bağlamda tartışılmaktadır.",
+          "tr": "korkunç suçluluk duyguları vardı",
           "register": "daily",
           "highlight": "feelings"
         }
@@ -41598,7 +41613,8 @@
         "root": "grammar",
         "role": "root",
         "members": [
-          "grammar"
+          "grammar",
+          "grammatical"
         ]
       },
       "usageGoal": "receptive",
@@ -42571,7 +42587,8 @@
         "root": "hall",
         "role": "root",
         "members": [
-          "hall"
+          "hall",
+          "halal"
         ]
       },
       "usageGoal": "productive",
@@ -44342,7 +44359,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "olma niteliğine sahip;",
+          "tr": "olma niteliğine sahip; (bağlantı, bir sıfat veya yüklem isimle birlikte kullanılır).",
           "en": "have the quality of being; (copula, used with an adjective or a predicate noun).",
           "register": "daily",
           "context": null
@@ -44359,7 +44376,7 @@
         {
           "id": "e2",
           "en": "The president of the company is John Smith",
-          "tr": "(bağlantı, bir sıfat veya yüklem isimle birlikte kullanılır).",
+          "tr": "Şirketin başkanı John Smith'tir.",
           "register": "daily",
           "highlight": "is"
         }
@@ -45076,7 +45093,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Jet bu bağlamda tartışılıyor.",
+          "tr": "değerli metallerden yapılmış ve değerli taşlarla (veya taklit taşlarla) süslenmiş bir süsleme (bilezik, yüzük veya kolye gibi).",
           "en": "an adornment (as a bracelet or ring or necklace) made of precious metals and set with gems (or imitation gems).",
           "register": "daily",
           "context": null
@@ -45086,14 +45103,14 @@
         {
           "id": "e1",
           "en": "Jewelry is discussed in this context.",
-          "tr": "değerli metallerden yapılmış ve değerli taşlarla (veya taklit taşlarla) süslenmiş bir süsleme (bilezik, yüzük veya kolye gibi).",
+          "tr": "Takılar da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Jewelry"
         },
         {
           "id": "e2",
           "en": "This is a clear example of jewelry.",
-          "tr": "Takılar da bu bağlamda tartışılıyor.",
+          "tr": "Bu açık bir mücevher örneğidir.",
           "register": "daily",
           "highlight": "jewelry"
         }
@@ -47036,11 +47053,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-live",
-        "root": "live",
+        "id": "fam-liv",
+        "root": "liv",
         "role": "inflection",
         "members": [
           "lives",
+          "liv",
           "live",
           "lively",
           "liver",
@@ -47123,11 +47141,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-live",
-        "root": "live",
+        "id": "fam-liv",
+        "root": "liv",
         "role": "derivation",
         "members": [
           "living",
+          "liv",
           "live",
           "lively",
           "liver",
@@ -47421,6 +47440,7 @@
         "role": "derivation",
         "members": [
           "lovely",
+          "lovable",
           "love",
           "lover",
           "lovingly"
@@ -48332,11 +48352,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-mere",
-        "root": "mere",
+        "id": "fam-mer",
+        "root": "mer",
         "role": "derivation",
         "members": [
           "merry",
+          "mer",
           "mere",
           "merely"
         ]
@@ -48346,7 +48367,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "neşeli ve neşeli;",
+          "tr": "neşeli ve neşeli; ; - Wordsworth.",
           "en": "full of or showing high-spirited merriment; ; - Wordsworth.",
           "register": "daily",
           "context": null
@@ -48363,7 +48384,7 @@
         {
           "id": "e2",
           "en": "peals of merry laughter",
-          "tr": "- Wordsworth.",
+          "tr": "neşeli kahkahalar",
           "register": "daily",
           "highlight": "merry"
         }
@@ -53501,7 +53522,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "incelik veya zarafetle memnun etmek;",
+          "tr": "incelik veya zarafetle memnun etmek; heybetli değil.",
           "en": "pleasing by delicacy or grace; not imposing.",
           "register": "daily",
           "context": null
@@ -53511,7 +53532,7 @@
         {
           "id": "e1",
           "en": "a pretty kettle of fish",
-          "tr": "heybetli değil.",
+          "tr": "güzel bir su ısıtıcısı balık",
           "register": "daily",
           "highlight": "pretty"
         },
@@ -54695,11 +54716,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-rose",
-        "root": "rose",
-        "role": "root",
+        "id": "fam-ros",
+        "root": "ros",
+        "role": "derivation",
         "members": [
           "rose",
+          "ros",
           "rosy"
         ]
       },
@@ -58023,7 +58045,8 @@
         "members": [
           "smoke",
           "smoker",
-          "smoking"
+          "smoking",
+          "smoky"
         ]
       },
       "usageGoal": "productive",
@@ -58100,7 +58123,8 @@
         "members": [
           "smoking",
           "smoke",
-          "smoker"
+          "smoker",
+          "smoky"
         ]
       },
       "usageGoal": "productive",
@@ -59469,11 +59493,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-stage",
-        "root": "stage",
-        "role": "root",
+        "id": "fam-stag",
+        "root": "stag",
+        "role": "derivation",
         "members": [
           "stage",
+          "stag",
           "staged",
           "stagger",
           "staggering",
@@ -59627,7 +59652,8 @@
         "root": "stone",
         "role": "root",
         "members": [
-          "stone"
+          "stone",
+          "stony"
         ]
       },
       "usageGoal": "productive",
@@ -62570,7 +62596,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "ince değil;",
+          "tr": "ince değil; belirli bir kalınlıkta veya bir yüzeyden diğerine nispeten büyük ölçüde olan, genellikle üç katı boyutun en küçüğünde olan.",
           "en": "not thin; of a specific thickness or of relatively great extent from one surface to the opposite usually in the smallest of the three solid dimensions.",
           "register": "daily",
           "context": null
@@ -62580,14 +62606,14 @@
         {
           "id": "e1",
           "en": "spread a thick layer of butter",
-          "tr": "belirli bir kalınlıkta veya bir yüzeyden diğerine nispeten büyük ölçüde olan, genellikle üç katı boyutun en küçüğünde olan.",
+          "tr": "kalın bir tabaka tereyağı sürün",
           "register": "daily",
           "highlight": "thick"
         },
         {
           "id": "e2",
           "en": "thick coating of dust",
-          "tr": "kalın bir tabaka tereyağı sürün",
+          "tr": "kalın toz kaplama",
           "register": "daily",
           "highlight": "thick"
         }
@@ -66954,11 +66980,12 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-write",
-        "root": "write",
+        "id": "fam-writ",
+        "root": "writ",
         "role": "derivation",
         "members": [
           "writer",
+          "writ",
           "write",
           "writing",
           "wrote"
@@ -67034,11 +67061,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-write",
-        "root": "write",
+        "id": "fam-writ",
+        "root": "writ",
         "role": "inflection",
         "members": [
           "wrote",
+          "writ",
           "write",
           "writer",
           "writing"

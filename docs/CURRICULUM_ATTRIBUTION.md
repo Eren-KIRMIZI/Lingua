@@ -33,3 +33,11 @@ Tüm yeni girdiler aynı `WordEntry` şemasına uyar; seviye ve tür etiketleri 
 ### 8.000+ kelime ailesi (2. tur)
 
 `en-r2-0001`–`en-r2-1354` ve `en-r2b-0001`–`en-r2b-0204` kimlikli 1.558 girdi, `wordfreq` İngilizce ilk 16.000 kelimesinden seçilmiştir. Özel isimler, kısaltmalar ve yalnızca çekimli formlar filtrelenmiş; yalnızca mevcut aile köklerine bağlanmayan yeni kökler eklenmiştir. Seviyeler sıklık bandına göre atanmış; tanım, çeviri ve örnek üretimi 1. turdaki aynı WordNet + makine çevirisi destekli akışla yapılmıştır. Yeni koleksiyon: `col-en-frequency-9000`. Sonuç: **10.912 benzersiz başlık / 8.167 kelime ailesi**.
+
+### 10.000+ kelime ailesi (3. tur)
+
+`en-r3-0001`–`en-r3-1918` ve `en-r3b-0001`–`en-r3b-0395` kimlikli 2.313 girdi, `wordfreq` İngilizce ilk 28.000 kelimesinden seçilmiştir. 2. tura göre daha sıkı filtreler uygulanmıştır: özel isimler ve kısaltmalar listesi genişletilmiş, sesli harf içermeyen biçimler, çekimli/karşılaştırma formları ve sözlük tanımında yer adı, dil, mitoloji veya kısaltma geçen maddeler dışlanmıştır. Yalnızca mevcut aile köklerine bağlanmayan yeni kökler eklenmiş; seviyeler sıklık bandına göre atanmıştır. Tanım, çeviri ve örnek üretimi önceki turlarla aynı WordNet + makine çevirisi destekli akışla yapılmıştır. Yeni koleksiyon: `col-en-frequency-10000`. Sonuç: **10.078 kelime ailesi**.
+
+### Toplu çeviri hizalaması düzeltmesi
+
+Önceki üretim akışında çok satırlı çeviri isteklerinde Google Translate segmentleri giriş satırlarıyla indeks üzerinden eşleştiriliyordu. Çok cümleli tanımlar ek segment ürettiği için aynı partideki sonraki çeviriler bir satır kayıyordu. Üretim script'i artık API'nin döndürdüğü kaynak (`src`) alanıyla segmentleri girdilere hizalarak bu hatayı gideriyor. 21.990 önbellek girdisi yeniden çevrilmiş, 9.244'ü düzeltilmiş ve otomatik üretilen 3.974 girdide 3.872 anlam ile 5.346 örnek cümle güncellenmiştir. Elde yazılmış çekirdek girdiler ve PDF kaynaklı girdiler değiştirilmemiştir.

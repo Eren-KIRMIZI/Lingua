@@ -840,7 +840,8 @@
         "root": "habit",
         "role": "root",
         "members": [
-          "habit"
+          "habit",
+          "habitual"
         ]
       },
       "usageGoal": "receptive",
@@ -1319,7 +1320,9 @@
         "role": "root",
         "members": [
           "prepare",
-          "preparation"
+          "preparation",
+          "preparatory",
+          "preparedness"
         ]
       },
       "usageGoal": "productive",
@@ -3512,7 +3515,8 @@
         "root": "stop",
         "role": "root",
         "members": [
-          "stop"
+          "stop",
+          "stoppage"
         ]
       },
       "usageGoal": "productive",
@@ -6305,6 +6309,7 @@
         "role": "root",
         "members": [
           "example",
+          "exemplary",
           "exemplify"
         ]
       },
@@ -8016,11 +8021,13 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-plate",
-        "root": "plate",
-        "role": "root",
+        "id": "fam-plat",
+        "root": "plat",
+        "role": "derivation",
         "members": [
-          "plate"
+          "plate",
+          "plat",
+          "platter"
         ]
       },
       "usageGoal": "productive",
@@ -8695,9 +8702,7 @@
         "root": "medical",
         "role": "derivation",
         "members": [
-          "medicine",
-          "medical",
-          "medication"
+          "medicine"
         ]
       },
       "usageGoal": "productive",
@@ -10689,11 +10694,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-bill",
-        "root": "bill",
-        "role": "root",
+        "id": "fam-bile",
+        "root": "bile",
+        "role": "derivation",
         "members": [
-          "bill"
+          "bill",
+          "bile"
         ]
       },
       "usageGoal": "productive",
@@ -10913,7 +10919,8 @@
         "root": "coin",
         "role": "root",
         "members": [
-          "coin"
+          "coin",
+          "coinage"
         ]
       },
       "usageGoal": "receptive",
@@ -11686,11 +11693,13 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-rude",
-        "root": "rude",
-        "role": "root",
+        "id": "fam-rudd",
+        "root": "rudd",
+        "role": "derivation",
         "members": [
-          "rude"
+          "rude",
+          "rudd",
+          "rudder"
         ]
       },
       "usageGoal": "receptive",
@@ -16265,7 +16274,8 @@
         "role": "root",
         "members": [
           "join",
-          "junction"
+          "junction",
+          "juncture"
         ]
       },
       "usageGoal": "productive",
@@ -22667,7 +22677,8 @@
         "root": "empty",
         "role": "root",
         "members": [
-          "empty"
+          "empty",
+          "emptiness"
         ]
       },
       "usageGoal": "productive",
@@ -24384,7 +24395,8 @@
         "members": [
           "true",
           "truism",
-          "truly"
+          "truly",
+          "truss"
         ]
       },
       "usageGoal": "productive",
@@ -26105,6 +26117,7 @@
         "role": "root",
         "members": [
           "star",
+          "stardom",
           "stare"
         ]
       },
@@ -29336,6 +29349,7 @@
           "advancement",
           "adverse",
           "adversity",
+          "advisable",
           "adviser",
           "advisory"
         ]
@@ -31336,6 +31350,7 @@
         "members": [
           "explore",
           "exploration",
+          "exploratory",
           "explorer"
         ]
       },
@@ -31497,7 +31512,8 @@
         "role": "inflection",
         "members": [
           "forgive",
-          "forge"
+          "forge",
+          "forgery"
         ]
       },
       "usageGoal": "receptive",
@@ -32222,6 +32238,7 @@
         "role": "root",
         "members": [
           "imagine",
+          "imaginable",
           "imagination",
           "imaginative"
         ]
@@ -33671,6 +33688,7 @@
         "members": [
           "move",
           "motion",
+          "movable",
           "mover"
         ]
       },
@@ -34888,6 +34906,7 @@
         "role": "root",
         "members": [
           "remove",
+          "removable",
           "removal"
         ]
       },
@@ -36267,7 +36286,8 @@
         "root": "wave",
         "role": "root",
         "members": [
-          "wave"
+          "wave",
+          "wavy"
         ]
       },
       "usageGoal": "productive",
@@ -37268,7 +37288,8 @@
         "root": "cool",
         "role": "root",
         "members": [
-          "cool"
+          "cool",
+          "coolant"
         ]
       },
       "usageGoal": "productive",
@@ -43519,11 +43540,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-after",
-        "root": "after",
-        "role": "root",
+        "id": "fam-aft",
+        "root": "aft",
+        "role": "derivation",
         "members": [
-          "after"
+          "after",
+          "aft"
         ]
       },
       "usageGoal": "productive",
@@ -44102,7 +44124,8 @@
         "root": "angel",
         "role": "root",
         "members": [
-          "angel"
+          "angel",
+          "angelic"
         ]
       },
       "usageGoal": "receptive",
@@ -44394,6 +44417,7 @@
         "members": [
           "armed",
           "arm",
+          "armament",
           "armory",
           "arms",
           "army"
@@ -45738,11 +45762,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-barber",
-        "root": "barber",
-        "role": "root",
+        "id": "fam-barb",
+        "root": "barb",
+        "role": "derivation",
         "members": [
-          "barber"
+          "barber",
+          "barb"
         ]
       },
       "usageGoal": "receptive",
@@ -47652,12 +47677,13 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-bury",
-        "root": "bury",
-        "role": "root",
+        "id": "fam-burr",
+        "root": "burr",
+        "role": "inflection",
         "members": [
           "bury",
-          "burial"
+          "burial",
+          "burr"
         ]
       },
       "usageGoal": "receptive",
@@ -55855,7 +55881,8 @@
         "root": "float",
         "role": "root",
         "members": [
-          "float"
+          "float",
+          "flotation"
         ]
       },
       "usageGoal": "receptive",
@@ -56950,7 +56977,8 @@
         "root": "gate",
         "role": "root",
         "members": [
-          "gate"
+          "gate",
+          "gator"
         ]
       },
       "usageGoal": "receptive",
@@ -58752,10 +58780,8 @@
         "role": "derivation",
         "members": [
           "happily",
-          "hapless",
           "happier",
-          "happiness",
-          "happy"
+          "happiness"
         ]
       },
       "usageGoal": "receptive",
@@ -61333,7 +61359,8 @@
         "root": "issue",
         "role": "root",
         "members": [
-          "issue"
+          "issue",
+          "issuance"
         ]
       },
       "usageGoal": "productive",
@@ -62576,15 +62603,17 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-late",
-        "root": "late",
-        "role": "inflection",
+        "id": "fam-lat",
+        "root": "lat",
+        "role": "derivation",
         "members": [
           "latest",
+          "lat",
           "late",
           "lately",
           "latency",
           "later",
+          "latte",
           "latter"
         ]
       },
@@ -63184,11 +63213,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-live",
-        "root": "live",
+        "id": "fam-liv",
+        "root": "liv",
         "role": "derivation",
         "members": [
           "lively",
+          "liv",
           "live",
           "liver",
           "lives",
@@ -63400,11 +63430,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-loose",
-        "root": "loose",
-        "role": "root",
+        "id": "fam-loo",
+        "root": "loo",
+        "role": "derivation",
         "members": [
-          "loose"
+          "loose",
+          "loo"
         ]
       },
       "usageGoal": "receptive",
@@ -64072,13 +64103,13 @@
       "domain": "academic",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-medical",
-        "root": "medical",
-        "role": "root",
+        "id": "fam-medic",
+        "root": "medic",
+        "role": "derivation",
         "members": [
           "medical",
-          "medication",
-          "medicine"
+          "medic",
+          "medication"
         ]
       },
       "usageGoal": "productive",
@@ -66226,6 +66257,7 @@
         "role": "derivation",
         "members": [
           "occupation",
+          "occupancy",
           "occupant",
           "occupy"
         ]
@@ -66834,7 +66866,8 @@
         "root": "orphan",
         "role": "root",
         "members": [
-          "orphan"
+          "orphan",
+          "orphanage"
         ]
       },
       "usageGoal": "receptive",
@@ -69384,7 +69417,8 @@
         "root": "plenty",
         "role": "root",
         "members": [
-          "plenty"
+          "plenty",
+          "plentiful"
         ]
       },
       "usageGoal": "productive",
@@ -71304,7 +71338,8 @@
         "root": "refrigerate",
         "role": "derivation",
         "members": [
-          "refrigerator"
+          "refrigerator",
+          "refrigeration"
         ]
       },
       "usageGoal": "receptive",
@@ -76387,8 +76422,7 @@
         "role": "root",
         "members": [
           "space",
-          "spacious",
-          "spatial"
+          "spacious"
         ]
       },
       "usageGoal": "productive",
@@ -79208,7 +79242,8 @@
         "root": "text",
         "role": "root",
         "members": [
-          "text"
+          "text",
+          "textual"
         ]
       },
       "usageGoal": "productive",
@@ -80507,7 +80542,8 @@
         "members": [
           "truly",
           "true",
-          "truism"
+          "truism",
+          "truss"
         ]
       },
       "usageGoal": "productive",
@@ -83615,11 +83651,12 @@
       "domain": "work",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-write",
-        "root": "write",
+        "id": "fam-writ",
+        "root": "writ",
         "role": "derivation",
         "members": [
           "writing",
+          "writ",
           "write",
           "writer",
           "wrote"
@@ -84075,7 +84112,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "geleceğe doğru;",
+          "tr": "geleceğe doğru; zamanda ileri.",
           "en": "toward the future; forward in time.",
           "register": "daily",
           "context": null
@@ -84150,7 +84187,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "zamanda ileri.",
+          "tr": "çalar saatle ilgili.",
           "en": "related to alarm clock.",
           "register": "daily",
           "context": null
@@ -84160,14 +84197,14 @@
         {
           "id": "e1",
           "en": "Alarm clock is discussed in this context.",
-          "tr": "çalar saatle ilgili.",
+          "tr": "Çalar saat bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Alarm clock"
         },
         {
           "id": "e2",
           "en": "This is a clear example of alarm clock.",
-          "tr": "Çalar saat bu bağlamda tartışılmaktadır.",
+          "tr": "Bu, çalar saatin açık bir örneğidir.",
           "register": "daily",
           "highlight": "alarm clock"
         }
@@ -84218,7 +84255,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, çalar saatin açık bir örneğidir.",
+          "tr": "Öfkeyle anlamına gelen İngilizce bir zarf.",
           "en": "An English adverb that means with anger.",
           "register": "daily",
           "context": null
@@ -84228,7 +84265,7 @@
         {
           "id": "e1",
           "en": "he angrily denied the accusation",
-          "tr": "Öfkeyle anlamına gelen İngilizce bir zarf.",
+          "tr": "suçlamayı öfkeyle reddetti",
           "register": "daily",
           "highlight": "angrily"
         },
@@ -84286,7 +84323,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "suçlamayı öfkeyle reddetti",
+          "tr": "tibia ve fibula'nın distal uçları ile talus'un proksimal ucu arasında kayan bir eklem.",
           "en": "a gliding joint between the distal ends of the tibia and fibula and the proximal end of the talus.",
           "register": "daily",
           "context": null
@@ -84296,14 +84333,14 @@
         {
           "id": "e1",
           "en": "Ankle is discussed in this context.",
-          "tr": "tibia ve fibula'nın distal uçları ile talus'un proksimal ucu arasında kayan bir eklem.",
+          "tr": "Ayak bileği bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Ankle"
         },
         {
           "id": "e2",
           "en": "This is a clear example of ankle.",
-          "tr": "Ayak bileği bu bağlamda tartışılmaktadır.",
+          "tr": "Bu, ayak bileğinin açık bir örneğidir.",
           "register": "daily",
           "highlight": "ankle"
         }
@@ -84357,7 +84394,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, ayak bileğinin açık bir örneğidir.",
+          "tr": "şu anda veya bundan sonra; genellikle negatifle birlikte kullanılır.",
           "en": "at the present or from now on; usually used with a negative.",
           "register": "daily",
           "context": null
@@ -84367,7 +84404,7 @@
         {
           "id": "e1",
           "en": "Alice doesn't live here anymore",
-          "tr": "şu anda veya bundan sonra;",
+          "tr": "Alice artık burada yaşamıyor",
           "register": "daily",
           "highlight": "anymore"
         },
@@ -84427,7 +84464,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "genellikle negatifle birlikte kullanılır.",
+          "tr": "ayrılmış veya yer, konum veya zamanda belirli bir mesafede.",
           "en": "separated or at a distance in place or position or time.",
           "register": "daily",
           "context": null
@@ -84498,7 +84535,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Alice artık burada yaşamıyor",
+          "tr": "Her iki tarafında kol desteği bulunan sandalye.",
           "en": "chair with a support on each side for arms.",
           "register": "daily",
           "context": null
@@ -84508,14 +84545,14 @@
         {
           "id": "e1",
           "en": "Armchair is discussed in this context.",
-          "tr": "ayrılmış veya yer, konum veya zamanda belirli bir mesafede.",
+          "tr": "Koltuk bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Armchair"
         },
         {
           "id": "e2",
           "en": "This is a clear example of armchair.",
-          "tr": "Her iki tarafında kol desteği bulunan sandalye.",
+          "tr": "Bu açık bir koltuk örneğidir.",
           "register": "daily",
           "highlight": "armchair"
         }
@@ -84566,7 +84603,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Koltuk bu bağlamda tartışılıyor.",
+          "tr": "uzay aracında seyahat etmek üzere eğitilmiş kişi.",
           "en": "a person trained to travel in a spacecraft.",
           "register": "daily",
           "context": null
@@ -84576,7 +84613,7 @@
         {
           "id": "e1",
           "en": "the Russians called their astronauts cosmonauts",
-          "tr": "Bu açık bir koltuk örneğidir.",
+          "tr": "Ruslar astronotlarına kozmonot adını verdiler",
           "register": "daily",
           "highlight": "astronauts"
         },
@@ -84640,7 +84677,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "uzay aracında seyahat etmek üzere eğitilmiş kişi.",
+          "tr": "Çok baharatlı bir sosta mangalda veya ızgarada pişirilmiş et.",
           "en": "meat that has been barbecued or grilled in a highly seasoned sauce.",
           "register": "daily",
           "context": null
@@ -84650,14 +84687,14 @@
         {
           "id": "e1",
           "en": "Barbecue is discussed in this context.",
-          "tr": "Ruslar astronotlarına kozmonot adını verdiler",
+          "tr": "Barbekü de bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Barbecue"
         },
         {
           "id": "e2",
           "en": "This is a clear example of barbecue.",
-          "tr": "Çok baharatlı bir sosta mangalda veya ızgarada pişirilmiş et.",
+          "tr": "Bu barbekünün açık bir örneğidir.",
           "register": "daily",
           "highlight": "barbecue"
         }
@@ -84710,7 +84747,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Barbekü de bu bağlamda tartışılıyor.",
+          "tr": "bütün ekmekler aynı anda pişiyor.",
           "en": "all the loaves of bread baked at the same time.",
           "register": "daily",
           "context": null
@@ -84720,7 +84757,7 @@
         {
           "id": "e1",
           "en": "a batch of letters",
-          "tr": "Bu barbekünün açık bir örneğidir.",
+          "tr": "bir yığın mektup",
           "register": "daily",
           "highlight": "batch"
         },
@@ -84788,7 +84825,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "bütün ekmekler aynı anda pişiyor.",
+          "tr": "duyulara zevk veren nitelikler.",
           "en": "the qualities that give pleasure to the senses.",
           "register": "daily",
           "context": null
@@ -84798,7 +84835,7 @@
         {
           "id": "e1",
           "en": "his roses were beauties",
-          "tr": "bir yığın mektup",
+          "tr": "onun gülleri güzeldi",
           "register": "daily",
           "highlight": "beauties"
         },
@@ -84869,7 +84906,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "duyulara zevk veren nitelikler.",
+          "tr": "davranış şekliniz veya kendinizi kontrol etme şekliniz.",
           "en": "manner of acting or controlling yourself.",
           "register": "daily",
           "context": null
@@ -85012,7 +85049,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "kayrak levha;",
+          "tr": "kayrak levha; tebeşirle yazmak için.",
           "en": "sheet of slate; for writing with chalk.",
           "register": "daily",
           "context": null
@@ -85022,14 +85059,14 @@
         {
           "id": "e1",
           "en": "Blackboard is discussed in this context.",
-          "tr": "tebeşirle yazmak için.",
+          "tr": "Blackboard bu bağlamda ele alınmaktadır.",
           "register": "daily",
           "highlight": "Blackboard"
         },
         {
           "id": "e2",
           "en": "This is a clear example of blackboard.",
-          "tr": "Blackboard bu bağlamda ele alınmaktadır.",
+          "tr": "Bu karatahtanın açık bir örneğidir.",
           "register": "daily",
           "highlight": "blackboard"
         }
@@ -85081,7 +85118,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu karatahtanın açık bir örneğidir.",
+          "tr": "kapalı tohumlu bitkilerin üreme organı, özellikle gösterişli veya renkli kısımlara sahip olanı.",
           "en": "reproductive organ of angiosperm plants especially one having showy or colorful parts.",
           "register": "formal",
           "context": null
@@ -85091,7 +85128,7 @@
         {
           "id": "e1",
           "en": "you will stop all bloom if you let the flowers go to seed",
-          "tr": "kapalı tohumlu bitkilerin üreme organı, özellikle gösterişli veya renkli kısımlara sahip olanı.",
+          "tr": "eğer çiçeklerin tohuma gitmesine izin verirsen tüm çiçeklenmeyi durduracaksın",
           "register": "formal",
           "highlight": "bloom"
         },
@@ -85156,7 +85193,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "eğer çiçeklerin tohuma gitmesine izin verirsen tüm çiçeklenmeyi durduracaksın",
+          "tr": "masa oyunuyla ilgili.",
           "en": "related to board game.",
           "register": "daily",
           "context": null
@@ -85166,14 +85203,14 @@
         {
           "id": "e1",
           "en": "Board game is discussed in this context.",
-          "tr": "masa oyunuyla ilgili.",
+          "tr": "Masa oyunu bu bağlamda ele alınmaktadır.",
           "register": "daily",
           "highlight": "Board game"
         },
         {
           "id": "e2",
           "en": "This is a clear example of board game.",
-          "tr": "Masa oyunu bu bağlamda ele alınmaktadır.",
+          "tr": "Bu masa oyununun açık bir örneğidir.",
           "register": "daily",
           "highlight": "board game"
         }
@@ -85224,7 +85261,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu masa oyununun açık bir örneğidir.",
+          "tr": "kitapların saklanması için raflı bir mobilya parçası.",
           "en": "a piece of furniture with shelves for storing books.",
           "register": "daily",
           "context": null
@@ -85234,14 +85271,14 @@
         {
           "id": "e1",
           "en": "Bookcase is discussed in this context.",
-          "tr": "kitapların saklanması için raflı bir mobilya parçası.",
+          "tr": "Kitaplık bu bağlamda ele alınmaktadır.",
           "register": "daily",
           "highlight": "Bookcase"
         },
         {
           "id": "e2",
           "en": "This is a clear example of bookcase.",
-          "tr": "Kitaplık bu bağlamda ele alınmaktadır.",
+          "tr": "Bu kitaplığın açık bir örneğidir.",
           "register": "daily",
           "highlight": "bookcase"
         }
@@ -85292,7 +85329,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu kitaplığın açık bir örneğidir.",
+          "tr": "kitapların saklanacağı raf.",
           "en": "a shelf on which to keep books.",
           "register": "daily",
           "context": null
@@ -85302,14 +85339,14 @@
         {
           "id": "e1",
           "en": "Bookshelf is discussed in this context.",
-          "tr": "kitapların saklanacağı raf.",
+          "tr": "Kitaplık bu bağlamda ele alınmaktadır.",
           "register": "daily",
           "highlight": "Bookshelf"
         },
         {
           "id": "e2",
           "en": "This is a clear example of bookshelf.",
-          "tr": "Kitaplık bu bağlamda ele alınmaktadır.",
+          "tr": "Bu kitaplığın açık bir örneğidir.",
           "register": "daily",
           "highlight": "bookshelf"
         }
@@ -85361,7 +85398,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu kitaplığın açık bir örneğidir.",
+          "tr": "kadınların göğüslerini desteklemek için giydiği iç çamaşırı.",
           "en": "an undergarment worn by women to support their breasts.",
           "register": "daily",
           "context": null
@@ -85371,14 +85408,14 @@
         {
           "id": "e1",
           "en": "Bra is discussed in this context.",
-          "tr": "kadınların göğüslerini desteklemek için giydiği iç çamaşırı.",
+          "tr": "Sütyen bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Bra"
         },
         {
           "id": "e2",
           "en": "This is a clear example of bra.",
-          "tr": "Sütyen bu bağlamda tartışılıyor.",
+          "tr": "Bu sutyenin açık bir örneğidir.",
           "register": "daily",
           "highlight": "bra"
         }
@@ -85433,7 +85470,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu sutyenin açık bir örneğidir.",
+          "tr": "karmaşık bir durumun net (ve çoğu zaman ani) anlaşılması.",
           "en": "the clear (and often sudden) understanding of a complex situation.",
           "register": "daily",
           "context": null
@@ -85443,14 +85480,14 @@
         {
           "id": "e1",
           "en": "Brainstorm is discussed in this context.",
-          "tr": "karmaşık bir durumun net (ve çoğu zaman ani) anlaşılması.",
+          "tr": "Beyin fırtınası bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Brainstorm"
         },
         {
           "id": "e2",
           "en": "This is a clear example of brainstorm.",
-          "tr": "Beyin fırtınası bu bağlamda tartışılmaktadır.",
+          "tr": "Bu beyin fırtınasının açık bir örneğidir.",
           "register": "daily",
           "highlight": "brainstorm"
         }
@@ -85504,7 +85541,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu beyin fırtınasının açık bir örneğidir.",
+          "tr": "Otobüs terminali ile ilgili.",
           "en": "related to bus station.",
           "register": "daily",
           "context": null
@@ -85514,14 +85551,14 @@
         {
           "id": "e1",
           "en": "Bus station is discussed in this context.",
-          "tr": "Otobüs terminali ile ilgili.",
+          "tr": "Otogar bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Bus station"
         },
         {
           "id": "e2",
           "en": "This is a clear example of bus station.",
-          "tr": "Otogar bu bağlamda tartışılıyor.",
+          "tr": "Bu otobüs terminalinin açık bir örneğidir.",
           "register": "daily",
           "highlight": "bus station"
         }
@@ -85708,7 +85745,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "iki tekerlekli küçük at arabası;",
+          "tr": "iki tekerlekli küçük at arabası; iki koltuklu ve katlanır kapüşonlu.",
           "en": "small two-wheeled horse-drawn carriage; with two seats and a folding hood.",
           "register": "daily",
           "context": null
@@ -85718,14 +85755,14 @@
         {
           "id": "e1",
           "en": "Cab is discussed in this context.",
-          "tr": "iki koltuklu ve katlanır kapüşonlu.",
+          "tr": "Taksi bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Cab"
         },
         {
           "id": "e2",
           "en": "This is a clear example of cab.",
-          "tr": "Taksi bu bağlamda tartışılıyor.",
+          "tr": "Bu açık bir taksi örneğidir.",
           "register": "daily",
           "highlight": "cab"
         }
@@ -85778,7 +85815,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu açık bir taksi örneğidir.",
+          "tr": "büyük harfle alakalı.",
           "en": "related to capital letter.",
           "register": "daily",
           "context": null
@@ -85788,14 +85825,14 @@
         {
           "id": "e1",
           "en": "Capital letter is discussed in this context.",
-          "tr": "büyük harfle alakalı.",
+          "tr": "Büyük harf bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Capital letter"
         },
         {
           "id": "e2",
           "en": "This is a clear example of capital letter.",
-          "tr": "Büyük harf bu bağlamda tartışılmaktadır.",
+          "tr": "Bu büyük harfin açık bir örneğidir.",
           "register": "daily",
           "highlight": "capital letter"
         }
@@ -85846,7 +85883,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu büyük harfin açık bir örneğidir.",
+          "tr": "Otoparkla ilgili anlamına gelen İngilizce bir isim.",
           "en": "An English noun that means related to car park.",
           "register": "daily",
           "context": null
@@ -85856,14 +85893,14 @@
         {
           "id": "e1",
           "en": "Car park is discussed in this context.",
-          "tr": "Otoparkla ilgili anlamına gelen İngilizce bir isim.",
+          "tr": "Otopark konusu bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Car park"
         },
         {
           "id": "e2",
           "en": "This is a clear example of car park.",
-          "tr": "Otopark konusu bu bağlamda tartışılıyor.",
+          "tr": "Bu, otoparkın açık bir örneğidir.",
           "register": "daily",
           "highlight": "car park"
         }
@@ -85914,7 +85951,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, otoparkın açık bir örneğidir.",
+          "tr": "ses veya video kaydetmek veya oynatmak için kullanılan manyetik bandı tutan bir kap.",
           "en": "a container that holds a magnetic tape used for recording or playing sound or video.",
           "register": "daily",
           "context": null
@@ -85924,14 +85961,14 @@
         {
           "id": "e1",
           "en": "Cassette is discussed in this context.",
-          "tr": "ses veya video kaydetmek veya oynatmak için kullanılan manyetik bandı tutan bir kap.",
+          "tr": "Kaset bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Cassette"
         },
         {
           "id": "e2",
           "en": "This is a clear example of cassette.",
-          "tr": "Kaset bu bağlamda tartışılıyor.",
+          "tr": "Bu kasetin açık bir örneğidir.",
           "register": "daily",
           "highlight": "cassette"
         }
@@ -85982,7 +86019,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu kasetin açık bir örneğidir.",
+          "tr": "kıyma ve kırmızı biber veya kırmızı biber tozu, sıklıkla domates ve barbunya fasulyesi ile birlikte.",
           "en": "ground beef and chili peppers or chili powder often with tomatoes and kidney beans.",
           "register": "daily",
           "context": null
@@ -85992,14 +86029,14 @@
         {
           "id": "e1",
           "en": "Chili is discussed in this context.",
-          "tr": "kıyma ve kırmızı biber veya kırmızı biber tozu, sıklıkla domates ve barbunya fasulyesi ile birlikte.",
+          "tr": "Şili bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Chili"
         },
         {
           "id": "e2",
           "en": "This is a clear example of chili.",
-          "tr": "Şili bu bağlamda tartışılıyor.",
+          "tr": "Bu biberin açık bir örneğidir.",
           "register": "daily",
           "highlight": "chili"
         }
@@ -86054,7 +86091,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu biberin açık bir örneğidir.",
+          "tr": "Ekvatoral Afrika ormanlarının akıllı, biraz ağaçsı maymunu.",
           "en": "intelligent somewhat arboreal ape of equatorial African forests.",
           "register": "daily",
           "context": null
@@ -86064,14 +86101,14 @@
         {
           "id": "e1",
           "en": "Chimpanzee is discussed in this context.",
-          "tr": "Ekvatoral Afrika ormanlarının akıllı, biraz ağaçsı maymunu.",
+          "tr": "Şempanze bu bağlamda ele alınmaktadır.",
           "register": "daily",
           "highlight": "Chimpanzee"
         },
         {
           "id": "e2",
           "en": "This is a clear example of chimpanzee.",
-          "tr": "Şempanze bu bağlamda ele alınmaktadır.",
+          "tr": "Bu şempanzenin açık bir örneğidir.",
           "register": "daily",
           "highlight": "chimpanzee"
         }
@@ -86125,7 +86162,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu şempanzenin açık bir örneğidir.",
+          "tr": "Batı Burma ve Bangladeş ile Hindistan'ın en doğusunda konuşulan kamarupan dilleri.",
           "en": "kamarupan languages spoken in western Burma and Bangladesh and easternmost India.",
           "register": "daily",
           "context": null
@@ -86617,7 +86654,8 @@
           "composer",
           "component",
           "compose",
-          "composition"
+          "composition",
+          "composure"
         ]
       },
       "usageGoal": "receptive",
@@ -87269,7 +87307,8 @@
         "root": "dizzy",
         "role": "root",
         "members": [
-          "dizzy"
+          "dizzy",
+          "dizziness"
         ]
       },
       "usageGoal": "receptive",
@@ -87277,7 +87316,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "dönme hissine sahip olmak veya buna neden olmak;",
+          "tr": "dönme hissine sahip olmak veya buna neden olmak; düşmeye müsait.",
           "en": "having or causing a whirling sensation; liable to falling.",
           "register": "daily",
           "context": null
@@ -87287,14 +87326,14 @@
         {
           "id": "e1",
           "en": "The item was described as dizzy.",
-          "tr": "düşmeye müsait.",
+          "tr": "Öğe baş dönmesi olarak tanımlandı.",
           "register": "daily",
           "highlight": "dizzy"
         },
         {
           "id": "e2",
           "en": "It is a dizzy approach to the problem.",
-          "tr": "Öğe baş dönmesi olarak tanımlandı.",
+          "tr": "Soruna baş döndürücü bir yaklaşımdır.",
           "register": "daily",
           "highlight": "dizzy"
         }
@@ -87354,7 +87393,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Soruna baş döndürücü bir yaklaşımdır.",
+          "tr": "sürücü belgesi ile ilgilidir.",
           "en": "related to driver's license.",
           "register": "daily",
           "context": null
@@ -87364,14 +87403,14 @@
         {
           "id": "e1",
           "en": "Driver's license is discussed in this context.",
-          "tr": "sürücü belgesi ile ilgilidir.",
+          "tr": "Sürücü belgesi bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Driver's license"
         },
         {
           "id": "e2",
           "en": "This is a clear example of driver's license.",
-          "tr": "Sürücü belgesi bu bağlamda tartışılmaktadır.",
+          "tr": "Bu, ehliyetin açık bir örneğidir.",
           "register": "daily",
           "highlight": "driver's license"
         }
@@ -87422,7 +87461,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, ehliyetin açık bir örneğidir.",
+          "tr": "ilaç ve diğer eşyaların satıldığı perakende satış mağazası.",
           "en": "a retail shop where medicine and other articles are sold.",
           "register": "daily",
           "context": null
@@ -87432,14 +87471,14 @@
         {
           "id": "e1",
           "en": "Drugstore is discussed in this context.",
-          "tr": "ilaç ve diğer eşyaların satıldığı perakende satış mağazası.",
+          "tr": "Eczane de bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Drugstore"
         },
         {
           "id": "e2",
           "en": "This is a clear example of drugstore.",
-          "tr": "Eczane de bu bağlamda tartışılıyor.",
+          "tr": "Bu eczanenin açık bir örneğidir.",
           "register": "daily",
           "highlight": "drugstore"
         }
@@ -87496,7 +87535,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu eczanenin açık bir örneğidir.",
+          "tr": "kuru toprak veya polen gibi havada uçuşabilen ince toz halindeki malzeme.",
           "en": "fine powdery material such as dry earth or pollen that can be blown about in the air.",
           "register": "daily",
           "context": null
@@ -87573,7 +87612,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "kuru toprak veya polen gibi havada uçuşabilen ince toz halindeki malzeme.",
+          "tr": "Enerjiye sahip olmak, uygulamak veya sergilemek.",
           "en": "possessing or exerting or displaying energy.",
           "register": "daily",
           "context": null
@@ -87719,7 +87758,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Avrupa Birliği'nin çoğu üyesinin temel para birimi (1999'da tanıtıldı);",
+          "tr": "Avrupa Birliği'nin çoğu üyesinin temel para birimi (1999'da tanıtıldı); 2002 yılında on iki Avrupa ülkesi (Almanya, Fransa, Belçika, Lüksemburg, Hollanda, İtalya, İspanya, Portekiz, İrlanda, Yunanistan, Avusturya, Finlandiya) euroyu temel para birimi olarak kabul etti ve geleneksel para birimlerini terk etti.",
           "en": "the basic monetary unit of most members of the European Union (introduced in 1999); in 2002 twelve European nations (Germany, France, Belgium, Luxembourg, the Netherlands, Italy, Spain, Portugal, Ireland, Greece, Austria, Finland) adopted the euro as their basic unit of money and abandoned their traditional currencies.",
           "register": "daily",
           "context": null
@@ -87729,14 +87768,14 @@
         {
           "id": "e1",
           "en": "Euro is discussed in this context.",
-          "tr": "2002 yılında on iki Avrupa ülkesi (Almanya, Fransa, Belçika, Lüksemburg, Hollanda, İtalya, İspanya, Portekiz, İrlanda, Yunanistan, Avusturya, Finlandiya) euroyu temel para birimi olarak kabul etti ve geleneksel para birimlerini terk etti.",
+          "tr": "Euro da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Euro"
         },
         {
           "id": "e2",
           "en": "This is a clear example of euro.",
-          "tr": "Euro da bu bağlamda tartışılıyor.",
+          "tr": "Bu euronun açık bir örneğidir.",
           "register": "daily",
           "highlight": "euro"
         }
@@ -87789,7 +87828,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu euronun açık bir örneğidir.",
+          "tr": "fast food ile alakalı.",
           "en": "related to fast food.",
           "register": "daily",
           "context": null
@@ -87799,14 +87838,14 @@
         {
           "id": "e1",
           "en": "Fast food is discussed in this context.",
-          "tr": "fast food ile alakalı.",
+          "tr": "Fast food da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Fast food"
         },
         {
           "id": "e2",
           "en": "This is a clear example of fast food.",
-          "tr": "Fast food da bu bağlamda tartışılıyor.",
+          "tr": "Bu fast food'un açık bir örneğidir.",
           "register": "daily",
           "highlight": "fast food"
         }
@@ -87858,7 +87897,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu fast food'un açık bir örneğidir.",
+          "tr": "Bir partide misafire verilen küçük bir hediyeden oluşan hatıra.",
           "en": "souvenir consisting of a small gift given to a guest at a party.",
           "register": "daily",
           "context": null
@@ -87931,7 +87970,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bir partide misafire verilen küçük bir hediyeden oluşan hatıra.",
+          "tr": "Belirli bir acı veya tehlike beklentisiyle deneyimlenen bir duygu (genellikle kaçma veya savaşma arzusunun eşlik ettiği).",
           "en": "an emotion experienced in anticipation of some specific pain or danger (usually accompanied by a desire to flee or fight).",
           "register": "daily",
           "context": null
@@ -87941,7 +87980,7 @@
         {
           "id": "e1",
           "en": "they hushed it up out of fear of public reaction",
-          "tr": "Belirli bir acı veya tehlike beklentisiyle deneyimlenen bir duygu (genellikle kaçma veya savaşma arzusunun eşlik ettiği).",
+          "tr": "Halkın tepkisinden korktukları için bunu susturdular",
           "register": "daily",
           "highlight": "fear"
         },
@@ -88011,7 +88050,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Halkın tepkisinden korktukları için bunu susturdular",
+          "tr": "yavruların gelişeceği döllenebilir gametleri (yumurta) üreten cinsiyet (bitki veya hayvanın).",
           "en": "being the sex (of plant or animal) that produces fertilizable gametes (ova) from which offspring develop.",
           "register": "daily",
           "context": null
@@ -88089,7 +88128,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "yavruların gelişeceği döllenebilir gametleri (yumurta) üreten cinsiyet (bitki veya hayvanın).",
+          "tr": "Bir alanı çevrelemeye yarayan bariyer.",
           "en": "a barrier that serves to enclose an area.",
           "register": "daily",
           "context": null
@@ -88099,14 +88138,14 @@
         {
           "id": "e1",
           "en": "Fence is discussed in this context.",
-          "tr": "Bir alanı çevrelemeye yarayan bariyer.",
+          "tr": "Çit bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Fence"
         },
         {
           "id": "e2",
           "en": "This is a clear example of fence.",
-          "tr": "Çit bu bağlamda tartışılıyor.",
+          "tr": "Bu çitin açık bir örneğidir.",
           "register": "daily",
           "highlight": "fence"
         }
@@ -88161,7 +88200,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu çitin açık bir örneğidir.",
+          "tr": "ilk isimle alakalı.",
           "en": "related to first name.",
           "register": "daily",
           "context": null
@@ -88171,14 +88210,14 @@
         {
           "id": "e1",
           "en": "First name is discussed in this context.",
-          "tr": "ilk isimle alakalı.",
+          "tr": "Bu bağlamda ilk isim tartışılmaktadır.",
           "register": "daily",
           "highlight": "First name"
         },
         {
           "id": "e2",
           "en": "This is a clear example of first name.",
-          "tr": "Bu bağlamda ilk isim tartışılmaktadır.",
+          "tr": "Bu, ilk ismin açık bir örneğidir.",
           "register": "daily",
           "highlight": "first name"
         }
@@ -88229,7 +88268,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, ilk ismin açık bir örneğidir.",
+          "tr": "sıçrama yeteneğiyle tanınan kanatsız, kan emen parazit böcek.",
           "en": "any wingless bloodsucking parasitic insect noted for ability to leap.",
           "register": "daily",
           "context": null
@@ -88239,14 +88278,14 @@
         {
           "id": "e1",
           "en": "Flea is discussed in this context.",
-          "tr": "sıçrama yeteneğiyle tanınan kanatsız, kan emen parazit böcek.",
+          "tr": "Pire bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Flea"
         },
         {
           "id": "e2",
           "en": "This is a clear example of flea.",
-          "tr": "Pire bu bağlamda tartışılıyor.",
+          "tr": "Bu pirenin açık bir örneğidir.",
           "register": "daily",
           "highlight": "flea"
         }
@@ -88299,7 +88338,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu pirenin açık bir örneğidir.",
+          "tr": "Korkuya neden olmak anlamına gelen İngilizce bir fiil.",
           "en": "An English verb that means cause fear in.",
           "register": "daily",
           "context": null
@@ -88309,7 +88348,7 @@
         {
           "id": "e1",
           "en": "The stranger who hangs around the building frightens me",
-          "tr": "Korkuya neden olmak anlamına gelen İngilizce bir fiil.",
+          "tr": "Binanın etrafında dolaşan yabancı beni korkutuyor",
           "register": "daily",
           "highlight": "frightens"
         },
@@ -88384,7 +88423,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Binanın etrafında dolaşan yabancı beni korkutuyor",
+          "tr": "korkuya, dehşete veya teröre neden oluyor.",
           "en": "causing fear or dread or terror.",
           "register": "daily",
           "context": null
@@ -88622,7 +88661,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "(Hıristiyan teolojisi) Tanrı tarafından kutsanma durumu;",
+          "tr": "(Hıristiyan teolojisi) Tanrı tarafından kutsanma durumu; böyle ilahi bir etki altında olan birinin durumu.",
           "en": "(Christian theology) a state of sanctification by God; the state of one who is under such divine influence.",
           "register": "daily",
           "context": null
@@ -88696,7 +88735,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "böyle ilahi bir etki altında olan birinin durumu.",
+          "tr": "babanın veya annenin babası.",
           "en": "the father of your father or mother.",
           "register": "daily",
           "context": null
@@ -88706,14 +88745,14 @@
         {
           "id": "e1",
           "en": "Granddad is discussed in this context.",
-          "tr": "babanın veya annenin babası.",
+          "tr": "Dede bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Granddad"
         },
         {
           "id": "e2",
           "en": "This is a clear example of granddad.",
-          "tr": "Dede bu bağlamda tartışılıyor.",
+          "tr": "Bu, büyükbabanın açık bir örneğidir.",
           "register": "daily",
           "highlight": "granddad"
         }
@@ -88770,7 +88809,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, büyükbabanın açık bir örneğidir.",
+          "tr": "edinmeyi aşırı derecede arzulamak; varlık.",
           "en": "immoderately desirous of acquiring e.g. wealth.",
           "register": "daily",
           "context": null
@@ -88848,7 +88887,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "edinmeyi aşırı derecede arzulamak;",
+          "tr": "radyant ısıyla pişirilir (ızgarada olduğu gibi).",
           "en": "cooked by radiant heat (as over a grill).",
           "register": "daily",
           "context": null
@@ -88858,14 +88897,14 @@
         {
           "id": "e1",
           "en": "It is a grilled approach to the problem.",
-          "tr": "radyant ısıyla pişirilir (ızgarada olduğu gibi).",
+          "tr": "Soruna ızgaralı bir yaklaşımdır.",
           "register": "daily",
           "highlight": "grilled"
         },
         {
           "id": "e2",
           "en": "The item was described as grilled.",
-          "tr": "grilled kullanımına örnek.",
+          "tr": "Öğe ızgara olarak tanımlandı.",
           "register": "daily",
           "highlight": "grilled"
         }
@@ -88919,7 +88958,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Öğe ızgara olarak tanımlandı.",
+          "tr": "bakkalla alakalı.",
           "en": "related to grocery store.",
           "register": "daily",
           "context": null
@@ -88929,14 +88968,14 @@
         {
           "id": "e1",
           "en": "Grocery store is discussed in this context.",
-          "tr": "Soruna ızgaralı bir yaklaşımdır.",
+          "tr": "Bakkal da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Grocery store"
         },
         {
           "id": "e2",
           "en": "This is a clear example of grocery store.",
-          "tr": "grocery store kullanımına örnek.",
+          "tr": "Bu bakkalın açık bir örneğidir.",
           "register": "daily",
           "highlight": "grocery store"
         }
@@ -88987,7 +89026,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bakkal da bu bağlamda tartışılıyor.",
+          "tr": "temel bilgi veya talimat sunan bir şey.",
           "en": "something that offers basic information or instruction.",
           "register": "daily",
           "context": null
@@ -88997,14 +89036,14 @@
         {
           "id": "e1",
           "en": "Guidebook is discussed in this context.",
-          "tr": "Bu bakkalın açık bir örneğidir.",
+          "tr": "Rehber kitap bu bağlamda ele alınmaktadır.",
           "register": "daily",
           "highlight": "Guidebook"
         },
         {
           "id": "e2",
           "en": "This is a clear example of guidebook.",
-          "tr": "temel bilgi veya talimat sunan bir şey.",
+          "tr": "Bu açık bir rehber kitabı örneğidir.",
           "register": "daily",
           "highlight": "guidebook"
         }
@@ -89057,7 +89096,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Rehber kitap bu bağlamda ele alınmaktadır.",
+          "tr": "büyük ama taşınabilir silahlar.",
           "en": "large but transportable armament.",
           "register": "daily",
           "context": null
@@ -89067,14 +89106,14 @@
         {
           "id": "e1",
           "en": "Gun is discussed in this context.",
-          "tr": "Bu açık bir rehber kitabı örneğidir.",
+          "tr": "Silah bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Gun"
         },
         {
           "id": "e2",
           "en": "This is a clear example of gun.",
-          "tr": "büyük ama taşınabilir silahlar.",
+          "tr": "Bu bariz bir silah örneğidir.",
           "register": "daily",
           "highlight": "gun"
         }
@@ -89129,7 +89168,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Silah bu bağlamda tartışılıyor.",
+          "tr": "Yarı fiyatına anlamına gelen İngilizce bir sıfat.",
           "en": "An English adjective that means for half the price.",
           "register": "formal",
           "context": null
@@ -89139,7 +89178,7 @@
         {
           "id": "e1",
           "en": "she bought it half-price during the sale",
-          "tr": "Bu bariz bir silah örneğidir.",
+          "tr": "indirim sırasında yarı fiyatına aldı",
           "register": "formal",
           "highlight": "half-price"
         },
@@ -89198,7 +89237,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Yarı fiyatına anlamına gelen İngilizce bir sıfat.",
+          "tr": "Yaralanma veya hastalık nedeniyle işlevini yerine getiremeyen.",
           "en": "incapable of functioning as a consequence of injury or illness.",
           "register": "daily",
           "context": null
@@ -89208,7 +89247,7 @@
         {
           "id": "e1",
           "en": "The item was described as handicapped.",
-          "tr": "indirim sırasında yarı fiyatına aldı",
+          "tr": "Öğe engelli olarak tanımlandı.",
           "register": "daily",
           "highlight": "handicapped"
         },
@@ -89264,10 +89303,8 @@
         "role": "derivation",
         "members": [
           "happiness",
-          "hapless",
           "happier",
-          "happily",
-          "happy"
+          "happily"
         ]
       },
       "usageGoal": "receptive",
@@ -90453,7 +90490,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "bin gram;",
+          "tr": "bin gram; Systeme International d'Unites kapsamında benimsenen temel kütle birimi.",
           "en": "one thousand grams; the basic unit of mass adopted under the Systeme International d'Unites.",
           "register": "daily",
           "context": null
@@ -90463,14 +90500,14 @@
         {
           "id": "e1",
           "en": "Kilo is discussed in this context.",
-          "tr": "Systeme International d'Unites kapsamında benimsenen temel kütle birimi.",
+          "tr": "Kilo bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Kilo"
         },
         {
           "id": "e2",
           "en": "This is a clear example of kilo.",
-          "tr": "Kilo bu bağlamda tartışılıyor.",
+          "tr": "Bu kilonun açık bir örneğidir.",
           "register": "daily",
           "highlight": "kilo"
         }
@@ -90523,7 +90560,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "bin gram;",
+          "tr": "bin gram; Systeme International d'Unites kapsamında benimsenen temel kütle birimi.",
           "en": "one thousand grams; the basic unit of mass adopted under the Systeme International d'Unites.",
           "register": "daily",
           "context": null
@@ -90533,7 +90570,7 @@
         {
           "id": "e1",
           "en": "a kilogram is approximately 2.2 pounds",
-          "tr": "Bu kilonun açık bir örneğidir.",
+          "tr": "bir kilogram yaklaşık 2,2 pound'dur",
           "register": "daily",
           "highlight": "kilogram"
         },
@@ -90594,7 +90631,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "bir kilogram yaklaşık 2,2 pound'dur",
+          "tr": "işten hoşlanmamaktan kaynaklanan hareketsizlik.",
           "en": "inactivity resulting from a dislike of work.",
           "register": "formal",
           "context": null
@@ -90604,7 +90641,7 @@
         {
           "id": "e1",
           "en": "the laziness of the day helped her to relax",
-          "tr": "işten hoşlanmamaktan kaynaklanan hareketsizlik.",
+          "tr": "günün tembelliği onun rahatlamasına yardımcı oldu",
           "register": "formal",
           "highlight": "laziness"
         },
@@ -90667,7 +90704,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "günün tembelliği onun rahatlamasına yardımcı oldu",
+          "tr": "sol el için tasarlanmıştır.",
           "en": "intended for the left hand.",
           "register": "daily",
           "context": null
@@ -90738,7 +90775,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "sol el için tasarlanmıştır.",
+          "tr": "Dizilişle ilgili anlamına gelen İngilizce bir isim.",
           "en": "An English noun that means related to line-up.",
           "register": "daily",
           "context": null
@@ -90748,14 +90785,14 @@
         {
           "id": "e1",
           "en": "Line-up is discussed in this context.",
-          "tr": "Dizilişle ilgili anlamına gelen İngilizce bir isim.",
+          "tr": "Kadro bu çerçevede tartışılıyor.",
           "register": "daily",
           "highlight": "Line-up"
         },
         {
           "id": "e2",
           "en": "This is a clear example of line-up.",
-          "tr": "Kadro bu çerçevede tartışılıyor.",
+          "tr": "Bu, sıralamanın açık bir örneğidir.",
           "register": "daily",
           "highlight": "line-up"
         }
@@ -90807,7 +90844,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, sıralamanın açık bir örneğidir.",
+          "tr": "Ağzı çevreleyen ve konuşmada rol oynayan iki etli doku kıvrımından biri.",
           "en": "either of two fleshy folds of tissue that surround the mouth and play a role in speaking.",
           "register": "daily",
           "context": null
@@ -90817,14 +90854,14 @@
         {
           "id": "e1",
           "en": "Lip is discussed in this context.",
-          "tr": "Ağzı çevreleyen ve konuşmada rol oynayan iki etli doku kıvrımından biri.",
+          "tr": "Lip bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Lip"
         },
         {
           "id": "e2",
           "en": "This is a clear example of lip.",
-          "tr": "Lip bu bağlamda tartışılmaktadır.",
+          "tr": "Bu açık bir dudak örneğidir.",
           "register": "daily",
           "highlight": "lip"
         }
@@ -90877,7 +90914,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu açık bir dudak örneğidir.",
+          "tr": "Taşınacak veya taşınacak ağırlık.",
           "en": "weight to be borne or conveyed.",
           "register": "daily",
           "context": null
@@ -90952,7 +90989,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Taşınacak veya taşınacak ağırlık.",
+          "tr": "uzun süre ile ilgilidir.",
           "en": "related to long-time.",
           "register": "daily",
           "context": null
@@ -91014,6 +91051,7 @@
         "role": "derivation",
         "members": [
           "lover",
+          "lovable",
           "love",
           "lovely",
           "lovingly"
@@ -91178,7 +91216,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "öfkeye kapıldı;",
+          "tr": "öfkeye kapıldı; -Mark Twain.",
           "en": "roused to anger; - Mark Twain.",
           "register": "daily",
           "context": null
@@ -91256,7 +91294,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "-Mark Twain.",
+          "tr": "ana yemekle ilgili.",
           "en": "related to main course.",
           "register": "daily",
           "context": null
@@ -91266,14 +91304,14 @@
         {
           "id": "e1",
           "en": "Main course is discussed in this context.",
-          "tr": "ana yemekle ilgili.",
+          "tr": "Ana yemek bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Main course"
         },
         {
           "id": "e2",
           "en": "This is a clear example of main course.",
-          "tr": "Ana yemek bu bağlamda tartışılmaktadır.",
+          "tr": "Bu ana yemeğin açık bir örneğidir.",
           "register": "daily",
           "highlight": "main course"
         }
@@ -91325,7 +91363,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu ana yemeğin açık bir örneğidir.",
+          "tr": "Yahudi-Hıristiyan Tanrısına atıfta bulunan terimler.",
           "en": "terms referring to the Judeo-Christian God.",
           "register": "daily",
           "context": null
@@ -91335,14 +91373,14 @@
         {
           "id": "e1",
           "en": "Maker is discussed in this context.",
-          "tr": "Yahudi-Hıristiyan Tanrısına atıfta bulunan terimler.",
+          "tr": "Maker da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Maker"
         },
         {
           "id": "e2",
           "en": "This is a clear example of maker.",
-          "tr": "Maker da bu bağlamda tartışılıyor.",
+          "tr": "Bu, yapıcının açık bir örneğidir.",
           "register": "daily",
           "highlight": "maker"
         }
@@ -91403,7 +91441,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, yapıcının açık bir örneğidir.",
+          "tr": "olağanüstü derecede iyi veya harika; özellikle yoğunlaştırıcı olarak kullanılır.",
           "en": "extraordinarily good or great ; used especially as intensifiers.",
           "register": "daily",
           "context": null
@@ -91413,7 +91451,7 @@
         {
           "id": "e1",
           "en": "a marvelous collection of rare books",
-          "tr": "olağanüstü derecede iyi veya harika;",
+          "tr": "nadir kitaplardan oluşan muhteşem bir koleksiyon",
           "register": "daily",
           "highlight": "marvelous"
         },
@@ -91480,7 +91518,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "özellikle yoğunlaştırıcı olarak kullanılır.",
+          "tr": "gama hidroksibutirat için sokak adları.",
           "en": "street names for gamma hydroxybutyrate.",
           "register": "daily",
           "context": null
@@ -91490,14 +91528,14 @@
         {
           "id": "e1",
           "en": "Max is discussed in this context.",
-          "tr": "nadir kitaplardan oluşan muhteşem bir koleksiyon",
+          "tr": "Max bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Max"
         },
         {
           "id": "e2",
           "en": "This is a clear example of max.",
-          "tr": "gama hidroksibutirat için sokak adları.",
+          "tr": "Bu, maksimumun açık bir örneğidir.",
           "register": "daily",
           "highlight": "max"
         }
@@ -91552,7 +91590,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Max bu bağlamda tartışılmaktadır.",
+          "tr": "kabakgiller familyasından sert kabuklu ve tatlı sulu ete sahip çok sayıda meyveden herhangi biri.",
           "en": "any of numerous fruits of the gourd family having a hard rind and sweet juicy flesh.",
           "register": "daily",
           "context": null
@@ -91562,14 +91600,14 @@
         {
           "id": "e1",
           "en": "Melon is discussed in this context.",
-          "tr": "Bu, maksimumun açık bir örneğidir.",
+          "tr": "Kavun bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Melon"
         },
         {
           "id": "e2",
           "en": "This is a clear example of melon.",
-          "tr": "kabakgiller familyasından sert kabuklu ve tatlı sulu ete sahip çok sayıda meyveden herhangi biri.",
+          "tr": "Bu kavunun açık bir örneğidir.",
           "register": "daily",
           "highlight": "melon"
         }
@@ -91620,7 +91658,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Kavun bu bağlamda tartışılıyor.",
+          "tr": "günün ortasında.",
           "en": "the middle of the day.",
           "register": "daily",
           "context": null
@@ -91630,7 +91668,7 @@
         {
           "id": "e1",
           "en": "Midday is discussed in this context.",
-          "tr": "Bu kavunun açık bir örneğidir.",
+          "tr": "Öğle vakti bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Midday"
         },
@@ -92264,7 +92302,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "herhangi bir meşenin sert ve dayanıklı ahşabı;",
+          "tr": "herhangi bir meşenin sert ve dayanıklı ahşabı; özellikle mobilya ve döşemelerde kullanılır.",
           "en": "the hard durable wood of any oak; used especially for furniture and flooring.",
           "register": "daily",
           "context": null
@@ -92274,7 +92312,7 @@
         {
           "id": "e1",
           "en": "great oaks grow from little acorns",
-          "tr": "özellikle mobilya ve döşemelerde kullanılır.",
+          "tr": "küçük meşe palamutlarından büyük meşeler büyür",
           "register": "daily",
           "highlight": "oaks"
         },
@@ -92475,7 +92513,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "çırpılmış yumurtalar veya yeni ayarlanana kadar pişirilmiş yumurta karışımı;",
+          "tr": "çırpılmış yumurtalar veya yeni ayarlanana kadar pişirilmiş yumurta karışımı; örn. etrafına katlanabilir. jambon veya peynir veya jöle.",
           "en": "beaten eggs or an egg mixture cooked until just set; may be folded around e.g. ham or cheese or jelly.",
           "register": "daily",
           "context": null
@@ -92485,14 +92523,14 @@
         {
           "id": "e1",
           "en": "Omelet is discussed in this context.",
-          "tr": "örn. etrafına katlanabilir.",
+          "tr": "Omlet bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Omelet"
         },
         {
           "id": "e2",
           "en": "This is a clear example of omelet.",
-          "tr": "jambon veya peynir veya jöle.",
+          "tr": "Bu omletin açık bir örneğidir.",
           "register": "daily",
           "highlight": "omelet"
         }
@@ -92545,7 +92583,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Omlet bu bağlamda tartışılıyor.",
+          "tr": "Dışıyla ilgili anlamına gelen İngilizce bir edat.",
           "en": "An English preposition that means related to out of.",
           "register": "daily",
           "context": null
@@ -92555,14 +92593,14 @@
         {
           "id": "e1",
           "en": "The term out of appears in this context.",
-          "tr": "Bu omletin açık bir örneğidir.",
+          "tr": "Dışarı terimi bu bağlamda karşımıza çıkıyor.",
           "register": "daily",
           "highlight": "out of"
         },
         {
           "id": "e2",
           "en": "This sentence uses out of naturally.",
-          "tr": "Dışıyla ilgili anlamına gelen İngilizce bir edat.",
+          "tr": "Bu cümle doğal olarak kullanılıyor.",
           "register": "daily",
           "highlight": "out of"
         }
@@ -92612,7 +92650,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Dışarı terimi bu bağlamda karşımıza çıkıyor.",
+          "tr": "genellikle şişman ama onu taşıyacak kadar geniş bir yapıya sahip olan iri bir kişiyi tanımlar.",
           "en": "usually describes a large person who is fat but has a large frame to carry it.",
           "register": "daily",
           "context": null
@@ -92622,14 +92660,14 @@
         {
           "id": "e1",
           "en": "The item was described as overweight.",
-          "tr": "Bu cümle doğal olarak kullanılıyor.",
+          "tr": "Öğe aşırı kilolu olarak tanımlandı.",
           "register": "daily",
           "highlight": "overweight"
         },
         {
           "id": "e2",
           "en": "It is a overweight approach to the problem.",
-          "tr": "genellikle şişman ama onu taşıyacak kadar geniş bir yapıya sahip olan iri bir kişiyi tanımlar.",
+          "tr": "Soruna aşırı kilolu bir yaklaşımdır.",
           "register": "daily",
           "highlight": "overweight"
         }
@@ -92686,7 +92724,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Öğe aşırı kilolu olarak tanımlandı.",
+          "tr": "Pasifik Okyanusu ile ilgili veya onu çevreleyen.",
           "en": "relating to or bordering the Pacific Ocean.",
           "register": "daily",
           "context": null
@@ -92769,14 +92807,14 @@
         {
           "id": "e1",
           "en": "Pal is discussed in this context.",
-          "tr": "Soruna aşırı kilolu bir yaklaşımdır.",
+          "tr": "Pal bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Pal"
         },
         {
           "id": "e2",
           "en": "This is a clear example of pal.",
-          "tr": "Pasifik Okyanusu ile ilgili veya onu çevreleyen.",
+          "tr": "Bu açık bir arkadaş örneğidir.",
           "register": "daily",
           "highlight": "pal"
         }
@@ -92833,7 +92871,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Pal bu bağlamda tartışılıyor.",
+          "tr": "Mikroişlemciye dayalı ve aynı anda bir kişi tarafından kullanılmak üzere tasarlanmış küçük bir dijital bilgisayar.",
           "en": "a small digital computer based on a microprocessor and designed to be used by one person at a time.",
           "register": "technical",
           "context": null
@@ -92843,14 +92881,14 @@
         {
           "id": "e1",
           "en": "Pc is discussed in this context.",
-          "tr": "Bu açık bir arkadaş örneğidir.",
+          "tr": "PC bu bağlamda tartışılmaktadır.",
           "register": "technical",
           "highlight": "Pc"
         },
         {
           "id": "e2",
           "en": "This is a clear example of pc.",
-          "tr": "Mikroişlemciye dayalı ve aynı anda bir kişi tarafından kullanılmak üzere tasarlanmış küçük bir dijital bilgisayar.",
+          "tr": "Bu PC'nin açık bir örneğidir.",
           "register": "technical",
           "highlight": "pc"
         }
@@ -92901,7 +92939,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "PC bu bağlamda tartışılmaktadır.",
+          "tr": "İrlanda ve Birleşik Krallık'ın kesirli para birimi; bir poundun yüzde birine eşittir.",
           "en": "a fractional monetary unit of Ireland and the United Kingdom; equal to one hundredth of a pound.",
           "register": "daily",
           "context": null
@@ -92911,14 +92949,14 @@
         {
           "id": "e1",
           "en": "Pence is discussed in this context.",
-          "tr": "Bu PC'nin açık bir örneğidir.",
+          "tr": "Pence bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Pence"
         },
         {
           "id": "e2",
           "en": "This is a clear example of pence.",
-          "tr": "İrlanda ve Birleşik Krallık'ın kesirli para birimi;",
+          "tr": "Bu açık bir peni örneğidir.",
           "register": "daily",
           "highlight": "pence"
         }
@@ -92973,7 +93011,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "bir poundun yüzde birine eşittir.",
+          "tr": "mektup arkadaşıyla alakalı.",
           "en": "related to penfriend.",
           "register": "daily",
           "context": null
@@ -94518,7 +94556,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "kafiyeli şarkı sözlerinin müzik eşliğinde söylendiği 1980'ler ve 1990'ların Afro-Amerikan müziği türü;",
+          "tr": "kafiyeli şarkı sözlerinin müzik eşliğinde söylendiği 1980'ler ve 1990'ların Afro-Amerikan müziği türü; rap'in çeşitli biçimleri ortaya çıktı.",
           "en": "genre of African-American music of the 1980s and 1990s in which rhyming lyrics are chanted to a musical accompaniment; several forms of rap have emerged.",
           "register": "daily",
           "context": null
@@ -94528,14 +94566,14 @@
         {
           "id": "e1",
           "en": "Rap is discussed in this context.",
-          "tr": "rap'in çeşitli biçimleri ortaya çıktı.",
+          "tr": "Rap bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Rap"
         },
         {
           "id": "e2",
           "en": "This is a clear example of rap.",
-          "tr": "Rap bu bağlamda tartışılıyor.",
+          "tr": "Bu rap'in açık bir örneğidir.",
           "register": "daily",
           "highlight": "rap"
         }
@@ -94595,7 +94633,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu rap'in açık bir örneğidir.",
+          "tr": "(özellikle emtialarda kullanılır) işlenmemiş veya yalnızca basit veya minimum işlemler kullanılarak üretilmiştir.",
           "en": "(used especially of commodities) being unprocessed or manufactured using only simple or minimal processes.",
           "register": "daily",
           "context": null
@@ -94816,6 +94854,7 @@
           "remainder",
           "remaining",
           "remains",
+          "remnant",
           "remnants"
         ]
       },
@@ -94824,7 +94863,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "aynı kal;",
+          "tr": "aynı kal; belli bir durumda kalır.",
           "en": "stay the same; remain in a certain state.",
           "register": "daily",
           "context": null
@@ -94909,7 +94948,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "belli bir durumda kalır.",
+          "tr": "Sonuç anlamına gelen İngilizce bir isim.",
           "en": "An English noun that means a result.",
           "register": "daily",
           "context": null
@@ -94982,7 +95021,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Sonuç anlamına gelen İngilizce bir isim.",
+          "tr": "sağda bulunur veya sağa doğru yönlendirilir.",
           "en": "located on or directed toward the right.",
           "register": "daily",
           "context": null
@@ -94992,7 +95031,7 @@
         {
           "id": "e1",
           "en": "a right-hand glove",
-          "tr": "sağda bulunur veya sağa doğru yönlendirilir.",
+          "tr": "sağ el eldiveni",
           "register": "daily",
           "highlight": "right-hand"
         },
@@ -95052,7 +95091,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "sağ el eldiveni",
+          "tr": "kırmızımsı göğüslü küçük Eski Dünya ötücü kuşu.",
           "en": "small Old World songbird with a reddish breast.",
           "register": "daily",
           "context": null
@@ -95062,14 +95101,14 @@
         {
           "id": "e1",
           "en": "Robin is discussed in this context.",
-          "tr": "kırmızımsı göğüslü küçük Eski Dünya ötücü kuşu.",
+          "tr": "Robin bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Robin"
         },
         {
           "id": "e2",
           "en": "This is a clear example of robin.",
-          "tr": "Robin bu bağlamda tartışılıyor.",
+          "tr": "Bu Robin'in açık bir örneğidir.",
           "register": "daily",
           "highlight": "robin"
         }
@@ -95124,7 +95163,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu Robin'in açık bir örneğidir.",
+          "tr": "bir cismin kendi ekseni etrafında dönme hareketi.",
           "en": "rotary motion of an object around its own axis.",
           "register": "daily",
           "context": null
@@ -95134,7 +95173,7 @@
         {
           "id": "e1",
           "en": "his name was struck off the rolls",
-          "tr": "bir cismin kendi ekseni etrafında dönme hareketi.",
+          "tr": "onun adı kayıtlardan silindi",
           "register": "daily",
           "highlight": "rolls"
         },
@@ -95196,7 +95235,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "onun adı kayıtlardan silindi",
+          "tr": "Sanatta Romantizm'e veya Romantik Hareket'e ait veya karakteristik olan.",
           "en": "belonging to or characteristic of Romanticism or the Romantic Movement in the arts.",
           "register": "daily",
           "context": null
@@ -95272,7 +95311,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Sanatta Romantizm'e veya Romantik Hareket'e ait veya karakteristik olan.",
+          "tr": "(botanik) genellikle tomurcukları, yaprakları veya düğümleri olmayan yeraltı organı; su ve mineral tuzlarını emer; genellikle bitkiyi yere sabitler.",
           "en": "(botany) the usually underground organ that lacks buds or leaves or nodes; absorbs water and mineral salts; usually it anchors the plant to the ground.",
           "register": "daily",
           "context": null
@@ -95282,7 +95321,7 @@
         {
           "id": "e1",
           "en": "communism's Russian root",
-          "tr": "(botanik) genellikle tomurcukları, yaprakları veya düğümleri olmayan yeraltı organı;",
+          "tr": "komünizmin Rus kökü",
           "register": "daily",
           "highlight": "root"
         },
@@ -95349,7 +95388,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "su ve mineral tuzlarını emer;",
+          "tr": "(miktarların) kesin değil ancak gerçeğe oldukça yakın.",
           "en": "(of quantities) imprecise but fairly close to correct.",
           "register": "daily",
           "context": null
@@ -95359,7 +95398,7 @@
         {
           "id": "e1",
           "en": "he was pushed roughly aside",
-          "tr": "genellikle bitkiyi yere sabitler.",
+          "tr": "kabaca bir kenara itildi",
           "register": "daily",
           "highlight": "roughly"
         },
@@ -95422,7 +95461,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "komünizmin Rus kökü",
+          "tr": "trafiğin merkezi bir ada etrafında dairesel olarak aktığı bir yol kavşağı.",
           "en": "a road junction at which traffic streams circularly around a central island.",
           "register": "daily",
           "context": null
@@ -95432,14 +95471,14 @@
         {
           "id": "e1",
           "en": "Roundabout is discussed in this context.",
-          "tr": "(miktarların) kesin değil ancak gerçeğe oldukça yakın.",
+          "tr": "Döner kavşak bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Roundabout"
         },
         {
           "id": "e2",
           "en": "This is a clear example of roundabout.",
-          "tr": "kabaca bir kenara itildi",
+          "tr": "Bu, dolambaçlılığın açık bir örneğidir.",
           "register": "daily",
           "highlight": "roundabout"
         }
@@ -95494,7 +95533,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "trafiğin merkezi bir ada etrafında dairesel olarak aktığı bir yol kavşağı.",
+          "tr": "bir kral, kraliçe veya başka bir hükümdar tarafından düzenlenen veya gerçekleştirilen veya bunlarla ilgili veya bunların göstergesi olan.",
           "en": "of or relating to or indicative of or issued or performed by a king or queen or other monarch.",
           "register": "daily",
           "context": null
@@ -95709,7 +95748,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "fermente pirinçten yapılan japon alkollü içeceği;",
+          "tr": "fermente pirinçten yapılan japon alkollü içeceği; genellikle sıcak servis edilir.",
           "en": "japanese alcoholic beverage made from fermented rice; usually served hot.",
           "register": "daily",
           "context": null
@@ -95783,7 +95822,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "genellikle sıcak servis edilir.",
+          "tr": "belirli bir yeri önermeyi amaçlayan bir sahne setinin boyalı yapıları.",
           "en": "the painted structures of a stage set that are intended to suggest a particular locale.",
           "register": "daily",
           "context": null
@@ -95793,7 +95832,7 @@
         {
           "id": "e1",
           "en": "they worked all night painting the scenery",
-          "tr": "belirli bir yeri önermeyi amaçlayan bir sahne setinin boyalı yapıları.",
+          "tr": "bütün gece manzarayı boyamak için çalıştılar",
           "register": "daily",
           "highlight": "scenery"
         },
@@ -95853,7 +95892,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "bütün gece manzarayı boyamak için çalıştılar",
+          "tr": "okula giden genç bir kişi (liseye kadar).",
           "en": "a young person attending school (up through senior high school).",
           "register": "academic",
           "context": null
@@ -95863,14 +95902,14 @@
         {
           "id": "e1",
           "en": "Schoolchild is discussed in this context.",
-          "tr": "okula giden genç bir kişi (liseye kadar).",
+          "tr": "Okul çocuğu bu bağlamda tartışılmaktadır.",
           "register": "academic",
           "highlight": "Schoolchild"
         },
         {
           "id": "e2",
           "en": "This is a clear example of schoolchild.",
-          "tr": "Okul çocuğu bu bağlamda tartışılmaktadır.",
+          "tr": "Bu açık bir okul çocuğu örneğidir.",
           "register": "academic",
           "highlight": "schoolchild"
         }
@@ -95923,7 +95962,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu açık bir okul çocuğu örneğidir.",
+          "tr": "Öğretmeni tatmin etmek için bir öğrencinin gerçekleştirdiği bir okul görevi.",
           "en": "a school task performed by a student to satisfy the teacher.",
           "register": "formal",
           "context": null
@@ -95933,14 +95972,14 @@
         {
           "id": "e1",
           "en": "Schoolwork is discussed in this context.",
-          "tr": "Öğretmeni tatmin etmek için bir öğrencinin gerçekleştirdiği bir okul görevi.",
+          "tr": "Okul çalışmaları bu bağlamda tartışılmaktadır.",
           "register": "formal",
           "highlight": "Schoolwork"
         },
         {
           "id": "e2",
           "en": "This is a clear example of schoolwork.",
-          "tr": "Okul çalışmaları bu bağlamda tartışılmaktadır.",
+          "tr": "Bu okul çalışmalarının açık bir örneğidir.",
           "register": "formal",
           "highlight": "schoolwork"
         }
@@ -95991,7 +96030,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu okul çalışmalarının açık bir örneğidir.",
+          "tr": "elle yazılmış bir şey.",
           "en": "something written by hand.",
           "register": "daily",
           "context": null
@@ -96001,14 +96040,14 @@
         {
           "id": "e1",
           "en": "Script is discussed in this context.",
-          "tr": "elle yazılmış bir şey.",
+          "tr": "Senaryo bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Script"
         },
         {
           "id": "e2",
           "en": "This is a clear example of script.",
-          "tr": "Senaryo bu bağlamda tartışılıyor.",
+          "tr": "Bu açık bir senaryo örneğidir.",
           "register": "daily",
           "highlight": "script"
         }
@@ -96068,7 +96107,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu açık bir senaryo örneğidir.",
+          "tr": "İlgili anlamına gelen İngilizce bir fiil.",
           "en": "An English verb that means related to shall.",
           "register": "daily",
           "context": null
@@ -96078,14 +96117,14 @@
         {
           "id": "e1",
           "en": "You can shall when the situation requires it.",
-          "tr": "İlgili anlamına gelen İngilizce bir fiil.",
+          "tr": "Durum gerektirdiğinde bunu yapabilirsiniz.",
           "register": "daily",
           "highlight": "shall"
         },
         {
           "id": "e2",
           "en": "They decided to shall after the meeting.",
-          "tr": "Durum gerektirdiğinde bunu yapabilirsiniz.",
+          "tr": "Toplantıdan sonra karar verdiler.",
           "register": "daily",
           "highlight": "shall"
         }
@@ -96142,7 +96181,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Toplantıdan sonra karar verdiler.",
+          "tr": "patlayıcı yük ve mermi içeren silindirik metal bir mahfazadan oluşan mühimmat; büyük bir silahla ateş edildi.",
           "en": "ammunition consisting of a cylindrical metal casing containing an explosive charge and a projectile; fired from a large gun.",
           "register": "daily",
           "context": null
@@ -96152,14 +96191,14 @@
         {
           "id": "e1",
           "en": "Shell is discussed in this context.",
-          "tr": "patlayıcı yük ve mermi içeren silindirik metal bir mahfazadan oluşan mühimmat;",
+          "tr": "Shell bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Shell"
         },
         {
           "id": "e2",
           "en": "This is a clear example of shell.",
-          "tr": "büyük bir silahla ateş edildi.",
+          "tr": "Bu açık bir kabuk örneğidir.",
           "register": "daily",
           "highlight": "shell"
         }
@@ -96211,7 +96250,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Shell bu bağlamda tartışılıyor.",
+          "tr": "mağaza asistanıyla ilgili.",
           "en": "related to shop assistant.",
           "register": "daily",
           "context": null
@@ -96283,7 +96322,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "kesinlikle;",
+          "tr": "kesinlikle; tamamen; Gerçekten mi.",
           "en": "absolutely; altogether; really.",
           "register": "daily",
           "context": null
@@ -96356,7 +96395,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "tamamen;",
+          "tr": "olağan veya beklenenin ötesinde veya sapma.",
           "en": "beyond or deviating from the usual or expected.",
           "register": "daily",
           "context": null
@@ -96433,7 +96472,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Gerçekten mi.",
+          "tr": "oturma odasıyla ilgili.",
           "en": "related to sitting room.",
           "register": "daily",
           "context": null
@@ -96443,14 +96482,14 @@
         {
           "id": "e1",
           "en": "Sitting room is discussed in this context.",
-          "tr": "olağan veya beklenenin ötesinde veya sapma.",
+          "tr": "Oturma odası da bu bağlamda ele alınıyor.",
           "register": "daily",
           "highlight": "Sitting room"
         },
         {
           "id": "e2",
           "en": "This is a clear example of sitting room.",
-          "tr": "oturma odasıyla ilgili.",
+          "tr": "Bu oturma odasının açık bir örneğidir.",
           "register": "daily",
           "highlight": "sitting room"
         }
@@ -96502,7 +96541,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Oturma odası da bu bağlamda ele alınıyor.",
+          "tr": "Kullanıcının kaymasını ve bacakların alternatif hareketleriyle hareket etmesini sağlamak için ayağa giyilen spor ekipmanı.",
           "en": "sports equipment that is worn on the feet to enable the wearer to glide along and to be propelled by the alternate actions of the legs.",
           "register": "daily",
           "context": null
@@ -96512,14 +96551,14 @@
         {
           "id": "e1",
           "en": "Skate is discussed in this context.",
-          "tr": "Bu oturma odasının açık bir örneğidir.",
+          "tr": "Paten bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Skate"
         },
         {
           "id": "e2",
           "en": "This is a clear example of skate.",
-          "tr": "Kullanıcının kaymasını ve bacakların alternatif hareketleriyle hareket etmesini sağlamak için ayağa giyilen spor ekipmanı.",
+          "tr": "Bu açık bir paten örneğidir.",
           "register": "daily",
           "highlight": "skate"
         }
@@ -96572,7 +96611,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Paten bu bağlamda tartışılmaktadır.",
+          "tr": "kaykay üzerinde kayma sporu.",
           "en": "the sport of skating on a skateboard.",
           "register": "daily",
           "context": null
@@ -96582,14 +96621,14 @@
         {
           "id": "e1",
           "en": "Skateboarding is discussed in this context.",
-          "tr": "Bu açık bir paten örneğidir.",
+          "tr": "Kaykay bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Skateboarding"
         },
         {
           "id": "e2",
           "en": "This is a clear example of skateboarding.",
-          "tr": "kaykay üzerinde kayma sporu.",
+          "tr": "Bu kaykay yapmanın açık bir örneğidir.",
           "register": "daily",
           "highlight": "skateboarding"
         }
@@ -96643,7 +96682,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Kaykay bu bağlamda tartışılmaktadır.",
+          "tr": "paten üzerinde kayma sporu.",
           "en": "the sport of gliding on skates.",
           "register": "daily",
           "context": null
@@ -96653,14 +96692,14 @@
         {
           "id": "e1",
           "en": "Skating is discussed in this context.",
-          "tr": "Bu kaykay yapmanın açık bir örneğidir.",
+          "tr": "Buz pateni bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Skating"
         },
         {
           "id": "e2",
           "en": "This is a clear example of skating.",
-          "tr": "paten üzerinde kayma sporu.",
+          "tr": "Bu, paten yapmanın açık bir örneğidir.",
           "register": "daily",
           "highlight": "skating"
         }
@@ -96711,7 +96750,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Buz pateni bu bağlamda tartışılıyor.",
+          "tr": "narin veya ince yapılı olmak; - Frank Norris.",
           "en": "being of delicate or slender build; - Frank Norris.",
           "register": "daily",
           "context": null
@@ -96788,7 +96827,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, paten yapmanın açık bir örneğidir.",
+          "tr": "snowboard üzerinde dururken karla kaplı bir yokuştan aşağı kayma eylemi.",
           "en": "the act of sliding down a snow-covered slope while standing on a snowboard.",
           "register": "daily",
           "context": null
@@ -96798,14 +96837,14 @@
         {
           "id": "e1",
           "en": "Snowboarding is discussed in this context.",
-          "tr": "narin veya ince yapılı olmak;",
+          "tr": "Snowboard da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Snowboarding"
         },
         {
           "id": "e2",
           "en": "This is a clear example of snowboarding.",
-          "tr": "snowboarding kullanımına örnek.",
+          "tr": "Bu snowboardun açık bir örneğidir.",
           "register": "daily",
           "highlight": "snowboarding"
         }
@@ -96858,7 +96897,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "snowboard üzerinde dururken karla kaplı bir yokuştan aşağı kayma eylemi.",
+          "tr": "karbonik asidin bir sodyum tuzu; sabun tozu, cam ve kağıt yapımında kullanılır.",
           "en": "a sodium salt of carbonic acid; used in making soap powders and glass and paper.",
           "register": "academic",
           "context": null
@@ -96868,7 +96907,7 @@
         {
           "id": "e1",
           "en": "in New England they call sodas tonics",
-          "tr": "Snowboard da bu bağlamda tartışılıyor.",
+          "tr": "New England'da sodaya tonik diyorlar",
           "register": "academic",
           "highlight": "sodas"
         },
@@ -96929,7 +96968,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu snowboardun açık bir örneğidir.",
+          "tr": "meşrubatla alakalı.",
           "en": "related to soft drink.",
           "register": "daily",
           "context": null
@@ -96939,14 +96978,14 @@
         {
           "id": "e1",
           "en": "Soft drink is discussed in this context.",
-          "tr": "karbonik asidin bir sodyum tuzu;",
+          "tr": "Meşrubat da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Soft drink"
         },
         {
           "id": "e2",
           "en": "This is a clear example of soft drink.",
-          "tr": "sabun tozu, cam ve kağıt yapımında kullanılır.",
+          "tr": "Bu, meşrubatın açık bir örneğidir.",
           "register": "daily",
           "highlight": "soft drink"
         }
@@ -98093,7 +98132,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "hafif bir akşam yemeği;",
+          "tr": "hafif bir akşam yemeği; Akşam yemeği öğlen ise veya akşam yatmadan önce geç saatte servis ediliyorsa akşamın erken saatlerinde servis edilir.",
           "en": "a light evening meal; served in early evening if dinner is at midday or served late in the evening at bedtime.",
           "register": "daily",
           "context": null
@@ -98103,7 +98142,7 @@
         {
           "id": "e1",
           "en": "her suppers often included celebrities",
-          "tr": "Akşam yemeği öğlen ise veya akşam yatmadan önce geç saatte servis ediliyorsa akşamın erken saatlerinde servis edilir.",
+          "tr": "akşam yemeklerinde genellikle ünlüler yer alıyordu",
           "register": "daily",
           "highlight": "suppers"
         },
@@ -98161,7 +98200,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "akşam yemeklerinde genellikle ünlüler yer alıyordu",
+          "tr": "Bir ailenin üyelerini tanımlamak için kullanılan ad (her üyeye verilen addan farklı olarak).",
           "en": "the name used to identify the members of a family (as distinguished from each member's given name).",
           "register": "daily",
           "context": null
@@ -98171,14 +98210,14 @@
         {
           "id": "e1",
           "en": "Surname is discussed in this context.",
-          "tr": "Bir ailenin üyelerini tanımlamak için kullanılan ad (her üyeye verilen addan farklı olarak).",
+          "tr": "Soyadı bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Surname"
         },
         {
           "id": "e2",
           "en": "This is a clear example of surname.",
-          "tr": "Soyadı bu bağlamda tartışılmaktadır.",
+          "tr": "Bu soyadının açık bir örneğidir.",
           "register": "daily",
           "highlight": "surname"
         }
@@ -98233,7 +98272,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu soyadının açık bir örneğidir.",
+          "tr": "herhangi bir sevilen birey.",
           "en": "any well-liked individual.",
           "register": "daily",
           "context": null
@@ -98243,14 +98282,14 @@
         {
           "id": "e1",
           "en": "Sweetheart is discussed in this context.",
-          "tr": "herhangi bir sevilen birey.",
+          "tr": "Sevgilim bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Sweetheart"
         },
         {
           "id": "e2",
           "en": "This is a clear example of sweetheart.",
-          "tr": "Sevgilim bu bağlamda tartışılıyor.",
+          "tr": "Bu açık bir sevgili örneğidir.",
           "register": "daily",
           "highlight": "sweetheart"
         }
@@ -98305,7 +98344,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu açık bir sevgili örneğidir.",
+          "tr": "mayoyla ilgili.",
           "en": "related to swimming costume.",
           "register": "formal",
           "context": null
@@ -98315,14 +98354,14 @@
         {
           "id": "e1",
           "en": "This is a clear example of swimming costume.",
-          "tr": "Yüzme kostümü bu bağlamda tartışılmaktadır.",
+          "tr": "Bu, yüzme kostümünün açık bir örneğidir.",
           "register": "formal",
           "highlight": "swimming costume"
         },
         {
           "id": "e2",
           "en": "Swimming costume is discussed in this context.",
-          "tr": "swimming costume kullanımına örnek.",
+          "tr": "Yüzme kostümü bu bağlamda tartışılmaktadır.",
           "register": "formal",
           "highlight": "Swimming costume"
         }
@@ -98373,7 +98412,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, yüzme kostümünün açık bir örneğidir.",
+          "tr": "Yüzmek için giyilen dar giysi.",
           "en": "tight fitting garment worn for swimming.",
           "register": "daily",
           "context": null
@@ -98383,14 +98422,14 @@
         {
           "id": "e1",
           "en": "Swimsuit is discussed in this context.",
-          "tr": "Yüzmek için giyilen dar giysi.",
+          "tr": "Mayo da bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Swimsuit"
         },
         {
           "id": "e2",
           "en": "This is a clear example of swimsuit.",
-          "tr": "Mayo da bu bağlamda tartışılıyor.",
+          "tr": "Bu açık bir mayo örneğidir.",
           "register": "daily",
           "highlight": "swimsuit"
         }
@@ -98444,7 +98483,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu açık bir mayo örneğidir.",
+          "tr": "çağrışım veya gelenek yoluyla görünmez olan başka bir şeyi temsil eden görünür bir şey.",
           "en": "something visible that by association or convention represents something else that is invisible.",
           "register": "daily",
           "context": null
@@ -98454,7 +98493,7 @@
         {
           "id": "e1",
           "en": "the eagle is a symbol of the United States",
-          "tr": "çağrışım veya gelenek yoluyla görünmez olan başka bir şeyi temsil eden görünür bir şey.",
+          "tr": "kartal Amerika Birleşik Devletleri'nin bir sembolüdür",
           "register": "daily",
           "highlight": "symbol"
         },
@@ -98518,7 +98557,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "kartal Amerika Birleşik Devletleri'nin bir sembolüdür",
+          "tr": "senfoni orkestrası için uzun ve karmaşık bir sonat.",
           "en": "a long and complex sonata for symphony orchestra.",
           "register": "daily",
           "context": null
@@ -98528,7 +98567,7 @@
         {
           "id": "e1",
           "en": "we heard the Vienna symphony",
-          "tr": "senfoni orkestrası için uzun ve karmaşık bir sonat.",
+          "tr": "Viyana senfonisini dinledik",
           "register": "daily",
           "highlight": "symphony"
         },
@@ -98589,7 +98628,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Viyana senfonisini dinledik",
+          "tr": "masa tenisi ile ilgili.",
           "en": "related to table tennis.",
           "register": "daily",
           "context": null
@@ -99170,7 +99209,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "güçlü yükselen hava akımlarından kaynaklanan bir fırtına;",
+          "tr": "güçlü yükselen hava akımlarından kaynaklanan bir fırtına; şiddetli yağmur veya dolunun yanı sıra gök gürültüsü ve şimşek.",
           "en": "a storm resulting from strong rising air currents; heavy rain or hail along with thunder and lightning.",
           "register": "daily",
           "context": null
@@ -99180,14 +99219,14 @@
         {
           "id": "e1",
           "en": "Thunderstorm is discussed in this context.",
-          "tr": "şiddetli yağmur veya dolunun yanı sıra gök gürültüsü ve şimşek.",
+          "tr": "Fırtına bu bağlamda tartışılıyor.",
           "register": "daily",
           "highlight": "Thunderstorm"
         },
         {
           "id": "e2",
           "en": "This is a clear example of thunderstorm.",
-          "tr": "Fırtına bu bağlamda tartışılıyor.",
+          "tr": "Bu fırtınanın açık bir örneğidir.",
           "register": "daily",
           "highlight": "thunderstorm"
         }
@@ -99238,7 +99277,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu fırtınanın açık bir örneğidir.",
+          "tr": "Bir yakanın altına giyilen (çoğunlukla erkekler tarafından) ve ön kısmında düğümle bağlanan uzun, dar bir kumaş parçasından oluşan boyun atkısı.",
           "en": "neckwear consisting of a long narrow piece of material worn (mostly by men) under a collar and tied in knot at the front.",
           "register": "daily",
           "context": null
@@ -99315,7 +99354,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bir yakanın altına giyilen (çoğunlukla erkekler tarafından) ve ön kısmında düğümle bağlanan uzun, dar bir kumaş parçasından oluşan boyun atkısı.",
+          "tr": "bir şeyin en uç noktası; özellikle bir şey işaret etti.",
           "en": "the extreme end of something; especially something pointed.",
           "register": "daily",
           "context": null
@@ -99325,7 +99364,7 @@
         {
           "id": "e1",
           "en": "he got a tip on the stock market",
-          "tr": "bir şeyin en uç noktası;",
+          "tr": "borsada tüyo aldı",
           "register": "daily",
           "highlight": "tip"
         },
@@ -100315,7 +100354,8 @@
         "root": "unnecessary",
         "role": "root",
         "members": [
-          "unnecessary"
+          "unnecessary",
+          "unnecessarily"
         ]
       },
       "usageGoal": "receptive",
@@ -100389,7 +100429,8 @@
         "role": "derivation",
         "members": [
           "valley",
-          "vale"
+          "vale",
+          "valor"
         ]
       },
       "usageGoal": "productive",
@@ -100888,7 +100929,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "kalistenik egzersizlerde ve halterde kullanılan spor malzemeleri;",
+          "tr": "kalistenik egzersizlerde ve halterde kullanılan spor malzemeleri; hiçbir şeye bağlı değildir ve eller ve kollar kullanılarak kaldırılıp indirilir.",
           "en": "sports equipment used in calisthenic exercises and weightlifting; it is not attached to anything and is raised and lowered by use of the hands and arms.",
           "register": "daily",
           "context": null
@@ -100898,7 +100939,7 @@
         {
           "id": "e1",
           "en": "his opinion carries great weight",
-          "tr": "hiçbir şeye bağlı değildir ve eller ve kollar kullanılarak kaldırılıp indirilir.",
+          "tr": "onun fikri büyük önem taşıyor",
           "register": "daily",
           "highlight": "weight"
         },
@@ -100960,7 +101001,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "onun fikri büyük önem taşıyor",
+          "tr": "mutlu, sağlıklı ve müreffeh olmanın tatmin edici hali.",
           "en": "a contented state of being happy and healthy and prosperous.",
           "register": "daily",
           "context": null
@@ -100970,14 +101011,14 @@
         {
           "id": "e1",
           "en": "Well-being is discussed in this context.",
-          "tr": "mutlu, sağlıklı ve müreffeh olmanın tatmin edici hali.",
+          "tr": "Bu bağlamda refah tartışılmaktadır.",
           "register": "daily",
           "highlight": "Well-being"
         },
         {
           "id": "e2",
           "en": "This is a clear example of well-being.",
-          "tr": "Bu bağlamda refah tartışılmaktadır.",
+          "tr": "Bu, refahın açık bir örneğidir.",
           "register": "daily",
           "highlight": "well-being"
         }
@@ -101033,7 +101074,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "Bu, refahın açık bir örneğidir.",
+          "tr": "sıklıkla deneyimlenen; yakından veya yakından biliniyor.",
           "en": "frequently experienced; known closely or intimately.",
           "register": "daily",
           "context": null
@@ -101101,7 +101142,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "sıklıkla deneyimlenen;",
+          "tr": "biri veya birkaçı veya tümü veya tamamı belirtilmeden.",
           "en": "one or some or every or all without specification.",
           "register": "daily",
           "context": null
@@ -101111,7 +101152,7 @@
         {
           "id": "e1",
           "en": "give me whatever peaches you don't want",
-          "tr": "yakından veya yakından biliniyor.",
+          "tr": "istemediğin şeftalileri bana ver",
           "register": "daily",
           "highlight": "whatever"
         },
@@ -101172,7 +101213,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "biri veya birkaçı veya tümü veya tamamı belirtilmeden.",
+          "tr": "büyük tekerleklere monte edilmiş hareketli bir sandalye; sakatlar veya yürüyemeyenler için; sıklıkla yolcu tarafından itilir.",
           "en": "a movable chair mounted on large wheels; for invalids or those who cannot walk; frequently propelled by the occupant.",
           "register": "daily",
           "context": null
@@ -101182,14 +101223,14 @@
         {
           "id": "e1",
           "en": "Wheelchair is discussed in this context.",
-          "tr": "istemediğin şeftalileri bana ver",
+          "tr": "Tekerlekli sandalye bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Wheelchair"
         },
         {
           "id": "e2",
           "en": "This is a clear example of wheelchair.",
-          "tr": "büyük tekerleklere monte edilmiş hareketli bir sandalye;",
+          "tr": "Bu tekerlekli sandalyenin açık bir örneğidir.",
           "register": "daily",
           "highlight": "wheelchair"
         }
@@ -101241,7 +101282,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "sakatlar veya yürüyemeyenler için;",
+          "tr": "istisnasız tüm bileşenler dahil; bir birim olması veya tutarın veya kapsamın veya sürenin tamamını oluşturması; tamamlamak.",
           "en": "including all components without exception; being one unit or constituting the full amount or extent or duration; complete.",
           "register": "daily",
           "context": null
@@ -101314,7 +101355,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "sıklıkla yolcu tarafından itilir.",
+          "tr": "İçeride anlamına gelen İngilizce bir edat.",
           "en": "An English preposition that means on the inside.",
           "register": "daily",
           "context": null
@@ -101324,14 +101365,14 @@
         {
           "id": "e1",
           "en": "The term within appears in this context.",
-          "tr": "Tekerlekli sandalye bu bağlamda tartışılmaktadır.",
+          "tr": "İçerideki terim bu bağlamda karşımıza çıkıyor.",
           "register": "daily",
           "highlight": "within"
         },
         {
           "id": "e2",
           "en": "This sentence uses within naturally.",
-          "tr": "Bu tekerlekli sandalyenin açık bir örneğidir.",
+          "tr": "Bu cümle doğal olarak içinde kullanılır.",
           "register": "daily",
           "highlight": "within"
         }
@@ -101387,7 +101428,7 @@
         {
           "id": "m1",
           "senseType": "primary",
-          "tr": "istisnasız tüm bileşenler dahil;",
+          "tr": "hayvanlardan (koyun gibi) kesilen ve dokuma için bükülerek ipliğe dönüştürülen elyaf.",
           "en": "fiber sheared from animals (such as sheep) and twisted into yarn for weaving.",
           "register": "daily",
           "context": null
@@ -101397,14 +101438,14 @@
         {
           "id": "e1",
           "en": "Wool is discussed in this context.",
-          "tr": "bir birim olması veya tutarın veya kapsamın veya sürenin tamamını oluşturması;",
+          "tr": "Yün bu bağlamda tartışılmaktadır.",
           "register": "daily",
           "highlight": "Wool"
         },
         {
           "id": "e2",
           "en": "This is a clear example of wool.",
-          "tr": "wool kullanımına örnek.",
+          "tr": "Bu yünün açık bir örneğidir.",
           "register": "daily",
           "highlight": "wool"
         }
@@ -101820,6 +101861,78 @@
         "noun",
         "general",
         "frequency-round2"
+      ]
+    },
+    {
+      "id": "en-r3-0001",
+      "word": "ses",
+      "phonetic": "/ses/",
+      "level": "A2",
+      "partOfSpeech": "noun",
+      "domain": "general",
+      "frequencyBand": "top1k",
+      "wordFamily": {
+        "id": "fam-ses",
+        "root": "ses",
+        "role": "root",
+        "members": [
+          "ses",
+          "session"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "1/60 dakika; Systeme International d'Unites kapsamında benimsenen temel zaman birimi.",
+          "en": "1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Ses is discussed in this context.",
+          "tr": "Ses bu bağlamda tartışılıyor.",
+          "register": "daily",
+          "highlight": "Ses"
+        },
+        {
+          "id": "e2",
+          "en": "This is a clear example of ses.",
+          "tr": "Bu sesin açık bir örneğidir.",
+          "register": "daily",
+          "highlight": "ses"
+        }
+      ],
+      "synonyms": [
+        "selenium",
+        "southeast"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "common ses",
+        "ses example"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "noun": {
+          "plural": "seses",
+          "countable": true
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda sık görülür."
+      },
+      "tags": [
+        "a2",
+        "noun",
+        "general",
+        "frequency-round3"
       ]
     }
   ]
