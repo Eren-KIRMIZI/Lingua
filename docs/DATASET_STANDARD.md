@@ -52,6 +52,29 @@ public/datasets/
 | `usageNotes` | `WordUsageNotes` | **Her kelimede zorunlu** — `{ turkishTrap, falseFriend, registerNote }` (`string \| null`) |
 | `tags` | `string[]` | En az 1 etiket |
 
+### Geriye Dönük Uyumlu Metadata (v1.0 eklentisi)
+
+Aşağıdaki alanlar şema sürümünü değiştirmez; eski kayıtlarda bulunmayabilir. Doğrulayıcı alan mevcutsa tip ve değerlerini kontrol eder. Yeni üretimde her kelime girdisinde bulunmalıdır.
+
+| Alan | Tip | Açıklama / Kural |
+|---|---|---|
+| `frequencyBand` | `'top1k' \| 'top2k' \| 'top3k' \| 'top5k' \| 'top10k' \| 'extended'` | `wordfreq` İngilizce sıralamasına göre kullanım sıklığı bandı. |
+| `wordFamily` | `WordFamilyMeta` | `{ id, root, role, members }`; kök/türev/çekim ilişkisini temsil eder. |
+| `usageGoal` | `'productive' \| 'receptive'` | Aktif üretim hedefi veya pasif tanıma hedefi. Kullanıcı ilerlemesiyle üzerine yazılabilir. |
+
+`WordFamilyMeta` alt yapısı:
+
+```jsonc
+"wordFamily": {
+  "id": "fam-create",          // "fam-{kök slug}"
+  "root": "create",            // ailenin temel başlığı
+  "role": "root",              // "root" | "inflection" | "derivation" | "compound" | "phrase"
+  "members": ["create", "creation", "creative"]
+}
+```
+
+Sıklık bandı `wordfreq` üst-N listeleri ve Zipf eşikleriyle üretilir; CEFR seviyesi otomatik olarak değiştirilmez. `productive` ataması yüksek sıklık + düşük seviye + günlük/iş/travel bağlamına göre yapılır; ileri seviye ve düşük sıklıklı girdiler varsayılan olarak `receptive` kalır.
+
 ### `WordMeaning` Alt Yapısı
 ```jsonc
 {

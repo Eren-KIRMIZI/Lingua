@@ -59,6 +59,17 @@ export interface WordUsageNotes {
   registerNote?: string | null;
 }
 
+export type FrequencyBand = 'top1k' | 'top2k' | 'top3k' | 'top5k' | 'top10k' | 'extended';
+export type WordFamilyRole = 'root' | 'inflection' | 'derivation' | 'compound' | 'phrase';
+export type UsageGoal = 'productive' | 'receptive';
+
+export interface WordFamilyMeta {
+  id: string;
+  root: string;
+  role: WordFamilyRole;
+  members?: string[];
+}
+
 export interface WordGrammar {
   noun?: {
     plural?: string;
@@ -111,6 +122,9 @@ export interface VocabularyWord {
   collocations: string[];
   relatedWords: string[];
   tags: string[];
+  frequencyBand?: FrequencyBand;
+  wordFamily?: WordFamilyMeta;
+  usageGoal?: UsageGoal;
   grammar?: WordGrammar;
   usageNotes?: WordUsageNotes;
   favorite: boolean;

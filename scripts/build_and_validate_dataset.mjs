@@ -30,6 +30,9 @@ const VALID_POS = [
 const VALID_DOMAINS = ['general', 'work', 'academic', 'tech', 'travel'];
 const VALID_REGISTERS = ['daily', 'formal', 'academic', 'technical'];
 const VALID_SENSE_TYPES = ['primary', 'secondary', 'figurative'];
+const VALID_FREQUENCY_BANDS = ['top1k', 'top2k', 'top3k', 'top5k', 'top10k', 'extended'];
+const VALID_FAMILY_ROLES = ['root', 'inflection', 'derivation', 'compound', 'phrase'];
+const VALID_USAGE_GOALS = ['productive', 'receptive'];
 
 const VALID_GRAMMAR_CATS = [
   'nounsArticles', 'pronounsDeterminers', 'verbsAuxiliaries', 'tenses',
@@ -153,6 +156,27 @@ for (const lk of LEVEL_KEYS) {
     }
     if (!Array.isArray(w.relatedWords)) err(`${loc}: "relatedWords" must be array`);
     if (!Array.isArray(w.tags) || w.tags.length === 0) err(`${loc}: "tags" must be non-empty array`);
+
+    // Optional v1.0-compatible metadata (validated when present)
+    if (w.frequencyBand !== undefined && !VALID_FREQUENCY_BANDS.includes(w.frequencyBand)) {
+      err(`${loc}: invalid frequencyBand "${w.frequencyBand}"`);
+    }
+    if (w.usageGoal !== undefined && !VALID_USAGE_GOALS.includes(w.usageGoal)) {
+      err(`${loc}: invalid usageGoal "${w.usageGoal}"`);
+    }
+    if (w.wordFamily !== undefined) {
+      const family = w.wordFamily;
+      if (!family || typeof family !== 'object' || Array.isArray(family)) {
+        err(`${loc}: "wordFamily" must be an object`);
+      } else {
+        if (!family.id || typeof family.id !== 'string') err(`${loc}: wordFamily.id must be a string`);
+        if (!family.root || typeof family.root !== 'string') err(`${loc}: wordFamily.root must be a string`);
+        if (!VALID_FAMILY_ROLES.includes(family.role)) err(`${loc}: invalid wordFamily.role "${family.role}"`);
+        if (family.members !== undefined && !Array.isArray(family.members)) {
+          err(`${loc}: wordFamily.members must be an array`);
+        }
+      }
+    }
 
     // grammar
     if (!w.grammar || typeof w.grammar !== 'object') {

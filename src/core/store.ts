@@ -444,6 +444,9 @@ export const useStore = create<AppState>()(
             antonyms: pw.antonyms.length >= w.antonyms.length ? pw.antonyms : w.antonyms,
             collocations: pw.collocations.length >= w.collocations.length ? pw.collocations : w.collocations,
             relatedWords: pw.relatedWords.length >= w.relatedWords.length ? pw.relatedWords : w.relatedWords,
+            frequencyBand: pw.frequencyBand ?? w.frequencyBand,
+            wordFamily: pw.wordFamily ?? w.wordFamily,
+            usageGoal: pw.usageGoal ?? w.usageGoal,
             grammar: pw.grammar ?? w.grammar,
             usageNotes: pw.usageNotes ?? w.usageNotes,
           };

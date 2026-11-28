@@ -1,10 +1,11 @@
 import { useStore } from './store';
 import { freshSrs } from './srs';
 import type {
-  Collection, CEFRLevel, LearningDomain, PartOfSpeech, Word, WordExample, WordGrammar, WordMeaning, WordUsageNotes,
+  Collection, CEFRLevel, FrequencyBand, LearningDomain, PartOfSpeech, UsageGoal, Word, WordExample,
+  WordFamilyMeta, WordGrammar, WordMeaning, WordUsageNotes,
 } from './types';
 
-export const CORE_PACK_ID = 'lingua-en-core-v11';
+export const CORE_PACK_ID = 'lingua-en-core-v12';
 
 interface RawPackWord {
   id: string;
@@ -20,6 +21,9 @@ interface RawPackWord {
   antonyms?: string[];
   relatedWords?: string[];
   tags?: string[];
+  frequencyBand?: FrequencyBand;
+  wordFamily?: WordFamilyMeta;
+  usageGoal?: UsageGoal;
   grammar?: WordGrammar;
   usageNotes?: WordUsageNotes;
 }
@@ -98,6 +102,9 @@ export function ensureBuiltInPackLoaded(): Promise<number> {
         collocations: item.collocations ?? [],
         relatedWords: item.relatedWords ?? [],
         tags: item.tags ?? [],
+        frequencyBand: item.frequencyBand,
+        wordFamily: item.wordFamily,
+        usageGoal: item.usageGoal,
         grammar: item.grammar,
         usageNotes: item.usageNotes,
         favorite: false,

@@ -21,3 +21,7 @@ Mevcut 3.101 benzersiz başlık, aşağıdaki kaynaklarla **6.000 benzersiz baş
 - `en-bb-001`–`en-bb-617`: 617 girdi `cefr-backbone-v1.json` içindeki eksik A1/C1/C2 başlıklarından seçilmiştir. İngilizce tanımlar WordNet'ten, Türkçe karşılıklar makine çevirisi destekli olarak üretilmiş ve örneklemelerle kontrol edilmiştir.
 
 Tüm yeni girdiler aynı `WordEntry` şemasına uyar; seviye ve tür etiketleri omurgadaki değerlerden alınmış, mevcut girdilerin seviyeleri otomatik değiştirilmemiştir. IPA `eng-to-ipa`, eş/zıt anlamlar ve türev ilişkileri WordNet üzerinden üretilmiştir. Kaynak PDF'ler ve Oxford listeleri depoya eklenmemiştir.
+
+### Sıklık / kelime ailesi / aktif kullanım metadata katmanı
+
+6.000 başlığın tamamı için `frequencyBand`, `wordFamily` ve `usageGoal` alanları üretilmiştir. Sıklık bantları `wordfreq` İngilizce üst-N listeleri ve Zipf eşikleriyle; kelime aileleri WordNet türev ilişkileri, düzenli çekim kuralları ve morfolojik kök eşleştirmesiyle; aktif/pasif kullanım hedefi sıklık bandı, seviye ve kullanım alanıyla belirlenmiştir. WordNet ve `wordfreq` yalnızca üretim aracı olarak kullanılmıştır; uygulamada çalışma zamanı bağımlılığı yoktur.
