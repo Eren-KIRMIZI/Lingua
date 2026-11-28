@@ -6,7 +6,7 @@ import {
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
 import { useI18n, useMeaning } from '../../localization';
-import { DAY, startOfDay } from '../../core/types';
+import { DAY, startOfDay, WordFamilyRole } from '../../core/types';
 import { LevelBadge, PosBadge, TopBar, ConfirmModal, Modal, PronunciationLine, statusOf } from '../../shared/ui';
 import { speakEnglish } from '../../core/audio';
 import { toast } from '../../shared/toastStore';
@@ -28,6 +28,14 @@ const SENSE_LABEL_TR: Record<string, string> = {
   primary: 'Temel Anlam',
   secondary: 'Yan Anlam',
   figurative: 'Mecaz Anlam',
+};
+
+const FAMILY_ROLE_LABELS: Record<WordFamilyRole, string> = {
+  root: 'common.famRoot',
+  inflection: 'common.famInflection',
+  derivation: 'common.famDerivation',
+  compound: 'common.famCompound',
+  phrase: 'common.famPhrase',
 };
 
 export default function WordDetailScreen({ id }: { id: string }) {
@@ -59,6 +67,11 @@ export default function WordDetailScreen({ id }: { id: string }) {
   const state = statusOf(w);
   const accuracy = w.stats.reviews > 0 ? Math.round((w.stats.correct / w.stats.reviews) * 100) : 0;
   const wordCols = collections.filter((c) => c.wordIds.includes(w.id));
+  const family = w.wordFamily;
+  const familyMemberNames = family?.members ?? [];
+  const familyMembers = family
+    ? words.filter((x) => familyMemberNames.some((m) => m.toLowerCase() === x.word.toLowerCase()))
+    : [];
   const locales = { tr: 'tr-TR', en: 'en-US' };
   const fmtDate = (ts: number) => new Date(ts).toLocaleDateString(locales[lang], { day: 'numeric', month: 'short' });
 
@@ -188,6 +201,43 @@ export default function WordDetailScreen({ id }: { id: string }) {
               <p style={{ fontSize: '0.84rem', lineHeight: 1.5, color: 'var(--text-3)' }}>
                 <strong>Kayıt / Üslup:</strong> {w.usageNotes.registerNote}
               </p>
+            ) : null}
+          </div>
+        ) : null}
+
+        {(w.frequencyBand || w.usageGoal || family) ? (
+          <div className="card detail-section anim-in-2">
+            <div className="detail-section-title">{t('detail.metadata')}</div>
+            <div className="tag-wrap">
+              {w.frequencyBand ? (
+                <span className="chip gray">{t('words.frequency')}: {t(`common.${w.frequencyBand}`)}</span>
+              ) : null}
+              {w.usageGoal ? (
+                <span className="chip gray">{t('words.usageGoal')}: {t(`common.${w.usageGoal}`)}</span>
+              ) : null}
+              {family ? (
+                <span className="chip gray">{t('words.familyRole')}: {t(FAMILY_ROLE_LABELS[family.role])}</span>
+              ) : null}
+              {family ? (
+                <span className="chip gray">{t('detail.familyRoot')}: {family.root}</span>
+              ) : null}
+            </div>
+            {familyMemberNames.length > 0 ? (
+              <>
+                <div className="field-label" style={{ marginTop: '0.7rem' }}>{t('detail.familyMembers')}</div>
+                <div className="tag-wrap" style={{ marginTop: '0.35rem' }}>
+                  {familyMemberNames.map((member) => {
+                    const match = familyMembers.find((x) => x.word.toLowerCase() === member.toLowerCase());
+                    return match && match.id !== w.id ? (
+                      <button key={match.id} className="relation-chip" onClick={() => push({ name: 'wordDetail', id: match.id })}>
+                        {member}
+                      </button>
+                    ) : (
+                      <span key={match?.id ?? member} className="relation-chip syn">{member}</span>
+                    );
+                  })}
+                </div>
+              </>
             ) : null}
           </div>
         ) : null}

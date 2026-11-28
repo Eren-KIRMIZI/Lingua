@@ -1,12 +1,15 @@
 export * from './linguaTypes';
 import type {
   CEFRLevel,
+  FrequencyBand,
   LearningGoal,
   LinguaSrsState,
   LinguaStudyMode,
   PartOfSpeech,
+  UsageGoal,
   VocabularySrs,
   VocabularyWord,
+  WordFamilyRole,
 } from './linguaTypes';
 import { CEFR_LEVELS, PARTS_OF_SPEECH } from './linguaTypes';
 
@@ -119,6 +122,9 @@ export interface Settings {
 export const WORD_TYPES: WordType[] = PARTS_OF_SPEECH;
 export const LEVELS: Level[] = CEFR_LEVELS;
 export const LEARN_LEVELS: Level[] = CEFR_LEVELS;
+export const FREQUENCY_BANDS: FrequencyBand[] = ['top1k', 'top2k', 'top3k', 'top5k', 'top10k', 'extended'];
+export const USAGE_GOALS: UsageGoal[] = ['productive', 'receptive'];
+export const FAMILY_ROLES: WordFamilyRole[] = ['root', 'inflection', 'derivation', 'compound', 'phrase'];
 
 export function matchesSelectedLevels(wordLevel: Level | null, selected: Level[]): boolean {
   if (selected.length === 0) return true;

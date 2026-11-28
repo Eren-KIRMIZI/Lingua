@@ -7,7 +7,9 @@ import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
 import { useI18n, useMeaning } from '../../localization';
 import {
-  LEVELS, Level, SrsState, WORD_TYPES, Word, WordType, foldEnglishSearch,
+  FAMILY_ROLES, FREQUENCY_BANDS, FrequencyBand, LEVELS, Level,
+  SrsState, USAGE_GOALS, UsageGoal, WORD_TYPES, Word, WordFamilyRole,
+  WordType, foldEnglishSearch,
 } from '../../core/types';
 import { LevelBadge, StatusDot, TopBar, Modal, ConfirmModal, CheckBox, EmptyState, PronunciationLine, statusOf } from '../../shared/ui';
 import { speakEnglish } from '../../core/audio';
@@ -15,6 +17,14 @@ import { toast } from '../../shared/toastStore';
 import { downloadCsv } from '../backup/exporters';
 
 type SortKey = 'newest' | 'oldest' | 'alpha' | 'reviewed' | 'wrong' | 'due';
+
+const FAMILY_ROLE_LABELS: Record<WordFamilyRole, string> = {
+  root: 'common.famRoot',
+  inflection: 'common.famInflection',
+  derivation: 'common.famDerivation',
+  compound: 'common.famCompound',
+  phrase: 'common.famPhrase',
+};
 
 function WordCard({
   w, grid, selecting, selected, onOpen, onLongPress, onToggle,
@@ -62,6 +72,8 @@ function WordCard({
         <div className="word-meaning">{meaning(w)}</div>
         <div className="word-meta">
           {t(`common.${w.partOfSpeech}`)}
+          {w.frequencyBand ? <> · {t(`common.${w.frequencyBand}`)}</> : null}
+          {w.usageGoal === 'productive' ? <> · {t('common.productive')}</> : null}
           {w.collocations[0] && !grid ? <> · {w.collocations[0]}</> : null}
         </div>
       </div>
@@ -107,6 +119,9 @@ export default function VocabularyScreen() {
   const [typeFilter, setTypeFilter] = useState<WordType | null>(null);
   const [statusFilter, setStatusFilter] = useState<SrsState | 'struggling' | null>(null);
   const [colFilter, setColFilter] = useState<string | null>(null);
+  const [frequencyFilter, setFrequencyFilter] = useState<FrequencyBand | null>(null);
+  const [usageGoalFilter, setUsageGoalFilter] = useState<UsageGoal | null>(null);
+  const [familyRoleFilter, setFamilyRoleFilter] = useState<WordFamilyRole | null>(null);
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [colPicker, setColPicker] = useState(false);
@@ -114,7 +129,7 @@ export default function VocabularyScreen() {
   const loadMoreRef = useRef<HTMLDivElement | null>(null);
 
   const selecting = selected.size > 0;
-  const extraFilters = [typeFilter, statusFilter, colFilter].filter(Boolean).length;
+  const extraFilters = [typeFilter, statusFilter, colFilter, frequencyFilter, usageGoalFilter, familyRoleFilter].filter(Boolean).length;
 
   const searchIndex = useMemo(
     () =>
@@ -128,6 +143,11 @@ export default function VocabularyScreen() {
             ...w.collocations,
             ...w.relatedWords,
             ...w.tags,
+            w.domain ?? '',
+            w.frequencyBand ?? '',
+            w.usageGoal ?? '',
+            w.wordFamily?.root ?? '',
+            ...(w.wordFamily?.members ?? []),
             ...w.examples.map((e) => `${e.en} ${e.tr}`),
           ].join(' '),
         ),
@@ -150,6 +170,9 @@ export default function VocabularyScreen() {
       if (typeFilter && w.partOfSpeech !== typeFilter) continue;
       if (statusFilter && statusOf(w) !== statusFilter) continue;
       if (colIds && !colIds.has(w.id)) continue;
+      if (frequencyFilter && w.frequencyBand !== frequencyFilter) continue;
+      if (usageGoalFilter && w.usageGoal !== usageGoalFilter) continue;
+      if (familyRoleFilter && w.wordFamily?.role !== familyRoleFilter) continue;
       if (q && !item.blob.includes(q)) continue;
       list.push(w);
     }
@@ -163,11 +186,11 @@ export default function VocabularyScreen() {
       case 'due': list.sort((a, b) => (a.srs.due ?? Infinity) - (b.srs.due ?? Infinity)); break;
     }
     return list;
-  }, [searchIndex, collections, query, quick, sort, typeFilter, statusFilter, colFilter]);
+  }, [searchIndex, collections, query, quick, sort, typeFilter, statusFilter, colFilter, frequencyFilter, usageGoalFilter, familyRoleFilter]);
 
   useEffect(() => {
     setVisibleCount(60);
-  }, [query, quick, sort, typeFilter, statusFilter, colFilter]);
+  }, [query, quick, sort, typeFilter, statusFilter, colFilter, frequencyFilter, usageGoalFilter, familyRoleFilter]);
 
   useEffect(() => {
     const el = loadMoreRef.current;
@@ -323,7 +346,14 @@ export default function VocabularyScreen() {
         <Modal title={t('words.filterTitle')} onClose={() => setFilterOpen(false)}
           actions={
             <>
-              <button className="btn outline" onClick={() => { setTypeFilter(null); setStatusFilter(null); setColFilter(null); }}>
+              <button className="btn outline" onClick={() => {
+                setTypeFilter(null);
+                setStatusFilter(null);
+                setColFilter(null);
+                setFrequencyFilter(null);
+                setUsageGoalFilter(null);
+                setFamilyRoleFilter(null);
+              }}>
                 {t('words.clear')}
               </button>
               <button className="btn primary" onClick={() => setFilterOpen(false)}>{t('words.apply')}</button>
@@ -370,6 +400,36 @@ export default function VocabularyScreen() {
               </div>
             </div>
           ) : null}
+          <div className="field">
+            <label className="field-label">{t('words.frequency')}</label>
+            <div className="type-scroll">
+              {FREQUENCY_BANDS.map((band) => (
+                <button key={band} className={`type-chip ${frequencyFilter === band ? 'on' : ''}`} onClick={() => setFrequencyFilter(frequencyFilter === band ? null : band)}>
+                  {t(`common.${band}`)}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="field">
+            <label className="field-label">{t('words.usageGoal')}</label>
+            <div className="type-scroll">
+              {USAGE_GOALS.map((goal) => (
+                <button key={goal} className={`type-chip ${usageGoalFilter === goal ? 'on' : ''}`} onClick={() => setUsageGoalFilter(usageGoalFilter === goal ? null : goal)}>
+                  {t(`common.${goal}`)}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="field">
+            <label className="field-label">{t('words.familyRole')}</label>
+            <div className="type-scroll">
+              {FAMILY_ROLES.map((role) => (
+                <button key={role} className={`type-chip ${familyRoleFilter === role ? 'on' : ''}`} onClick={() => setFamilyRoleFilter(familyRoleFilter === role ? null : role)}>
+                  {t(FAMILY_ROLE_LABELS[role])}
+                </button>
+              ))}
+            </div>
+          </div>
         </Modal>
       ) : null}
 
