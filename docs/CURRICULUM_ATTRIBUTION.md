@@ -38,6 +38,14 @@ Tüm yeni girdiler aynı `WordEntry` şemasına uyar; seviye ve tür etiketleri 
 
 `en-r3-0001`–`en-r3-1918` ve `en-r3b-0001`–`en-r3b-0395` kimlikli 2.313 girdi, `wordfreq` İngilizce ilk 28.000 kelimesinden seçilmiştir. 2. tura göre daha sıkı filtreler uygulanmıştır: özel isimler ve kısaltmalar listesi genişletilmiş, sesli harf içermeyen biçimler, çekimli/karşılaştırma formları ve sözlük tanımında yer adı, dil, mitoloji veya kısaltma geçen maddeler dışlanmıştır. Yalnızca mevcut aile köklerine bağlanmayan yeni kökler eklenmiş; seviyeler sıklık bandına göre atanmıştır. Tanım, çeviri ve örnek üretimi önceki turlarla aynı WordNet + makine çevirisi destekli akışla yapılmıştır. Yeni koleksiyon: `col-en-frequency-10000`. Sonuç: **10.078 kelime ailesi**.
 
+### 20.000+ kelime ailesi (4. tur)
+
+`en-r4-00001`–`en-r4-13379` kimlikli 13.379 girdi, `wordfreq` İngilizce ilk 130.000 kelimesinden seçilmiştir. 3. tura göre daha geniş havuz kullanılmış, ancak özel isimler, kısaltmalar, çekimli/karşılaştırma formları ve tanımında yer adı, dil, mitoloji, marka veya kısaltma geçen maddeler yine dışlanmıştır. Yalnızca mevcut aile köklerine bağlanmayan yeni kökler eklenmiş; seviyeler sıklık bandına göre atanmıştır (B1: 2, B2: 2, C1: 8, C2: 13.367). Tanım, çeviri ve örnek üretimi önceki turlarla aynı WordNet + makine çevirisi destekli akışla yapılmıştır; üretim doğrulaması 0 hata vermiştir. Yeni koleksiyon: `col-en-frequency-20000`. Sonuç: **21.124 kelime ailesi / 26.657 girdi**.
+
 ### Toplu çeviri hizalaması düzeltmesi
 
 Önceki üretim akışında çok satırlı çeviri isteklerinde Google Translate segmentleri giriş satırlarıyla indeks üzerinden eşleştiriliyordu. Çok cümleli tanımlar ek segment ürettiği için aynı partideki sonraki çeviriler bir satır kayıyordu. Üretim script'i artık API'nin döndürdüğü kaynak (`src`) alanıyla segmentleri girdilere hizalarak bu hatayı gideriyor. 21.990 önbellek girdisi yeniden çevrilmiş, 9.244'ü düzeltilmiş ve otomatik üretilen 3.974 girdide 3.872 anlam ile 5.346 örnek cümle güncellenmiştir. Elde yazılmış çekirdek girdiler ve PDF kaynaklı girdiler değiştirilmemiştir.
+
+### CEFR-J / Octanove çapraz kontrolü
+
+`data/reference/cefr-source-crosscheck.json`, CEFR-J Wordlist v1.5 ve Octanove C1/C2 profillerindeki başlık+POS çiftlerini mevcut Lingua girdileriyle karşılaştırır. CEFR-J için 6.151 eşleşen girdinin %85,6'sı, Octanove için 1.766 eşleşen girdinin %86,0'ı aynı seviyededir. Farklılıklar kaynak listeler ile Lingua'nın omurga/ Oxford/ sıklık tabanlı etiketleri arasındaki normal beklenen sapmalardır; **mevcut etiketler otomatik değiştirilmez**. Rapor ayrıca kaynaklarda bulunup veri setinde olmayan başlıkları gelecek düzenleme turları için aday olarak listeler. Word Atlas (CC BY 4.0) örnek cümle keşfi için ek kaynak olarak değerlendirilmiştir; içerikleri doğrudan kopyalanmamıştır.

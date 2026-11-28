@@ -97,6 +97,7 @@
         "role": "inflection",
         "members": [
           "apologize",
+          "apologetic",
           "apologise",
           "apology"
         ]
@@ -755,6 +756,7 @@
         "role": "root",
         "members": [
           "expect",
+          "expectant",
           "expectation"
         ]
       },
@@ -1977,7 +1979,9 @@
         "members": [
           "relative",
           "relate",
+          "relatedness",
           "relatively",
+          "relativism",
           "relativity"
         ]
       },
@@ -2279,9 +2283,7 @@
         "role": "derivation",
         "members": [
           "beautifully",
-          "beautiful",
-          "beautify",
-          "beauty"
+          "beautiful"
         ]
       },
       "usageGoal": "receptive",
@@ -2358,7 +2360,8 @@
         "role": "derivation",
         "members": [
           "actually",
-          "actual"
+          "actual",
+          "actuation"
         ]
       },
       "usageGoal": "productive",
@@ -2427,11 +2430,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-especially",
-        "root": "especially",
-        "role": "root",
+        "id": "fam-especial",
+        "root": "especial",
+        "role": "derivation",
         "members": [
-          "especially"
+          "especially",
+          "especial"
         ]
       },
       "usageGoal": "productive",
@@ -3779,6 +3783,8 @@
         "members": [
           "save",
           "saving",
+          "savor",
+          "savory",
           "savvy"
         ]
       },
@@ -4610,11 +4616,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-never",
-        "root": "never",
-        "role": "root",
+        "id": "fam-neve",
+        "root": "neve",
+        "role": "derivation",
         "members": [
-          "never"
+          "never",
+          "neve"
         ]
       },
       "usageGoal": "productive",
@@ -4765,11 +4772,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-still",
-        "root": "still",
-        "role": "root",
+        "id": "fam-stile",
+        "root": "stile",
+        "role": "derivation",
         "members": [
-          "still"
+          "still",
+          "stile"
         ]
       },
       "usageGoal": "productive",
@@ -5990,7 +5998,8 @@
         "root": "exercise",
         "role": "root",
         "members": [
-          "exercise"
+          "exercise",
+          "exerciser"
         ]
       },
       "usageGoal": "productive",
@@ -6386,6 +6395,7 @@
         "role": "root",
         "members": [
           "skill",
+          "skilful",
           "skilled",
           "skillful"
         ]
@@ -6827,11 +6837,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-mirror",
-        "root": "mirror",
-        "role": "root",
+        "id": "fam-mire",
+        "root": "mire",
+        "role": "derivation",
         "members": [
-          "mirror"
+          "mirror",
+          "mire"
         ]
       },
       "usageGoal": "receptive",
@@ -10699,7 +10710,9 @@
         "role": "derivation",
         "members": [
           "bill",
-          "bile"
+          "bile",
+          "biliary",
+          "bilious"
         ]
       },
       "usageGoal": "productive",
@@ -11068,6 +11081,8 @@
         "role": "root",
         "members": [
           "sale",
+          "salable",
+          "salivation",
           "sally"
         ]
       },
@@ -11540,6 +11555,7 @@
         "role": "inflection",
         "members": [
           "deliver",
+          "delist",
           "deliverable",
           "delivery",
           "dell"
@@ -11699,7 +11715,8 @@
         "members": [
           "rude",
           "rudd",
-          "rudder"
+          "rudder",
+          "ruder"
         ]
       },
       "usageGoal": "receptive",
@@ -11861,7 +11878,6 @@
         "role": "derivation",
         "members": [
           "serious",
-          "serial",
           "series"
         ]
       },
@@ -11938,7 +11954,8 @@
         "role": "root",
         "members": [
           "clever",
-          "cleverness"
+          "cleverness",
+          "cleves"
         ]
       },
       "usageGoal": "receptive",
@@ -12010,12 +12027,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-lazy",
-        "root": "lazy",
-        "role": "root",
+        "id": "fam-laze",
+        "root": "laze",
+        "role": "derivation",
         "members": [
           "lazy",
-          "laziness"
+          "laze"
         ]
       },
       "usageGoal": "receptive",
@@ -12090,6 +12107,7 @@
         "role": "root",
         "members": [
           "brave",
+          "braver",
           "bravery"
         ]
       },
@@ -12244,6 +12262,7 @@
         "role": "root",
         "members": [
           "excited",
+          "excitable",
           "exciting"
         ]
       },
@@ -12321,6 +12340,7 @@
         "members": [
           "bored",
           "bore",
+          "borer",
           "boring"
         ]
       },
@@ -13141,13 +13161,14 @@
       "domain": "travel",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-rival",
-        "root": "rival",
+        "id": "fam-rive",
+        "root": "rive",
         "role": "derivation",
         "members": [
           "river",
           "rival",
-          "rivalry"
+          "rive",
+          "riven"
         ]
       },
       "usageGoal": "productive",
@@ -14944,6 +14965,7 @@
           "continue",
           "continual",
           "continually",
+          "continuance",
           "continuation",
           "continuity",
           "continuous",
@@ -15453,6 +15475,7 @@
           "enter",
           "entity",
           "entrance",
+          "entree",
           "entry"
         ]
       },
@@ -15536,7 +15559,9 @@
         "role": "root",
         "members": [
           "fall",
-          "false"
+          "false",
+          "falsify",
+          "falsity"
         ]
       },
       "usageGoal": "productive",
@@ -17416,7 +17441,8 @@
         "root": "subject",
         "role": "root",
         "members": [
-          "subject"
+          "subject",
+          "subjection"
         ]
       },
       "usageGoal": "productive",
@@ -19724,6 +19750,7 @@
         "role": "root",
         "members": [
           "pull",
+          "pulsation",
           "pulse"
         ]
       },
@@ -19960,13 +19987,16 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-recede",
-        "root": "recede",
+        "id": "fam-recce",
+        "root": "recce",
         "role": "inflection",
         "members": [
           "receive",
+          "recce",
           "recede",
+          "receivable",
           "receiver",
+          "recency",
           "recess",
           "recession",
           "recessive"
@@ -20050,7 +20080,8 @@
         "root": "repair",
         "role": "root",
         "members": [
-          "repair"
+          "repair",
+          "reparation"
         ]
       },
       "usageGoal": "receptive",
@@ -20374,6 +20405,7 @@
         "role": "root",
         "members": [
           "serve",
+          "serval",
           "servant",
           "server"
         ]
@@ -20931,6 +20963,7 @@
         "role": "root",
         "members": [
           "steal",
+          "steed",
           "steer",
           "stole",
           "stolen"
@@ -21006,14 +21039,15 @@
       "domain": "work",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-succeed",
-        "root": "succeed",
-        "role": "root",
+        "id": "fam-succor",
+        "root": "succor",
+        "role": "inflection",
         "members": [
           "succeed",
           "success",
           "successful",
-          "succession"
+          "succession",
+          "succor"
         ]
       },
       "usageGoal": "receptive",
@@ -21412,8 +21446,7 @@
         "root": "wake",
         "role": "root",
         "members": [
-          "wake",
-          "woke"
+          "wake"
         ]
       },
       "usageGoal": "productive",
@@ -21571,7 +21604,8 @@
         "root": "waste",
         "role": "root",
         "members": [
-          "waste"
+          "waste",
+          "wastage"
         ]
       },
       "usageGoal": "productive",
@@ -21729,7 +21763,8 @@
         "root": "wore",
         "role": "inflection",
         "members": [
-          "worry"
+          "worry",
+          "worser"
         ]
       },
       "usageGoal": "productive",
@@ -22057,8 +22092,7 @@
         "root": "clear",
         "role": "root",
         "members": [
-          "clear",
-          "clarity"
+          "clear"
         ]
       },
       "usageGoal": "productive",
@@ -22827,13 +22861,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-heavy",
-        "root": "heavy",
-        "role": "root",
+        "id": "fam-heave",
+        "root": "heave",
+        "role": "derivation",
         "members": [
           "heavy",
-          "heavier",
-          "heavily"
+          "heave"
         ]
       },
       "usageGoal": "productive",
@@ -23291,7 +23324,8 @@
         "role": "derivation",
         "members": [
           "natural",
-          "nature"
+          "nature",
+          "naturism"
         ]
       },
       "usageGoal": "productive",
@@ -23767,8 +23801,7 @@
           "simple",
           "simpler",
           "simplicity",
-          "simplify",
-          "simply"
+          "simplify"
         ]
       },
       "usageGoal": "productive",
@@ -24150,15 +24183,17 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-terror",
-        "root": "terror",
+        "id": "fam-teres",
+        "root": "teres",
         "role": "derivation",
         "members": [
           "terrible",
+          "teres",
           "terrify",
           "terror",
           "terrorism",
-          "terrorist"
+          "terrorist",
+          "terse"
         ]
       },
       "usageGoal": "productive",
@@ -24394,6 +24429,8 @@
         "role": "root",
         "members": [
           "true",
+          "truancy",
+          "truer",
           "truism",
           "truly",
           "truss"
@@ -24473,7 +24510,9 @@
         "role": "derivation",
         "members": [
           "false",
-          "fall"
+          "fall",
+          "falsify",
+          "falsity"
         ]
       },
       "usageGoal": "productive",
@@ -24861,7 +24900,8 @@
           "race",
           "racial",
           "racism",
-          "racist"
+          "racist",
+          "racy"
         ]
       },
       "usageGoal": "productive",
@@ -25238,7 +25278,8 @@
         "role": "derivation",
         "members": [
           "actor",
-          "action"
+          "action",
+          "actuate"
         ]
       },
       "usageGoal": "productive",
@@ -26192,6 +26233,7 @@
         "role": "root",
         "members": [
           "air",
+          "aerate",
           "aerial"
         ]
       },
@@ -26487,7 +26529,8 @@
         "root": "event",
         "role": "root",
         "members": [
-          "event"
+          "event",
+          "eventuate"
         ]
       },
       "usageGoal": "productive",
@@ -26718,7 +26761,8 @@
         "root": "future",
         "role": "root",
         "members": [
-          "future"
+          "future",
+          "futurity"
         ]
       },
       "usageGoal": "productive",
@@ -28621,11 +28665,12 @@
       "domain": "tech",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-turn-off",
-        "root": "turn off",
-        "role": "root",
+        "id": "fam-turnoff",
+        "root": "turnoff",
+        "role": "phrase",
         "members": [
-          "turn off"
+          "turn off",
+          "turnoff"
         ]
       },
       "usageGoal": "productive",
@@ -28859,11 +28904,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-get-up",
-        "root": "get up",
-        "role": "root",
+        "id": "fam-getup",
+        "root": "getup",
+        "role": "phrase",
         "members": [
-          "get up"
+          "get up",
+          "getup"
         ]
       },
       "usageGoal": "productive",
@@ -30705,11 +30751,12 @@
       "domain": "travel",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-cross",
-        "root": "cross",
-        "role": "root",
+        "id": "fam-cro",
+        "root": "cro",
+        "role": "inflection",
         "members": [
-          "cross"
+          "cross",
+          "cro"
         ]
       },
       "usageGoal": "productive",
@@ -30948,6 +30995,7 @@
         "role": "root",
         "members": [
           "destroy",
+          "destructible",
           "destruction",
           "destructive"
         ]
@@ -31270,7 +31318,8 @@
         "root": "escape",
         "role": "root",
         "members": [
-          "escape"
+          "escape",
+          "escapism"
         ]
       },
       "usageGoal": "productive",
@@ -31350,6 +31399,7 @@
         "members": [
           "explore",
           "exploration",
+          "explorative",
           "exploratory",
           "explorer"
         ]
@@ -31513,7 +31563,8 @@
         "members": [
           "forgive",
           "forge",
-          "forgery"
+          "forgery",
+          "forgivable"
         ]
       },
       "usageGoal": "receptive",
@@ -32645,7 +32696,8 @@
         "root": "joke",
         "role": "root",
         "members": [
-          "joke"
+          "joke",
+          "jocular"
         ]
       },
       "usageGoal": "productive",
@@ -34335,7 +34387,8 @@
         "root": "prove",
         "role": "root",
         "members": [
-          "prove"
+          "prove",
+          "provable"
         ]
       },
       "usageGoal": "productive",
@@ -34416,7 +34469,8 @@
         "root": "raise",
         "role": "root",
         "members": [
-          "raise"
+          "raise",
+          "raiment"
         ]
       },
       "usageGoal": "productive",
@@ -34742,7 +34796,8 @@
         "root": "relax",
         "role": "root",
         "members": [
-          "relax"
+          "relax",
+          "relaxant"
         ]
       },
       "usageGoal": "receptive",
@@ -34907,7 +34962,8 @@
         "members": [
           "remove",
           "removable",
-          "removal"
+          "removal",
+          "remover"
         ]
       },
       "usageGoal": "productive",
@@ -35474,7 +35530,8 @@
         "root": "rise",
         "role": "root",
         "members": [
-          "rise"
+          "rise",
+          "risible"
         ]
       },
       "usageGoal": "productive",
@@ -35800,6 +35857,9 @@
         "members": [
           "solve",
           "solution",
+          "solvable",
+          "solvation",
+          "solvency",
           "solvent"
         ]
       },
@@ -36045,6 +36105,7 @@
         "role": "root",
         "members": [
           "translate",
+          "translatable",
           "translation",
           "translator"
         ]
@@ -36287,6 +36348,7 @@
         "role": "root",
         "members": [
           "wave",
+          "wavelet",
           "wavy"
         ]
       },
@@ -36981,7 +37043,8 @@
         "members": [
           "boring",
           "bore",
-          "bored"
+          "bored",
+          "borer"
         ]
       },
       "usageGoal": "receptive",
@@ -37526,6 +37589,7 @@
         "role": "root",
         "members": [
           "double",
+          "doubler",
           "doubly"
         ]
       },
@@ -37750,6 +37814,7 @@
         "role": "derivation",
         "members": [
           "exciting",
+          "excitable",
           "excited"
         ]
       },
@@ -37983,6 +38048,8 @@
         "role": "derivation",
         "members": [
           "fantastic",
+          "fantasise",
+          "fantasize",
           "fantasy"
         ]
       },
@@ -39217,12 +39284,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-marry",
-        "root": "marry",
+        "id": "fam-marri",
+        "root": "marri",
         "role": "derivation",
         "members": [
           "married",
-          "marriage"
+          "marri"
         ]
       },
       "usageGoal": "productive",
@@ -39298,7 +39365,8 @@
         "role": "derivation",
         "members": [
           "nervous",
-          "nerve"
+          "nerve",
+          "nervy"
         ]
       },
       "usageGoal": "receptive",
@@ -39530,7 +39598,8 @@
           "personal",
           "people",
           "person",
-          "personality"
+          "personality",
+          "personhood"
         ]
       },
       "usageGoal": "productive",
@@ -40301,7 +40370,8 @@
         "root": "single",
         "role": "root",
         "members": [
-          "single"
+          "single",
+          "singler"
         ]
       },
       "usageGoal": "productive",
@@ -40600,14 +40670,15 @@
       "domain": "work",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-succeed",
-        "root": "succeed",
+        "id": "fam-succor",
+        "root": "succor",
         "role": "derivation",
         "members": [
           "successful",
           "succeed",
           "success",
-          "succession"
+          "succession",
+          "succor"
         ]
       },
       "usageGoal": "productive",
@@ -40838,6 +40909,7 @@
         "role": "root",
         "members": [
           "unhappy",
+          "unhappily",
           "unhappiness"
         ]
       },
@@ -43175,7 +43247,8 @@
         "root": "adjective",
         "role": "root",
         "members": [
-          "adjective"
+          "adjective",
+          "adjectival"
         ]
       },
       "usageGoal": "receptive",
@@ -47677,11 +47750,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-burr",
-        "root": "burr",
+        "id": "fam-bur",
+        "root": "bur",
         "role": "inflection",
         "members": [
           "bury",
+          "bur",
           "burial",
           "burr"
         ]
@@ -48045,11 +48119,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-call-back",
-        "root": "call back",
-        "role": "root",
+        "id": "fam-callback",
+        "root": "callback",
+        "role": "phrase",
         "members": [
-          "call back"
+          "call back",
+          "callback"
         ]
       },
       "usageGoal": "productive",
@@ -48845,11 +48920,14 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-cereal",
-        "root": "cereal",
-        "role": "root",
+        "id": "fam-cer",
+        "root": "cer",
+        "role": "derivation",
         "members": [
-          "cereal"
+          "cereal",
+          "cer",
+          "cere",
+          "cerise"
         ]
       },
       "usageGoal": "receptive",
@@ -49066,7 +49144,8 @@
         "root": "chairman",
         "role": "root",
         "members": [
-          "chairman"
+          "chairman",
+          "chairmanship"
         ]
       },
       "usageGoal": "productive",
@@ -49284,7 +49363,9 @@
         "root": "chance",
         "role": "root",
         "members": [
-          "chance"
+          "chance",
+          "chancer",
+          "chancy"
         ]
       },
       "usageGoal": "productive",
@@ -49890,7 +49971,8 @@
         "role": "root",
         "members": [
           "chose",
-          "choose"
+          "choose",
+          "choosy"
         ]
       },
       "usageGoal": "productive",
@@ -50276,7 +50358,8 @@
         "role": "root",
         "members": [
           "clerk",
-          "clerical"
+          "clerical",
+          "clerkship"
         ]
       },
       "usageGoal": "receptive",
@@ -50944,7 +51027,8 @@
         "role": "root",
         "members": [
           "couple",
-          "coupled"
+          "coupled",
+          "coupler"
         ]
       },
       "usageGoal": "productive",
@@ -51382,12 +51466,13 @@
       "domain": "travel",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-cruise",
-        "root": "cruise",
-        "role": "root",
+        "id": "fam-crus",
+        "root": "crus",
+        "role": "derivation",
         "members": [
           "cruise",
-          "cruiser"
+          "crus",
+          "cruse"
         ]
       },
       "usageGoal": "receptive",
@@ -51597,15 +51682,18 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-cure",
-        "root": "cure",
+        "id": "fam-cur",
+        "root": "cur",
         "role": "derivation",
         "members": [
           "curry",
+          "cur",
+          "curable",
           "cure",
           "curly",
           "currency",
           "curse",
+          "cursive",
           "cursor"
         ]
       },
@@ -52421,7 +52509,8 @@
         "role": "root",
         "members": [
           "diet",
-          "dietary"
+          "dietary",
+          "dietetic"
         ]
       },
       "usageGoal": "productive",
@@ -53326,12 +53415,13 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-dress",
-        "root": "dress",
+        "id": "fam-drey",
+        "root": "drey",
         "role": "derivation",
         "members": [
           "dressed",
-          "dress"
+          "dress",
+          "drey"
         ]
       },
       "usageGoal": "receptive",
@@ -53492,7 +53582,8 @@
         "root": "drill",
         "role": "root",
         "members": [
-          "drill"
+          "drill",
+          "drily"
         ]
       },
       "usageGoal": "receptive",
@@ -53716,7 +53807,8 @@
         "root": "duck",
         "role": "root",
         "members": [
-          "duck"
+          "duck",
+          "duckling"
         ]
       },
       "usageGoal": "receptive",
@@ -53934,7 +54026,8 @@
         "role": "derivation",
         "members": [
           "easily",
-          "easier"
+          "easier",
+          "easiness"
         ]
       },
       "usageGoal": "productive",
@@ -54570,11 +54663,13 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-envelope",
-        "root": "envelope",
-        "role": "root",
+        "id": "fam-envelop",
+        "root": "envelop",
+        "role": "derivation",
         "members": [
-          "envelope"
+          "envelope",
+          "envelop",
+          "envelopment"
         ]
       },
       "usageGoal": "receptive",
@@ -56541,7 +56636,8 @@
         "root": "fried",
         "role": "root",
         "members": [
-          "fried"
+          "fried",
+          "friable"
         ]
       },
       "usageGoal": "receptive",
@@ -56832,7 +56928,8 @@
         "root": "garlic",
         "role": "root",
         "members": [
-          "garlic"
+          "garlic",
+          "garlicky"
         ]
       },
       "usageGoal": "receptive",
@@ -56973,11 +57070,12 @@
       "domain": "travel",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-gate",
-        "root": "gate",
-        "role": "root",
+        "id": "fam-gat",
+        "root": "gat",
+        "role": "derivation",
         "members": [
           "gate",
+          "gat",
           "gator"
         ]
       },
@@ -57048,6 +57146,8 @@
         "role": "root",
         "members": [
           "gentle",
+          "gentility",
+          "gentler",
           "gently"
         ]
       },
@@ -57324,7 +57424,8 @@
         "role": "root",
         "members": [
           "globe",
-          "global"
+          "global",
+          "globular"
         ]
       },
       "usageGoal": "receptive",
@@ -59734,11 +59835,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-hockey",
-        "root": "hockey",
-        "role": "root",
+        "id": "fam-hock",
+        "root": "hock",
+        "role": "derivation",
         "members": [
-          "hockey"
+          "hockey",
+          "hock"
         ]
       },
       "usageGoal": "receptive",
@@ -60618,6 +60720,7 @@
         "role": "derivation",
         "members": [
           "independence",
+          "independency",
           "independent",
           "independently"
         ]
@@ -61360,7 +61463,8 @@
         "role": "root",
         "members": [
           "issue",
-          "issuance"
+          "issuance",
+          "issus"
         ]
       },
       "usageGoal": "productive",
@@ -61570,11 +61674,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-jelly",
-        "root": "jelly",
-        "role": "root",
+        "id": "fam-jell",
+        "root": "jell",
+        "role": "derivation",
         "members": [
-          "jelly"
+          "jelly",
+          "jell"
         ]
       },
       "usageGoal": "receptive",
@@ -62168,7 +62273,8 @@
         "role": "derivation",
         "members": [
           "kingdom",
-          "king"
+          "king",
+          "kingship"
         ]
       },
       "usageGoal": "productive",
@@ -63871,6 +63977,7 @@
         "members": [
           "mall",
           "male",
+          "maler",
           "malleable"
         ]
       },
@@ -64712,6 +64819,7 @@
         "role": "root",
         "members": [
           "mobile",
+          "mobilise",
           "mobility",
           "mobilize"
         ]
@@ -66111,7 +66219,8 @@
         "root": "novel",
         "role": "root",
         "members": [
-          "novel"
+          "novel",
+          "novelette"
         ]
       },
       "usageGoal": "productive",
@@ -66547,6 +66656,7 @@
         "members": [
           "oppose",
           "opponent",
+          "opposable",
           "opposed",
           "opposition"
         ]
@@ -67427,7 +67537,8 @@
         "root": "panic",
         "role": "root",
         "members": [
-          "panic"
+          "panic",
+          "panicky"
         ]
       },
       "usageGoal": "receptive",
@@ -68076,7 +68187,8 @@
         "root": "perfume",
         "role": "root",
         "members": [
-          "perfume"
+          "perfume",
+          "perfumery"
         ]
       },
       "usageGoal": "receptive",
@@ -68230,7 +68342,8 @@
           "personality",
           "people",
           "person",
-          "personal"
+          "personal",
+          "personhood"
         ]
       },
       "usageGoal": "productive",
@@ -68746,11 +68859,12 @@
       "domain": "work",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-physics",
-        "root": "physics",
+        "id": "fam-physic",
+        "root": "physic",
         "role": "derivation",
         "members": [
           "physically",
+          "physic",
           "physical",
           "physics"
         ]
@@ -68975,7 +69089,8 @@
         "root": "pilot",
         "role": "root",
         "members": [
-          "pilot"
+          "pilot",
+          "pilotage"
         ]
       },
       "usageGoal": "productive",
@@ -69871,7 +69986,8 @@
         "root": "pretend",
         "role": "root",
         "members": [
-          "pretend"
+          "pretend",
+          "pretension"
         ]
       },
       "usageGoal": "receptive",
@@ -70482,6 +70598,7 @@
         "role": "root",
         "members": [
           "pursue",
+          "pursuance",
           "pursuant",
           "pursuit"
         ]
@@ -72817,7 +72934,8 @@
         "role": "root",
         "members": [
           "sauce",
-          "saucer"
+          "saucer",
+          "saucy"
         ]
       },
       "usageGoal": "receptive",
@@ -73095,9 +73213,9 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-scissors",
-        "root": "scissors",
-        "role": "root",
+        "id": "fam-scissor",
+        "root": "scissor",
+        "role": "derivation",
         "members": [
           "scissors"
         ]
@@ -73535,7 +73653,8 @@
         "root": "secretary",
         "role": "root",
         "members": [
-          "secretary"
+          "secretary",
+          "secretarial"
         ]
       },
       "usageGoal": "productive",
@@ -73906,7 +74025,8 @@
         "members": [
           "separate",
           "separately",
-          "separation"
+          "separation",
+          "separator"
         ]
       },
       "usageGoal": "productive",
@@ -74267,11 +74387,12 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-shade",
-        "root": "shade",
-        "role": "root",
+        "id": "fam-shad",
+        "root": "shad",
+        "role": "derivation",
         "members": [
           "shade",
+          "shad",
           "shady"
         ]
       },
@@ -75025,11 +75146,12 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-silly",
-        "root": "silly",
+        "id": "fam-sill",
+        "root": "sill",
         "role": "derivation",
         "members": [
           "silence",
+          "sill",
           "silly"
         ]
       },
@@ -75103,12 +75225,13 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-silly",
-        "root": "silly",
-        "role": "root",
+        "id": "fam-sill",
+        "root": "sill",
+        "role": "derivation",
         "members": [
           "silly",
-          "silence"
+          "silence",
+          "sill"
         ]
       },
       "usageGoal": "receptive",
@@ -76422,6 +76545,7 @@
         "role": "root",
         "members": [
           "space",
+          "spacial",
           "spacious"
         ]
       },
@@ -77169,6 +77293,7 @@
         "role": "root",
         "members": [
           "statue",
+          "statuette",
           "status"
         ]
       },
@@ -77455,6 +77580,7 @@
         "members": [
           "stole",
           "steal",
+          "steed",
           "steer",
           "stolen"
         ]
@@ -77539,6 +77665,7 @@
         "members": [
           "stolen",
           "steal",
+          "steed",
           "steer",
           "stole"
         ]
@@ -77844,14 +77971,15 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-succeed",
-        "root": "succeed",
+        "id": "fam-succor",
+        "root": "succor",
         "role": "derivation",
         "members": [
           "success",
           "succeed",
           "successful",
-          "succession"
+          "succession",
+          "succor"
         ]
       },
       "usageGoal": "productive",
@@ -79076,15 +79204,17 @@
       "domain": "general",
       "frequencyBand": "extended",
       "wordFamily": {
-        "id": "fam-terror",
-        "root": "terror",
+        "id": "fam-teres",
+        "root": "teres",
         "role": "inflection",
         "members": [
           "terrify",
+          "teres",
           "terrible",
           "terror",
           "terrorism",
-          "terrorist"
+          "terrorist",
+          "terse"
         ]
       },
       "usageGoal": "receptive",
@@ -79162,15 +79292,17 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-terror",
-        "root": "terror",
+        "id": "fam-teres",
+        "root": "teres",
         "role": "derivation",
         "members": [
           "terrorist",
+          "teres",
           "terrible",
           "terrify",
           "terror",
-          "terrorism"
+          "terrorism",
+          "terse"
         ]
       },
       "usageGoal": "receptive",
@@ -79947,7 +80079,8 @@
         "root": "title",
         "role": "root",
         "members": [
-          "title"
+          "title",
+          "titular"
         ]
       },
       "usageGoal": "productive",
@@ -80541,7 +80674,9 @@
         "role": "derivation",
         "members": [
           "truly",
+          "truancy",
           "true",
+          "truer",
           "truism",
           "truss"
         ]
@@ -80679,11 +80814,13 @@
       "domain": "general",
       "frequencyBand": "top5k",
       "wordFamily": {
-        "id": "fam-tune",
-        "root": "tune",
-        "role": "root",
+        "id": "fam-tun",
+        "root": "tun",
+        "role": "derivation",
         "members": [
-          "tune"
+          "tune",
+          "tun",
+          "tunny"
         ]
       },
       "usageGoal": "receptive",
@@ -81863,8 +82000,7 @@
         "root": "violent",
         "role": "root",
         "members": [
-          "violent",
-          "violence"
+          "violent"
         ]
       },
       "usageGoal": "receptive",
@@ -82231,11 +82367,12 @@
       "domain": "general",
       "frequencyBand": "top3k",
       "wordFamily": {
-        "id": "fam-wall",
-        "root": "wall",
-        "role": "derivation",
+        "id": "fam-wale",
+        "root": "wale",
+        "role": "inflection",
         "members": [
           "Wales",
+          "wale",
           "wall"
         ]
       },
@@ -84033,7 +84170,8 @@
         "root": "zone",
         "role": "root",
         "members": [
-          "zone"
+          "zone",
+          "zonal"
         ]
       },
       "usageGoal": "productive",
@@ -84315,7 +84453,8 @@
         "root": "ankle",
         "role": "root",
         "members": [
-          "ankle"
+          "ankle",
+          "anklet"
         ]
       },
       "usageGoal": "receptive",
@@ -84595,7 +84734,8 @@
         "root": "astronaut",
         "role": "root",
         "members": [
-          "astronaut"
+          "astronaut",
+          "astronautical"
         ]
       },
       "usageGoal": "receptive",
@@ -84810,13 +84950,13 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-beauty",
-        "root": "beauty",
-        "role": "root",
+        "id": "fam-beaut",
+        "root": "beaut",
+        "role": "derivation",
         "members": [
           "beauty",
-          "beautiful",
-          "beautifully",
+          "beaut",
+          "beauteous",
           "beautify"
         ]
       },
@@ -86364,7 +86504,8 @@
         "root": "clone",
         "role": "root",
         "members": [
-          "clone"
+          "clone",
+          "clonal"
         ]
       },
       "usageGoal": "receptive",
@@ -86796,15 +86937,18 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-cure",
-        "root": "cure",
+        "id": "fam-cur",
+        "root": "cur",
         "role": "derivation",
         "members": [
           "curse",
+          "cur",
+          "curable",
           "cure",
           "curly",
           "currency",
           "curry",
+          "cursive",
           "cursor"
         ]
       },
@@ -87604,6 +87748,8 @@
         "role": "derivation",
         "members": [
           "energetic",
+          "energise",
+          "energize",
           "energy"
         ]
       },
@@ -89451,7 +89597,7 @@
         "members": [
           "heavily",
           "heavier",
-          "heavy"
+          "heaviness"
         ]
       },
       "usageGoal": "productive",
@@ -90028,6 +90174,7 @@
         "role": "root",
         "members": [
           "impatient",
+          "impatience",
           "impatiently"
         ]
       },
@@ -90623,7 +90770,7 @@
         "role": "derivation",
         "members": [
           "laziness",
-          "lazy"
+          "lazily"
         ]
       },
       "usageGoal": "receptive",
@@ -91722,7 +91869,12 @@
         "root": "military",
         "role": "root",
         "members": [
-          "military"
+          "military",
+          "militarily",
+          "militarisation",
+          "militarism",
+          "militaristic",
+          "militarize"
         ]
       },
       "usageGoal": "productive",
@@ -93867,12 +94019,13 @@
       "domain": "general",
       "frequencyBand": "top10k",
       "wordFamily": {
-        "id": "fam-precise",
-        "root": "precise",
-        "role": "root",
+        "id": "fam-precis",
+        "root": "precis",
+        "role": "derivation",
         "members": [
           "precise",
           "precious",
+          "precis",
           "precisely",
           "precision"
         ]
@@ -94770,6 +94923,7 @@
         "role": "root",
         "members": [
           "recycle",
+          "recyclable",
           "recycled",
           "recycling"
         ]
@@ -96022,7 +96176,8 @@
         "root": "script",
         "role": "root",
         "members": [
-          "script"
+          "script",
+          "scriptural"
         ]
       },
       "usageGoal": "receptive",
@@ -96306,15 +96461,12 @@
       "domain": "general",
       "frequencyBand": "top1k",
       "wordFamily": {
-        "id": "fam-simple",
-        "root": "simple",
+        "id": "fam-simper",
+        "root": "simper",
         "role": "derivation",
         "members": [
           "simply",
-          "simple",
-          "simpler",
-          "simplicity",
-          "simplify"
+          "simper"
         ]
       },
       "usageGoal": "productive",
@@ -97234,7 +97386,8 @@
         "root": "stove",
         "role": "root",
         "members": [
-          "stove"
+          "stove",
+          "stover"
         ]
       },
       "usageGoal": "receptive",
@@ -98549,7 +98702,8 @@
         "root": "symphony",
         "role": "root",
         "members": [
-          "symphony"
+          "symphony",
+          "symphonic"
         ]
       },
       "usageGoal": "receptive",
@@ -99050,11 +99204,12 @@
       "domain": "general",
       "frequencyBand": "top2k",
       "wordFamily": {
-        "id": "fam-therefore",
-        "root": "therefore",
-        "role": "root",
+        "id": "fam-therefor",
+        "root": "therefor",
+        "role": "derivation",
         "members": [
-          "therefore"
+          "therefore",
+          "therefor"
         ]
       },
       "usageGoal": "productive",
@@ -100276,6 +100431,7 @@
         "role": "root",
         "members": [
           "unlike",
+          "unlikable",
           "unlikely"
         ]
       },
@@ -100429,8 +100585,13 @@
         "role": "derivation",
         "members": [
           "valley",
+          "valance",
           "vale",
-          "valor"
+          "valence",
+          "valency",
+          "valise",
+          "valor",
+          "valse"
         ]
       },
       "usageGoal": "productive",

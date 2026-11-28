@@ -1,0 +1,511 @@
+{
+  "note": "CEFR-J v1.5 + Octanove C1/C2 cross-check only. Existing Lingua CEFR labels are not changed by this report.",
+  "sources": {
+    "cefrj": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-vocabulary-profile-1.5.csv",
+    "octanove": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/octanove-vocabulary-profile-c1c2-1.0.csv"
+  },
+  "bySource": {
+    "cefrj": {
+      "sourceEntries": 7797,
+      "matchedInLingua": 6151,
+      "levelAgreement": 5262,
+      "agreementRate": 0.8555,
+      "missingHeadwords": 1532,
+      "sampleDisagreements": [
+        {
+          "word": "ability",
+          "pos": "noun",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "above",
+          "pos": "preposition",
+          "lingua": "A2",
+          "source": [
+            "A1"
+          ]
+        },
+        {
+          "word": "abundant",
+          "pos": "adjective",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "accent",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "acceptable",
+          "pos": "adjective",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "acceptance",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "accessible",
+          "pos": "adjective",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "accomplish",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "account",
+          "pos": "noun",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "accuracy",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "achieve",
+          "pos": "verb",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "acknowledge",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "acquire",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "active",
+          "pos": "adjective",
+          "lingua": "A2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "actor",
+          "pos": "noun",
+          "lingua": "A2",
+          "source": [
+            "A1"
+          ]
+        },
+        {
+          "word": "actual",
+          "pos": "adjective",
+          "lingua": "B1",
+          "source": [
+            "B2"
+          ]
+        },
+        {
+          "word": "add",
+          "pos": "verb",
+          "lingua": "A2",
+          "source": [
+            "A1"
+          ]
+        },
+        {
+          "word": "additional",
+          "pos": "adjective",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "address",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "adjust",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "administration",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "admire",
+          "pos": "verb",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "admission",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "B1"
+          ]
+        },
+        {
+          "word": "admit",
+          "pos": "verb",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        },
+        {
+          "word": "advanced",
+          "pos": "adjective",
+          "lingua": "B1",
+          "source": [
+            "A2"
+          ]
+        }
+      ],
+      "sampleMissing": [
+        "'m",
+        "'re",
+        "'s",
+        "a",
+        "a.m.",
+        "abandoned",
+        "about",
+        "above",
+        "absentee",
+        "access",
+        "accessory",
+        "accidental",
+        "account",
+        "ache",
+        "acquaintance",
+        "across",
+        "act",
+        "adaptable",
+        "addict",
+        "addicted",
+        "addition",
+        "addressee",
+        "adequately",
+        "adopted",
+        "adorn",
+        "adult",
+        "advance",
+        "adversely",
+        "advertisement",
+        "after",
+        "afterwards",
+        "aged",
+        "ageless",
+        "agent",
+        "aggressively",
+        "aid",
+        "alarm",
+        "alcoholic",
+        "alcoholism",
+        "alert"
+      ]
+    },
+    "octanove": {
+      "sourceEntries": 2076,
+      "matchedInLingua": 1766,
+      "levelAgreement": 1518,
+      "agreementRate": 0.8596,
+      "missingHeadwords": 303,
+      "sampleDisagreements": [
+        {
+          "word": "reluctantly",
+          "pos": "adverb",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "complexity",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "wing",
+          "pos": "noun",
+          "lingua": "B1",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "jurisdiction",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "constraint",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "conform",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "conceive",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "conceivable",
+          "pos": "adjective",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "assertion",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "isolate",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "isolated",
+          "pos": "adjective",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "humble",
+          "pos": "adjective",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "cast",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "tomb",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "formulate",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "endorsement",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "continuity",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "lap",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "coverage",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "expire",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "appliance",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "exert",
+          "pos": "verb",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "elaborate",
+          "pos": "adjective",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "exploit",
+          "pos": "verb",
+          "lingua": "B1",
+          "source": [
+            "C1"
+          ]
+        },
+        {
+          "word": "exploitation",
+          "pos": "noun",
+          "lingua": "B2",
+          "source": [
+            "C1"
+          ]
+        }
+      ],
+      "sampleMissing": [
+        "aboard",
+        "absolute",
+        "additive",
+        "adept",
+        "adorn",
+        "adversely",
+        "ally",
+        "amateur",
+        "anchor",
+        "angle",
+        "annex",
+        "apprentice",
+        "articulate",
+        "attainment",
+        "audit",
+        "automatic",
+        "awe",
+        "bald",
+        "batter",
+        "blight",
+        "blister",
+        "blitz",
+        "bloom",
+        "boast",
+        "bribe",
+        "brief",
+        "brood",
+        "buccaneer",
+        "buffer",
+        "burst",
+        "cascade",
+        "cast",
+        "chart",
+        "charter",
+        "chauffer",
+        "chill",
+        "class",
+        "clutch",
+        "clutter",
+        "commission"
+      ]
+    }
+  }
+}
