@@ -45,6 +45,9 @@ Thumbs.db
 *.iml
 *.swp
 
+# Yerel kaynak PDF'ler / çalışma klasörü (depoya gönderilmez)
+kullan/
+
 # Loglar ve geçici dosyalar
 *.log
 npm-debug.log*
