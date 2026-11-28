@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /**
  * Lingua Multi-Dataset Validator v4
- * Enforces Lingua Dataset Standard v1.0 across ALL 4 split A1–C2 paths:
+ * Enforces Lingua Dataset Standard v1.0 across ALL 5 split A1–C2 paths:
  *   1. public/datasets/vocab/{index,a1..c2}.json
  *   2. public/datasets/grammar/{index,a1..c2}.json
  *   3. public/datasets/speaking/{index,a1..c2}.json
  *   4. public/datasets/mistakes/{index,a1..c2}.json
+ *   5. public/datasets/reading/{index,a1..c2}.json (+ cross-reference checks)
  *
  * Usage:
  *   node scripts/build_and_validate_dataset.mjs
@@ -58,6 +59,71 @@ const info = [];
 const err = (msg) => errors.push(msg);
 const warn = (msg) => warnings.push(msg);
 
+// Mirrors src/core/wordLookup.ts so reading focus words are checked against
+// the exact surface forms the app can resolve at runtime.
+const fold = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('en-US').trim();
+
+const READING_IRREGULAR = {
+  went: 'go', gone: 'go', goes: 'go', going: 'go',
+  came: 'come', saw: 'see', seen: 'see', ate: 'eat', eaten: 'eat',
+  wrote: 'write', written: 'write', took: 'take', taken: 'take',
+  made: 'make', ran: 'run', swam: 'swim', flew: 'fly',
+  bought: 'buy', brought: 'bring', caught: 'catch', taught: 'teach',
+  thought: 'think', said: 'say', told: 'tell', felt: 'feel',
+  found: 'find', gave: 'give', given: 'give', got: 'get', gotten: 'get',
+  had: 'have', has: 'have', was: 'be', were: 'be', is: 'be', are: 'be', am: 'be', been: 'be', being: 'be',
+  did: 'do', does: 'do', done: 'do',
+  children: 'child', men: 'man', women: 'woman', feet: 'foot', teeth: 'tooth', mice: 'mouse', people: 'person',
+  better: 'good', best: 'good', worse: 'bad', worst: 'bad', more: 'much', most: 'much', less: 'little', least: 'little',
+  its: 'it', theirs: 'they', ours: 'we', yours: 'you', himself: 'him', herself: 'her', themselves: 'them',
+};
+
+function hasDoubledFinalConsonant(stem) {
+  if (stem.length < 2) return false;
+  const last = stem.slice(-1);
+  return last === stem.slice(-2, -1) && /[^aeiou]/.test(last);
+}
+
+function naiveLemmas(token) {
+  const out = [];
+  if (token.length > 4 && token.endsWith('ies')) out.push(`${token.slice(0, -3)}y`);
+  if (token.length > 3 && token.endsWith('es')) out.push(token.slice(0, -2), token.slice(0, -1));
+  if (token.length > 2 && token.endsWith('s')) out.push(token.slice(0, -1));
+  if (token.length > 4 && token.endsWith('ing')) {
+    const stem = token.slice(0, -3);
+    out.push(stem, `${stem}e`);
+    if (hasDoubledFinalConsonant(stem)) out.push(stem.slice(0, -1));
+  }
+  if (token.length > 4 && token.endsWith('ed')) {
+    const stem = token.slice(0, -2);
+    out.push(stem, `${stem}e`);
+    if (hasDoubledFinalConsonant(stem)) out.push(stem.slice(0, -1));
+  }
+  if (token.length > 5 && token.endsWith('ly')) out.push(token.slice(0, -2));
+  return out;
+}
+
+const vocabSurfaceForms = new Set();
+function addVocabForm(form) {
+  if (typeof form !== 'string') return;
+  const key = fold(form);
+  if (key) vocabSurfaceForms.add(key);
+}
+
+function resolveFocusWord(raw) {
+  const token = fold(raw).replace(/[’']s$/, '');
+  if (!token || !/^[a-z]+$/.test(token)) return false;
+  if (vocabSurfaceForms.has(token)) return true;
+  const irregular = READING_IRREGULAR[token];
+  if (irregular && vocabSurfaceForms.has(irregular)) return true;
+  for (const lemma of naiveLemmas(token)) {
+    if (vocabSurfaceForms.has(lemma)) return true;
+    const mapped = READING_IRREGULAR[lemma];
+    if (mapped && vocabSurfaceForms.has(mapped)) return true;
+  }
+  return false;
+}
+
 function readJson(relPath) {
   const full = join(datasetsDir, relPath);
   if (!existsSync(full)) {
@@ -74,6 +140,9 @@ function readJson(relPath) {
 
 // ── 1. Validate Vocabulary (vocab/index.json + vocab/a1..c2.json) ────────────
 const vocabIndex = readJson('vocab/index.json');
+if (!vocabIndex?.id || !Number.isFinite(vocabIndex?.version)) {
+  err('vocab/index.json: "id" and numeric "version" are required for pack installation');
+}
 const seenWordKeys = new Map();
 const seenWordIds = new Set();
 const vocabLevelCounts = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
@@ -97,6 +166,16 @@ for (const lk of LEVEL_KEYS) {
     if (!w.id || typeof w.id !== 'string') err(`${loc}: missing "id"`);
     else if (seenWordIds.has(w.id)) err(`${loc}: duplicate id "${w.id}"`);
     else seenWordIds.add(w.id);
+
+    addVocabForm(w.word);
+    const g = w.grammar ?? {};
+    for (const form of [
+      g.verb?.base, g.verb?.thirdPerson, g.verb?.pastSimple, g.verb?.pastParticiple, g.verb?.gerund,
+      g.noun?.plural, g.adjective?.comparative, g.adjective?.superlative,
+    ]) addVocabForm(form);
+    for (const rel of w.relatedWords ?? []) {
+      if (fold(rel) === fold(w.word)) addVocabForm(rel);
+    }
 
     if (!w.word || typeof w.word !== 'string') err(`${loc}: missing "word"`);
     else {
@@ -396,6 +475,7 @@ for (const lk of LEVEL_KEYS) {
 // ── 5. Validate Reading (reading/index.json + reading/a1..c2.json) ──────────
 readJson('reading/index.json');
 const seenReadingIds = new Set();
+const pendingNextReads = [];
 const readingLevelCounts = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
 
 for (const lk of LEVEL_KEYS) {
@@ -420,7 +500,17 @@ for (const lk of LEVEL_KEYS) {
       err(`${loc}: translations must have one entry per paragraph`);
     }
     if (!Array.isArray(tx.focusWords) || tx.focusWords.length === 0) err(`${loc}: focusWords must be non-empty`);
+    for (const fw of tx.focusWords ?? []) {
+      if (!resolveFocusWord(fw)) err(`${loc}: focusWord "${fw}" cannot be resolved to any vocabulary word`);
+    }
     if (!Array.isArray(tx.focusGrammar)) err(`${loc}: focusGrammar must be an array`);
+    for (const gid of tx.focusGrammar ?? []) {
+      if (!seenGrammarIds.has(gid)) err(`${loc}: focusGrammar "${gid}" does not exist in grammar dataset`);
+    }
+    const levelIndex = LEVELS.indexOf(tx.level);
+    if (levelIndex >= 0 && levelIndex < LEVELS.length - 1) {
+      pendingNextReads.push({ loc, nextId: `read-${LEVELS[levelIndex + 1].toLowerCase()}-01` });
+    }
     if (!Array.isArray(tx.questions) || tx.questions.length < 2) {
       err(`${loc}: questions must have >= 2 items`);
     } else {
@@ -434,6 +524,10 @@ for (const lk of LEVEL_KEYS) {
       });
     }
   });
+}
+
+for (const { loc, nextId } of pendingNextReads) {
+  if (!seenReadingIds.has(nextId)) err(`${loc}: next-level text "${nextId}" does not exist`);
 }
 
 // ── Summary & Volume Warnings ────────────────────────────────────────────────

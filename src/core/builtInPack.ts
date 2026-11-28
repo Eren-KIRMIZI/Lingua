@@ -5,7 +5,12 @@ import type {
   WordFamilyMeta, WordGrammar, WordMeaning, WordUsageNotes,
 } from './types';
 
-export const CORE_PACK_ID = 'lingua-en-core-v17';
+const CORE_PACK_ID_PREFIX = 'lingua-en-core-v';
+
+/** Derives the install key from the dataset index so pack id and version never drift. */
+export function corePackId(id: string, version: number): string {
+  return `${id}-v${version}`;
+}
 
 interface RawPackWord {
   id: string;
@@ -54,12 +59,11 @@ let inFlight: Promise<number> | null = null;
 
 /**
  * Loads the built-in English CEFR A1-C2 core pack from split level files
- * (`/datasets/vocab/index.json` + `a1.json`..`c2.json`) once per pack version
- * and merges safely without overwriting user SRS progress.
+ * (`/datasets/vocab/index.json` + `a1.json`..`c2.json`) once per index-derived
+ * pack version and merges safely without overwriting user SRS progress.
  */
 export function ensureBuiltInPackLoaded(): Promise<number> {
-  const { installedPacks, installBuiltInPack } = useStore.getState();
-  if (installedPacks.includes(CORE_PACK_ID)) return Promise.resolve(0);
+  const { installBuiltInPack } = useStore.getState();
   if (inFlight) return inFlight;
 
   inFlight = (async () => {
@@ -67,6 +71,9 @@ export function ensureBuiltInPackLoaded(): Promise<number> {
       const idxRes = await fetch('/datasets/vocab/index.json');
       if (!idxRes.ok) return 0;
       const index = (await idxRes.json()) as RawVocabIndex;
+      if (!index.id || !Number.isFinite(index.version)) return 0;
+      const packId = corePackId(index.id, index.version);
+      if (useStore.getState().installedPacks.includes(packId)) return 0;
       const levelKeys = Array.isArray(index.levels) && index.levels.length > 0
         ? index.levels
         : ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
@@ -123,7 +130,10 @@ export function ensureBuiltInPackLoaded(): Promise<number> {
         createdAt: baseTime - idx * 60_000,
       }));
 
-      return installBuiltInPack(CORE_PACK_ID, words, collections);
+      const retireIds = useStore.getState().installedPacks.filter(
+        (id) => id.startsWith(CORE_PACK_ID_PREFIX) && id !== packId,
+      );
+      return installBuiltInPack(packId, words, collections, retireIds);
     } catch {
       return 0;
     } finally {

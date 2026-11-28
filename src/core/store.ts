@@ -150,7 +150,7 @@ interface AppState {
   updateSettings: (patch: Partial<Settings>) => void;
   seedSample: () => void;
   removeSample: () => void;
-  installBuiltInPack: (packId: string, packWords: Word[], packCollections: Collection[]) => number;
+  installBuiltInPack: (packId: string, packWords: Word[], packCollections: Collection[], retirePackIds?: string[]) => number;
   resetAll: () => void;
   exportBackup: () => BackupFile;
   importBackup: (b: BackupFile, mode: 'merge' | 'replace') => number;
@@ -401,7 +401,7 @@ export const useStore = create<AppState>()(
         });
       },
 
-      installBuiltInPack: (packId, packWords, packCollections) => {
+      installBuiltInPack: (packId, packWords, packCollections, retirePackIds = []) => {
         const s = get();
         if (s.installedPacks.includes(packId)) return 0;
 
@@ -473,7 +473,7 @@ export const useStore = create<AppState>()(
         set({
           words: [...updatedWords, ...toAdd],
           collections: nextCols,
-          installedPacks: [...s.installedPacks, packId],
+          installedPacks: [...new Set([...s.installedPacks.filter((id) => !retirePackIds.includes(id)), packId])],
         });
         return toAdd.length;
       },

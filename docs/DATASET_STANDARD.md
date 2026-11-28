@@ -223,7 +223,7 @@ Her `MistakeEntry`:
 ```bash
 node scripts/build_and_validate_dataset.mjs
 ```
-Tüm 5 modülü (`vocab`, `grammar`, `speaking`, `reading`, `mistakes`) A1–C2 bazında tek komutta doğrular ve `data/validation-report.json` çıktısını üretir.
+Tüm 5 modülü (`vocab`, `grammar`, `speaking`, `reading`, `mistakes`) A1–C2 bazında tek komutta doğrular ve `data/validation-report.json` çıktısını üretir. Reading için ayrıca `focusWords` değerlerinin vocab üzerinden çözülebilirliğini, `focusGrammar` kimliklerinin grammar veri setinde varlığını ve bir sonraki seviye metninin (`read-<level>-01`) mevcudiyetini denetler.
 
 ---
 

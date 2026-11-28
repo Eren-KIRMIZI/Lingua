@@ -56,22 +56,26 @@ export function buildLookupIndex(words: VocabularyWord[]): LookupIndex {
   return index;
 }
 
+function hasDoubledFinalConsonant(stem: string): boolean {
+  if (stem.length < 2) return false;
+  const last = stem.slice(-1);
+  return last === stem.slice(-2, -1) && /[^aeiou]/.test(last);
+}
+
 function naiveLemmas(token: string): string[] {
   const out: string[] = [];
   if (token.length > 4 && token.endsWith('ies')) out.push(`${token.slice(0, -3)}y`);
   if (token.length > 3 && token.endsWith('es')) out.push(token.slice(0, -2), token.slice(0, -1));
   if (token.length > 2 && token.endsWith('s')) out.push(token.slice(0, -1));
   if (token.length > 4 && token.endsWith('ing')) {
-    out.push(token.slice(0, -3), `${token.slice(0, -3)}e`);
     const stem = token.slice(0, -3);
-    if (/[^aeiou]/.test(stem.slice(-2, -1)) && /[bcdfghjklmnpqrstvwxz]/.test(stem.slice(-1)) && stem.slice(-1) === stem.slice(-2)) {
-      out.push(stem.slice(0, -1));
-    }
+    out.push(stem, `${stem}e`);
+    if (hasDoubledFinalConsonant(stem)) out.push(stem.slice(0, -1));
   }
   if (token.length > 4 && token.endsWith('ed')) {
-    out.push(token.slice(0, -2), `${token.slice(0, -2)}e`);
     const stem = token.slice(0, -2);
-    if (stem.length > 2 && stem.slice(-1) === stem.slice(-2)) out.push(stem.slice(0, -1));
+    out.push(stem, `${stem}e`);
+    if (hasDoubledFinalConsonant(stem)) out.push(stem.slice(0, -1));
   }
   if (token.length > 5 && token.endsWith('ly')) out.push(token.slice(0, -2));
   return out;
