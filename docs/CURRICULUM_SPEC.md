@@ -5,10 +5,10 @@
 > **C1 5.200 / C2 7.500**; (3) grammar + speaking'deki **312 hedef alanı**
 > doldurulur. Uygulama tamamlandı; aşağıdaki P0–P3 kapandı.
 > (4) Araştırma temelli denetim sonrası grammar **48 → 73**, speaking
-> **30 → 45** çıkarıldı. (5) Dengeli turda A1–C1 için 250 özgün phrase,
-> her seviyeye 2 grammar + 2 speaking dersi eklendi: grammar **85**, speaking
-> **57**, kelime yolu **21.845**, ham kelime **28.823**. CEFR etiketleri sabit,
-> C2'ye yeni kelime eklenmedi. Dayanak ve kaynaklar:
+> **30 → 45** çıkarıldı. (5) İki dengeli turda A1–C1 için 500 özgün phrase,
+> her seviyeye tur başına 2 grammar + 2 speaking dersi eklendi: grammar **97**,
+> speaking **69**, kelime yolu **22.095**, ham kelime **29.073**. CEFR etiketleri
+> sabit, C2'ye yeni kelime eklenmedi. Dayanak ve kaynaklar:
 > [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md).
 
 ## 1. Neden gerekiyor?
@@ -38,7 +38,7 @@ bağlantılı değil (0 referans); tümü koleksiyonlarda geçiyor (76.074 refer
    en fazla **1,6** olur (şu an 9,36).
 2. **Etiket kırılması yok.** Mevcut CEFR etiketleri otomatik değiştirilmez.
    Değişiklik yalnızca gerekçeli, insan onaylı bir listeyle yapılır.
-3. **Kelime silinmez.** 28.573 kimlik koleksiyon, SRS ve yedek anahtarıdır.
+3. **Kelime silinmez.** 28.573 başlangıç kimliği koleksiyon, SRS ve yedek anahtarıdır.
    Dengesizlik veriyi kırparak değil, **müfredat yolu** (curriculum path) ile
    çözülür; kalan kelimeler arşivde aranabilir durumda kalır.
 4. **Hedef alanı zorunlu.** Her grammar/speaking dersinde 4 alan dolu olur;
@@ -50,20 +50,20 @@ bağlantılı değil (0 referans); tümü koleksiyonlarda geçiyor (76.074 refer
 ## 3. Kelime hedef tablosu (öneri)
 
 "Hedef", öğrencinin müfredat yolunda gördüğü kelime sayısıdır. Dengeli tur
-sonrası ham veri **28.823**'tür (250 yeni phrase); hedefler aşağıdadır.
+sonrası ham veri **29.073**'tür (iki turda 500 yeni phrase); hedefler aşağıdadır.
 
 | Seviye | Ham veri | Hedef | Kabul aralığı | Delta | Not |
 |---|---:|---:|---:|---:|---|
-| A1 | 1.147 | 1.147 | 1.000–1.200 | +50 | 2-kelimeli özgün phrase |
-| A2 | 1.688 | 1.688 | 1.500–1.800 | +50 | 2-kelimeli özgün phrase |
-| B1 | 2.921 | 2.921 | 2.700–3.200 | +50 | 2-kelimeli özgün phrase |
-| B2 | 3.339 | 3.339 | 3.100–3.600 | +50 | 2-kelimeli özgün phrase |
-| **C1** | **1.950** | **5.250** | 4.800–5.600 | **+50 +3.300** | Phrase + C2 `r4` havuzu |
+| A1 | 1.197 | 1.197 | 1.000–1.200 | +100 | 2-kelimeli özgün phrase |
+| A2 | 1.738 | 1.738 | 1.500–1.800 | +100 | 2-kelimeli özgün phrase |
+| B1 | 2.971 | 2.971 | 2.700–3.200 | +100 | 2-kelimeli özgün phrase |
+| B2 | 3.389 | 3.389 | 3.100–3.600 | +100 | 2-kelimeli özgün phrase |
+| **C1** | **2.000** | **5.300** | 4.800–5.600 | **+100 +3.300** | Phrase + C2 `r4` havuzu |
 | **C2** | **17.778** | **7.500** | 7.000–8.000 | **0** | Yeni C2 etiketli kelime yok |
-| **Toplam** | 28.823 | **21.845** | — | +250 / −6.978 | Arşiv = 6.978 kelime |
+| **Toplam** | 29.073 | **22.095** | — | +500 / −6.978 | Arşiv = 6.978 kelime |
 
-Sonuç: B1 → B2 → C1 → C2 = 2.921 → 3.339 → 5.250 → 7.500. C2 hâlâ en
-büyük seviye ama C1'in yalnızca **1,429 katı**; artış eğrisi korunur.
+Sonuç: B1 → B2 → C1 → C2 = 2.971 → 3.389 → 5.300 → 7.500. C2 hâlâ en
+büyük seviye ama C1'in yalnızca **1,415 katı**; artış eğrisi korunur.
 
 **C1 havuzu:** 13.367 `en-r4-*` girdisinden `top10k`/`top5k`/`academic`/
 `work`/`tech` ölçütleriyle seçilecek ~3.300'lük liste önce bir inceleme CSV'si
@@ -73,21 +73,22 @@ olarak üretilir; onay olmadan etiket veya koleksiyon değişmez.
 
 | Seviye | Grammar (mevcut → hedef) | Speaking (mevcut → hedef) | Reading (mevcut → hedef) | Mistakes (mevcut → hedef) |
 |---|---:|---:|---:|---:|
-| A1 | 8 → 10 | 5 → 6 | 2 → 4 | 10 → 10 |
-| A2 | 10 → 12 | 6 → 8 | 2 → 4 | 12 → 12 |
-| B1 | 10 → 14 | 6 → 9 | 2 → 5 | 12 → 13 |
-| B2 | 10 → 15 | 6 → 9 | 2 → 5 | 10 → 12 |
-| C1 | 6 → 12 | 4 → 7 | 2 → 5 | 8 → 10 |
-| C2 | 4 → 10 | 3 → 6 | 2 → 4 | 6 → 8 |
-| **Toplam** | **48 → 73** | **30 → 45** | **12 → 27** | **58 → 65** |
+| A1 | 8 → 14 | 5 → 10 | 2 → 4 | 10 → 10 |
+| A2 | 10 → 16 | 6 → 12 | 2 → 4 | 12 → 12 |
+| B1 | 10 → 18 | 6 → 13 | 2 → 5 | 12 → 13 |
+| B2 | 10 → 19 | 6 → 13 | 2 → 5 | 10 → 12 |
+| C1 | 6 → 16 | 4 → 11 | 2 → 5 | 8 → 10 |
+| C2 | 4 → 14 | 3 → 10 | 2 → 4 | 6 → 8 |
+| **Toplam** | **48 → 97** | **30 → 69** | **12 → 27** | **58 → 65** |
 
 İleri seviyelerde yeni kural sayısı artsa da önceki seviyelerin tekrarı
 (spiral tekrar) müfredatın parçası sayılır; hedef alanlar bu bağı tarif eder.
 
-Dengeli tur (P5c) her seviyeye +2 grammar ve +2 speaking dersi ekledi; nihai
-sayılar: grammar **12 / 14 / 16 / 17 / 14 / 12 = 85**, speaking
-**8 / 10 / 11 / 11 / 9 / 8 = 57** (A1 → C2). Yeni ders kimlikleri `gram2-*`
-ve `spk2-*` önekini taşır; mevcut derslerin içeriği değişmedi.
+Dengeli turlar (P5c, P6) her seviyeye tur başına +2 grammar ve +2 speaking
+dersi ekledi; nihai sayılar: grammar **14 / 16 / 18 / 19 / 16 / 14 = 97**,
+speaking **10 / 12 / 13 / 13 / 11 / 10 = 69** (A1 → C2). Yeni ders kimlikleri
+`gram2-*`, `gram3-*`, `spk2-*` ve `spk3-*` önekini taşır; mevcut derslerin
+içeriği değişmedi.
 
 ### Zorunlu hedef alanları (grammar + speaking)
 
@@ -156,3 +157,8 @@ sonra tüm modül sayıları hedeflere ulaştı: `validate_curriculum` **0 hata,
     ham veri 28.823, grammar 85, speaking 57, hedef alan 568/568.
     `validate_curriculum` 0 hata / 0 uyarı; C2 etiketleri ve mevcut ders
     metinleri değişmedi.
+11. P6: ikinci dengeli tur; A1–C1 için 50'şer özgün phrase (`en-r7-*`),
+    her seviyede 2 grammar (`gram3-*`) + 2 speaking (`spk3-*`) dersi eklendi.
+    Kelime yolu 22.095, ham veri 29.073, grammar 97, speaking 69,
+    hedef alan 664/664; `validate_curriculum` 0 hata / 0 uyarı. C2 etiketleri
+    ve mevcut ders metinleri değişmedi; APK güncellenmedi.

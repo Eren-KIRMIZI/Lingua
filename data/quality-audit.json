@@ -1,5 +1,5 @@
 {
-  "totalEntries": 28823,
+  "totalEntries": 29073,
   "sourceSummary": {
     "en-r4": 13379,
     "en-r1": 3354,
@@ -18,10 +18,15 @@
     "en-r2b": 204,
     "en-core": 180,
     "en-r6-a1": 50,
+    "en-r7-a1": 50,
     "en-r6-a2": 50,
+    "en-r7-a2": 50,
     "en-r6-b1": 50,
+    "en-r7-b1": 50,
     "en-r6-b2": 50,
+    "en-r7-b2": 50,
     "en-r6-c1": 50,
+    "en-r7-c1": 50,
     "en-a2-ex": 17
   },
   "summary": {

@@ -1408,6 +1408,176 @@
       "learningObjectiveEn": "Express cause and contrast with noun- and clause-based connectors.",
       "communicativeFunctionTr": "Bir sonucun nedenini veya istisnasını açıklama.",
       "communicativeFunctionEn": "Explain causes and exceptions in written and spoken reasoning."
+    },
+    {
+      "id": "gram3-negative-inversion-b2",
+      "category": "complexStructures",
+      "level": "B2",
+      "title": "Negative Inversion with Never, Rarely, Seldom",
+      "titleTr": "Olumsuz Zarflarla Devrik Cümle",
+      "summaryTr": "Never, rarely ve seldom gibi olumsuz zarflar cümle başına gelince yardımcı fiil özneye geçer.",
+      "formula": "Never/Rarely/Seldom + auxiliary + subject + base | Not only + auxiliary + subject ...",
+      "rulesTr": [
+        "A negative adverbial at the front triggers subject-auxiliary inversion.",
+        "If there is no auxiliary, use do, does or did before the subject.",
+        "Not only at the front also causes inversion in the first clause.",
+        "The main verb stays after the subject in its base form."
+      ],
+      "examples": [
+        {
+          "en": "Never have I seen such a clear answer.",
+          "tr": "Bu kadar açık bir cevabı hiç görmedim.",
+          "highlight": "Never have I seen",
+          "explanationTr": "Never başta olduğu için have özneye geçti."
+        },
+        {
+          "en": "Rarely does he arrive late.",
+          "tr": "Nadiren geç gelir.",
+          "highlight": "Rarely does he",
+          "explanationTr": "Yardımcı fiil does öznden önce geldi."
+        },
+        {
+          "en": "Not only did she finish early, but she also helped us.",
+          "tr": "Sadece erken bitirmekle kalmadı, ayrıca bize yardım etti.",
+          "highlight": "Not only did she",
+          "explanationTr": "Not only başta olduğu için did özneye geçti."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Never I have seen such a clear answer.",
+          "right": "Never have I seen such a clear answer.",
+          "whyTr": "Olumsuz zarf başta ise yardımcı fiil özneye geçer."
+        },
+        {
+          "wrong": "Rarely he arrives late.",
+          "right": "Rarely does he arrive late.",
+          "whyTr": "Yardımcı fiil olmadığı için does eklenir."
+        },
+        {
+          "wrong": "Not only she finished early, but she also helped us.",
+          "right": "Not only did she finish early, but she also helped us.",
+          "whyTr": "Not only sonrası devrik sıra gerekir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "time",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct inverted form.",
+          "options": [
+            "Rarely he complains.",
+            "Rarely does he complain.",
+            "Rarely he does complain.",
+            "Rarely did he complains."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Rarely başta ise does öznden önce gelir."
+        },
+        {
+          "prompt": "Which sentence starts with negative inversion?",
+          "options": [
+            "Never have I heard that.",
+            "I have never heard that.",
+            "I never heard that.",
+            "Have I never heard that?"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Never cümle başında ve have özneye geçmiş."
+        }
+      ],
+      "learningObjectiveTr": "Olumsuz zarflarla vurgulu ve doğru devrik cümleler kurabilir.",
+      "learningObjectiveEn": "Use negative inversion for emphasis in formal English.",
+      "communicativeFunctionTr": "Yazıda ve sunumda güçlü bir vurgu yaratmak.",
+      "communicativeFunctionEn": "Add emphasis with fronted negative adverbials."
+    },
+    {
+      "id": "gram3-formal-prepositions-b2",
+      "category": "prepositions",
+      "level": "B2",
+      "title": "Formal Prepositional Phrases in Argument",
+      "titleTr": "Tartışmada Resmî Edat Öbekleri",
+      "summaryTr": "Resmî yazı ve tartışmalarda kapsam, yöntem ve destek bildirmek için edat öbekleri kullanılır.",
+      "formula": "in terms of + noun | with regard to + noun | by means of + noun | in favour of + noun",
+      "rulesTr": [
+        "In terms of sets the aspect or measure being discussed.",
+        "With regard to introduces the topic a sentence addresses.",
+        "By means of explains the method or tool used.",
+        "In favour of shows support; in opposition to shows opposition."
+      ],
+      "examples": [
+        {
+          "en": "In terms of cost, the option is reasonable.",
+          "tr": "Maliyet açısından bu seçenek makul.",
+          "highlight": "In terms of cost",
+          "explanationTr": "Değerlendirme ölçütünü belirtir."
+        },
+        {
+          "en": "With regard to your question, I will send a note.",
+          "tr": "Sorunuzla ilgili olarak bir not göndereceğim.",
+          "highlight": "With regard to your question",
+          "explanationTr": "Konuyu resmî biçimde tanıtır."
+        },
+        {
+          "en": "The team checked the result by means of a short survey.",
+          "tr": "Ekip sonucu kısa bir anketle kontrol etti.",
+          "highlight": "by means of a short survey",
+          "explanationTr": "Kullanılan yöntemi bildirir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "In term of cost, the option is reasonable.",
+          "right": "In terms of cost, the option is reasonable.",
+          "whyTr": "Doğru biçim in terms of’tur."
+        },
+        {
+          "wrong": "With regard to of your question, I will send a note.",
+          "right": "With regard to your question, I will send a note.",
+          "whyTr": "With regard to sonrasında of kullanılmaz."
+        },
+        {
+          "wrong": "They decided in favour for the plan.",
+          "right": "They decided in favour of the plan.",
+          "whyTr": "Doğru edat in favour of’tur."
+        }
+      ],
+      "wordConnections": [
+        "question",
+        "result",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase introduces the aspect being discussed?",
+          "options": [
+            "by means of",
+            "in terms of",
+            "in favour of",
+            "with regard to"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "In terms of değerlendirme açısını belirtir."
+        },
+        {
+          "prompt": "Choose the correct method phrase.",
+          "options": [
+            "by mean of a test",
+            "by means of a test",
+            "by means for a test",
+            "by means to a test"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Doğru öbek by means of’tur."
+        }
+      ],
+      "learningObjectiveTr": "Resmî edat öbekleriyle kapsam, yöntem ve tutum bildirebilir.",
+      "learningObjectiveEn": "Use formal prepositional phrases to frame arguments.",
+      "communicativeFunctionTr": "Bir değerlendirmeyi ölçüt ve yöntemle birlikte sunmak.",
+      "communicativeFunctionEn": "Frame claims with precise formal prepositions."
     }
   ]
 }

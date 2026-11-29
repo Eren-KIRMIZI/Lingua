@@ -1003,6 +1003,176 @@
       "learningObjectiveEn": "Use correlative structures for balanced and precise emphasis.",
       "communicativeFunctionTr": "İki seçeneği veya iki paydaşı aynı cümlede tartma.",
       "communicativeFunctionEn": "Weigh alternatives and stakeholders with balanced phrasing."
+    },
+    {
+      "id": "gram3-secondary-predication-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Secondary Predication & Resultative Constructions",
+      "titleTr": "İkincil Yüklem ve Sonuç Yapıları",
+      "summaryTr": "Bir öznenin veya nesnenin eylem sırasındaki durumunu ikinci bir öğeyle bildirmek mümkündür.",
+      "formula": "verb + object + adjective/noun | arrive/leave + adjective | with + noun + adjective/participle",
+      "rulesTr": [
+        "Resultative complements describe the state produced by the action: paint the wall white.",
+        "Depictive complements describe the state at the time of the action: arrive tired.",
+        "With + noun + participle gives a compact background clause.",
+        "The complement describes the subject or object, not the verb."
+      ],
+      "examples": [
+        {
+          "en": "They painted the meeting room blue.",
+          "tr": "Toplantı odasını maviye boyadılar.",
+          "highlight": "the meeting room blue",
+          "explanationTr": "Blue nesnenin yeni durumunu bildirir."
+        },
+        {
+          "en": "She arrived exhausted after the long flight.",
+          "tr": "Uzun uçuştan sonra yorgun geldi.",
+          "highlight": "arrived exhausted",
+          "explanationTr": "Exhausted öznenin o anki durumunu verir."
+        },
+        {
+          "en": "With the issue resolved, the meeting ended early.",
+          "tr": "Sorun çözülünce toplantı erken bitti.",
+          "highlight": "With the issue resolved",
+          "explanationTr": "Arka plan koşulu özlü biçimde verilmiş."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "They painted the room bluely.",
+          "right": "They painted the room blue.",
+          "whyTr": "Sonuç durumunu sıfat bildirir; -ly kullanılmaz."
+        },
+        {
+          "wrong": "He arrived exhaustedly.",
+          "right": "He arrived exhausted.",
+          "whyTr": "Öznenin durumunu sıfat verir."
+        },
+        {
+          "wrong": "With the issue resolving, the meeting ended early.",
+          "right": "With the issue resolved, the meeting ended early.",
+          "whyTr": "Tamamlanmış sonuç için resolved gerekir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "problem",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which word is a resultative complement?",
+          "options": [
+            "The team painted the wall white.",
+            "The team painted the wall quickly.",
+            "The team painted the wall again.",
+            "The team painted the wall yesterday."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "White boyama sonucunda oluşan durumu bildirir."
+        },
+        {
+          "prompt": "Choose the correct depictive form.",
+          "options": [
+            "She arrived exhausting.",
+            "She arrived exhausted.",
+            "She arrived exhaustedly.",
+            "She arrived to exhaust."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Öznenin durumunu exhausted sıfatı verir."
+        }
+      ],
+      "learningObjectiveTr": "İkincil yüklem yapılarıyla durumu ve sonucu özlü biçimde ifade edebilir.",
+      "learningObjectiveEn": "Use resultative and depictive complements precisely.",
+      "communicativeFunctionTr": "Bir eylemin sonucunu kısa ve kesin anlatmak.",
+      "communicativeFunctionEn": "Compress state and result information in advanced prose."
+    },
+    {
+      "id": "gram3-focus-particles-c2",
+      "category": "adjectivesAdverbs",
+      "level": "C2",
+      "title": "Focus Particles and Presupposition",
+      "titleTr": "Odak Zarfları ve Önkabul",
+      "summaryTr": "Only, even, just, still ve already gibi odak zarfları hangi bilginin yeni, beklenmedik veya süregeldiğini gösterir.",
+      "formula": "only + focused element | even + noun/verb | still/already + verb phrase | just + focused element",
+      "rulesTr": [
+        "Only changes meaning depending on its position: Only she called vs She only called.",
+        "Even marks something unexpected or extreme within a scale.",
+        "Still shows continuation; already shows completion earlier than expected.",
+        "Just can mean only or very recently; context decides the reading."
+      ],
+      "examples": [
+        {
+          "en": "Only the director approved the change.",
+          "tr": "Yalnızca müdür değişikliği onayladı.",
+          "highlight": "Only the director",
+          "explanationTr": "Only özneyi odaklar."
+        },
+        {
+          "en": "Even the revised figure was challenged.",
+          "tr": "Revize edilmiş rakam bile tartışıldı.",
+          "highlight": "Even the revised figure",
+          "explanationTr": "Beklenmedik bir öğeyi vurgular."
+        },
+        {
+          "en": "The team had already finished when we arrived.",
+          "tr": "Biz geldiğimizde ekip çoktan bitirmişti.",
+          "highlight": "had already finished",
+          "explanationTr": "Beklenenden önce tamamlanma bildirir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The director only approved the change.",
+          "right": "Only the director approved the change.",
+          "whyTr": "Yalnızca müdürü vurgulamak için only öznenin önüne gelir."
+        },
+        {
+          "wrong": "Even also the revised figure was challenged.",
+          "right": "Even the revised figure was challenged.",
+          "whyTr": "Even ile also birlikte kullanılmaz."
+        },
+        {
+          "wrong": "The team has still finished.",
+          "right": "The team has already finished.",
+          "whyTr": "Tamamlanma için already gerekir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "time",
+        "question"
+      ],
+      "quiz": [
+        {
+          "prompt": "Where should only go to focus on the subject?",
+          "options": [
+            "Only she called the meeting.",
+            "She only called the meeting.",
+            "She called only the meeting yesterday.",
+            "She called the meeting only."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Only öznenin önüne gelirse özneyi odaklar."
+        },
+        {
+          "prompt": "Which particle shows earlier-than-expected completion?",
+          "options": [
+            "still",
+            "already",
+            "even",
+            "just"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Already beklenenden önce bitiş bildirir."
+        }
+      ],
+      "learningObjectiveTr": "Odak zarflarının anlam ve vurgu farkını ayırt edebilir.",
+      "learningObjectiveEn": "Use focus particles to control emphasis and presupposition.",
+      "communicativeFunctionTr": "Bir bilginin beklenmedik veya sınırlı olduğunu göstermek.",
+      "communicativeFunctionEn": "Manage emphasis and scope in sophisticated argument."
     }
   ]
 }

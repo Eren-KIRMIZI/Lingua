@@ -31,10 +31,10 @@ const OBJECTIVE_FIELDS = [
   'learningObjectiveTr', 'learningObjectiveEn',
   'communicativeFunctionTr', 'communicativeFunctionEn',
 ];
-// [target, tolerance] — warnings only until the extra lessons are authored.
+// [target, tolerance] — P6 adds a second balanced +2 per level round.
 const LESSON_TARGETS = {
-  grammar: { A1: [10, 2], A2: [12, 2], B1: [14, 2], B2: [15, 2], C1: [12, 2], C2: [10, 2] },
-  speaking: { A1: [6, 2], A2: [8, 2], B1: [9, 2], B2: [9, 2], C1: [7, 2], C2: [6, 2] },
+  grammar: { A1: [14, 2], A2: [16, 2], B1: [18, 2], B2: [19, 2], C1: [16, 2], C2: [14, 2] },
+  speaking: { A1: [10, 2], A2: [12, 2], B1: [13, 2], B2: [13, 2], C1: [11, 2], C2: [10, 2] },
   reading: { A1: [4, 1], A2: [4, 1], B1: [5, 1], B2: [5, 1], C1: [5, 1], C2: [4, 1] },
   mistakes: { A1: [10, 1], A2: [12, 1], B1: [13, 1], B2: [12, 1], C1: [10, 1], C2: [8, 1] },
 };

@@ -1048,6 +1048,196 @@
       "learningObjectiveEn": "Narrate a past experience with clear sequencing.",
       "communicativeFunctionTr": "Kişisel bir deneyimi akıcı biçimde paylaşmak.",
       "communicativeFunctionEn": "Tell a coherent story using sequence markers."
+    },
+    {
+      "id": "spk3-apology-b1",
+      "category": "interactionStrategies",
+      "level": "B1",
+      "title": "Apologising and Offering a Fix",
+      "titleTr": "Özür Dileme ve Çözüm Önerme",
+      "contextTr": "Bir hatayı kabul etme, sorumluluk alma ve somut bir çözüm sunma.",
+      "keyPhrases": [
+        {
+          "en": "I am sorry, I made a mistake.",
+          "tr": "Özür dilerim, bir hata yaptım.",
+          "phonetic": "/aɪ æm ˈsɒri, aɪ meɪd ə mɪˈsteɪk/",
+          "register": "daily",
+          "tipTr": "Özrü hemen ve açık söyleyin."
+        },
+        {
+          "en": "That was my fault.",
+          "tr": "Bu benim hatamdı.",
+          "phonetic": "/ðæt wəz maɪ fɔːlt/",
+          "register": "daily",
+          "tipTr": "Sorumluluğu üstlenmenin net yolu."
+        },
+        {
+          "en": "I can send the correct version today.",
+          "tr": "Doğru sürümü bugün gönderebilirim.",
+          "phonetic": "/aɪ kæn send ðə kəˈrekt ˈvɜːʃən təˈdeɪ/",
+          "register": "formal",
+          "tipTr": "Çözümü somut bir tarihle verin."
+        },
+        {
+          "en": "Thanks for your patience.",
+          "tr": "Sabrınız için teşekkürler.",
+          "phonetic": "/θæŋks fɔː jɔː ˈpeɪʃəns/",
+          "register": "formal",
+          "tipTr": "Özrü nazikçe kapatır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I am sorry, I sent the old file by mistake.",
+          "tr": "Özür dilerim, yanlışlıkla eski dosyayı gönderdim.",
+          "noteTr": "Hatayı adlandırın, genel özürle yetinmeyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is okay, but we need the new figures.",
+          "tr": "Sorun değil, ama yeni rakamlara ihtiyacımız var.",
+          "noteTr": "Karşı taraf ihtiyacını söyleyebilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "That was my fault. I can send the correct version today.",
+          "tr": "Bu benim hatamdı. Doğru sürümü bugün gönderebilirim.",
+          "noteTr": "Sorumluluk ve çözüm birlikte gelir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Thank you. Please confirm when it is sent.",
+          "tr": "Teşekkürler. Gönderildiğinde doğrulayın lütfen.",
+          "noteTr": "Takip isteği normaldir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "fault — hata, suç",
+        "ipa": "/fɔːlt/",
+        "tipTr": "/ɔː/ sesini uzatın; /l/ ünlüden önce gelir.",
+        "words": [
+          "mistake",
+          "fault",
+          "version",
+          "patience"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yanlış dosya gönderdiğinde nasıl özür dilersin?",
+          "sampleAnswerEn": "I am sorry, I sent the wrong file. I can send the correct one today.",
+          "sampleAnswerTr": "Özür dilerim, yanlış dosyayı gönderdim. Doğrusunu bugün gönderebilirim."
+        },
+        {
+          "promptTr": "Sorumluluğu nasıl üstlenirsin?",
+          "sampleAnswerEn": "That was my fault, and I will fix it.",
+          "sampleAnswerTr": "Bu benim hatamdı ve düzelteceğim."
+        }
+      ],
+      "learningObjectiveTr": "Bir hatayı sorumlulukla kabul edip çözüm önerebilir.",
+      "learningObjectiveEn": "Apologise and offer a concrete remedy.",
+      "communicativeFunctionTr": "İş iletişiminde yapılan hatayı düzeltmek.",
+      "communicativeFunctionEn": "Repair a mistake with a clear, practical offer."
+    },
+    {
+      "id": "spk3-instructions-b1",
+      "category": "workInterviews",
+      "level": "B1",
+      "title": "Giving Simple Instructions and Checking Understanding",
+      "titleTr": "Basit Talimat Verme ve Anlayışı Kontrol Etme",
+      "contextTr": "Bir görevi adım adım anlatma ve karşı tarafın anladığını kontrol etme.",
+      "keyPhrases": [
+        {
+          "en": "First, open the shared file.",
+          "tr": "Önce paylaşılan dosyayı aç.",
+          "phonetic": "/fɜːst, ˈəʊpən ðə ʃeəd faɪl/",
+          "register": "formal",
+          "tipTr": "First ilk adımı gösterir."
+        },
+        {
+          "en": "Then click Save at the top.",
+          "tr": "Sonra üstteki Kaydet düğmesine tıkla.",
+          "phonetic": "/ðen klɪk seɪv ət ðə tɒp/",
+          "register": "daily",
+          "tipTr": "Then sıradaki eylemi verir."
+        },
+        {
+          "en": "Does that make sense?",
+          "tr": "Anladın mı?",
+          "phonetic": "/dʌz ðæt meɪk sens/",
+          "register": "daily",
+          "tipTr": "Anlayışı kontrol eden kısa soru."
+        },
+        {
+          "en": "Let me show you again.",
+          "tr": "Bir kez daha göstereyim.",
+          "phonetic": "/let mi ʃəʊ juː əˈɡen/",
+          "register": "daily",
+          "tipTr": "Yardım önerisi olarak kullanılır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "First, open the shared file. Then check the second tab.",
+          "tr": "Önce paylaşılan dosyayı aç. Sonra ikinci sekmeyi kontrol et.",
+          "noteTr": "Adımları First ve Then ile ayırın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Do I need to save it after that?",
+          "tr": "Bundan sonra kaydetmem gerekiyor mu?",
+          "noteTr": "Kısa bir netleştirme sorusu doğaldır."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes. Click Save at the top. Does that make sense?",
+          "tr": "Evet. Üstteki Kaydet düğmesine tıkla. Anladın mı?",
+          "noteTr": "Talimattan sonra kontrol sorusu sorun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Almost. Let me show you again if that helps.",
+          "tr": "Yaklaşık. Yardımcı olacaksa bir kez daha göstereyim.",
+          "noteTr": "Tekrar sunmak anlayışı güçlendirir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "First ... then ... — Önce ... sonra ...",
+        "ipa": "/fɜːst ðen/",
+        "tipTr": "İki bağlacı kısa bir duraklamayla ayırın; then hafifçe vurgulanır.",
+        "words": [
+          "file",
+          "save",
+          "step",
+          "question"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir işin adımlarını nasıl sıralarsın?",
+          "sampleAnswerEn": "First, open the file. Then click Save.",
+          "sampleAnswerTr": "Önce dosyayı aç. Sonra Kaydet düğmesine tıkla."
+        },
+        {
+          "promptTr": "Anlayışı nasıl kontrol edersin?",
+          "sampleAnswerEn": "Does that make sense?",
+          "sampleAnswerTr": "Anladın mı?"
+        }
+      ],
+      "learningObjectiveTr": "Talimatları sırayla verebilir ve anlayışı kontrol edebilir.",
+      "learningObjectiveEn": "Give step-by-step instructions and check comprehension.",
+      "communicativeFunctionTr": "Bir iş arkadaşına kısa bir işlem anlatmak.",
+      "communicativeFunctionEn": "Guide someone through a simple procedure."
     }
   ]
 }

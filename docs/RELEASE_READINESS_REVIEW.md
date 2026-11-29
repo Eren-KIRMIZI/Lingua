@@ -1,6 +1,6 @@
 # Sürüm hazırlık incelemesi — triage
 
-Kaynak: kullanıcı tarafından yapıştırılan sürüm incelemesi bulguları. Temel triage depo üzerinde (`4f4d144`) yapıldı; aşağıdaki ✅ satırları **bu partideki yeni düzeltmeleri** de kapsar. Son doğrulama: `node scripts/check_all.mjs` temiz, **74/74 test** geçti. Güncel kapsam (P5c sonrası): 28.823 ham kelime / 21.845 kelime yolu, 85 grammar, 57 speaking; B7 satırındaki 28.573 sayısı önceki tura aittir.
+Kaynak: kullanıcı tarafından yapıştırılan sürüm incelemesi bulguları. Temel triage depo üzerinde (`4f4d144`) yapıldı; aşağıdaki ✅ satırları **bu partideki yeni düzeltmeleri** de kapsar. Son doğrulama (P6): `node scripts/check_all.mjs` temiz. Güncel kapsam: 29.073 ham kelime / 22.095 kelime yolu, 97 grammar, 69 speaking; B7 satırındaki 28.573 sayısı ilk özgün içerik turuna aittir.
 
 Durum etiketleri:
 

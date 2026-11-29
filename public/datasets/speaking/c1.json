@@ -866,6 +866,196 @@
       "learningObjectiveEn": "Respond to challenging interview questions constructively.",
       "communicativeFunctionTr": "Eksik yönleri kapatarak güçlü bir izlenim vermek.",
       "communicativeFunctionEn": "Turn a difficult question into a demonstration of insight."
+    },
+    {
+      "id": "spk3-limitations-c1",
+      "category": "fluencyPronunciation",
+      "level": "C1",
+      "title": "Explaining Limits and Assumptions",
+      "titleTr": "Sınırlılıkları ve Varsayımları Açıklama",
+      "contextTr": "Bir bulgunun dayandığı varsayımları ve kapsam sınırlarını ölçülü biçimde anlatma.",
+      "keyPhrases": [
+        {
+          "en": "This conclusion rests on two assumptions.",
+          "tr": "Bu sonuç iki varsayıma dayanıyor.",
+          "phonetic": "/ðɪs kənˈkluːʒən rests ɒn tuː əˈsʌmpʃənz/",
+          "register": "academic",
+          "tipTr": "Dayanağı açıkça belirtir."
+        },
+        {
+          "en": "The data do not cover that group.",
+          "tr": "Veriler o grubu kapsamıyor.",
+          "phonetic": "/ðə ˈdeɪtə duː nɒt ˈkʌvə ðæt ɡruːp/",
+          "register": "academic",
+          "tipTr": "Kapsam sınırını net söyler."
+        },
+        {
+          "en": "Within that limit, the pattern is consistent.",
+          "tr": "O sınır içinde örüntü tutarlıdır.",
+          "phonetic": "/wɪˈðɪn ðæt ˈlɪmɪt, ðə ˈpætən ɪz kənˈsɪstənt/",
+          "register": "formal",
+          "tipTr": "Sınırlılığı kabul edip bulguyu korur."
+        },
+        {
+          "en": "I would treat that as provisional.",
+          "tr": "Bunu geçici kabul ederdim.",
+          "phonetic": "/aɪ wʊd triːt ðæt æz prəˈvɪʒənəl/",
+          "register": "academic",
+          "tipTr": "Kesin olmayan sonuç için resmî bir ifade."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "This conclusion rests on two assumptions, so I would treat it as provisional.",
+          "tr": "Bu sonuç iki varsayıma dayanıyor, bu yüzden onu geçici kabul ederdim.",
+          "noteTr": "Varsayım ve sonuç aynı cümlede bağlanır."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Does that mean we cannot generalise to other groups?",
+          "tr": "Bu, diğer gruplara genelleyemeyeceğimiz anlamına mı geliyor?",
+          "noteTr": "Kapsam sorusu doğal bir takiptir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The data do not cover that group. Within that limit, the pattern is consistent.",
+          "tr": "Veriler o grubu kapsamıyor. O sınır içinde örüntü tutarlı.",
+          "noteTr": "Sınırı söyleyip bulguyu koruyun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Understood. We will report it as a limited result.",
+          "tr": "Anlaşıldı. Bunu sınırlı bir sonuç olarak bildireceğiz.",
+          "noteTr": "Konuşma ölçülü bir kararla biter."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "provisional — geçici, kesin olmayan",
+        "ipa": "/prəˈvɪʒənəl/",
+        "tipTr": "Vurgu ikinci hecededir: pro-VI-sio-nal; son heceyi yumuşak okuyun.",
+        "words": [
+          "conclusion",
+          "assumption",
+          "data",
+          "pattern"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir sonucun varsayımlara dayandığını nasıl söylersin?",
+          "sampleAnswerEn": "This conclusion rests on two assumptions.",
+          "sampleAnswerTr": "Bu sonuç iki varsayıma dayanıyor."
+        },
+        {
+          "promptTr": "Kapsam sınırı nasıl belirtilir?",
+          "sampleAnswerEn": "The data do not cover that group, so I would treat the result as provisional.",
+          "sampleAnswerTr": "Veriler o grubu kapsamıyor, bu yüzden sonucu geçici kabul ederdim."
+        }
+      ],
+      "learningObjectiveTr": "Bir bulgunun kapsamını ve varsayımlarını açıkça belirtebilir.",
+      "learningObjectiveEn": "Explain scope limits and assumptions in academic speech.",
+      "communicativeFunctionTr": "Araştırma sonucunu abartmadan sunmak.",
+      "communicativeFunctionEn": "Report cautious findings with explicit limits."
+    },
+    {
+      "id": "spk3-pushback-c1",
+      "category": "meetingsDebate",
+      "level": "C1",
+      "title": "Pushing Back Without Escalating",
+      "titleTr": "Tırmandırmadan İtiraz Etme",
+      "contextTr": "Bir öneriye katılmadığını sakin, gerekçeli ve iş birliğine açık biçimde söyleme.",
+      "keyPhrases": [
+        {
+          "en": "I understand the urgency, but the risk is real.",
+          "tr": "Acelliyi anlıyorum ama risk gerçek.",
+          "phonetic": "/aɪ ˌʌndəˈstænd ðə ˈɜːdʒənsi, bʌt ðə rɪsk ɪz rɪəl/",
+          "register": "formal",
+          "tipTr": "Önce karşı tarafın gerekçesini kabul edin."
+        },
+        {
+          "en": "Before we commit, can we test it on a small scale?",
+          "tr": "Taahhüt etmeden önce küçük ölçekte deneyebilir miyiz?",
+          "phonetic": "/bɪˈfɔː wiː kəˈmɪt, kæn wiː test ɪt ɒn ə smɔːl skeɪl/",
+          "register": "formal",
+          "tipTr": "İtirazı uygulanabilir bir öneriye çevirir."
+        },
+        {
+          "en": "I would not want to overstate the evidence.",
+          "tr": "Kanıtı abartmak istemezdim.",
+          "phonetic": "/aɪ wʊd nɒt wɒnt tə ˌəʊvəˈsteɪt ðə ˈevɪdəns/",
+          "register": "academic",
+          "tipTr": "Ölçülü bir çekimserlik ifadesi."
+        },
+        {
+          "en": "Can we agree on a smaller first step?",
+          "tr": "Daha küçük bir ilk adımda uzlaşabilir miyiz?",
+          "phonetic": "/kæn wiː əˈɡriː ɒn ə ˈsmɔːlər fɜːst step/",
+          "register": "formal",
+          "tipTr": "Konuşmayı çözüme taşır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I understand the urgency, but the risk is real.",
+          "tr": "Acelliyi anlıyorum ama risk gerçek.",
+          "noteTr": "But öncesinde kısa bir duraklama itirazı yumuşatır."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "So you would delay the whole release?",
+          "tr": "Yani tüm sürümü geciktirir misin?",
+          "noteTr": "Karşı taraf itirazı sert biçimde özetleyebilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Not at all. Before we commit, can we test it on a small scale?",
+          "tr": "Hiç de değil. Taahhüt etmeden önce küçük ölçekte deneyebilir miyiz?",
+          "noteTr": "Yanlış anlaşılma anında niyetinizi netleştirin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is reasonable. Can we agree on a smaller first step?",
+          "tr": "Bu makul. Daha küçük bir ilk adımda uzlaşabilir miyiz?",
+          "noteTr": "Uzlaşma somut bir öneriyle biter."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "I understand ..., but ... — ... anlıyorum ama ...",
+        "ipa": "/aɪ ˌʌndəˈstænd ..., bʌt .../",
+        "tipTr": "But öncesinde kısa bir duraklama; but kelimesini yumuşak, risk kelimesini net söyleyin.",
+        "words": [
+          "urgency",
+          "risk",
+          "evidence",
+          "step"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Acele bir karara nasıl itiraz edersin?",
+          "sampleAnswerEn": "I understand the urgency, but I would test it first.",
+          "sampleAnswerTr": "Acelliyi anlıyorum ama önce bunu deneyerdim."
+        },
+        {
+          "promptTr": "İtirazı nasıl çözüme çevirirsin?",
+          "sampleAnswerEn": "Can we agree on a smaller first step?",
+          "sampleAnswerTr": "Daha küçük bir ilk adımda uzlaşabilir miyiz?"
+        }
+      ],
+      "learningObjectiveTr": "Gerekçeli ve yapıcı biçimde itiraz edebilir.",
+      "learningObjectiveEn": "Disagree constructively without escalating tension.",
+      "communicativeFunctionTr": "Bir ekip kararında riskleri ölçülü biçimde gündeme getirmek.",
+      "communicativeFunctionEn": "Raise concerns while preserving collaboration."
     }
   ]
 }

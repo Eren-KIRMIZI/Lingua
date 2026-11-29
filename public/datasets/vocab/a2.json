@@ -124167,6 +124167,3310 @@
         "phrase",
         "academic"
       ]
+    },
+    {
+      "id": "en-r7-a2-001",
+      "word": "part time",
+      "phonetic": "/pɑrt taɪm/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-part-time",
+        "root": "part time",
+        "role": "phrase",
+        "members": [
+          "part time"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yarı zamanlı",
+          "en": "part time — an English phrase in the work vocabulary; Turkish: yarı zamanlı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She has a part time job at the library.",
+          "tr": "Kütüphanede yarı zamanlı bir işi var.",
+          "register": "formal",
+          "highlight": "part time"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"part time\" when you talk about yarı zamanlı.",
+          "tr": "Bu derste \"part time\" ifadesi \"yarı zamanlı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "part time"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a part time job",
+        "work part time"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yarı zamanlı\" anlamında kullanılır; yaygın kalıp: \"a part time job\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-002",
+      "word": "full time",
+      "phonetic": "/fʊl taɪm/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-full-time",
+        "root": "full time",
+        "role": "phrase",
+        "members": [
+          "full time"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tam zamanlı",
+          "en": "full time — an English phrase in the work vocabulary; Turkish: tam zamanlı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He moved to a full time position.",
+          "tr": "Tam zamanlı bir pozisyona geçti.",
+          "register": "formal",
+          "highlight": "full time"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"full time\" when you talk about tam zamanlı.",
+          "tr": "Bu derste \"full time\" ifadesi \"tam zamanlı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "full time"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a full time role",
+        "work full time"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"tam zamanlı\" anlamında kullanılır; yaygın kalıp: \"a full time role\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-003",
+      "word": "shift work",
+      "phonetic": "/ʃɪft wɜːk/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-shift-work",
+        "root": "shift work",
+        "role": "phrase",
+        "members": [
+          "shift work"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "vardiya işi",
+          "en": "shift work — an English phrase in the work vocabulary; Turkish: vardiya işi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Shift work can be tiring at first.",
+          "tr": "Vardiya işi başta yorucu olabilir.",
+          "register": "formal",
+          "highlight": "shift work"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"shift work\" when you talk about vardiya isi.",
+          "tr": "Bu derste \"shift work\" ifadesi \"vardiya işi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "shift work"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "do shift work",
+        "a shift work schedule"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"vardiya işi\" anlamında kullanılır; yaygın kalıp: \"do shift work\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-004",
+      "word": "night shift",
+      "phonetic": "/naɪt ʃɪft/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-night-shift",
+        "root": "night shift",
+        "role": "phrase",
+        "members": [
+          "night shift"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "gece vardiyası",
+          "en": "night shift — an English phrase in the work vocabulary; Turkish: gece vardiyası.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The night shift starts at eleven.",
+          "tr": "Gece vardiyası on birde başlar.",
+          "register": "formal",
+          "highlight": "night shift"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"night shift\" when you talk about gece vardiyası.",
+          "tr": "Bu derste \"night shift\" ifadesi \"gece vardiyası\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "night shift"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "work the night shift",
+        "a night shift nurse"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"gece vardiyası\" anlamında kullanılır; yaygın kalıp: \"work the night shift\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-005",
+      "word": "morning shift",
+      "phonetic": "/ˈmɔː.nɪŋ ʃɪft/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-morning-shift",
+        "root": "morning shift",
+        "role": "phrase",
+        "members": [
+          "morning shift"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sabah vardiyası",
+          "en": "morning shift — an English phrase in the work vocabulary; Turkish: sabah vardiyası.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I prefer the morning shift.",
+          "tr": "Sabah vardiyasını tercih ederim.",
+          "register": "formal",
+          "highlight": "morning shift"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"morning shift\" when you talk about sabah vardiyası.",
+          "tr": "Bu derste \"morning shift\" ifadesi \"sabah vardiyası\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "morning shift"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "start the morning shift",
+        "a morning shift worker"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sabah vardiyası\" anlamında kullanılır; yaygın kalıp: \"start the morning shift\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-006",
+      "word": "office hour",
+      "phonetic": "/ˈɒfɪs aʊər/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-office-hour",
+        "root": "office hour",
+        "role": "phrase",
+        "members": [
+          "office hour"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ofis saati",
+          "en": "office hour — an English phrase in the work vocabulary; Turkish: ofis saati.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The office hour ends at five.",
+          "tr": "Ofis saati beşte biter.",
+          "register": "formal",
+          "highlight": "office hour"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"office hour\" when you talk about ofis saati.",
+          "tr": "Bu derste \"office hour\" ifadesi \"ofis saati\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "office hour"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "during office hour",
+        "after office hour"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ofis saati\" anlamında kullanılır; yaygın kalıp: \"during office hour\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-007",
+      "word": "opening hour",
+      "phonetic": "/ˈoʊpənɪŋ aʊər/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-opening-hour",
+        "root": "opening hour",
+        "role": "phrase",
+        "members": [
+          "opening hour"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "açılış saati",
+          "en": "opening hour — an English phrase in the general vocabulary; Turkish: açılış saati.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The opening hour is nine in the morning.",
+          "tr": "Açılış saati sabah dokuz.",
+          "register": "daily",
+          "highlight": "opening hour"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"opening hour\" when you talk about acılıs saati.",
+          "tr": "Bu derste \"opening hour\" ifadesi \"açılış saati\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "opening hour"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "check the opening hour",
+        "before opening hour"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"açılış saati\" anlamında kullanılır; yaygın kalıp: \"check the opening hour\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-008",
+      "word": "closing time",
+      "phonetic": "/ˈkləʊzɪŋ taɪm/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-closing-time",
+        "root": "closing time",
+        "role": "phrase",
+        "members": [
+          "closing time"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kapanış saati",
+          "en": "closing time — an English phrase in the general vocabulary; Turkish: kapanış saati.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The closing time is six today.",
+          "tr": "Bugün kapanış saati altı.",
+          "register": "daily",
+          "highlight": "closing time"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"closing time\" when you talk about kapanıs saati.",
+          "tr": "Bu derste \"closing time\" ifadesi \"kapanış saati\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "closing time"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "at closing time",
+        "before closing time"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kapanış saati\" anlamında kullanılır; yaygın kalıp: \"at closing time\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-009",
+      "word": "appointment book",
+      "phonetic": "/əˈpɔɪnt.mənt bʊk/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-appointment-book",
+        "root": "appointment book",
+        "role": "phrase",
+        "members": [
+          "appointment book"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "randevu defteri",
+          "en": "appointment book — an English phrase in the general vocabulary; Turkish: randevu defteri.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The appointment book is on the desk.",
+          "tr": "Randevu defteri masanın üzerinde.",
+          "register": "daily",
+          "highlight": "appointment book"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"appointment book\" when you talk about randevu defteri.",
+          "tr": "Bu derste \"appointment book\" ifadesi \"randevu defteri\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "appointment book"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "check the appointment book",
+        "a new appointment book"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"randevu defteri\" anlamında kullanılır; yaygın kalıp: \"check the appointment book\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-010",
+      "word": "booking form",
+      "phonetic": "/ˈbʊkɪŋ fɔrm/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-booking-form",
+        "root": "booking form",
+        "role": "phrase",
+        "members": [
+          "booking form"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "rezervasyon formu",
+          "en": "booking form — an English phrase in the travel vocabulary; Turkish: rezervasyon formu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Fill in the booking form online.",
+          "tr": "Rezervasyon formunu çevrimiçi doldur.",
+          "register": "daily",
+          "highlight": "booking form"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"booking form\" when you talk about rezervasyon formu.",
+          "tr": "Bu derste \"booking form\" ifadesi \"rezervasyon formu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "booking form"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "complete a booking form",
+        "a booking form for a hotel"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"rezervasyon formu\" anlamında kullanılır; yaygın kalıp: \"complete a booking form\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-011",
+      "word": "membership card",
+      "phonetic": "/ˈmɛmbərˌʃɪp kɑrd/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-membership-card",
+        "root": "membership card",
+        "role": "phrase",
+        "members": [
+          "membership card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "üyelik kartı",
+          "en": "membership card — an English phrase in the general vocabulary; Turkish: üyelik kartı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Show your membership card at the door.",
+          "tr": "Kapıda üyelik kartını göster.",
+          "register": "daily",
+          "highlight": "membership card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"membership card\" when you talk about uyelik kartı.",
+          "tr": "Bu derste \"membership card\" ifadesi \"üyelik kartı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "membership card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a gym membership card",
+        "bring your membership card"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"üyelik kartı\" anlamında kullanılır; yaygın kalıp: \"a gym membership card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-012",
+      "word": "library card",
+      "phonetic": "/ˈlaɪ.brər.i kɑrd/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-library-card",
+        "root": "library card",
+        "role": "phrase",
+        "members": [
+          "library card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kütüphane kartı",
+          "en": "library card — an English phrase in the general vocabulary; Turkish: kütüphane kartı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I need my library card to borrow books.",
+          "tr": "Kitap ödünç almak için kütüphane kartıma ihtiyacım var.",
+          "register": "daily",
+          "highlight": "library card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"library card\" when you talk about kutuphane kartı.",
+          "tr": "Bu derste \"library card\" ifadesi \"kütüphane kartı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "library card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "get a library card",
+        "a library card number"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kütüphane kartı\" anlamında kullanılır; yaygın kalıp: \"get a library card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-013",
+      "word": "photo card",
+      "phonetic": "/ˈfoʊˌtoʊ kɑrd/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-photo-card",
+        "root": "photo card",
+        "role": "phrase",
+        "members": [
+          "photo card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "fotoğraflı kart",
+          "en": "photo card — an English phrase in the general vocabulary; Turkish: fotoğraflı kart.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The photo card has my picture on it.",
+          "tr": "Fotoğraflı kartta resmim var.",
+          "register": "daily",
+          "highlight": "photo card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"photo card\" when you talk about fotograflı kart.",
+          "tr": "Bu derste \"photo card\" ifadesi \"fotoğraflı kart\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "photo card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "carry a photo card",
+        "a photo card for the gym"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"fotoğraflı kart\" anlamında kullanılır; yaygın kalıp: \"carry a photo card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-014",
+      "word": "cash desk",
+      "phonetic": "/kæʃ dɛsk/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-cash-desk",
+        "root": "cash desk",
+        "role": "phrase",
+        "members": [
+          "cash desk"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kasa masası",
+          "en": "cash desk — an English phrase in the general vocabulary; Turkish: kasa masası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Pay at the cash desk, please.",
+          "tr": "Lütfen kasa masasında ödeyin.",
+          "register": "daily",
+          "highlight": "cash desk"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cash desk\" when you talk about kasa masası.",
+          "tr": "Bu derste \"cash desk\" ifadesi \"kasa masası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cash desk"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "at the cash desk",
+        "near the cash desk"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kasa masası\" anlamında kullanılır; yaygın kalıp: \"at the cash desk\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-015",
+      "word": "bank card",
+      "phonetic": "/bæŋk kɑrd/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-bank-card",
+        "root": "bank card",
+        "role": "phrase",
+        "members": [
+          "bank card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "banka kartı",
+          "en": "bank card — an English phrase in the work vocabulary; Turkish: banka kartı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I forgot my bank card at home.",
+          "tr": "Banka kartımı evde unuttum.",
+          "register": "formal",
+          "highlight": "bank card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"bank card\" when you talk about banka kartı.",
+          "tr": "Bu derste \"bank card\" ifadesi \"banka kartı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "bank card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use a bank card",
+        "a new bank card"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"banka kartı\" anlamında kullanılır; yaygın kalıp: \"use a bank card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-016",
+      "word": "cash machine",
+      "phonetic": "/kæʃ məˈʃin/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-cash-machine",
+        "root": "cash machine",
+        "role": "phrase",
+        "members": [
+          "cash machine"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "nakit para makinesi",
+          "en": "cash machine — an English phrase in the general vocabulary; Turkish: nakit para makinesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The cash machine is outside the bank.",
+          "tr": "Nakit para makinesi bankanın dışında.",
+          "register": "daily",
+          "highlight": "cash machine"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cash machine\" when you talk about nakit para makinesi.",
+          "tr": "Bu derste \"cash machine\" ifadesi \"nakit para makinesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cash machine"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use the cash machine",
+        "a cash machine receipt"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"nakit para makinesi\" anlamında kullanılır; yaygın kalıp: \"use the cash machine\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-017",
+      "word": "platform ticket",
+      "phonetic": "/ˈplæt.fɔːm ˈtɪkɪt/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-platform-ticket",
+        "root": "platform ticket",
+        "role": "phrase",
+        "members": [
+          "platform ticket"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "peron bileti",
+          "en": "platform ticket — an English phrase in the travel vocabulary; Turkish: peron bileti.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "You need a platform ticket to enter.",
+          "tr": "İçeri girmek için peron bileti gerekiyor.",
+          "register": "daily",
+          "highlight": "platform ticket"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"platform ticket\" when you talk about peron bileti.",
+          "tr": "Bu derste \"platform ticket\" ifadesi \"peron bileti\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "platform ticket"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "buy a platform ticket",
+        "a platform ticket machine"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"peron bileti\" anlamında kullanılır; yaygın kalıp: \"buy a platform ticket\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-018",
+      "word": "window seat",
+      "phonetic": "/ˈwɪn.dəʊ siːt/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-window-seat",
+        "root": "window seat",
+        "role": "phrase",
+        "members": [
+          "window seat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "pencere kenarı koltuk",
+          "en": "window seat — an English phrase in the travel vocabulary; Turkish: pencere kenarı koltuk.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I asked for a window seat on the plane.",
+          "tr": "Uçakta pencere kenarı koltuk istedim.",
+          "register": "daily",
+          "highlight": "window seat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"window seat\" when you talk about pencere kenarı koltuk.",
+          "tr": "Bu derste \"window seat\" ifadesi \"pencere kenarı koltuk\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "window seat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "get a window seat",
+        "a window seat on a train"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"pencere kenarı koltuk\" anlamında kullanılır; yaygın kalıp: \"get a window seat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-019",
+      "word": "aisle seat",
+      "phonetic": "/aɪəl siːt/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-aisle-seat",
+        "root": "aisle seat",
+        "role": "phrase",
+        "members": [
+          "aisle seat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "koridor koltuğu",
+          "en": "aisle seat — an English phrase in the travel vocabulary; Turkish: koridor koltuğu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The aisle seat gives me more space.",
+          "tr": "Koridor koltuğu bana daha fazla alan veriyor.",
+          "register": "daily",
+          "highlight": "aisle seat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"aisle seat\" when you talk about koridor koltugu.",
+          "tr": "Bu derste \"aisle seat\" ifadesi \"koridor koltuğu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "aisle seat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "choose an aisle seat",
+        "an aisle seat on the bus"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"koridor koltuğu\" anlamında kullanılır; yaygın kalıp: \"choose an aisle seat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-020",
+      "word": "front seat",
+      "phonetic": "/frənt siːt/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-front-seat",
+        "root": "front seat",
+        "role": "phrase",
+        "members": [
+          "front seat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ön koltuk",
+          "en": "front seat — an English phrase in the travel vocabulary; Turkish: ön koltuk.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My friend sat in the front seat.",
+          "tr": "Arkadaşım ön koltukta oturdu.",
+          "register": "daily",
+          "highlight": "front seat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"front seat\" when you talk about on koltuk.",
+          "tr": "Bu derste \"front seat\" ifadesi \"ön koltuk\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "front seat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "take the front seat",
+        "a front seat in the car"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ön koltuk\" anlamında kullanılır; yaygın kalıp: \"take the front seat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-021",
+      "word": "back seat",
+      "phonetic": "/bæk siːt/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-back-seat",
+        "root": "back seat",
+        "role": "phrase",
+        "members": [
+          "back seat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "arka koltuk",
+          "en": "back seat — an English phrase in the travel vocabulary; Turkish: arka koltuk.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The bags are on the back seat.",
+          "tr": "Çantalar arka koltukta.",
+          "register": "daily",
+          "highlight": "back seat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"back seat\" when you talk about arka koltuk.",
+          "tr": "Bu derste \"back seat\" ifadesi \"arka koltuk\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "back seat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "sit in the back seat",
+        "a back seat passenger"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"arka koltuk\" anlamında kullanılır; yaygın kalıp: \"sit in the back seat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-022",
+      "word": "seat number",
+      "phonetic": "/siːt ˈnʌm.bər/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-seat-number",
+        "root": "seat number",
+        "role": "phrase",
+        "members": [
+          "seat number"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "koltuk numarası",
+          "en": "seat number — an English phrase in the travel vocabulary; Turkish: koltuk numarası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Your seat number is on the ticket.",
+          "tr": "Koltuk numaran biletinde.",
+          "register": "daily",
+          "highlight": "seat number"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"seat number\" when you talk about koltuk numarası.",
+          "tr": "Bu derste \"seat number\" ifadesi \"koltuk numarası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "seat number"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "check the seat number",
+        "a seat number on a board"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"koltuk numarası\" anlamında kullanılır; yaygın kalıp: \"check the seat number\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-023",
+      "word": "gate number",
+      "phonetic": "/geɪt ˈnʌm.bər/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-gate-number",
+        "root": "gate number",
+        "role": "phrase",
+        "members": [
+          "gate number"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kapı numarası",
+          "en": "gate number — an English phrase in the travel vocabulary; Turkish: kapı numarası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The gate number changed again.",
+          "tr": "Kapı numarası yine değişti.",
+          "register": "daily",
+          "highlight": "gate number"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"gate number\" when you talk about kapı numarası.",
+          "tr": "Bu derste \"gate number\" ifadesi \"kapı numarası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "gate number"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "check the gate number",
+        "a gate number on a screen"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kapı numarası\" anlamında kullanılır; yaygın kalıp: \"check the gate number\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-024",
+      "word": "flight number",
+      "phonetic": "/flaɪt ˈnʌm.bər/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-flight-number",
+        "root": "flight number",
+        "role": "phrase",
+        "members": [
+          "flight number"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "uçuş numarası",
+          "en": "flight number — an English phrase in the travel vocabulary; Turkish: uçuş numarası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The flight number starts with TK.",
+          "tr": "Uçuş numarası TK ile başlıyor.",
+          "register": "daily",
+          "highlight": "flight number"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"flight number\" when you talk about ucus numarası.",
+          "tr": "Bu derste \"flight number\" ifadesi \"uçuş numarası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "flight number"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a flight number on a ticket",
+        "check your flight number"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"uçuş numarası\" anlamında kullanılır; yaygın kalıp: \"a flight number on a ticket\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-025",
+      "word": "luggage tag",
+      "phonetic": "/ˈlʌɡ.ɪdʒ tæg/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-luggage-tag",
+        "root": "luggage tag",
+        "role": "phrase",
+        "members": [
+          "luggage tag"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bagaj etiketi",
+          "en": "luggage tag — an English phrase in the travel vocabulary; Turkish: bagaj etiketi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Attach a luggage tag to your suitcase.",
+          "tr": "Valizine bir bagaj etiketi tak.",
+          "register": "daily",
+          "highlight": "luggage tag"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"luggage tag\" when you talk about bagaj etiketi.",
+          "tr": "Bu derste \"luggage tag\" ifadesi \"bagaj etiketi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "luggage tag"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a yellow luggage tag",
+        "write on the luggage tag"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bagaj etiketi\" anlamında kullanılır; yaygın kalıp: \"a yellow luggage tag\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-026",
+      "word": "hand luggage",
+      "phonetic": "/hænd ˈlʌɡ.ɪdʒ/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-hand-luggage",
+        "root": "hand luggage",
+        "role": "phrase",
+        "members": [
+          "hand luggage"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "el bagajı",
+          "en": "hand luggage — an English phrase in the travel vocabulary; Turkish: el bagajı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Only small hand luggage is allowed.",
+          "tr": "Yalnızca küçük el bagajına izin verilir.",
+          "register": "daily",
+          "highlight": "hand luggage"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"hand luggage\" when you talk about el bagajı.",
+          "tr": "Bu derste \"hand luggage\" ifadesi \"el bagajı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "hand luggage"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "carry hand luggage",
+        "a hand luggage limit"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"el bagajı\" anlamında kullanılır; yaygın kalıp: \"carry hand luggage\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-027",
+      "word": "room service",
+      "phonetic": "/ruːm ˈsɜː.vɪs/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-room-service",
+        "root": "room service",
+        "role": "phrase",
+        "members": [
+          "room service"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "oda servisi",
+          "en": "room service — an English phrase in the travel vocabulary; Turkish: oda servisi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We ordered breakfast through room service.",
+          "tr": "Kahvaltıyı oda servisiyle sipariş ettik.",
+          "register": "daily",
+          "highlight": "room service"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"room service\" when you talk about oda servisi.",
+          "tr": "Bu derste \"room service\" ifadesi \"oda servisi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "room service"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "order room service",
+        "a room service menu"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"oda servisi\" anlamında kullanılır; yaygın kalıp: \"order room service\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-028",
+      "word": "front desk",
+      "phonetic": "/frənt dɛsk/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-front-desk",
+        "root": "front desk",
+        "role": "phrase",
+        "members": [
+          "front desk"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "resepsiyon",
+          "en": "front desk — an English phrase in the travel vocabulary; Turkish: resepsiyon.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Ask at the front desk for a map.",
+          "tr": "Harita için resepsiyona sor.",
+          "register": "daily",
+          "highlight": "front desk"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"front desk\" when you talk about resepsiyon.",
+          "tr": "Bu derste \"front desk\" ifadesi \"resepsiyon\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "front desk"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "at the front desk",
+        "call the front desk"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"resepsiyon\" anlamında kullanılır; yaygın kalıp: \"at the front desk\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-029",
+      "word": "house keeping",
+      "phonetic": "/haʊs ˈkiːpɪŋ/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-house-keeping",
+        "root": "house keeping",
+        "role": "phrase",
+        "members": [
+          "house keeping"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ev temizliği",
+          "en": "house keeping — an English phrase in the general vocabulary; Turkish: ev temizliği.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Housekeeping is included in the price.",
+          "tr": "Ev temizliği fiyata dahil.",
+          "register": "daily",
+          "highlight": "house keeping"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"house keeping\" when you talk about ev temizligi.",
+          "tr": "Bu derste \"house keeping\" ifadesi \"ev temizliği\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "house keeping"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "arrange house keeping",
+        "a house keeping service"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ev temizliği\" anlamında kullanılır; yaygın kalıp: \"arrange house keeping\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-030",
+      "word": "shared kitchen",
+      "phonetic": "/ʃeəd ˈkɪtʃ.ən/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-shared-kitchen",
+        "root": "shared kitchen",
+        "role": "phrase",
+        "members": [
+          "shared kitchen"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ortak mutfak",
+          "en": "shared kitchen — an English phrase in the general vocabulary; Turkish: ortak mutfak.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The shared kitchen has two ovens.",
+          "tr": "Ortak mutfakta iki fırın var.",
+          "register": "daily",
+          "highlight": "shared kitchen"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"shared kitchen\" when you talk about ortak mutfak.",
+          "tr": "Bu derste \"shared kitchen\" ifadesi \"ortak mutfak\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "shared kitchen"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use the shared kitchen",
+        "a clean shared kitchen"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ortak mutfak\" anlamında kullanılır; yaygın kalıp: \"use the shared kitchen\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-031",
+      "word": "local train",
+      "phonetic": "/ˈləʊ.kəl treɪn/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-local-train",
+        "root": "local train",
+        "role": "phrase",
+        "members": [
+          "local train"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yerel tren",
+          "en": "local train — an English phrase in the travel vocabulary; Turkish: yerel tren.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The local train stops at every village.",
+          "tr": "Yerel tren her köyde durur.",
+          "register": "daily",
+          "highlight": "local train"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"local train\" when you talk about yerel tren.",
+          "tr": "Bu derste \"local train\" ifadesi \"yerel tren\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "local train"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "take the local train",
+        "a local train station"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yerel tren\" anlamında kullanılır; yaygın kalıp: \"take the local train\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-032",
+      "word": "high speed",
+      "phonetic": "/haɪ spid/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-high-speed",
+        "root": "high speed",
+        "role": "phrase",
+        "members": [
+          "high speed"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yüksek hız",
+          "en": "high speed — an English phrase in the travel vocabulary; Turkish: yüksek hız.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The high speed train saves time.",
+          "tr": "Yüksek hızlı tren zaman kazandırır.",
+          "register": "daily",
+          "highlight": "high speed"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"high speed\" when you talk about yuksek hız.",
+          "tr": "Bu derste \"high speed\" ifadesi \"yüksek hız\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "high speed"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "travel at high speed",
+        "a high speed connection"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yüksek hız\" anlamında kullanılır; yaygın kalıp: \"travel at high speed\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-033",
+      "word": "night bus",
+      "phonetic": "/naɪt bʌs/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-night-bus",
+        "root": "night bus",
+        "role": "phrase",
+        "members": [
+          "night bus"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "gece otobüsü",
+          "en": "night bus — an English phrase in the travel vocabulary; Turkish: gece otobüsü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The night bus leaves after midnight.",
+          "tr": "Gece otobüsü gece yarısından sonra kalkar.",
+          "register": "daily",
+          "highlight": "night bus"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"night bus\" when you talk about gece otobusu.",
+          "tr": "Bu derste \"night bus\" ifadesi \"gece otobüsü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "night bus"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "take the night bus",
+        "a night bus stop"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"gece otobüsü\" anlamında kullanılır; yaygın kalıp: \"take the night bus\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-034",
+      "word": "local bus",
+      "phonetic": "/ˈləʊ.kəl bʌs/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-local-bus",
+        "root": "local bus",
+        "role": "phrase",
+        "members": [
+          "local bus"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yerel otobüs",
+          "en": "local bus — an English phrase in the travel vocabulary; Turkish: yerel otobüs.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The local bus goes to the market.",
+          "tr": "Yerel otobüs pazara gider.",
+          "register": "daily",
+          "highlight": "local bus"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"local bus\" when you talk about yerel otobus.",
+          "tr": "Bu derste \"local bus\" ifadesi \"yerel otobüs\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "local bus"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "catch the local bus",
+        "a local bus route"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yerel otobüs\" anlamında kullanılır; yaygın kalıp: \"catch the local bus\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-035",
+      "word": "return date",
+      "phonetic": "/rɪˈtɜːn deɪt/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-return-date",
+        "root": "return date",
+        "role": "phrase",
+        "members": [
+          "return date"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dönüş tarihi",
+          "en": "return date — an English phrase in the travel vocabulary; Turkish: dönüş tarihi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The return date is the tenth of May.",
+          "tr": "Dönüş tarihi on Mayıs.",
+          "register": "daily",
+          "highlight": "return date"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"return date\" when you talk about donus tarihi.",
+          "tr": "Bu derste \"return date\" ifadesi \"dönüş tarihi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "return date"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a return date on a ticket",
+        "change the return date"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"dönüş tarihi\" anlamında kullanılır; yaygın kalıp: \"a return date on a ticket\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-036",
+      "word": "departure time",
+      "phonetic": "/dɪˈpɑː.tʃər taɪm/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-departure-time",
+        "root": "departure time",
+        "role": "phrase",
+        "members": [
+          "departure time"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kalkış saati",
+          "en": "departure time — an English phrase in the travel vocabulary; Turkish: kalkış saati.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The departure time is seven forty.",
+          "tr": "Kalkış saati yedi kırk.",
+          "register": "daily",
+          "highlight": "departure time"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"departure time\" when you talk about kalkıs saati.",
+          "tr": "Bu derste \"departure time\" ifadesi \"kalkış saati\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "departure time"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "check the departure time",
+        "a departure time board"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kalkış saati\" anlamında kullanılır; yaygın kalıp: \"check the departure time\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-037",
+      "word": "arrival time",
+      "phonetic": "/ərˈaɪvəl taɪm/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-arrival-time",
+        "root": "arrival time",
+        "role": "phrase",
+        "members": [
+          "arrival time"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "varış saati",
+          "en": "arrival time — an English phrase in the travel vocabulary; Turkish: varış saati.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The arrival time is nine fifteen.",
+          "tr": "Varış saati dokuz on beş.",
+          "register": "daily",
+          "highlight": "arrival time"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"arrival time\" when you talk about varıs saati.",
+          "tr": "Bu derste \"arrival time\" ifadesi \"varış saati\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "arrival time"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "confirm the arrival time",
+        "an arrival time on a screen"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"varış saati\" anlamında kullanılır; yaygın kalıp: \"confirm the arrival time\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-038",
+      "word": "platform change",
+      "phonetic": "/ˈplæt.fɔːm ʧeɪnʤ/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-platform-change",
+        "root": "platform change",
+        "role": "phrase",
+        "members": [
+          "platform change"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "peron değişikliği",
+          "en": "platform change — an English phrase in the travel vocabulary; Turkish: peron değişikliği.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "There was a platform change this morning.",
+          "tr": "Bu sabah bir peron değişikliği oldu.",
+          "register": "daily",
+          "highlight": "platform change"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"platform change\" when you talk about peron degisikligi.",
+          "tr": "Bu derste \"platform change\" ifadesi \"peron değişikliği\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "platform change"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "announce a platform change",
+        "a platform change notice"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"peron değişikliği\" anlamında kullanılır; yaygın kalıp: \"announce a platform change\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-039",
+      "word": "ticket machine",
+      "phonetic": "/ˈtɪkɪt məˈʃin/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-ticket-machine",
+        "root": "ticket machine",
+        "role": "phrase",
+        "members": [
+          "ticket machine"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bilet makinesi",
+          "en": "ticket machine — an English phrase in the travel vocabulary; Turkish: bilet makinesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The ticket machine takes cards.",
+          "tr": "Bilet makinesi kartları kabul ediyor.",
+          "register": "daily",
+          "highlight": "ticket machine"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"ticket machine\" when you talk about bilet makinesi.",
+          "tr": "Bu derste \"ticket machine\" ifadesi \"bilet makinesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "ticket machine"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use the ticket machine",
+        "a ticket machine near the gate"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bilet makinesi\" anlamında kullanılır; yaygın kalıp: \"use the ticket machine\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-040",
+      "word": "travel card",
+      "phonetic": "/ˈtrævəl kɑrd/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-travel-card",
+        "root": "travel card",
+        "role": "phrase",
+        "members": [
+          "travel card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "seyahat kartı",
+          "en": "travel card — an English phrase in the travel vocabulary; Turkish: seyahat kartı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A travel card is cheaper for daily trips.",
+          "tr": "Seyahat kartı günlük yolculuklar için daha ucuz.",
+          "register": "daily",
+          "highlight": "travel card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"travel card\" when you talk about seyahat kartı.",
+          "tr": "Bu derste \"travel card\" ifadesi \"seyahat kartı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "travel card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "buy a travel card",
+        "a travel card top-up"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"seyahat kartı\" anlamında kullanılır; yaygın kalıp: \"buy a travel card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-041",
+      "word": "student card",
+      "phonetic": "/ˈstjuːdənt kɑrd/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-student-card",
+        "root": "student card",
+        "role": "phrase",
+        "members": [
+          "student card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "öğrenci kartı",
+          "en": "student card — an English phrase in the general vocabulary; Turkish: öğrenci kartı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A student card gives a discount.",
+          "tr": "Öğrenci kartı indirim sağlar.",
+          "register": "daily",
+          "highlight": "student card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"student card\" when you talk about ogrenci kartı.",
+          "tr": "Bu derste \"student card\" ifadesi \"öğrenci kartı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "student card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "show your student card",
+        "a student card number"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"öğrenci kartı\" anlamında kullanılır; yaygın kalıp: \"show your student card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-042",
+      "word": "museum ticket",
+      "phonetic": "/mjuːˈziː.əm ˈtɪkɪt/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-museum-ticket",
+        "root": "museum ticket",
+        "role": "phrase",
+        "members": [
+          "museum ticket"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "müze bileti",
+          "en": "museum ticket — an English phrase in the travel vocabulary; Turkish: müze bileti.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The museum ticket includes the garden.",
+          "tr": "Müze bileti bahçeyi de kapsıyor.",
+          "register": "daily",
+          "highlight": "museum ticket"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"museum ticket\" when you talk about muze bileti.",
+          "tr": "Bu derste \"museum ticket\" ifadesi \"müze bileti\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "museum ticket"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "buy a museum ticket",
+        "a museum ticket for two"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"müze bileti\" anlamında kullanılır; yaygın kalıp: \"buy a museum ticket\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-043",
+      "word": "guided walk",
+      "phonetic": "/ˈɡaɪdɪd wɔːk/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-guided-walk",
+        "root": "guided walk",
+        "role": "phrase",
+        "members": [
+          "guided walk"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "rehberli yürüyüş",
+          "en": "guided walk — an English phrase in the travel vocabulary; Turkish: rehberli yürüyüş.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We joined a guided walk through the old town.",
+          "tr": "Eski şehirde rehberli bir yürüyüşe katıldık.",
+          "register": "daily",
+          "highlight": "guided walk"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"guided walk\" when you talk about rehberli yuruyus.",
+          "tr": "Bu derste \"guided walk\" ifadesi \"rehberli yürüyüş\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "guided walk"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "book a guided walk",
+        "a guided walk in the afternoon"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"rehberli yürüyüş\" anlamında kullanılır; yaygın kalıp: \"book a guided walk\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r7-a2-044",
+      "word": "weekend job",
+      "phonetic": "/ˌwiːkˈend dʒɒb/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-weekend-job",
+        "root": "weekend job",
+        "role": "phrase",
+        "members": [
+          "weekend job"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hafta sonu işi",
+          "en": "weekend job — an English phrase in the work vocabulary; Turkish: hafta sonu işi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He found a weekend job in a cafe.",
+          "tr": "Bir kafede hafta sonu işi buldu.",
+          "register": "formal",
+          "highlight": "weekend job"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"weekend job\" when you talk about hafta sonu isi.",
+          "tr": "Bu derste \"weekend job\" ifadesi \"hafta sonu işi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "weekend job"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a weekend job at a shop",
+        "look for a weekend job"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hafta sonu işi\" anlamında kullanılır; yaygın kalıp: \"a weekend job at a shop\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-045",
+      "word": "summer job",
+      "phonetic": "/ˈsʌm.ər dʒɒb/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-summer-job",
+        "root": "summer job",
+        "role": "phrase",
+        "members": [
+          "summer job"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yaz işi",
+          "en": "summer job — an English phrase in the work vocabulary; Turkish: yaz işi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My summer job starts in June.",
+          "tr": "Yaz işim haziranda başlıyor.",
+          "register": "formal",
+          "highlight": "summer job"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"summer job\" when you talk about yaz isi.",
+          "tr": "Bu derste \"summer job\" ifadesi \"yaz işi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "summer job"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "get a summer job",
+        "a summer job by the sea"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yaz işi\" anlamında kullanılır; yaygın kalıp: \"get a summer job\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-a2-046",
+      "word": "coffee shop",
+      "phonetic": "/ˈkɒfi ʃɒp/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-coffee-shop",
+        "root": "coffee shop",
+        "role": "phrase",
+        "members": [
+          "coffee shop"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kahve dükkânı",
+          "en": "coffee shop — an English phrase in the general vocabulary; Turkish: kahve dükkânı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The coffee shop opens early.",
+          "tr": "Kahve dükkânı erken açılır.",
+          "register": "daily",
+          "highlight": "coffee shop"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"coffee shop\" when you talk about kahve dukkanı.",
+          "tr": "Bu derste \"coffee shop\" ifadesi \"kahve dükkânı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "coffee shop"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "meet at a coffee shop",
+        "a small coffee shop"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kahve dükkânı\" anlamında kullanılır; yaygın kalıp: \"meet at a coffee shop\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-047",
+      "word": "corner shop",
+      "phonetic": "/ˈkɔː.nər ʃɒp/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-corner-shop",
+        "root": "corner shop",
+        "role": "phrase",
+        "members": [
+          "corner shop"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "köşe dükkânı",
+          "en": "corner shop — an English phrase in the general vocabulary; Turkish: köşe dükkânı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I bought milk at the corner shop.",
+          "tr": "Köşe dükkânından süt aldım.",
+          "register": "daily",
+          "highlight": "corner shop"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"corner shop\" when you talk about kose dukkanı.",
+          "tr": "Bu derste \"corner shop\" ifadesi \"köşe dükkânı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "corner shop"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a local corner shop",
+        "go to the corner shop"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"köşe dükkânı\" anlamında kullanılır; yaygın kalıp: \"a local corner shop\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-048",
+      "word": "book store",
+      "phonetic": "/bʊk stɔr/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-book-store",
+        "root": "book store",
+        "role": "phrase",
+        "members": [
+          "book store"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kitap dükkânı",
+          "en": "book store — an English phrase in the general vocabulary; Turkish: kitap dükkânı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The book store has a reading area.",
+          "tr": "Kitap dükkânında bir okuma alanı var.",
+          "register": "daily",
+          "highlight": "book store"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"book store\" when you talk about kitap dukkanı.",
+          "tr": "Bu derste \"book store\" ifadesi \"kitap dükkânı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "book store"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a book store downtown",
+        "browse the book store"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kitap dükkânı\" anlamında kullanılır; yaygın kalıp: \"a book store downtown\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-049",
+      "word": "shoe store",
+      "phonetic": "/ʃu stɔr/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-shoe-store",
+        "root": "shoe store",
+        "role": "phrase",
+        "members": [
+          "shoe store"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ayakkabı mağazası",
+          "en": "shoe store — an English phrase in the general vocabulary; Turkish: ayakkabı mağazası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The shoe store has a sale this week.",
+          "tr": "Ayakkabı mağazasında bu hafta indirim var.",
+          "register": "daily",
+          "highlight": "shoe store"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"shoe store\" when you talk about ayakkabı magazası.",
+          "tr": "Bu derste \"shoe store\" ifadesi \"ayakkabı mağazası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "shoe store"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a shoe store in the mall",
+        "enter the shoe store"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ayakkabı mağazası\" anlamında kullanılır; yaygın kalıp: \"a shoe store in the mall\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r7-a2-050",
+      "word": "shopping list",
+      "phonetic": "/ˈʃɑpɪŋ lɪst/",
+      "level": "A2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top3k",
+      "wordFamily": {
+        "id": "fam-r7-shopping-list",
+        "root": "shopping list",
+        "role": "phrase",
+        "members": [
+          "shopping list"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "alışveriş listesi",
+          "en": "shopping list — an English phrase in the general vocabulary; Turkish: alışveriş listesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I wrote a shopping list before going out.",
+          "tr": "Çıkmadan önce bir alışveriş listesi yazdım.",
+          "register": "daily",
+          "highlight": "shopping list"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"shopping list\" when you talk about alısveris listesi.",
+          "tr": "Bu derste \"shopping list\" ifadesi \"alışveriş listesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "shopping list"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "make a shopping list",
+        "check the shopping list"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"alışveriş listesi\" anlamında kullanılır; yaygın kalıp: \"make a shopping list\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a2",
+        "phrase",
+        "general"
+      ]
     }
-  ]
+  ],
+  "meta": {
+    "totalCount": 1738,
+    "generatedAt": "2026-11-29T20:57:48.847Z"
+  }
 }

@@ -1049,6 +1049,196 @@
       "learningObjectiveEn": "Summarise and check another speaker’s point accurately.",
       "communicativeFunctionTr": "Bir tartışmada aracılık yapıp anlayışı doğrulamak.",
       "communicativeFunctionEn": "Restate a viewpoint before responding to it."
+    },
+    {
+      "id": "spk3-feedback-b2",
+      "category": "meetingsDebate",
+      "level": "B2",
+      "title": "Giving Constructive Feedback",
+      "titleTr": "Yapıcı Geri Bildirim Verme",
+      "contextTr": "Bir sunumu veya çalışmayı önce olumlu yönüyle değerlendirip sonra ölçülü bir öneri sunma.",
+      "keyPhrases": [
+        {
+          "en": "One thing that worked well was the clear summary.",
+          "tr": "İyi işleyen şeylerden biri net özetti.",
+          "phonetic": "/wʌn θɪŋ ðæt wɜːkt wel wəz ðə klɪə ˈsʌməri/",
+          "register": "formal",
+          "tipTr": "Önce olumlu bir nokta seçin."
+        },
+        {
+          "en": "Could we try a shorter introduction next time?",
+          "tr": "Bir dahaki sefere daha kısa bir giriş deneyebilir miyiz?",
+          "phonetic": "/kʊd wiː traɪ ə ˈʃɔːtər ɪnˈtrʌdʌkʃən nekst taɪm/",
+          "register": "formal",
+          "tipTr": "Öneriyi soru formunda yumuşatın."
+        },
+        {
+          "en": "I may have missed something, but the timeline looks tight.",
+          "tr": "Bir şeyi kaçırmış olabilirim ama zaman çizelgesi sıkışık görünüyor.",
+          "phonetic": "/aɪ meɪ hæv mɪst ˈsʌmθɪŋ, bʌt ðə ˈtaɪmlaɪn lʊks taɪt/",
+          "register": "formal",
+          "tipTr": "Kendi sınırınızı belirterek eleştiriyi yumuşatın."
+        },
+        {
+          "en": "What would you change?",
+          "tr": "Ne değiştirirdin?",
+          "phonetic": "/wɒt wʊd juː tʃeɪndʒ/",
+          "register": "daily",
+          "tipTr": "Karşı tarafın görüşünü davet eder."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "One thing that worked well was the clear summary at the end.",
+          "tr": "İyi işleyen şeylerden biri sondaki net özetti.",
+          "noteTr": "Geri bildirimi olumlu bir gözle başlatın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Thank you. I was also worried about the opening.",
+          "tr": "Teşekkürler. Giriş bölümünü de ben endişeliydim.",
+          "noteTr": "Karşı taraf kendi değerlendirmesini ekleyebilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Could we try a shorter introduction next time?",
+          "tr": "Bir dahaki sefere daha kısa bir giriş deneyebilir miyiz?",
+          "noteTr": "Öneri Could we ile yumuşar."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is fair. What would you change in the data section?",
+          "tr": "Bu adil. Veri bölümünde neyi değiştirirdin?",
+          "noteTr": "Somut bir bölüme odaklanın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Could we try ...? — ... deneyebilir miyiz?",
+        "ipa": "/kʊd wiː traɪ/",
+        "tipTr": "Could we birlikte söylenir; vurgu try ve önerilen değişikliktedir.",
+        "words": [
+          "feedback",
+          "summary",
+          "timeline",
+          "change"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Olumlu bir geri bildirimle nasıl başlarsın?",
+          "sampleAnswerEn": "One thing that worked well was the clear structure.",
+          "sampleAnswerTr": "İyi işleyen şeylerden biri net yapıydı."
+        },
+        {
+          "promptTr": "Bir değişikliği nazikçe nasıl önerirsin?",
+          "sampleAnswerEn": "Could we try a shorter introduction next time?",
+          "sampleAnswerTr": "Bir dahaki sefere daha kısa bir giriş deneyebilir miyiz?"
+        }
+      ],
+      "learningObjectiveTr": "Geri bildirimi olumlu, ölçülü ve uygulanabilir biçimde verebilir.",
+      "learningObjectiveEn": "Deliver constructive feedback with balanced wording.",
+      "communicativeFunctionTr": "Bir sunum sonrası yapıcı yorum yapmak.",
+      "communicativeFunctionEn": "Combine appreciation with a practical suggestion."
+    },
+    {
+      "id": "spk3-teleconference-b2",
+      "category": "techEngineering",
+      "level": "B2",
+      "title": "Managing a Busy Video Call",
+      "titleTr": "Yoğun Bir Görüntülü Toplantıyı Yönetme",
+      "contextTr": "Ses, soru ve gündem karmaşasında toplantıyı sakin biçimde yönlendirme.",
+      "keyPhrases": [
+        {
+          "en": "Can everyone hear me clearly?",
+          "tr": "Herkes beni net duyabiliyor mu?",
+          "phonetic": "/kæn ˈevriwʌn hɪə miː ˈklɪəli/",
+          "register": "formal",
+          "tipTr": "Teknik bir kontrolle başlayın."
+        },
+        {
+          "en": "Could you put your question in the chat?",
+          "tr": "Sorunuzu sohbete yazabilir misiniz?",
+          "phonetic": "/kʊd juː pʊt jɔː ˈkwestʃən ɪn ðə tʃæt/",
+          "register": "formal",
+          "tipTr": "Soruları düzenli toplamanın yolu."
+        },
+        {
+          "en": "We are losing you; could you repeat that?",
+          "tr": "Sesi kesiliyor; bunu tekrarlayabilir misiniz?",
+          "phonetic": "/wiː ɑː ˈluːzɪŋ juː; kʊd juː rɪˈpiːt ðæt/",
+          "register": "daily",
+          "tipTr": "Bağlantı sorununu nazikçe bildirir."
+        },
+        {
+          "en": "Let us come back to that after the demo.",
+          "tr": "Gösterimden sonra buna dönelim.",
+          "phonetic": "/let ʌs kʌm bæk tə ðæt ˈɑːftə ðə ˈdeməʊ/",
+          "register": "formal",
+          "tipTr": "Gündemi yeniden sıralar."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Can everyone hear me clearly before we start?",
+          "tr": "Başlamadan önce herkes beni net duyabiliyor mu?",
+          "noteTr": "Toplantıyı teknik kontrolle açın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes, but the audio is breaking up a little.",
+          "tr": "Evet, ama ses biraz kesiliyor.",
+          "noteTr": "Sorun kısaca tarif edilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Could you put your questions in the chat? We will answer them after the demo.",
+          "tr": "Sorularınızı sohbete yazabilir misiniz? Gösterimden sonra cevaplayacağız.",
+          "noteTr": "Soruları düzenli biçimde toplayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Understood. Let us come back to that after the demo.",
+          "tr": "Anlaşıldı. Gösterimden sonra buna dönelim.",
+          "noteTr": "Karar kapanış cümlesiyle netleşir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Could you ...? — ... yapabilir misiniz?",
+        "ipa": "/kʊd juː/",
+        "tipTr": "Could you ifadesinde vurgu esas eylemde; soru sonunda hafif yükselen ton kullanın.",
+        "words": [
+          "call",
+          "chat",
+          "question",
+          "demo"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Sesi kontrol etmek için ne dersin?",
+          "sampleAnswerEn": "Can everyone hear me clearly?",
+          "sampleAnswerTr": "Herkes beni net duyabiliyor mu?"
+        },
+        {
+          "promptTr": "Bir konuyu nasıl ertelersin?",
+          "sampleAnswerEn": "Let us come back to that after the demo.",
+          "sampleAnswerTr": "Gösterimden sonra buna dönelim."
+        }
+      ],
+      "learningObjectiveTr": "Yoğun bir çevrimiçi toplantıda soruları ve gündemi yönetebilir.",
+      "learningObjectiveEn": "Manage questions and agenda in a busy video call.",
+      "communicativeFunctionTr": "Teknik aksama sırasında konuşmayı sürdürmek.",
+      "communicativeFunctionEn": "Keep a virtual meeting orderly and inclusive."
     }
   ]
 }

@@ -8,7 +8,7 @@ Lingua'nın dağıtılan kelime verisinde **üçüncü taraf kaynak metni yoktur
   tarafından özgün olarak yazılmıştır. Hiçbir sözlük, korpus, PDF veya listeden
   metin kopyalanmamıştır.
 - **Manifest:** `data/provenance/vocab-v23.json` içinde tek kural vardır
-  (`lingua-original-v24`); tüm 28.823 kayıt `internal` olarak sınıflanır.
+  (`lingua-original-v24`); tüm 29.073 kayıt `internal` olarak sınıflanır.
 
 Bu nedenle dağıtımda `attributed` veya `unverified` içerik bulunmaz; atıf,
 share-alike veya yayın izni yükümlülüğü doğmaz.

@@ -1145,6 +1145,176 @@
       "learningObjectiveEn": "Express equality, sufficiency and excess with comparative patterns.",
       "communicativeFunctionTr": "Bir şeyin yeterli veya fazla olduğunu nazikçe anlatma.",
       "communicativeFunctionEn": "Say whether something is enough or too much in daily contexts."
+    },
+    {
+      "id": "gram3-linking-a2",
+      "category": "sentenceForms",
+      "level": "A2",
+      "title": "Linking Ideas: and, but, because, so",
+      "titleTr": "Fikirleri Bağlama: and, but, because, so",
+      "summaryTr": "Basit bağlaçlarla ekleme, zıtlık, sebep ve sonuç ilişkileri kurulabilir.",
+      "formula": "and | but | because + clause | so + clause",
+      "rulesTr": [
+        "And adds similar information: I opened the window and took a photo.",
+        "But joins contrasting ideas: The room was small but comfortable.",
+        "Because gives the reason; it answers why.",
+        "So gives the result; it answers what happened next."
+      ],
+      "examples": [
+        {
+          "en": "I was tired, so I went to bed.",
+          "tr": "Yorgundum, bu yüzden yattım.",
+          "highlight": "so I went",
+          "explanationTr": "So sonucu gösterir."
+        },
+        {
+          "en": "We stayed in because it rained.",
+          "tr": "Yağmur yağdığı için içeride kaldık.",
+          "highlight": "because it rained",
+          "explanationTr": "Because sebebi verir."
+        },
+        {
+          "en": "The ticket was cheap but the seat was uncomfortable.",
+          "tr": "Bilet ucuzdu ama koltuk rahatsızdı.",
+          "highlight": "but the seat",
+          "explanationTr": "But zıtlık bildirir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I stayed home because of it rained.",
+          "right": "I stayed home because it rained.",
+          "whyTr": "Because sonrası cümle gelir."
+        },
+        {
+          "wrong": "I was tired, because I went to bed.",
+          "right": "I was tired, so I went to bed.",
+          "whyTr": "Sonuç için so kullanılır."
+        },
+        {
+          "wrong": "It was late and we left early.",
+          "right": "It was late, so we left early.",
+          "whyTr": "Sonuç bildirmek için so daha uygundur."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which connector gives a reason?",
+          "options": [
+            "so",
+            "because",
+            "but",
+            "and"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Because sebep bildirir."
+        },
+        {
+          "prompt": "Choose the sentence with a result.",
+          "options": [
+            "It rained, so we stayed in.",
+            "It rained, because we stayed in.",
+            "It rained but we stayed in.",
+            "It rained and because we stayed in."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "So sonucu gösterir."
+        }
+      ],
+      "learningObjectiveTr": "Basit bağlaçlarla sebep, sonuç ve zıtlık ifade edebilir.",
+      "learningObjectiveEn": "Connect simple clauses with and, but, because and so.",
+      "communicativeFunctionTr": "Kısa açıklamalarda düşünceleri sıralamak.",
+      "communicativeFunctionEn": "Link reasons and results in short everyday statements."
+    },
+    {
+      "id": "gram3-movement-prep-a2",
+      "category": "prepositions",
+      "level": "A2",
+      "title": "Prepositions of Movement: into, out of, across, along, past",
+      "titleTr": "Hareket Edatları: into, out of, across, along, past",
+      "summaryTr": "Hareketin yönünü ve güzergâhını into, out of, across, along ve past ile anlatabiliriz.",
+      "formula": "walk/go + into | out of | across | along | past + place",
+      "rulesTr": [
+        "Into shows movement to the inside of a place.",
+        "Out of shows movement from inside to outside.",
+        "Across means from one side to the other; along follows a route.",
+        "Past means beyond a point without stopping there."
+      ],
+      "examples": [
+        {
+          "en": "We walked into the room quietly.",
+          "tr": "Sessizce odaya girdik.",
+          "highlight": "into the room",
+          "explanationTr": "İçeri doğru hareket."
+        },
+        {
+          "en": "She came out of the building at six.",
+          "tr": "Altıda binadan çıktı.",
+          "highlight": "out of the building",
+          "explanationTr": "İçeriden dışarı hareket."
+        },
+        {
+          "en": "They walked across the bridge.",
+          "tr": "Köprüden karşıya geçtiler.",
+          "highlight": "across the bridge",
+          "explanationTr": "Bir taraftan diğerine geçiş."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He went in the room and sat down.",
+          "right": "He went into the room and sat down.",
+          "whyTr": "İçeri hareket için into daha nettir."
+        },
+        {
+          "wrong": "She walked cross the street.",
+          "right": "She walked across the street.",
+          "whyTr": "Doğru biçim across’tır."
+        },
+        {
+          "wrong": "We walked along of the river.",
+          "right": "We walked along the river.",
+          "whyTr": "Along sonrasında of kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which preposition means “from one side to the other”?",
+          "options": [
+            "along",
+            "across",
+            "into",
+            "past"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Across karşıya geçişi anlatır."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "He went into the shop.",
+            "He went in to the shop.",
+            "He went into to the shop.",
+            "He went in the shop to."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Into tek bir edattır ve yerden önce gelir."
+        }
+      ],
+      "learningObjectiveTr": "Hareket yönünü doğru edatlarla tarif edebilir.",
+      "learningObjectiveEn": "Describe movement and routes with prepositions of motion.",
+      "communicativeFunctionTr": "Bir yere nasıl gidildiğini edatlarla anlatmak.",
+      "communicativeFunctionEn": "Give clear route descriptions using movement prepositions."
     }
   ]
 }

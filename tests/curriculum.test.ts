@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const root = process.cwd();
 const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;
 const EXPECTED_PATHS: Record<string, number> = {
-  a1: 1147, a2: 1688, b1: 2921, b2: 3339, c1: 5250, c2: 7500,
+  a1: 1197, a2: 1738, b1: 2971, b2: 3389, c1: 5300, c2: 7500,
 };
 
 function readJson<T>(relativePath: string): T {
@@ -91,27 +91,34 @@ test('all grammar and speaking lessons carry the four objective fields', () => {
       }
     }
   }
-  assert.equal(lessons, 142);
-  assert.equal(lessons * fields.length, 568);
+  assert.equal(lessons, 166);
+  assert.equal(lessons * fields.length, 664);
 });
 
-test('balanced round adds phrases and two lessons per level without touching C2', () => {
-  const phrases = words.filter((w) => w.id.startsWith('en-r6-'));
-  assert.equal(phrases.length, 250);
-  assert.equal(phrases.filter((w) => w.level === 'C2').length, 0);
-  for (const level of LEVELS.filter((l) => l !== 'c2')) {
-    assert.equal(phrases.filter((w) => w.level === level.toUpperCase()).length, 50, `${level} phrases`);
+test('balanced rounds add phrases and two lessons per level without touching C2', () => {
+  for (const prefix of ['en-r6-', 'en-r7-']) {
+    const phrases = words.filter((w) => w.id.startsWith(prefix));
+    assert.equal(phrases.length, 250, `${prefix} phrases`);
+    assert.equal(phrases.filter((w) => w.level === 'C2').length, 0);
+    for (const level of LEVELS.filter((l) => l !== 'c2')) {
+      assert.equal(phrases.filter((w) => w.level === level.toUpperCase()).length, 50, `${prefix} ${level} phrases`);
+    }
   }
 
+  const rounds = {
+    grammar: ['gram2-', 'gram3-'],
+    speaking: ['spk2-', 'spk3-'],
+  } as const;
   for (const module of ['grammar', 'speaking'] as const) {
-    const prefix = module === 'grammar' ? 'gram2-' : 'spk2-';
-    const additions = LEVELS.flatMap((level) =>
-      readJson<LessonShard>(`public/datasets/${module}/${level}.json`).lessons
-        .filter((lesson) => lesson.id.startsWith(prefix)));
-    assert.equal(additions.length, 12, `${module} additions`);
-    assert.equal(additions.filter((l) => l.level === 'C2').length, 2);
-    for (const level of LEVELS) {
-      assert.equal(additions.filter((l) => l.level === level.toUpperCase()).length, 2, `${module} ${level}`);
+    for (const prefix of rounds[module]) {
+      const additions = LEVELS.flatMap((level) =>
+        readJson<LessonShard>(`public/datasets/${module}/${level}.json`).lessons
+          .filter((lesson) => lesson.id.startsWith(prefix)));
+      assert.equal(additions.length, 12, `${module} ${prefix} additions`);
+      assert.equal(additions.filter((l) => l.level === 'C2').length, 2);
+      for (const level of LEVELS) {
+        assert.equal(additions.filter((l) => l.level === level.toUpperCase()).length, 2, `${module} ${prefix} ${level}`);
+      }
     }
   }
 });

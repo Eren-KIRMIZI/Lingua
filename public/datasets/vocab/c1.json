@@ -143391,6 +143391,3310 @@
         "phrase",
         "academic"
       ]
+    },
+    {
+      "id": "en-r7-c1-001",
+      "word": "stakeholder map",
+      "phonetic": "/ˈsteɪkˌhəʊl.dər mæp/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-stakeholder-map",
+        "root": "stakeholder map",
+        "role": "phrase",
+        "members": [
+          "stakeholder map"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "paydaş haritası",
+          "en": "stakeholder map — an English phrase in the work vocabulary; Turkish: paydaş haritası.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The stakeholder map shows who decides.",
+          "tr": "Paydaş haritası kimin karar verdiğini gösteriyor.",
+          "register": "formal",
+          "highlight": "stakeholder map"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"stakeholder map\" when you talk about paydas haritası.",
+          "tr": "Bu derste \"stakeholder map\" ifadesi \"paydaş haritası\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "stakeholder map"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a stakeholder map for the project",
+        "update the stakeholder map"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"paydaş haritası\" anlamında kullanılır; yaygın kalıp: \"a stakeholder map for the project\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-002",
+      "word": "project scope",
+      "phonetic": "/ˈprɑʤɛkt skəʊp/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-project-scope",
+        "root": "project scope",
+        "role": "phrase",
+        "members": [
+          "project scope"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "proje kapsamı",
+          "en": "project scope — an English phrase in the work vocabulary; Turkish: proje kapsamı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The project scope changed twice.",
+          "tr": "Proje kapsamı iki kez değişti.",
+          "register": "formal",
+          "highlight": "project scope"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"project scope\" when you talk about proje kapsamı.",
+          "tr": "Bu derste \"project scope\" ifadesi \"proje kapsamı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "project scope"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "define the project scope",
+        "a project scope statement"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"proje kapsamı\" anlamında kullanılır; yaygın kalıp: \"define the project scope\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-003",
+      "word": "change management",
+      "phonetic": "/ʧeɪnʤ ˈmænɪʤmənt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-change-management",
+        "root": "change management",
+        "role": "phrase",
+        "members": [
+          "change management"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "değişim yönetimi",
+          "en": "change management — an English phrase in the work vocabulary; Turkish: değişim yönetimi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Change management helped the team adapt.",
+          "tr": "Değişim yönetimi ekibin uyum sağlamasına yardım etti.",
+          "register": "formal",
+          "highlight": "change management"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"change management\" when you talk about degisim yonetimi.",
+          "tr": "Bu derste \"change management\" ifadesi \"değişim yönetimi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "change management"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a change management plan",
+        "lead change management"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"değişim yönetimi\" anlamında kullanılır; yaygın kalıp: \"a change management plan\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-004",
+      "word": "knowledge transfer",
+      "phonetic": "/ˈnɒl.ɪdʒ ˈtrænsfər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-knowledge-transfer",
+        "root": "knowledge transfer",
+        "role": "phrase",
+        "members": [
+          "knowledge transfer"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bilgi aktarımı",
+          "en": "knowledge transfer — an English phrase in the work vocabulary; Turkish: bilgi aktarımı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Knowledge transfer took three sessions.",
+          "tr": "Bilgi aktarımı üç oturum sürdü.",
+          "register": "formal",
+          "highlight": "knowledge transfer"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"knowledge transfer\" when you talk about bilgi aktarımı.",
+          "tr": "Bu derste \"knowledge transfer\" ifadesi \"bilgi aktarımı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "knowledge transfer"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a knowledge transfer session",
+        "plan knowledge transfer"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bilgi aktarımı\" anlamında kullanılır; yaygın kalıp: \"a knowledge transfer session\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-005",
+      "word": "performance metric",
+      "phonetic": "/pərˈfɔrməns ˈmɛtrɪk/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-performance-metric",
+        "root": "performance metric",
+        "role": "phrase",
+        "members": [
+          "performance metric"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "performans ölçütü",
+          "en": "performance metric — an English phrase in the work vocabulary; Turkish: performans ölçütü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A clear performance metric guides the team.",
+          "tr": "Açık bir performans ölçütü ekibi yönlendirir.",
+          "register": "formal",
+          "highlight": "performance metric"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"performance metric\" when you talk about performans olcutu.",
+          "tr": "Bu derste \"performance metric\" ifadesi \"performans ölçütü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "performance metric"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a performance metric dashboard",
+        "choose a performance metric"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"performans ölçütü\" anlamında kullanılır; yaygın kalıp: \"a performance metric dashboard\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-006",
+      "word": "success criterion",
+      "phonetic": "/səkˈsɛs kraɪˈtɪə.ri.ən/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-success-criterion",
+        "root": "success criterion",
+        "role": "phrase",
+        "members": [
+          "success criterion"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "başarı ölçütü",
+          "en": "success criterion — an English phrase in the work vocabulary; Turkish: başarı ölçütü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We agreed on a success criterion before launch.",
+          "tr": "Lansmandan önce bir başarı ölçütünde uzlaştık.",
+          "register": "formal",
+          "highlight": "success criterion"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"success criterion\" when you talk about basarı olcutu.",
+          "tr": "Bu derste \"success criterion\" ifadesi \"başarı ölçütü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "success criterion"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a success criterion for the pilot",
+        "define a success criterion"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"başarı ölçütü\" anlamında kullanılır; yaygın kalıp: \"a success criterion for the pilot\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-007",
+      "word": "quality assurance",
+      "phonetic": "/ˈkwɒl.ə.ti əˈʃʊə.rəns/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-quality-assurance",
+        "root": "quality assurance",
+        "role": "phrase",
+        "members": [
+          "quality assurance"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kalite güvencesi",
+          "en": "quality assurance — an English phrase in the work vocabulary; Turkish: kalite güvencesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Quality assurance checks every release.",
+          "tr": "Kalite güvencesi her sürümü kontrol eder.",
+          "register": "formal",
+          "highlight": "quality assurance"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"quality assurance\" when you talk about kalite guvencesi.",
+          "tr": "Bu derste \"quality assurance\" ifadesi \"kalite güvencesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "quality assurance"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a quality assurance process",
+        "quality assurance review"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kalite güvencesi\" anlamında kullanılır; yaygın kalıp: \"a quality assurance process\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-008",
+      "word": "compliance check",
+      "phonetic": "/kəmˈplaɪ.əns tʃek/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-compliance-check",
+        "root": "compliance check",
+        "role": "phrase",
+        "members": [
+          "compliance check"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "uyum kontrolü",
+          "en": "compliance check — an English phrase in the work vocabulary; Turkish: uyum kontrolü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A compliance check is required each year.",
+          "tr": "Her yıl bir uyum kontrolü gerekiyor.",
+          "register": "formal",
+          "highlight": "compliance check"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"compliance check\" when you talk about uyum kontrolu.",
+          "tr": "Bu derste \"compliance check\" ifadesi \"uyum kontrolü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "compliance check"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a compliance check report",
+        "complete a compliance check"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"uyum kontrolü\" anlamında kullanılır; yaygın kalıp: \"a compliance check report\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-009",
+      "word": "audit trail",
+      "phonetic": "/ˈɔː.dɪt treɪl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-audit-trail",
+        "root": "audit trail",
+        "role": "phrase",
+        "members": [
+          "audit trail"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "denetim izi",
+          "en": "audit trail — an English phrase in the work vocabulary; Turkish: denetim izi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The audit trail records every edit.",
+          "tr": "Denetim izi her değişikliği kaydeder.",
+          "register": "formal",
+          "highlight": "audit trail"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"audit trail\" when you talk about denetim izi.",
+          "tr": "Bu derste \"audit trail\" ifadesi \"denetim izi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "audit trail"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a clear audit trail",
+        "keep an audit trail"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"denetim izi\" anlamında kullanılır; yaygın kalıp: \"a clear audit trail\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-010",
+      "word": "governance framework",
+      "phonetic": "/ˈɡʌv.ən.əns ˈfreɪm.wɜːk/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-governance-framework",
+        "root": "governance framework",
+        "role": "phrase",
+        "members": [
+          "governance framework"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yönetişim çerçevesi",
+          "en": "governance framework — an English phrase in the work vocabulary; Turkish: yönetişim çerçevesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The governance framework defines responsibilities.",
+          "tr": "Yönetişim çerçevesi sorumlulukları tanımlar.",
+          "register": "formal",
+          "highlight": "governance framework"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"governance framework\" when you talk about yonetisim cercevesi.",
+          "tr": "Bu derste \"governance framework\" ifadesi \"yönetişim çerçevesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "governance framework"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a governance framework document",
+        "adopt a governance framework"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yönetişim çerçevesi\" anlamında kullanılır; yaygın kalıp: \"a governance framework document\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-011",
+      "word": "strategic plan",
+      "phonetic": "/strəˈtiʤɪk plæn/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-strategic-plan",
+        "root": "strategic plan",
+        "role": "phrase",
+        "members": [
+          "strategic plan"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "stratejik plan",
+          "en": "strategic plan — an English phrase in the work vocabulary; Turkish: stratejik plan.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The strategic plan covers three years.",
+          "tr": "Stratejik plan üç yılı kapsıyor.",
+          "register": "formal",
+          "highlight": "strategic plan"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"strategic plan\" when you talk about stratejik plan.",
+          "tr": "Bu derste \"strategic plan\" ifadesi \"stratejik plan\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "strategic plan"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a strategic plan draft",
+        "implement a strategic plan"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"stratejik plan\" anlamında kullanılır; yaygın kalıp: \"a strategic plan draft\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-012",
+      "word": "business case",
+      "phonetic": "/ˈbɪz.nəs keɪs/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-business-case",
+        "root": "business case",
+        "role": "phrase",
+        "members": [
+          "business case"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "iş gerekçesi",
+          "en": "business case — an English phrase in the work vocabulary; Turkish: iş gerekçesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The business case was approved quickly.",
+          "tr": "İş gerekçesi hızla onaylandı.",
+          "register": "formal",
+          "highlight": "business case"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"business case\" when you talk about is gerekcesi.",
+          "tr": "Bu derste \"business case\" ifadesi \"iş gerekçesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "business case"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a business case for the change",
+        "build a business case"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"iş gerekçesi\" anlamında kullanılır; yaygın kalıp: \"a business case for the change\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-013",
+      "word": "feasibility study",
+      "phonetic": "/ˌfiː.zəˈbɪl.ə.ti ˈstʌdi/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-feasibility-study",
+        "root": "feasibility study",
+        "role": "phrase",
+        "members": [
+          "feasibility study"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "fizibilite çalışması",
+          "en": "feasibility study — an English phrase in the work vocabulary; Turkish: fizibilite çalışması.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A feasibility study came before the investment.",
+          "tr": "Yatırımdan önce bir fizibilite çalışması yapıldı.",
+          "register": "formal",
+          "highlight": "feasibility study"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"feasibility study\" when you talk about fizibilite calısması.",
+          "tr": "Bu derste \"feasibility study\" ifadesi \"fizibilite çalışması\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "feasibility study"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a feasibility study on costs",
+        "conduct a feasibility study"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"fizibilite çalışması\" anlamında kullanılır; yaygın kalıp: \"a feasibility study on costs\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-014",
+      "word": "pilot study",
+      "phonetic": "/ˈpaɪlət ˈstʌdi/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-pilot-study",
+        "root": "pilot study",
+        "role": "phrase",
+        "members": [
+          "pilot study"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "pilot çalışma",
+          "en": "pilot study — an English phrase in the academic vocabulary; Turkish: pilot çalışma.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The pilot study revealed a small error.",
+          "tr": "Pilot çalışma küçük bir hata ortaya çıkardı.",
+          "register": "academic",
+          "highlight": "pilot study"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"pilot study\" when you talk about pilot calısma.",
+          "tr": "Bu derste \"pilot study\" ifadesi \"pilot çalışma\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "pilot study"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a pilot study with twenty users",
+        "run a pilot study"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"pilot çalışma\" anlamında kullanılır; yaygın kalıp: \"a pilot study with twenty users\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-015",
+      "word": "longitudinal study",
+      "phonetic": "/ˌlɑnʤəˈtudənəl ˈstʌdi/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-longitudinal-study",
+        "root": "longitudinal study",
+        "role": "phrase",
+        "members": [
+          "longitudinal study"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "boylamsal çalışma",
+          "en": "longitudinal study — an English phrase in the academic vocabulary; Turkish: boylamsal çalışma.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A longitudinal study follows the same group.",
+          "tr": "Boylamsal çalışma aynı grubu takip eder.",
+          "register": "academic",
+          "highlight": "longitudinal study"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"longitudinal study\" when you talk about boylamsal calısma.",
+          "tr": "Bu derste \"longitudinal study\" ifadesi \"boylamsal çalışma\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "longitudinal study"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a longitudinal study over five years",
+        "design a longitudinal study"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"boylamsal çalışma\" anlamında kullanılır; yaygın kalıp: \"a longitudinal study over five years\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-016",
+      "word": "variable control",
+      "phonetic": "/ˈvɛriəbəl kənˈtrəʊl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-variable-control",
+        "root": "variable control",
+        "role": "phrase",
+        "members": [
+          "variable control"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "değişken kontrolü",
+          "en": "variable control — an English phrase in the academic vocabulary; Turkish: değişken kontrolü.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Variable control improved reliability.",
+          "tr": "Değişken kontrolü güvenilirliği artırdı.",
+          "register": "academic",
+          "highlight": "variable control"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"variable control\" when you talk about degisken kontrolu.",
+          "tr": "Bu derste \"variable control\" ifadesi \"değişken kontrolü\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "variable control"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a variable control method",
+        "apply variable control"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"değişken kontrolü\" anlamında kullanılır; yaygın kalıp: \"a variable control method\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-017",
+      "word": "data cleaning",
+      "phonetic": "/ˈdeɪ.tə ˈklinɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-data-cleaning",
+        "root": "data cleaning",
+        "role": "phrase",
+        "members": [
+          "data cleaning"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "veri temizleme",
+          "en": "data cleaning — an English phrase in the tech vocabulary; Turkish: veri temizleme.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Data cleaning took longer than analysis.",
+          "tr": "Veri temizleme analizden uzun sürdü.",
+          "register": "technical",
+          "highlight": "data cleaning"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"data cleaning\" when you talk about veri temizleme.",
+          "tr": "Bu derste \"data cleaning\" ifadesi \"veri temizleme\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "data cleaning"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a data cleaning step",
+        "complete data cleaning"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"veri temizleme\" anlamında kullanılır; yaygın kalıp: \"a data cleaning step\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r7-c1-018",
+      "word": "data source",
+      "phonetic": "/ˈdeɪ.tə sɔːs/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-data-source",
+        "root": "data source",
+        "role": "phrase",
+        "members": [
+          "data source"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "veri kaynağı",
+          "en": "data source — an English phrase in the tech vocabulary; Turkish: veri kaynağı.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Every data source is listed in the report.",
+          "tr": "Her veri kaynağı raporda listelenir.",
+          "register": "technical",
+          "highlight": "data source"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"data source\" when you talk about veri kaynagı.",
+          "tr": "Bu derste \"data source\" ifadesi \"veri kaynağı\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "data source"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a primary data source",
+        "verify the data source"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"veri kaynağı\" anlamında kullanılır; yaygın kalıp: \"a primary data source\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r7-c1-019",
+      "word": "metadata record",
+      "phonetic": "/ˈmetədeɪtə rɪˈkɔːd/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-metadata-record",
+        "root": "metadata record",
+        "role": "phrase",
+        "members": [
+          "metadata record"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "üstveri kaydı",
+          "en": "metadata record — an English phrase in the tech vocabulary; Turkish: üstveri kaydı.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The metadata record describes each file.",
+          "tr": "Üstveri kaydı her dosyayı tanımlar.",
+          "register": "technical",
+          "highlight": "metadata record"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"metadata record\" when you talk about ustveri kaydı.",
+          "tr": "Bu derste \"metadata record\" ifadesi \"üstveri kaydı\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "metadata record"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a metadata record for the dataset",
+        "update the metadata record"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"üstveri kaydı\" anlamında kullanılır; yaygın kalıp: \"a metadata record for the dataset\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r7-c1-020",
+      "word": "coding scheme",
+      "phonetic": "/ˈkəʊdɪŋ skim/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-coding-scheme",
+        "root": "coding scheme",
+        "role": "phrase",
+        "members": [
+          "coding scheme"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kodlama şeması",
+          "en": "coding scheme — an English phrase in the academic vocabulary; Turkish: kodlama şeması.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The coding scheme has six categories.",
+          "tr": "Kodlama şemasında altı kategori var.",
+          "register": "academic",
+          "highlight": "coding scheme"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"coding scheme\" when you talk about kodlama seması.",
+          "tr": "Bu derste \"coding scheme\" ifadesi \"kodlama şeması\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "coding scheme"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a coding scheme for interviews",
+        "apply the coding scheme"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kodlama şeması\" anlamında kullanılır; yaygın kalıp: \"a coding scheme for interviews\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-021",
+      "word": "interview transcript",
+      "phonetic": "/ˈɪn.tə.vjuː ˈtrænˌskrɪpt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-interview-transcript",
+        "root": "interview transcript",
+        "role": "phrase",
+        "members": [
+          "interview transcript"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "görüşme dökümü",
+          "en": "interview transcript — an English phrase in the academic vocabulary; Turkish: görüşme dökümü.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The interview transcript was checked twice.",
+          "tr": "Görüşme dökümü iki kez kontrol edildi.",
+          "register": "academic",
+          "highlight": "interview transcript"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"interview transcript\" when you talk about gorusme dokumu.",
+          "tr": "Bu derste \"interview transcript\" ifadesi \"görüşme dökümü\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "interview transcript"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a full interview transcript",
+        "prepare an interview transcript"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"görüşme dökümü\" anlamında kullanılır; yaygın kalıp: \"a full interview transcript\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-022",
+      "word": "focus group",
+      "phonetic": "/ˈfəʊkəs ɡruːp/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-focus-group",
+        "root": "focus group",
+        "role": "phrase",
+        "members": [
+          "focus group"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "odak grup",
+          "en": "focus group — an English phrase in the academic vocabulary; Turkish: odak grup.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The focus group met for one hour.",
+          "tr": "Odak grup bir saat toplandı.",
+          "register": "academic",
+          "highlight": "focus group"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"focus group\" when you talk about odak grup.",
+          "tr": "Bu derste \"focus group\" ifadesi \"odak grup\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "focus group"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a focus group discussion",
+        "organise a focus group"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"odak grup\" anlamında kullanılır; yaygın kalıp: \"a focus group discussion\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-023",
+      "word": "response rate",
+      "phonetic": "/rɪˈspɑns reɪt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-response-rate",
+        "root": "response rate",
+        "role": "phrase",
+        "members": [
+          "response rate"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yanıt oranı",
+          "en": "response rate — an English phrase in the academic vocabulary; Turkish: yanıt oranı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The response rate was sixty percent.",
+          "tr": "Yanıt oranı yüzde altmıştı.",
+          "register": "academic",
+          "highlight": "response rate"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"response rate\" when you talk about yanıt oranı.",
+          "tr": "Bu derste \"response rate\" ifadesi \"yanıt oranı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "response rate"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a response rate report",
+        "increase the response rate"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yanıt oranı\" anlamında kullanılır; yaygın kalıp: \"a response rate report\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-024",
+      "word": "sample frame",
+      "phonetic": "/ˈsɑːm.pəl freɪm/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-sample-frame",
+        "root": "sample frame",
+        "role": "phrase",
+        "members": [
+          "sample frame"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "örneklem çerçevesi",
+          "en": "sample frame — an English phrase in the academic vocabulary; Turkish: örneklem çerçevesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The sample frame excludes new students.",
+          "tr": "Örneklem çerçevesi yeni öğrencileri dışarıda bırakıyor.",
+          "register": "academic",
+          "highlight": "sample frame"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sample frame\" when you talk about orneklem cercevesi.",
+          "tr": "Bu derste \"sample frame\" ifadesi \"örneklem çerçevesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "sample frame"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a sample frame list",
+        "define the sample frame"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"örneklem çerçevesi\" anlamında kullanılır; yaygın kalıp: \"a sample frame list\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-025",
+      "word": "sampling method",
+      "phonetic": "/ˈsɑːmplɪŋ ˈmeθ.əd/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-sampling-method",
+        "root": "sampling method",
+        "role": "phrase",
+        "members": [
+          "sampling method"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "örnekleme yöntemi",
+          "en": "sampling method — an English phrase in the academic vocabulary; Turkish: örnekleme yöntemi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The sampling method was explained clearly.",
+          "tr": "Örnekleme yöntemi açıkça anlatıldı.",
+          "register": "academic",
+          "highlight": "sampling method"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sampling method\" when you talk about ornekleme yontemi.",
+          "tr": "Bu derste \"sampling method\" ifadesi \"örnekleme yöntemi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "sampling method"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a random sampling method",
+        "choose a sampling method"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"örnekleme yöntemi\" anlamında kullanılır; yaygın kalıp: \"a random sampling method\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-026",
+      "word": "statistical test",
+      "phonetic": "/stəˈtɪstɪkəl tɛst/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-statistical-test",
+        "root": "statistical test",
+        "role": "phrase",
+        "members": [
+          "statistical test"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "istatistiksel test",
+          "en": "statistical test — an English phrase in the academic vocabulary; Turkish: istatistiksel test.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A statistical test confirmed the pattern.",
+          "tr": "Bir istatistiksel test örüntüyü doğruladı.",
+          "register": "academic",
+          "highlight": "statistical test"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"statistical test\" when you talk about istatistiksel test.",
+          "tr": "Bu derste \"statistical test\" ifadesi \"istatistiksel test\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "statistical test"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a statistical test result",
+        "run a statistical test"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"istatistiksel test\" anlamında kullanılır; yaygın kalıp: \"a statistical test result\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-027",
+      "word": "confidence interval",
+      "phonetic": "/ˈkɒnfɪdəns ˈɪntərvəl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-confidence-interval",
+        "root": "confidence interval",
+        "role": "phrase",
+        "members": [
+          "confidence interval"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güven aralığı",
+          "en": "confidence interval — an English phrase in the academic vocabulary; Turkish: güven aralığı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The confidence interval was narrow.",
+          "tr": "Güven aralığı dardı.",
+          "register": "academic",
+          "highlight": "confidence interval"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"confidence interval\" when you talk about guven aralıgı.",
+          "tr": "Bu derste \"confidence interval\" ifadesi \"güven aralığı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "confidence interval"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a confidence interval estimate",
+        "report a confidence interval"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"güven aralığı\" anlamında kullanılır; yaygın kalıp: \"a confidence interval estimate\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-028",
+      "word": "significance level",
+      "phonetic": "/sɪgˈnɪfɪkəns ˈlɛvəl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-significance-level",
+        "root": "significance level",
+        "role": "phrase",
+        "members": [
+          "significance level"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "anlamlılık düzeyi",
+          "en": "significance level — an English phrase in the academic vocabulary; Turkish: anlamlılık düzeyi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We used a five percent significance level.",
+          "tr": "Yüzde beş anlamlılık düzeyi kullandık.",
+          "register": "academic",
+          "highlight": "significance level"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"significance level\" when you talk about anlamlılık duzeyi.",
+          "tr": "Bu derste \"significance level\" ifadesi \"anlamlılık düzeyi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "significance level"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a significance level of 0.05",
+        "set the significance level"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"anlamlılık düzeyi\" anlamında kullanılır; yaygın kalıp: \"a significance level of 0.05\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-029",
+      "word": "effect size",
+      "phonetic": "/ɪˈfekt saɪz/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-effect-size",
+        "root": "effect size",
+        "role": "phrase",
+        "members": [
+          "effect size"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "etki büyüklüğü",
+          "en": "effect size — an English phrase in the academic vocabulary; Turkish: etki büyüklüğü.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The effect size was modest but clear.",
+          "tr": "Etki büyüklüğü mütevazı ama açıktı.",
+          "register": "academic",
+          "highlight": "effect size"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"effect size\" when you talk about etki buyuklugu.",
+          "tr": "Bu derste \"effect size\" ifadesi \"etki büyüklüğü\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "effect size"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a small effect size",
+        "calculate the effect size"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"etki büyüklüğü\" anlamında kullanılır; yaygın kalıp: \"a small effect size\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-030",
+      "word": "correlation analysis",
+      "phonetic": "/ˌkɒr.əˈleɪ.ʃən əˈnæl.ə.sɪs/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-correlation-analysis",
+        "root": "correlation analysis",
+        "role": "phrase",
+        "members": [
+          "correlation analysis"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "korelasyon analizi",
+          "en": "correlation analysis — an English phrase in the academic vocabulary; Turkish: korelasyon analizi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Correlation analysis showed a weak link.",
+          "tr": "Korelasyon analizi zayıf bir bağ gösterdi.",
+          "register": "academic",
+          "highlight": "correlation analysis"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"correlation analysis\" when you talk about korelasyon analizi.",
+          "tr": "Bu derste \"correlation analysis\" ifadesi \"korelasyon analizi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "correlation analysis"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a correlation analysis chart",
+        "conduct a correlation analysis"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"korelasyon analizi\" anlamında kullanılır; yaygın kalıp: \"a correlation analysis chart\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-031",
+      "word": "regression model",
+      "phonetic": "/rəˈgrɛʃən ˈmɑdəl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-regression-model",
+        "root": "regression model",
+        "role": "phrase",
+        "members": [
+          "regression model"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "regresyon modeli",
+          "en": "regression model — an English phrase in the academic vocabulary; Turkish: regresyon modeli.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The regression model had three predictors.",
+          "tr": "Regresyon modelinde üç yordayıcı vardı.",
+          "register": "academic",
+          "highlight": "regression model"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"regression model\" when you talk about regresyon modeli.",
+          "tr": "Bu derste \"regression model\" ifadesi \"regresyon modeli\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "regression model"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a regression model output",
+        "fit a regression model"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"regresyon modeli\" anlamında kullanılır; yaygın kalıp: \"a regression model output\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-032",
+      "word": "findings summary",
+      "phonetic": "/ˈfaɪndɪŋz ˈsʌm.ər.i/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-findings-summary",
+        "root": "findings summary",
+        "role": "phrase",
+        "members": [
+          "findings summary"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bulgular özeti",
+          "en": "findings summary — an English phrase in the academic vocabulary; Turkish: bulgular özeti.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The findings summary is at the end.",
+          "tr": "Bulgular özeti sonda.",
+          "register": "academic",
+          "highlight": "findings summary"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"findings summary\" when you talk about bulgular ozeti.",
+          "tr": "Bu derste \"findings summary\" ifadesi \"bulgular özeti\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "findings summary"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a findings summary section",
+        "write a findings summary"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bulgular özeti\" anlamında kullanılır; yaygın kalıp: \"a findings summary section\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-033",
+      "word": "literature gap",
+      "phonetic": "/ˈlɪt.ər.ə.tʃər ɡæp/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-literature-gap",
+        "root": "literature gap",
+        "role": "phrase",
+        "members": [
+          "literature gap"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "literatür boşluğu",
+          "en": "literature gap — an English phrase in the academic vocabulary; Turkish: literatür boşluğu.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The literature gap justifies the study.",
+          "tr": "Literatür boşluğu çalışmayı gerekçelendiriyor.",
+          "register": "academic",
+          "highlight": "literature gap"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"literature gap\" when you talk about literatur boslugu.",
+          "tr": "Bu derste \"literature gap\" ifadesi \"literatür boşluğu\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "literature gap"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "identify a literature gap",
+        "a literature gap in the field"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"literatür boşluğu\" anlamında kullanılır; yaygın kalıp: \"identify a literature gap\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-034",
+      "word": "theoretical framework",
+      "phonetic": "/ˌθiərˈɛtɪkəl ˈfreɪm.wɜːk/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-theoretical-framework",
+        "root": "theoretical framework",
+        "role": "phrase",
+        "members": [
+          "theoretical framework"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kuramsal çerçeve",
+          "en": "theoretical framework — an English phrase in the academic vocabulary; Turkish: kuramsal çerçeve.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The theoretical framework guides the analysis.",
+          "tr": "Kuramsal çerçeve analizi yönlendirir.",
+          "register": "academic",
+          "highlight": "theoretical framework"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"theoretical framework\" when you talk about kuramsal cerceve.",
+          "tr": "Bu derste \"theoretical framework\" ifadesi \"kuramsal çerçeve\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "theoretical framework"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a theoretical framework chapter",
+        "build a theoretical framework"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kuramsal çerçeve\" anlamında kullanılır; yaygın kalıp: \"a theoretical framework chapter\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-035",
+      "word": "conceptual model",
+      "phonetic": "/kənˈsɛpʧuəl ˈmɑdəl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-conceptual-model",
+        "root": "conceptual model",
+        "role": "phrase",
+        "members": [
+          "conceptual model"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kavramsal model",
+          "en": "conceptual model — an English phrase in the academic vocabulary; Turkish: kavramsal model.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The conceptual model has four links.",
+          "tr": "Kavramsal modelde dört bağ var.",
+          "register": "academic",
+          "highlight": "conceptual model"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"conceptual model\" when you talk about kavramsal model.",
+          "tr": "Bu derste \"conceptual model\" ifadesi \"kavramsal model\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "conceptual model"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a conceptual model diagram",
+        "test a conceptual model"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kavramsal model\" anlamında kullanılır; yaygın kalıp: \"a conceptual model diagram\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-036",
+      "word": "research ethics",
+      "phonetic": "/rɪˈsɜːtʃ ˈeθ.ɪks/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-research-ethics",
+        "root": "research ethics",
+        "role": "phrase",
+        "members": [
+          "research ethics"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "araştırma etiği",
+          "en": "research ethics — an English phrase in the academic vocabulary; Turkish: araştırma etiği.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Research ethics shaped the design.",
+          "tr": "Araştırma etiği tasarımı şekillendirdi.",
+          "register": "academic",
+          "highlight": "research ethics"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"research ethics\" when you talk about arastırma etigi.",
+          "tr": "Bu derste \"research ethics\" ifadesi \"araştırma etiği\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "research ethics"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "research ethics training",
+        "follow research ethics"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"araştırma etiği\" anlamında kullanılır; yaygın kalıp: \"research ethics training\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-037",
+      "word": "informed consent",
+      "phonetic": "/ɪnˈfɔːmd kənˈsent/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-informed-consent",
+        "root": "informed consent",
+        "role": "phrase",
+        "members": [
+          "informed consent"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bilgilendirilmiş onam",
+          "en": "informed consent — an English phrase in the academic vocabulary; Turkish: bilgilendirilmiş onam.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Each participant gave informed consent.",
+          "tr": "Her katılımcı bilgilendirilmiş onam verdi.",
+          "register": "academic",
+          "highlight": "informed consent"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"informed consent\" when you talk about bilgilendirilmis onam.",
+          "tr": "Bu derste \"informed consent\" ifadesi \"bilgilendirilmiş onam\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "informed consent"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "an informed consent form",
+        "obtain informed consent"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bilgilendirilmiş onam\" anlamında kullanılır; yaygın kalıp: \"an informed consent form\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-038",
+      "word": "ethics approval",
+      "phonetic": "/ˈeθ.ɪks əˈpruː.vəl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-ethics-approval",
+        "root": "ethics approval",
+        "role": "phrase",
+        "members": [
+          "ethics approval"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "etik onayı",
+          "en": "ethics approval — an English phrase in the academic vocabulary; Turkish: etik onayı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Ethics approval arrived before fieldwork.",
+          "tr": "Etik onayı saha çalışmasından önce geldi.",
+          "register": "academic",
+          "highlight": "ethics approval"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"ethics approval\" when you talk about etik onayı.",
+          "tr": "Bu derste \"ethics approval\" ifadesi \"etik onayı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "ethics approval"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "an ethics approval letter",
+        "request ethics approval"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"etik onayı\" anlamında kullanılır; yaygın kalıp: \"an ethics approval letter\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-039",
+      "word": "authorship rule",
+      "phonetic": "/ˈɔθərˌʃɪp ruːl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-authorship-rule",
+        "root": "authorship rule",
+        "role": "phrase",
+        "members": [
+          "authorship rule"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yazarlık kuralı",
+          "en": "authorship rule — an English phrase in the academic vocabulary; Turkish: yazarlık kuralı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The authorship rule is in the guide.",
+          "tr": "Yazarlık kuralı kılavuzda.",
+          "register": "academic",
+          "highlight": "authorship rule"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"authorship rule\" when you talk about yazarlık kuralı.",
+          "tr": "Bu derste \"authorship rule\" ifadesi \"yazarlık kuralı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "authorship rule"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "follow the authorship rule",
+        "an authorship rule for papers"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yazarlık kuralı\" anlamında kullanılır; yaygın kalıp: \"follow the authorship rule\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-040",
+      "word": "citation style",
+      "phonetic": "/saɪˈteɪʃən staɪl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-citation-style",
+        "root": "citation style",
+        "role": "phrase",
+        "members": [
+          "citation style"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "atıf stili",
+          "en": "citation style — an English phrase in the academic vocabulary; Turkish: atıf stili.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The citation style changed for this journal.",
+          "tr": "Atıf stili bu dergi için değişti.",
+          "register": "academic",
+          "highlight": "citation style"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"citation style\" when you talk about atıf stili.",
+          "tr": "Bu derste \"citation style\" ifadesi \"atıf stili\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "citation style"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a citation style guide",
+        "apply the citation style"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"atıf stili\" anlamında kullanılır; yaygın kalıp: \"a citation style guide\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-041",
+      "word": "open access",
+      "phonetic": "/ˈəʊ.pən ˈæk.ses/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-open-access",
+        "root": "open access",
+        "role": "phrase",
+        "members": [
+          "open access"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "açık erişim",
+          "en": "open access — an English phrase in the academic vocabulary; Turkish: açık erişim.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The article is available through open access.",
+          "tr": "Makale açık erişimle erişilebilir.",
+          "register": "academic",
+          "highlight": "open access"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"open access\" when you talk about acık erisim.",
+          "tr": "Bu derste \"open access\" ifadesi \"açık erişim\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "open access"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "an open access journal",
+        "publish in open access"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"açık erişim\" anlamında kullanılır; yaygın kalıp: \"an open access journal\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-042",
+      "word": "preprint server",
+      "phonetic": "/ˈpriːprɪnt ˈsərvər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-preprint-server",
+        "root": "preprint server",
+        "role": "phrase",
+        "members": [
+          "preprint server"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ön baskı sunucusu",
+          "en": "preprint server — an English phrase in the academic vocabulary; Turkish: ön baskı sunucusu.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The preprint server posted the draft.",
+          "tr": "Ön baskı sunucusu taslağı yayımladı.",
+          "register": "academic",
+          "highlight": "preprint server"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"preprint server\" when you talk about on baskı sunucusu.",
+          "tr": "Bu derste \"preprint server\" ifadesi \"ön baskı sunucusu\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "preprint server"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a preprint server record",
+        "upload to a preprint server"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ön baskı sunucusu\" anlamında kullanılır; yaygın kalıp: \"a preprint server record\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-043",
+      "word": "impact factor",
+      "phonetic": "/ˈɪmpækt ˈfæktər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-impact-factor",
+        "root": "impact factor",
+        "role": "phrase",
+        "members": [
+          "impact factor"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "etki faktörü",
+          "en": "impact factor — an English phrase in the academic vocabulary; Turkish: etki faktörü.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The impact factor is not the only measure.",
+          "tr": "Etki faktörü tek ölçü değildir.",
+          "register": "academic",
+          "highlight": "impact factor"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"impact factor\" when you talk about etki faktoru.",
+          "tr": "Bu derste \"impact factor\" ifadesi \"etki faktörü\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "impact factor"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a journal impact factor",
+        "compare impact factors"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"etki faktörü\" anlamında kullanılır; yaygın kalıp: \"a journal impact factor\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-044",
+      "word": "journal article",
+      "phonetic": "/ˈʤərnəl ˈɑː.tɪ.kəl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-journal-article",
+        "root": "journal article",
+        "role": "phrase",
+        "members": [
+          "journal article"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dergi makalesi",
+          "en": "journal article — an English phrase in the academic vocabulary; Turkish: dergi makalesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The journal article has twelve pages.",
+          "tr": "Dergi makalesi on iki sayfa.",
+          "register": "academic",
+          "highlight": "journal article"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"journal article\" when you talk about dergi makalesi.",
+          "tr": "Bu derste \"journal article\" ifadesi \"dergi makalesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "journal article"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a peer-reviewed journal article",
+        "publish a journal article"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"dergi makalesi\" anlamında kullanılır; yaygın kalıp: \"a peer-reviewed journal article\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-045",
+      "word": "conference paper",
+      "phonetic": "/ˈkɒn.fər.əns ˈpeɪpər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-conference-paper",
+        "root": "conference paper",
+        "role": "phrase",
+        "members": [
+          "conference paper"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "konferans bildirisi",
+          "en": "conference paper — an English phrase in the academic vocabulary; Turkish: konferans bildirisi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The conference paper was short and clear.",
+          "tr": "Konferans bildirisi kısa ve açıktı.",
+          "register": "academic",
+          "highlight": "conference paper"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"conference paper\" when you talk about konferans bildirisi.",
+          "tr": "Bu derste \"conference paper\" ifadesi \"konferans bildirisi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "conference paper"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a conference paper presentation",
+        "submit a conference paper"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"konferans bildirisi\" anlamında kullanılır; yaygın kalıp: \"a conference paper presentation\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-046",
+      "word": "poster presentation",
+      "phonetic": "/ˈpoʊstər ˌprɛzənˈteɪʃən/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-poster-presentation",
+        "root": "poster presentation",
+        "role": "phrase",
+        "members": [
+          "poster presentation"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "poster sunumu",
+          "en": "poster presentation — an English phrase in the academic vocabulary; Turkish: poster sunumu.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The poster presentation drew a small crowd.",
+          "tr": "Poster sunumu küçük bir ilgi gördü.",
+          "register": "academic",
+          "highlight": "poster presentation"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"poster presentation\" when you talk about poster sunumu.",
+          "tr": "Bu derste \"poster presentation\" ifadesi \"poster sunumu\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "poster presentation"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a poster presentation session",
+        "prepare a poster presentation"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"poster sunumu\" anlamında kullanılır; yaygın kalıp: \"a poster presentation session\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r7-c1-047",
+      "word": "project charter",
+      "phonetic": "/ˈprɑʤɛkt ˈtʃɑː.tər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-project-charter",
+        "root": "project charter",
+        "role": "phrase",
+        "members": [
+          "project charter"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "proje sözleşmesi",
+          "en": "project charter — an English phrase in the work vocabulary; Turkish: proje sözleşmesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The project charter names the sponsor.",
+          "tr": "Proje sözleşmesi sponsoru belirtir.",
+          "register": "formal",
+          "highlight": "project charter"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"project charter\" when you talk about proje sozlesmesi.",
+          "tr": "Bu derste \"project charter\" ifadesi \"proje sözleşmesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "project charter"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a project charter document",
+        "approve the project charter"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"proje sözleşmesi\" anlamında kullanılır; yaygın kalıp: \"a project charter document\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-048",
+      "word": "resource plan",
+      "phonetic": "/rɪˈzɔːs plæn/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-resource-plan",
+        "root": "resource plan",
+        "role": "phrase",
+        "members": [
+          "resource plan"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kaynak planı",
+          "en": "resource plan — an English phrase in the work vocabulary; Turkish: kaynak planı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The resource plan lists four staff members.",
+          "tr": "Kaynak planı dört çalışanı listeler.",
+          "register": "formal",
+          "highlight": "resource plan"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"resource plan\" when you talk about kaynak planı.",
+          "tr": "Bu derste \"resource plan\" ifadesi \"kaynak planı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "resource plan"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a resource plan for the quarter",
+        "update the resource plan"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kaynak planı\" anlamında kullanılır; yaygın kalıp: \"a resource plan for the quarter\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-049",
+      "word": "evaluation criterion",
+      "phonetic": "/ɪˌvæl.juˈeɪ.ʃən kraɪˈtɪə.ri.ən/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-evaluation-criterion",
+        "root": "evaluation criterion",
+        "role": "phrase",
+        "members": [
+          "evaluation criterion"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "değerlendirme ölçütü",
+          "en": "evaluation criterion — an English phrase in the work vocabulary; Turkish: değerlendirme ölçütü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Each evaluation criterion has a weight.",
+          "tr": "Her değerlendirme ölçütünün bir ağırlığı var.",
+          "register": "formal",
+          "highlight": "evaluation criterion"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"evaluation criterion\" when you talk about degerlendirme olcutu.",
+          "tr": "Bu derste \"evaluation criterion\" ifadesi \"değerlendirme ölçütü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "evaluation criterion"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "an evaluation criterion list",
+        "define an evaluation criterion"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"değerlendirme ölçütü\" anlamında kullanılır; yaygın kalıp: \"an evaluation criterion list\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r7-c1-050",
+      "word": "benchmark result",
+      "phonetic": "/ˈbentʃ.mɑːk rɪˈzʌlt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r7-benchmark-result",
+        "root": "benchmark result",
+        "role": "phrase",
+        "members": [
+          "benchmark result"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kıyaslama sonucu",
+          "en": "benchmark result — an English phrase in the work vocabulary; Turkish: kıyaslama sonucu.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The benchmark result was better than last year.",
+          "tr": "Kıyaslama sonucu geçen yıldan iyiydi.",
+          "register": "formal",
+          "highlight": "benchmark result"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"benchmark result\" when you talk about kıyaslama sonucu.",
+          "tr": "Bu derste \"benchmark result\" ifadesi \"kıyaslama sonucu\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "benchmark result"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a benchmark result table",
+        "compare a benchmark result"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kıyaslama sonucu\" anlamında kullanılır; yaygın kalıp: \"a benchmark result table\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
     }
-  ]
+  ],
+  "meta": {
+    "totalCount": 2000,
+    "generatedAt": "2026-11-29T20:57:49.050Z"
+  }
 }

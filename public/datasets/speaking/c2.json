@@ -778,6 +778,196 @@
       "learningObjectiveEn": "Reframe conflicting positions and steer towards a reviewable agreement.",
       "communicativeFunctionTr": "Yüksek riskli bir anlaşmazlıkta yapıcı aracılık yapmak.",
       "communicativeFunctionEn": "Guide stakeholders towards a fair, measurable compromise."
+    },
+    {
+      "id": "spk3-understatement-c2",
+      "category": "fluencyPronunciation",
+      "level": "C2",
+      "title": "Diplomatic Understatement",
+      "titleTr": "Diplomatik Altını Çizme ve Hafifletme",
+      "contextTr": "Sert bir eleştiriyi yumuşatmak için understatement, ara söz ve ölçülü vurgu kullanma.",
+      "keyPhrases": [
+        {
+          "en": "It may be worth revisiting that assumption.",
+          "tr": "O varsayımı yeniden gözden geçirmek iyi olabilir.",
+          "phonetic": "/ɪt meɪ biː wɜːθ rɪˈvɪzɪtɪŋ ðæt əˈsʌmpʃən/",
+          "register": "formal",
+          "tipTr": "Eleştiriyi bir öneriye dönüştürür."
+        },
+        {
+          "en": "The timetable is, shall we say, optimistic.",
+          "tr": "Zaman çizelgesi, diyelim ki, iyimser.",
+          "phonetic": "/ðə ˈtaɪmteɪbəl ɪz, ʃæl wiː seɪ, ˌɒptɪˈmɪstɪk/",
+          "register": "formal",
+          "tipTr": "Ara söz eleştiriyi yumuşatır."
+        },
+        {
+          "en": "One or two details remain unresolved.",
+          "tr": "Birkaç ayrıntı hâlâ çözülmedi.",
+          "phonetic": "/wʌn ɔː tuː ˈdiːteɪlz rɪˈmeɪn ˌʌnrɪˈzɒlvd/",
+          "register": "formal",
+          "tipTr": "Sorun büyütmeden belirtilir."
+        },
+        {
+          "en": "I am not entirely convinced by that reading.",
+          "tr": "O yoruma tam olarak ikna olmadım.",
+          "phonetic": "/aɪ æm nɒt ɪnˈtaɪəli kənˈvɪnst baɪ ðæt ˈriːdɪŋ/",
+          "register": "academic",
+          "tipTr": "Kesin ret yerine ölçülü çekimserlik."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "It may be worth revisiting the timeline assumption.",
+          "tr": "Zaman çizelgesi varsayımını yeniden gözden geçirmek iyi olabilir.",
+          "noteTr": "Eleştiriyi öneri gibi sunun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Are you saying the plan is unrealistic?",
+          "tr": "Planın gerçekçi olmadığını mı söylüyorsun?",
+          "noteTr": "Karşı taraf alt metni açıkça sorabilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The timetable is, shall we say, optimistic. One or two details remain unresolved.",
+          "tr": "Zaman çizelgesi, diyelim ki, iyimser. Birkaç ayrıntı hâlâ çözülmedi.",
+          "noteTr": "Understatement ile tonu koruyun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Understood. I am not entirely convinced either, so let us revise it.",
+          "tr": "Anlaşıldı. Ben de tam ikna olmadım, hadi bunu revize edelim.",
+          "noteTr": "Ölçülü dil iş birliğini kolaylaştırır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "shall we say — diyelim ki",
+        "ipa": "/ʃæl wiː seɪ/",
+        "tipTr": "Bu ara sözü alçak ses ve kısa duraklamayla söyleyin; asıl vurgu optimistic veya unrealistic üzerindedir.",
+        "words": [
+          "assumption",
+          "timetable",
+          "details",
+          "reading"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Sert bir eleştiriyi nasıl yumuşatırsın?",
+          "sampleAnswerEn": "The timetable is, shall we say, optimistic.",
+          "sampleAnswerTr": "Zaman çizelgesi, diyelim ki, iyimser."
+        },
+        {
+          "promptTr": "Katılmadığını ölçülü biçimde nasıl söylersin?",
+          "sampleAnswerEn": "I am not entirely convinced by that reading.",
+          "sampleAnswerTr": "O yoruma tam olarak ikna olmadım."
+        }
+      ],
+      "learningObjectiveTr": "Diplomatik understatement ve ara sözlerle eleştiriyi yumuşatabilir.",
+      "learningObjectiveEn": "Use understatement to soften criticism in professional discourse.",
+      "communicativeFunctionTr": "Yüksek riskli bir görüşmede tonu korumak.",
+      "communicativeFunctionEn": "Express reservations without causing offence."
+    },
+    {
+      "id": "spk3-closing-decision-c2",
+      "category": "mediation",
+      "level": "C2",
+      "title": "Closing a High-Stakes Decision",
+      "titleTr": "Yüksek Riskli Bir Kararı Sonuçlandırma",
+      "contextTr": "İtirazları dinledikten sonra karar gerekçesini kaydetme ve gelecek bir gözden geçirme belirleme.",
+      "keyPhrases": [
+        {
+          "en": "We have heard the main objections.",
+          "tr": "Ana itirazları dinledik.",
+          "phonetic": "/wiː hæv hɜːd ðə meɪn əbˈdʒekʃənz/",
+          "register": "formal",
+          "tipTr": "Karara geçmeden önce itirazları kabul edin."
+        },
+        {
+          "en": "The decision rests on three criteria.",
+          "tr": "Karar üç ölçütte dayanıyor.",
+          "phonetic": "/ðə dɪˈsɪʒən rests ɒn θriː kraɪˈtɪəriə/",
+          "register": "formal",
+          "tipTr": "Kararın dayanağını netleştirir."
+        },
+        {
+          "en": "Let us record the rationale as well as the outcome.",
+          "tr": "Hem gerekçeyi hem sonucu kaydedelim.",
+          "phonetic": "/let ʌs ˈrekɔːd ðə ˈræʃənɑːl æz wel æz ðə ˈaʊtkʌm/",
+          "register": "formal",
+          "tipTr": "Şeffaflık ve izlenebilirlik sağlar."
+        },
+        {
+          "en": "We will review the key assumption in June.",
+          "tr": "Temel varsayımı haziranda gözden geçireceğiz.",
+          "phonetic": "/wiː wɪl rɪˈvjuː ðə kiː əˈsʌmpʃən ɪn dʒuːn/",
+          "register": "formal",
+          "tipTr": "Kararı tarihe bağlayarak yumuşatır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "We have heard the main objections. The decision rests on three criteria.",
+          "tr": "Ana itirazları dinledik. Karar üç ölçütte dayanıyor.",
+          "noteTr": "Itirazları kabul edip ölçütleri sıralayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Can we at least record why the second criterion was weighted more?",
+          "tr": "İkinci ölçütün neden daha ağırlıklı olduğunu kaydedebilir miyiz en azından?",
+          "noteTr": "Gerekçe isteği yapıcı bir sorudur."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes. Let us record the rationale as well as the outcome.",
+          "tr": "Evet. Hem gerekçeyi hem sonucu kaydedelim.",
+          "noteTr": "Şeffaflık kararı güçlendirir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Agreed. We will review the key assumption in June.",
+          "tr": "Kabul edildi. Temel varsayımı haziranda gözden geçireceğiz.",
+          "noteTr": "Gözden geçirme tarihiyle kapanış yapılır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "as well as — yanı sıra",
+        "ipa": "/æz wel æz/",
+        "tipTr": "İki öğeyi eşit vurgulamak için as well as ifadesinin iki tarafını da net söyleyin.",
+        "words": [
+          "objections",
+          "criteria",
+          "rationale",
+          "outcome"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir kararın dayanağını nasıl açıklarsın?",
+          "sampleAnswerEn": "The decision rests on three clear criteria.",
+          "sampleAnswerTr": "Karar üç açık ölçütte dayanıyor."
+        },
+        {
+          "promptTr": "Kararı nasıl izlenebilir kılarsın?",
+          "sampleAnswerEn": "Let us record the rationale and review the key assumption in June.",
+          "sampleAnswerTr": "Gerekçeyi kaydedelim ve temel varsayımı haziranda gözden geçirelim."
+        }
+      ],
+      "learningObjectiveTr": "Yüksek riskli bir kararı gerekçe ve gözden geçirme planıyla kapatabilir.",
+      "learningObjectiveEn": "Close a high-stakes decision with rationale and review.",
+      "communicativeFunctionTr": "Zor bir toplantıda kararı net ve izlenebilir biçimde sonuçlandırmak.",
+      "communicativeFunctionEn": "End a decision meeting with accountability and a review date."
     }
   ]
 }

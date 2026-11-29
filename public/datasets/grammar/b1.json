@@ -1323,6 +1323,176 @@
       "learningObjectiveEn": "Form accurate future time clauses with when, before and as soon as.",
       "communicativeFunctionTr": "Bir işin ne zaman yapılacağını net biçimde planlama.",
       "communicativeFunctionEn": "State when future actions will happen in plans and instructions."
+    },
+    {
+      "id": "gram3-reported-questions-b1",
+      "category": "reportedSpeech",
+      "level": "B1",
+      "title": "Reported Questions and Requests",
+      "titleTr": "Dolaylı Sorular ve İstekler",
+      "summaryTr": "Soruları ve istekleri başkasına aktarırken kelime sırası ve ask/to yapısı değişir.",
+      "formula": "ask + if/whether + clause | ask + question word + clause | ask + object + to + base",
+      "rulesTr": [
+        "Yes/no questions use if or whether: He asked if I was ready.",
+        "In reported questions, the subject comes before the verb: where she was, not where was she.",
+        "Do/does/did disappears in the reported question.",
+        "A request uses ask + person + to + base verb."
+      ],
+      "examples": [
+        {
+          "en": "He asked if I was ready.",
+          "tr": "Hazır olup olmadığımı sordu.",
+          "highlight": "if I was ready",
+          "explanationTr": "Evet/hayır sorusu if ile aktarıldı."
+        },
+        {
+          "en": "She asked where the station was.",
+          "tr": "İstasyonun nerede olduğunu sordu.",
+          "highlight": "where the station was",
+          "explanationTr": "Dolaylı soruda özne fiilden önce gelir."
+        },
+        {
+          "en": "They asked us to wait outside.",
+          "tr": "Dışarıda beklememizi istediler.",
+          "highlight": "us to wait",
+          "explanationTr": "İstek ask + object + to ile verildi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He asked if was I ready.",
+          "right": "He asked if I was ready.",
+          "whyTr": "Dolaylı soruda özne fiilden önce gelir."
+        },
+        {
+          "wrong": "She asked where was the station.",
+          "right": "She asked where the station was.",
+          "whyTr": "Where sonrası soru sırası kullanılmaz."
+        },
+        {
+          "wrong": "He asked me wait here.",
+          "right": "He asked me to wait here.",
+          "whyTr": "İstek için to + yalın fiil gerekir."
+        }
+      ],
+      "wordConnections": [
+        "question",
+        "time",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "Report the question “Are you coming?”",
+          "options": [
+            "He asked if I was coming.",
+            "He asked if was I coming.",
+            "He asked that I was coming.",
+            "He asked whether was I coming."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "If sonrası düz cümle sırası kullanılır."
+        },
+        {
+          "prompt": "Which is a reported request?",
+          "options": [
+            "He said me to wait.",
+            "He asked me to wait.",
+            "He asked me wait.",
+            "He told to me wait."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Doğru yapı ask + object + to + fiildir."
+        }
+      ],
+      "learningObjectiveTr": "Soruları ve istekleri dolaylı anlatımda doğru aktarabilir.",
+      "learningObjectiveEn": "Report questions and requests with correct word order.",
+      "communicativeFunctionTr": "Bir mesajı soru ve istek olarak yeniden aktarmak.",
+      "communicativeFunctionEn": "Relay questions and requests accurately in reported speech."
+    },
+    {
+      "id": "gram3-so-such-b1",
+      "category": "complexStructures",
+      "level": "B1",
+      "title": "So ... That and Such ... That",
+      "titleTr": "So ... That ve Such ... That Yapıları",
+      "summaryTr": "Sonuç bildiren cümlelerde so + sıfat/zarfl + that ve such + isim öbeği + that kullanılır.",
+      "formula": "so + adjective/adverb + that + clause | such + (a/an) + adjective + noun + that + clause",
+      "rulesTr": [
+        "So is followed directly by an adjective or adverb.",
+        "Such is followed by a noun phrase; include a/an for singular countable nouns.",
+        "The that-clause gives the result of the degree.",
+        "So + adjective + a/an + noun is possible but more formal."
+      ],
+      "examples": [
+        {
+          "en": "The box was so heavy that I could not lift it.",
+          "tr": "Kutu öylesine ağırdı ki kaldıramadım.",
+          "highlight": "so heavy that",
+          "explanationTr": "So bir sıfatı niteler."
+        },
+        {
+          "en": "It was such a cold day that we stayed in.",
+          "tr": "Öylesine soğuk bir gündü ki içeride kaldık.",
+          "highlight": "such a cold day",
+          "explanationTr": "Such bir isim öbeğini niteler."
+        },
+        {
+          "en": "She spoke so clearly that everyone understood.",
+          "tr": "O kadar açık konuştu ki herkes anladı.",
+          "highlight": "so clearly that",
+          "explanationTr": "So bir zarfla da kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "It was so cold day that we stayed in.",
+          "right": "It was such a cold day that we stayed in.",
+          "whyTr": "Tekil sayılabilir isim için such a gerekir."
+        },
+        {
+          "wrong": "The box was such heavy that I could not lift it.",
+          "right": "The box was so heavy that I could not lift it.",
+          "whyTr": "Sıfat doğrudan so ile gelir."
+        },
+        {
+          "wrong": "It was so a difficult question that nobody answered.",
+          "right": "It was such a difficult question that nobody answered.",
+          "whyTr": "A/an isim öbeğinde such ile kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "result",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct form: “___ hot that we went swimming.”",
+          "options": [
+            "Such",
+            "So",
+            "Such a",
+            "So a"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Hot bir sıfattır; so kullanılır."
+        },
+        {
+          "prompt": "Which sentence has a noun phrase after such?",
+          "options": [
+            "It was so difficult a test.",
+            "It was such a difficult test.",
+            "It was so difficult that.",
+            "It was such difficult that."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Such a difficult test bir isim öbeğidir."
+        }
+      ],
+      "learningObjectiveTr": "Derece ve sonuç ilişkisini so/such yapılarıyla kurabilir.",
+      "learningObjectiveEn": "Express degree and result with so ... that and such ... that.",
+      "communicativeFunctionTr": "Bir durumun sonucunu vurgulayarak anlatmak.",
+      "communicativeFunctionEn": "Explain consequences using result constructions."
     }
   ]
 }

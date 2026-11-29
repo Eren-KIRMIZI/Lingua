@@ -29,19 +29,33 @@ for (const level of LEVELS) {
 /** Only components missing from every shard; values are plain English IPA. */
 const IPA_FALLBACK = {
   babysitting: '/ˈbeɪbiˌsɪtɪŋ/',
+  binding: '/ˈbaɪndɪŋ/',
   boarding: '/ˈbɔːdɪŋ/',
   charging: '/ˈtʃɑːdʒɪŋ/',
   checking: '/ˈtʃekɪŋ/',
+  chips: '/tʃɪps/',
+  closing: '/ˈkləʊzɪŋ/',
+  coding: '/ˈkəʊdɪŋ/',
   detector: '/dɪˈtektər/',
+  filing: '/ˈfaɪlɪŋ/',
+  findings: '/ˈfaɪndɪŋz/',
   guided: '/ˈɡaɪdɪd/',
+  informed: '/ɪnˈfɔːmd/',
+  keeping: '/ˈkiːpɪŋ/',
   listening: '/ˈlɪsnɪŋ/',
   making: '/ˈmeɪkɪŋ/',
+  metadata: '/ˈmetədeɪtə/',
   notes: '/nəʊts/',
+  preprint: '/ˈpriːprɪnt/',
+  sampling: '/ˈsɑːmplɪŋ/',
   sales: '/seɪlz/',
   savings: '/ˈseɪvɪŋz/',
+  shared: '/ʃeəd/',
   solving: '/ˈsɒlvɪŋ/',
+  speeding: '/ˈspiːdɪŋ/',
   taking: '/ˈteɪkɪŋ/',
   thinking: '/ˈθɪŋkɪŋ/',
+  works: '/wɜːks/',
 };
 
 const REGISTER = {
@@ -72,7 +86,7 @@ export function phraseIpa(phrase) {
  * Row shape:
  *   [phrase, level, turkishGloss, domain, exampleEn, exampleTr, collocation1, collocation2]
  */
-export function buildPhraseEntry(row, sequence) {
+export function buildPhraseEntry(row, sequence, prefix = 'r6') {
   const [phrase, level, tr, domain, exampleEn, exampleTr, coll1, coll2] = row;
   const key = String(level).toUpperCase();
   if (!['A1', 'A2', 'B1', 'B2', 'C1'].includes(key)) {
@@ -82,8 +96,8 @@ export function buildPhraseEntry(row, sequence) {
 
   const register = REGISTER[domain] ?? 'daily';
   const gloss = String(tr).replace(/\.+$/, '');
-  const id = `en-r6-${key.toLowerCase()}-${String(sequence).padStart(3, '0')}`;
-  const familyId = `fam-r6-${foldEnglish(phrase).replace(/\s+/g, '-')}`;
+  const id = `en-${prefix}-${key.toLowerCase()}-${String(sequence).padStart(3, '0')}`;
+  const familyId = `fam-${prefix}-${foldEnglish(phrase).replace(/\s+/g, '-')}`;
 
   return {
     id,
@@ -146,7 +160,7 @@ export function buildPhraseEntry(row, sequence) {
   };
 }
 
-export function buildPhraseEntries(rows) {
+export function buildPhraseEntries(rows, prefix = 'r6') {
   const seenPhrase = new Set();
   const sequence = {};
   const out = [];
@@ -156,7 +170,7 @@ export function buildPhraseEntries(rows) {
     seenPhrase.add(phrase);
     const level = String(row[1]).toUpperCase();
     sequence[level] = (sequence[level] ?? 0) + 1;
-    out.push(buildPhraseEntry(row, sequence[level]));
+    out.push(buildPhraseEntry(row, sequence[level], prefix));
   }
   return out;
 }

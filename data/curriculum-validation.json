@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-29T18:45:20.011Z",
+  "generatedAt": "2026-11-29T21:06:26.695Z",
   "paths": {
-    "A1": 1147,
-    "A2": 1688,
-    "B1": 2921,
-    "B2": 3339,
-    "C1": 5250,
+    "A1": 1197,
+    "A2": 1738,
+    "B1": 2971,
+    "B2": 3389,
+    "C1": 5300,
     "C2": 7500
   },
   "promotedToC1": 3300,
   "archive": 6978,
-  "c2c1Ratio": 1.429,
-  "lessons": 142,
-  "objectiveFieldsChecked": 568,
+  "c2c1Ratio": 1.415,
+  "lessons": 166,
+  "objectiveFieldsChecked": 664,
   "errors": [],
   "warnings": []
 }

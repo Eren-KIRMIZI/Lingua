@@ -761,6 +761,196 @@
       "learningObjectiveEn": "Ask about prices, hours and payment in a shop.",
       "communicativeFunctionTr": "Küçük bir dükkânda bilgi sormak ve cevaplamak.",
       "communicativeFunctionEn": "Handle a short shopping exchange with clear questions."
+    },
+    {
+      "id": "spk3-classroom-a1",
+      "category": "introductions",
+      "level": "A1",
+      "title": "Asking for Help in Class",
+      "titleTr": "Derste Yardım İsteme",
+      "contextTr": "Anlamadığın bir kelimeyi sorma, tekrar isteme ve gelen yardımı kabul etme pratiği.",
+      "keyPhrases": [
+        {
+          "en": "Can you repeat that, please?",
+          "tr": "Bunu tekrarlayabilir misin, lütfen?",
+          "phonetic": "/kæn juː rɪˈpiːt ðæt, pliːz/",
+          "register": "daily",
+          "tipTr": "Please ile istek yumuşar."
+        },
+        {
+          "en": "I do not understand this word.",
+          "tr": "Bu kelimeyi anlamıyorum.",
+          "phonetic": "/aɪ duː nɒt ˌʌndəˈstænd ðɪs wɜːd/",
+          "register": "daily",
+          "tipTr": "Kısa ve net bir yardım cümlesi."
+        },
+        {
+          "en": "Could you write it on the board?",
+          "tr": "Bunu tahtaya yazabilir misin?",
+          "phonetic": "/kʊd juː raɪt ɪt ɒn ðə bɔːd/",
+          "register": "daily",
+          "tipTr": "Could daha nazik bir istek verir."
+        },
+        {
+          "en": "Thank you, that helps.",
+          "tr": "Teşekkürler, bu yardımcı oldu.",
+          "phonetic": "/ˈθæŋk juː, ðæt helps/",
+          "register": "daily",
+          "tipTr": "Yardımı kabul etmenin doğal yolu."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I do not understand this word. Can you repeat it?",
+          "tr": "Bu kelimeyi anlamıyorum. Tekrarlayabilir misin?",
+          "noteTr": "Önce sorunu, sonra isteği söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Of course. Listen again: “routine”.",
+          "tr": "Tabii. Tekrar dinle: “routine”.",
+          "noteTr": "Yardım eden kişi kısa cevap verir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Could you write it on the board, please?",
+          "tr": "Bunu lütfen tahtaya yazabilir misin?",
+          "noteTr": "Could ile isteği yumuşatın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes. Thank you, that helps a lot.",
+          "tr": "Evet. Teşekkürler, çok yardımcı oldu.",
+          "noteTr": "Cevap veren kişi de kapanış yapabilir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Could you ...? — ... yapabilir misin?",
+        "ipa": "/kʊd juː/",
+        "tipTr": "Could ve you arasında kısa bir duraklama yapın; vurgu asıl fiildedir.",
+        "words": [
+          "repeat",
+          "word",
+          "board",
+          "question"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir kelimeyi anlamadığında ne dersin?",
+          "sampleAnswerEn": "I do not understand this word. Can you help me?",
+          "sampleAnswerTr": "Bu kelimeyi anlamıyorum. Bana yardım edebilir misin?"
+        },
+        {
+          "promptTr": "Tahtaya yazılmasını nasıl istersin?",
+          "sampleAnswerEn": "Could you write it on the board, please?",
+          "sampleAnswerTr": "Bunu lütfen tahtaya yazabilir misin?"
+        }
+      ],
+      "learningObjectiveTr": "Derste nazikçe yardım isteyebilir ve teşekkür edebilir.",
+      "learningObjectiveEn": "Ask for and acknowledge help politely in class.",
+      "communicativeFunctionTr": "Anlaşılmayan bir kelime için yardım istemek.",
+      "communicativeFunctionEn": "Request repetition and clarification in a lesson."
+    },
+    {
+      "id": "spk3-family-a1",
+      "category": "introductions",
+      "level": "A1",
+      "title": "Talking About Family and Pets",
+      "titleTr": "Aile ve Evcil Hayvanlardan Bahsetme",
+      "contextTr": "Aile üyelerini ve evdeki hayvanları basit cümlelerle tanıtma.",
+      "keyPhrases": [
+        {
+          "en": "This is my sister.",
+          "tr": "Bu benim kardeşim.",
+          "phonetic": "/ðɪs ɪz maɪ ˈsɪstə/",
+          "register": "daily",
+          "tipTr": "Bir kişiyi tanıtmanın en kısa yolu."
+        },
+        {
+          "en": "We have a cat at home.",
+          "tr": "Evde bir kedi var.",
+          "phonetic": "/wiː hæv ə kæt ət həʊm/",
+          "register": "daily",
+          "tipTr": "Have ile sahiplik bildirilir."
+        },
+        {
+          "en": "Her name is Mimi.",
+          "tr": "Adı Mimi.",
+          "phonetic": "/hɜː neɪm ɪz ˈmiːmi/",
+          "register": "daily",
+          "tipTr": "İsim söylerken her/his doğru seçilir."
+        },
+        {
+          "en": "I live with my parents.",
+          "tr": "Annem ve babamla yaşıyorum.",
+          "phonetic": "/aɪ lɪv wɪð maɪ ˈpeərənts/",
+          "register": "daily",
+          "tipTr": "Birlikte yaşamayı anlatır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "This is my sister. We live with our parents.",
+          "tr": "Bu benim kardeşim. Annem ve babamla yaşıyoruz.",
+          "noteTr": "Kişiyi tanıtıp durumu ekleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Nice to meet you. Do you have a pet?",
+          "tr": "Tanıştığıma memnun oldum. Evcil hayvanın var mı?",
+          "noteTr": "Kısa bir takip sorusu konuşmayı sürdürür."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes, we have a cat. Her name is Mimi.",
+          "tr": "Evet, bir kedimiz var. Adı Mimi.",
+          "noteTr": "Evet cevabı ve ek bilgi birlikte gelir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is lovely. I have a small dog.",
+          "tr": "Bu çok güzel. Benim küçük bir köpeğim var.",
+          "noteTr": "Kendi bilginizi paylaşarak yanıt verin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "have / have got — sahip olmak",
+        "ipa": "/hæv/",
+        "tipTr": "Have ve a arasında kısa bir bağlantı kurun; “a cat” birlikte telaffuz edilir.",
+        "words": [
+          "family",
+          "cat",
+          "home",
+          "parents"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Aileni nasıl tanıtırsın?",
+          "sampleAnswerEn": "This is my mother. I live with my family.",
+          "sampleAnswerTr": "Bu benim annem. Ailemle yaşıyorum."
+        },
+        {
+          "promptTr": "Evcil hayvanını nasıl anlatırsın?",
+          "sampleAnswerEn": "We have a cat. Her name is Mimi.",
+          "sampleAnswerTr": "Bir kedimiz var. Adı Mimi."
+        }
+      ],
+      "learningObjectiveTr": "Aile ve evcil hayvanlar hakkında basit bilgi verebilir.",
+      "learningObjectiveEn": "Introduce family members and pets with simple sentences.",
+      "communicativeFunctionTr": "Kendini tanıtırken aile bilgisi paylaşmak.",
+      "communicativeFunctionEn": "Share basic family and pet information in an introduction."
     }
   ]
 }

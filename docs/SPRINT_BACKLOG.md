@@ -5,8 +5,8 @@
 > Mevcut CEFR etiketleri otomatik değiştirilmez; grammar veri setine dokunulmaz; alt navigasyon değişmez.
 >
 > Not: aşağıdaki sayılar yazıldığı turun anlık görüntüsüdür. Güncel kapsam
-> (P5c): 28.823 ham kelime, 21.845 kelime yolu, 85 grammar, 57 speaking,
-> 142 derste 568/568 hedef alanı; ayrıntı: [`CURRICULUM_SPEC.md`](CURRICULUM_SPEC.md).
+> (P6): 29.073 ham kelime, 22.095 kelime yolu, 97 grammar, 69 speaking,
+> 166 derste 664/664 hedef alanı; ayrıntı: [`CURRICULUM_SPEC.md`](CURRICULUM_SPEC.md).
 
 ## Sprint 0 — Temel güvenilirlik (P0 · 1 sprint)
 

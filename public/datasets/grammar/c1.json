@@ -1166,6 +1166,176 @@
       "learningObjectiveEn": "Use precise conditional connectors in argument and planning.",
       "communicativeFunctionTr": "Bir öneriyi koşullara bağlayarak sunma.",
       "communicativeFunctionEn": "Frame proposals with clear conditions and assumptions."
+    },
+    {
+      "id": "gram3-hedging-verbs-c1",
+      "category": "verbsAuxiliaries",
+      "level": "C1",
+      "title": "Hedging Verbs: appear, seem, tend, suggest",
+      "titleTr": "Yumuşatıcı Fiiller: appear, seem, tend, suggest",
+      "summaryTr": "Kesin olmayan yargıları appear, seem, tend ve suggest ile ölçülü biçimde ifade edebiliriz.",
+      "formula": "appear/seem + to + base | It appears/seems that ... | tend + to + base | suggest + that clause",
+      "rulesTr": [
+        "Appear and seem can be followed by to + base or an it + that construction.",
+        "Tend to describes a general pattern, not an absolute rule.",
+        "Suggest in this sense means indicate, not advise.",
+        "Avoid stacking two hedges in the same clause."
+      ],
+      "examples": [
+        {
+          "en": "The results appear to support the claim.",
+          "tr": "Sonuçlar iddiayı destekliyor gibi görünüyor.",
+          "highlight": "appear to support",
+          "explanationTr": "Appear yargıyı yumuşatır."
+        },
+        {
+          "en": "It seems that the timing affected the outcome.",
+          "tr": "Zamanlamanın sonucu etkilediği görünüyor.",
+          "highlight": "It seems that",
+          "explanationTr": "It + that yapısı resmî bir çekimserlik verir."
+        },
+        {
+          "en": "Participants tend to answer quickly.",
+          "tr": "Katılımcılar genellikle hızlı cevap verir.",
+          "highlight": "tend to answer",
+          "explanationTr": "Genel eğilim bildirir, kesin kural değil."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The results appears to support the claim.",
+          "right": "The results appear to support the claim.",
+          "whyTr": "Results çoğul olduğu için appear gerekir."
+        },
+        {
+          "wrong": "This tend to happen every year.",
+          "right": "This tends to happen every year.",
+          "whyTr": "This öznesi için tends kullanılır."
+        },
+        {
+          "wrong": "The data suggest us that the claim is plausible.",
+          "right": "The data suggest that the claim is plausible.",
+          "whyTr": "Suggest, us ile kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "evidence",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which verb hedges a general pattern?",
+          "options": [
+            "prove",
+            "tend",
+            "confirm",
+            "establish"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Tend genel bir eğilim bildirir."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "The findings appear supporting the idea.",
+            "The findings appear to support the idea.",
+            "The findings appears to support the idea.",
+            "The findings appear support the idea."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Appear sonrası to + yalın fiil gelir."
+        }
+      ],
+      "learningObjectiveTr": "Yargıları ölçülü fiillerle ifade edebilir.",
+      "learningObjectiveEn": "Soften claims with hedging verbs in academic prose.",
+      "communicativeFunctionTr": "Bir sonucu abartmadan yorumlamak.",
+      "communicativeFunctionEn": "State cautious conclusions with appropriate hedging."
+    },
+    {
+      "id": "gram3-catenative-c1",
+      "category": "verbsAuxiliaries",
+      "level": "C1",
+      "title": "Catenative Verb Patterns at C1",
+      "titleTr": "C1 Düzeyinde Zincir Fiil Kalıpları",
+      "summaryTr": "Arka arkaya gelen fiillerde hangi fiilin -ing veya to + fiil aldığı anlamı değiştirebilir.",
+      "formula": "avoid/risk/consider + -ing | manage/aim/decide + to + base | stop/remember + -ing vs to + base",
+      "rulesTr": [
+        "Avoid, risk, consider and suggest (propose) take a gerund.",
+        "Manage, aim, decide and fail take an infinitive.",
+        "Stop + gerund ends an activity; stop + infinitive pauses in order to do something else.",
+        "Remember + gerund recalls a past action; remember + infinitive refers to a future reminder."
+      ],
+      "examples": [
+        {
+          "en": "We avoided making the same mistake.",
+          "tr": "Aynı hatayı yapmaktan kaçındık.",
+          "highlight": "avoided making",
+          "explanationTr": "Avoid sonrası gerund gelir."
+        },
+        {
+          "en": "They managed to finish on time.",
+          "tr": "Zamanında bitirmeyi başardılar.",
+          "highlight": "managed to finish",
+          "explanationTr": "Manage sonrası infinitive gelir."
+        },
+        {
+          "en": "He stopped to answer the phone.",
+          "tr": "Telefonu açmak için durdu.",
+          "highlight": "stopped to answer",
+          "explanationTr": "Amaç için stop + infinitive kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "We avoided to make the same mistake.",
+          "right": "We avoided making the same mistake.",
+          "whyTr": "Avoid sonrası -ing gerekir."
+        },
+        {
+          "wrong": "They managed finish on time.",
+          "right": "They managed to finish on time.",
+          "whyTr": "Manage sonrası to + yalın fiil gelir."
+        },
+        {
+          "wrong": "She stopped smoking to answer the phone.",
+          "right": "She stopped to answer the phone.",
+          "whyTr": "Amaç bildirmek için stop + infinitive gerekir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which verb takes a gerund?",
+          "options": [
+            "avoid",
+            "manage",
+            "decide",
+            "aim"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Avoid sonrası -ing gelir."
+        },
+        {
+          "prompt": "What does “stopped to answer” mean?",
+          "options": [
+            "ended answering",
+            "paused in order to answer",
+            "answered while stopping",
+            "never answered"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Stop + infinitive bir amaç bildirir."
+        }
+      ],
+      "learningObjectiveTr": "Zincir fiil kalıplarını anlam farkını koruyarak kullanabilir.",
+      "learningObjectiveEn": "Use catenative verb patterns with meaning distinctions.",
+      "communicativeFunctionTr": "Bir eylemin amacını veya kesilmesini net biçimde anlatmak.",
+      "communicativeFunctionEn": "Distinguish purpose and interruption in verb chains."
     }
   ]
 }

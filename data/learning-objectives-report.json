@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T18:45:19.414Z",
+  "generatedAt": "2026-11-29T21:06:26.382Z",
   "method": {
     "readOnly": true,
     "fields": [
@@ -12,30 +12,30 @@
     "note": "No dataset entry or level label is modified. Groups are keyed by level + category, not lesson count alone."
   },
   "totals": {
-    "lessons": 142,
+    "lessons": 166,
     "lessonsWithMissingFields": 0,
-    "fieldChecks": 568,
+    "fieldChecks": 664,
     "missingFieldChecks": 0
   },
   "modules": [
     {
       "id": "grammar",
-      "totalLessons": 85,
+      "totalLessons": 97,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 85,
+          "present": 97,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 85,
+          "present": 97,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 85,
+          "present": 97,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 85,
+          "present": 97,
           "missing": 0
         }
       },
@@ -54,7 +54,7 @@
         {
           "level": "A1",
           "category": "modals",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -98,7 +98,7 @@
         {
           "level": "A1",
           "category": "sentenceForms",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -175,7 +175,7 @@
         {
           "level": "A2",
           "category": "prepositions",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -187,6 +187,17 @@
           "level": "A2",
           "category": "pronounsDeterminers",
           "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "sentenceForms",
+          "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -219,7 +230,7 @@
         {
           "level": "B1",
           "category": "complexStructures",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -285,7 +296,7 @@
         {
           "level": "B1",
           "category": "reportedSpeech",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -340,7 +351,7 @@
         {
           "level": "B2",
           "category": "complexStructures",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -384,7 +395,7 @@
         {
           "level": "B2",
           "category": "prepositions",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -483,6 +494,28 @@
         {
           "level": "C1",
           "category": "passiveCausative",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "verbsAuxiliaries",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "adjectivesAdverbs",
           "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
@@ -494,7 +527,7 @@
         {
           "level": "C2",
           "category": "complexStructures",
-          "lessons": 8,
+          "lessons": 9,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -540,22 +573,22 @@
     },
     {
       "id": "speaking",
-      "totalLessons": 57,
+      "totalLessons": 69,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 57,
+          "present": 69,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 57,
+          "present": 69,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 57,
+          "present": 69,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 57,
+          "present": 69,
           "missing": 0
         }
       },
@@ -574,7 +607,7 @@
         {
           "level": "A1",
           "category": "introductions",
-          "lessons": 3,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -596,7 +629,7 @@
         {
           "level": "A2",
           "category": "dailySituations",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -607,7 +640,7 @@
         {
           "level": "A2",
           "category": "healthOfficial",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -684,7 +717,7 @@
         {
           "level": "B1",
           "category": "interactionStrategies",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -717,7 +750,7 @@
         {
           "level": "B1",
           "category": "workInterviews",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -761,7 +794,7 @@
         {
           "level": "B2",
           "category": "meetingsDebate",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -772,7 +805,7 @@
         {
           "level": "B2",
           "category": "techEngineering",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -794,7 +827,7 @@
         {
           "level": "C1",
           "category": "fluencyPronunciation",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -827,7 +860,7 @@
         {
           "level": "C1",
           "category": "meetingsDebate",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -860,7 +893,7 @@
         {
           "level": "C2",
           "category": "fluencyPronunciation",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -871,7 +904,7 @@
         {
           "level": "C2",
           "category": "mediation",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,

@@ -953,6 +953,196 @@
       "learningObjectiveEn": "Describe common symptoms and understand simple advice.",
       "communicativeFunctionTr": "Bir sağlık sorununu özetleyip talimatı tekrar etmek.",
       "communicativeFunctionEn": "Explain a symptom and repeat basic medical instructions."
+    },
+    {
+      "id": "spk3-appointments-a2",
+      "category": "healthOfficial",
+      "level": "A2",
+      "title": "Making and Changing an Appointment",
+      "titleTr": "Randevu Alma ve Değiştirme",
+      "contextTr": "Bir randevu oluşturma, saat önerme ve değişiklik isteme konuşması.",
+      "keyPhrases": [
+        {
+          "en": "Could I book an appointment for Monday?",
+          "tr": "Pazartesi için randevu alabilir miyim?",
+          "phonetic": "/kʊd aɪ bʊk ən əˈpɔɪntmənt fɔː ˈmʌndeɪ/",
+          "register": "formal",
+          "tipTr": "Could ile istek nazik olur."
+        },
+        {
+          "en": "Would 3 p.m. work for you?",
+          "tr": "Saat üç sizin için uygun mu?",
+          "phonetic": "/wʊd θriː piː em wɜːk fɔː juː/",
+          "register": "daily",
+          "tipTr": "Saat önerirken kullanılır."
+        },
+        {
+          "en": "I need to change my appointment.",
+          "tr": "Randevumu değiştirmem gerekiyor.",
+          "phonetic": "/aɪ niːd tə tʃeɪndʒ maɪ əˈpɔɪntmənt/",
+          "register": "formal",
+          "tipTr": "Değişiklik isteğini net bildirir."
+        },
+        {
+          "en": "Could you confirm the date, please?",
+          "tr": "Tarihi doğrulayabilir misiniz, lütfen?",
+          "phonetic": "/kʊd juː kənˈfɜːm ðə deɪt, pliːz/",
+          "register": "formal",
+          "tipTr": "Kapanışta bilgi teyit edilir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Could I book an appointment for Monday?",
+          "tr": "Pazartesi için randevu alabilir miyim?",
+          "noteTr": "Günü ilk cümlede söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Would 3 p.m. work for you?",
+          "tr": "Saat üç sizin için uygun mu?",
+          "noteTr": "Uygunluk sorusu yaygındır."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes, that works. I actually need to change my old appointment too.",
+          "tr": "Evet, uygun. Aslında eski randevumu da değiştirmem gerekiyor.",
+          "noteTr": "Ek isteği nazikçe ekleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "No problem. Could you confirm the date, please?",
+          "tr": "Sorun değil. Tarihi doğrulayabilir misiniz, lütfen?",
+          "noteTr": "Teyit soruyla kapanır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "appointment — randevu",
+        "ipa": "/əˈpɔɪntmənt/",
+        "tipTr": "Vurgu ikinci hecededir: ap-POINT-ment.",
+        "words": [
+          "appointment",
+          "Monday",
+          "date",
+          "confirm"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Pazartesi randevusu nasıl istenir?",
+          "sampleAnswerEn": "Could I book an appointment for Monday?",
+          "sampleAnswerTr": "Pazartesi için randevu alabilir miyim?"
+        },
+        {
+          "promptTr": "Randevuyu değiştirmek gerektiğini nasıl söylersin?",
+          "sampleAnswerEn": "I need to change my appointment.",
+          "sampleAnswerTr": "Randevumu değiştirmem gerekiyor."
+        }
+      ],
+      "learningObjectiveTr": "Randevu alma, saat önerme ve değiştirme konuşmasını yürütebilir.",
+      "learningObjectiveEn": "Book, propose and change an appointment politely.",
+      "communicativeFunctionTr": "Resmî bir randevu görüşmesinde tarih ve saat konuşmak.",
+      "communicativeFunctionEn": "Handle appointment timing in a service conversation."
+    },
+    {
+      "id": "spk3-neighbours-a2",
+      "category": "dailySituations",
+      "level": "A2",
+      "title": "Small Talk with Neighbours",
+      "titleTr": "Komşularla Kısa Sohbet",
+      "contextTr": "Koridorda veya sokakta komşuyla kısa, nazik ve doğal bir sohbet yapma.",
+      "keyPhrases": [
+        {
+          "en": "How is your week going?",
+          "tr": "Haftan nasıl gidiyor?",
+          "phonetic": "/haʊ ɪz jɔː wiːk ˈɡəʊɪŋ/",
+          "register": "daily",
+          "tipTr": "Yaygın ve nazik bir sohbet başlangıcı."
+        },
+        {
+          "en": "I am just going to the shop.",
+          "tr": "Dükkâna gidiyorum.",
+          "phonetic": "/aɪ æm dʒʌst ˈɡəʊɪŋ tə ðə ʃɒp/",
+          "register": "daily",
+          "tipTr": "Kısa bir açıklama sohbeti sürdürür."
+        },
+        {
+          "en": "Nice to see you again.",
+          "tr": "Seni tekrar görmek güzel.",
+          "phonetic": "/naɪs tə siː juː əˈɡen/",
+          "register": "daily",
+          "tipTr": "Sıcak ve resmî olmayan bir ifade."
+        },
+        {
+          "en": "Have a good day!",
+          "tr": "İyi günler!",
+          "phonetic": "/hæv ə ɡʊd deɪ/",
+          "register": "daily",
+          "tipTr": "Sohbeti nazikçe kapatır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello. How is your week going?",
+          "tr": "Merhaba. Haftan nasıl gidiyor?",
+          "noteTr": "Günaydın yerine bu soru da kullanılabilir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Quite busy, thanks. And you?",
+          "tr": "Oldukça yoğun, teşekkürler. Ya sen?",
+          "noteTr": "Kısa cevap ve karşı soru doğaldır."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Fine, thanks. I am just going to the shop.",
+          "tr": "İyidir, teşekkürler. Dükkâna gidiyorum.",
+          "noteTr": "Nereye gittiğinizi kısaca söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Nice to see you again. Have a good day!",
+          "tr": "Seni tekrar görmek güzel. İyi günler!",
+          "noteTr": "Kapanış ifadesiyle sohbeti bitirin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "How is ... going? — ... nasıl gidiyor?",
+        "ipa": "/haʊ ɪz .../",
+        "tipTr": "Going sonundaki /ɪŋ/ sesini burundan verin; vurgu week veya day kelimesindedir.",
+        "words": [
+          "week",
+          "shop",
+          "day",
+          "neighbour"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Kısa bir sohbeti nasıl başlatırsın?",
+          "sampleAnswerEn": "How is your week going?",
+          "sampleAnswerTr": "Haftan nasıl gidiyor?"
+        },
+        {
+          "promptTr": "Sohbeti nasıl nazikçe bitirirsin?",
+          "sampleAnswerEn": "Nice to see you again. Have a good day!",
+          "sampleAnswerTr": "Seni tekrar görmek güzel. İyi günler!"
+        }
+      ],
+      "learningObjectiveTr": "Komşularla kısa ve nazik sohbet yapabilir.",
+      "learningObjectiveEn": "Maintain brief neighbourly small talk.",
+      "communicativeFunctionTr": "Beklenmedik bir karşılaşmada konuşmayı sürdürmek.",
+      "communicativeFunctionEn": "Open and close a casual hallway conversation."
     }
   ]
 }

@@ -1002,6 +1002,176 @@
       "learningObjectiveEn": "Identify ownership using possessive pronouns and Whose questions.",
       "communicativeFunctionTr": "Kimin olduğunu sorma ve cevaplama.",
       "communicativeFunctionEn": "Ask and answer about ownership in simple exchanges."
+    },
+    {
+      "id": "gram3-yesno-do-a1",
+      "category": "sentenceForms",
+      "level": "A1",
+      "title": "Yes/No Questions with Do and Does",
+      "titleTr": "Do ve Does ile Evet/Hayır Soruları",
+      "summaryTr": "Do ve does ile evet/hayır soruları kurulur; ana fiil yalın kalır, kısa cevapta yardımcı fiil tekrarlanır.",
+      "formula": "Do/Does + subject + base verb? | Yes, I do. / No, she doesn’t.",
+      "rulesTr": [
+        "Use do with I, you, we and they; use does with he, she and it.",
+        "After do or does, the main verb stays in the base form: Does she like tea?",
+        "Short answers repeat the auxiliary: Yes, he does; No, they don’t.",
+        "With the verb be, do/does is not used: Are you ready?"
+      ],
+      "examples": [
+        {
+          "en": "Do you like apples?",
+          "tr": "Elmaları sever misin?",
+          "highlight": "Do you like",
+          "explanationTr": "Do + I/you + yalın fiil."
+        },
+        {
+          "en": "Does he work on Saturdays?",
+          "tr": "Cumartesi günleri çalışıyor mu?",
+          "highlight": "Does he work",
+          "explanationTr": "Does + he/she/it + yalın fiil."
+        },
+        {
+          "en": "Yes, they do.",
+          "tr": "Evet, öyle.",
+          "highlight": "they do",
+          "explanationTr": "Kısa cevapta do tekrarlanır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Does she likes tea?",
+          "right": "Does she like tea?",
+          "whyTr": "Does sonrasında ana fiil yalın olur."
+        },
+        {
+          "wrong": "Do you are ready?",
+          "right": "Are you ready?",
+          "whyTr": "Be fiilli sorularda do kullanılmaz."
+        },
+        {
+          "wrong": "Do he play football?",
+          "right": "Does he play football?",
+          "whyTr": "He/she/it için does gerekir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct question.",
+          "options": [
+            "Does she like tea?",
+            "Does she likes tea?",
+            "Do she like tea?",
+            "Does she liking tea?"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Does ile birlikte yalın fiil kullanılır."
+        },
+        {
+          "prompt": "Which short answer fits “Do they live here?”",
+          "options": [
+            "Yes, they are.",
+            "Yes, they do.",
+            "Yes, they does.",
+            "Yes, they live."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Kısa cevap do/does ile tekrarlanır."
+        }
+      ],
+      "learningObjectiveTr": "Do/does ile doğru evet-hayır soruları ve kısa cevaplar kurabilir.",
+      "learningObjectiveEn": "Form yes/no questions and short answers with do and does.",
+      "communicativeFunctionTr": "Günlük bilgi sorarken kısa cevap vermek.",
+      "communicativeFunctionEn": "Ask simple confirmation questions in everyday exchanges."
+    },
+    {
+      "id": "gram3-suggestions-a1",
+      "category": "modals",
+      "level": "A1",
+      "title": "Making Suggestions with Let’s and Shall We",
+      "titleTr": "Let’s ve Shall We ile Öneri Yapma",
+      "summaryTr": "Birlikte bir şey yapmayı önermek için Let’s, Shall we ve Why don’t we yapıları kullanılır.",
+      "formula": "Let’s + base | Shall we + base? | Why don’t we + base? | Let’s not + base",
+      "rulesTr": [
+        "Let’s includes the speaker and the listener: Let’s go home.",
+        "Shall we is a question and sounds slightly more formal: Shall we start now?",
+        "Why don’t we is a friendly way to make a suggestion.",
+        "The negative form is Let’s not + base verb."
+      ],
+      "examples": [
+        {
+          "en": "Let’s take a short break.",
+          "tr": "Kısa bir mola verelim.",
+          "highlight": "Let’s take",
+          "explanationTr": "Öneri Let’s ile yapılmış."
+        },
+        {
+          "en": "Shall we begin the lesson?",
+          "tr": "Derse başlayalım mı?",
+          "highlight": "Shall we begin",
+          "explanationTr": "Nazik bir öneri sorusu."
+        },
+        {
+          "en": "Let’s not wait for the bus.",
+          "tr": "Otobüsü beklemeyelim.",
+          "highlight": "Let’s not wait",
+          "explanationTr": "Olumsuz öneri Let’s not ile kurulur."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Let’s to go home.",
+          "right": "Let’s go home.",
+          "whyTr": "Let’s sonrası yalın fiil gelir."
+        },
+        {
+          "wrong": "Shall we to start now?",
+          "right": "Shall we start now?",
+          "whyTr": "Shall we sonrasında to kullanılmaz."
+        },
+        {
+          "wrong": "Let’s not to wait here.",
+          "right": "Let’s not wait here.",
+          "whyTr": "Olumsuz biçim Let’s not + yalın fiildir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct suggestion.",
+          "options": [
+            "Let’s to go.",
+            "Let’s go.",
+            "Let’s going.",
+            "Let’s went."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Let’s sonrası yalın fiil alır."
+        },
+        {
+          "prompt": "Which form is a polite suggestion question?",
+          "options": [
+            "Shall we start?",
+            "Shall we to start?",
+            "Shall starting?",
+            "Shall we started?"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Shall we + yalın fiil öneri sorusu verir."
+        }
+      ],
+      "learningObjectiveTr": "Basit önerileri Let’s ve Shall we ile yapabilir.",
+      "learningObjectiveEn": "Make and respond to suggestions using Let’s and Shall we.",
+      "communicativeFunctionTr": "Birlikte yapılacak bir iş için öneri sunmak.",
+      "communicativeFunctionEn": "Propose a shared activity politely."
     }
   ]
 }
