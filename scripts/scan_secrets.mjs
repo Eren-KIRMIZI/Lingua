@@ -77,7 +77,6 @@ for (const rel of tracked) {
 const reportPath = join(root, 'data', 'secret-scan-report.json');
 writeFileSync(reportPath, `${JSON.stringify({
   schemaVersion: 1,
-  generatedAt: new Date().toISOString(),
   readOnly: true,
   trackedFiles: tracked.length,
   scannedFiles,
