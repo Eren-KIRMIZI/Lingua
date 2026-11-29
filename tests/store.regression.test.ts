@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { defaultFarmState, defaultSettings, useStore, type BackupFile } from '../src/core/store';
 import { freshSrs } from '../src/core/srs';
+import { DEFAULT_TURKISH_MISTAKES } from '../src/core/mistakesSeed';
 
 const makeWord = (id: string, headword: string, overrides: Record<string, unknown> = {}) => ({
   id,
@@ -130,6 +131,38 @@ test('lesson coins require a passing quiz result, never mere completion', () => 
   useStore.getState().markLessonCompleted('speaking-manual');
   assert.ok(useStore.getState().completedLessonIds.includes('speaking-manual'));
   assert.equal(useStore.getState().farm.coins, before + 20, 'manual speaking completion must not pay');
+});
+
+test('resetAll erases every user-owned slice while keeping the UI language', () => {
+  reset();
+  useStore.setState({
+    words: [makeWord('private-word', 'run')],
+    reviewLogs: [{ id: 'l1', wordId: 'private-word', ts: 1, mode: 'flashcard', rating: 3, correct: true }],
+    sessions: [{ id: 's1', mode: 'flashcard', ts: 1, total: 1, correct: 1, wrong: 0, hard: 0, durationSec: 1 }],
+    mistakes: [
+      ...DEFAULT_TURKISH_MISTAKES,
+      { id: 'private-mistake', category: 'vocabulary', userText: 'x', correction: 'y', explanationTr: 'z', count: 1, lastSeenAt: 1, resolved: false },
+    ],
+    completedLessonIds: ['private-lesson'],
+    farm: { ...defaultFarmState, coins: 999, totalEarned: 999, items: [] },
+    settings: { ...defaultSettings, uiLang: 'en', onboarded: true, theme: 'dark', dailyGoal: 99 },
+  });
+
+  useStore.getState().resetAll();
+  const s = useStore.getState();
+
+  assert.equal(s.words.length, 0);
+  assert.equal(s.collections.length, 0);
+  assert.equal(s.reviewLogs.length, 0);
+  assert.equal(s.sessions.length, 0);
+  assert.equal(s.completedLessonIds.length, 0);
+  assert.ok(!s.mistakes.some((m) => m.id === 'private-mistake'), 'personal mistakes must be erased');
+  assert.equal(s.farm.coins, defaultFarmState.coins, 'farm earnings must be erased');
+  assert.equal(s.farm.items.length, defaultFarmState.items.length, 'starter meadow restored');
+  assert.equal(s.settings.theme, defaultSettings.theme, 'custom settings must be erased');
+  assert.equal(s.settings.dailyGoal, defaultSettings.dailyGoal);
+  assert.equal(s.settings.uiLang, 'en', 'language stays readable after erasure');
+  assert.equal(s.settings.onboarded, true, 'no onboarding loop after erasure');
 });
 
 test('one review updates SRS, stats, logs, daily goal and coins consistently', () => {

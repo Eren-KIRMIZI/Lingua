@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    name: TypeScript · build · data · tests · secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Unified gate
+        run: npm run check
+
+      # Informational only: writes data/performance-report.* and never fails CI.
+      - name: Vocab benchmark
+        run: npm run bench:vocab
+        continue-on-error: true

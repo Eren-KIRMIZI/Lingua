@@ -483,12 +483,19 @@ export const useStore = create<AppState>()(
         return toAdd.length;
       },
 
-      resetAll: () =>
+      resetAll: () => {
+        // Sprint 5.4: a local erase must include every user-owned slice, not
+        // just words. UI language is kept so the confirmation stays readable.
+        const { uiLang } = get().settings;
         set({
           words: [], collections: [], reviewLogs: [], sessions: [],
           sampleData: false, installedPacks: [], undoBuffer: null,
-          settings: { ...get().settings, onboarded: true },
-        }),
+          mistakes: DEFAULT_TURKISH_MISTAKES,
+          completedLessonIds: [],
+          farm: { ...defaultFarmState, items: STARTER_MEADOW_ITEMS.map((it) => ({ ...it })) },
+          settings: { ...defaultSettings, uiLang, onboarded: true },
+        });
+      },
 
       exportBackup: () => {
         const s = get();

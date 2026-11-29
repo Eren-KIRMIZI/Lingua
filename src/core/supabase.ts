@@ -71,9 +71,45 @@ export async function downloadUserBackup(userId: string): Promise<string | null>
 }
 
 /**
+ * Sprint 5.4: removes the user's cloud backup from both direct-Supabase
+ * locations. A missing row/object is treated as success; network errors are
+ * reported so the UI can tell the user a manual deletion may still be needed.
+ */
+export async function deleteUserBackup(userId: string): Promise<boolean> {
+  const sb = getSupabaseClient();
+  if (!sb) return false;
+  let deleted = false;
+  let failed = false;
+  try {
+    const { error } = await sb.storage.from('lingua-backups').remove([`${userId}/backup-latest.json`]);
+    if (error) failed = true;
+    else deleted = true;
+  } catch {
+    failed = true;
+  }
+  try {
+    const { error } = await sb.from('lingua_user_backups').delete().eq('user_id', userId);
+    if (error) failed = true;
+    else deleted = true;
+  } catch {
+    failed = true;
+  }
+  return deleted && !failed;
+}
+
+/**
  * Client-side 24h keep-alive ("ping-pong") guard so active clients touch
  * Supabase at most once per day without spamming the backend.
  */
+/** Clears the client-side keep-alive marker when a user erases their data. */
+export function clearSupabaseLocalState(): void {
+  try {
+    localStorage.removeItem(KEEPALIVE_STORAGE_KEY);
+  } catch {
+    // Ignore storage restrictions
+  }
+}
+
 export async function pingSupabaseKeepAlive(force = false): Promise<boolean> {
   if (!isSupabaseConfigured()) return false;
 

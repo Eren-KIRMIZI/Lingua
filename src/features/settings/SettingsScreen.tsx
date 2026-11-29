@@ -14,6 +14,7 @@ import { Settings, TtsAccent, UiLang, WidgetConfig, uid } from '../../core/types
 import { TopBar, Switch, Stepper, Modal, ConfirmModal } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
 import { downloadJson, downloadCsv } from '../backup/exporters';
+import { deleteAllCloudData } from '../../core/cloudSync';
 import { enableNotifications, sendTestNotification, syncNotificationSchedule } from '../notifications/service';
 import { speakEnglish } from '../../core/audio';
 import WidgetPreview from '../widgets/WidgetPreview';
@@ -136,6 +137,25 @@ export default function SettingsScreen() {
     const n = importBackup(pendingImport, mode);
     toast(t('settings.importDone', { n }));
     setPendingImport(null);
+  };
+
+  const eraseAll = async () => {
+    // Cloud data first: a queued backup could otherwise be flushed after reset.
+    const cloud = await deleteAllCloudData();
+    resetAll();
+    setDelAllOpen(false);
+    if (!cloud.hadAccount) {
+      toast(t('settings.deleteAllDone'));
+    } else if (cloud.remoteDeleted) {
+      toast(lang === 'tr' ? 'Yerel ve bulut verilerin silindi.' : 'Local and cloud data deleted.');
+    } else {
+      toast(
+        lang === 'tr'
+          ? 'Yerel veriler silindi; bulut yedeği silinemedi. Bulut hesabından manuel kontrol et.'
+          : 'Local data deleted; cloud backup could not be removed. Check your cloud account manually.',
+        'err',
+      );
+    }
   };
 
   const notifToggle = async (on: boolean) => {
@@ -671,6 +691,11 @@ export default function SettingsScreen() {
               <span className="setting-label">{t('settings.deleteAll')}</span>
               <ChevronRight size={16} style={{ color: 'var(--text-3)' }} />
             </button>
+            <p className="muted" style={{ fontSize: '0.72rem', margin: '0.55rem 0 0', lineHeight: 1.45 }}>
+              {lang === 'tr'
+                ? 'Silme; yerel verileri, bekleyen bulut kuyruğunu ve hesap bağlıysa bulut yedeğini kapsar. Dışa aktarma JSON/CSV olarak çalışır.'
+                : 'Deletion covers local data, the pending cloud queue and, when signed in, the cloud backup. Export is available as JSON/CSV.'}
+            </p>
           </div>
           <input ref={fileRef} type="file" accept="application/json,.json" hidden
             onChange={(e) => { const f = e.target.files?.[0]; if (f) void handleImportFile(f); e.target.value = ''; }} />
@@ -726,7 +751,7 @@ export default function SettingsScreen() {
       {delAllOpen ? (
         <ConfirmModal title={t('settings.deleteAll')} desc={t('settings.deleteAllConfirm')}
           confirmLabel={t('common.delete')} danger
-          onConfirm={() => { resetAll(); toast(t('settings.deleteAllDone')); }}
+          onConfirm={() => { void eraseAll(); }}
           onClose={() => setDelAllOpen(false)} />
       ) : null}
       {delSampleOpen ? (

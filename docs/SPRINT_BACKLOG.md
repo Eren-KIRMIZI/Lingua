@@ -76,6 +76,8 @@
 | 5.4 | KVKK/gizlilik, veri silme ve dışa aktarma akışı | 1 gün | `src/features/settings/`, `docs/` | Silme ve export akışı uçtan uca test edilir |
 | 5.5 | Kapalı beta ve geri bildirim döngüsü | 1 gün | beta notları | Çökme/veri kaybı/öğrenme akışı sorunları öncelikli kapanır |
 
+**Sprint 5 uygulama notu:** 5.1 için `.github/workflows/ci.yml` her push/PR’da `npm run check` çalıştırır; akış secret taramasını da içerir. 5.3 için `.env.example` ve README zaten vardı; `scripts/scan_secrets.mjs` git-tracked dosyaları tarar, bulguda hata kodu verir ve `data/secret-scan-report.json` üretir (mevcut taramada 0 bulgu). 5.4 için `resetAll` artık tüm kullanıcı verisi dilimlerini siler; `deleteAllCloudData()` bekleyen kuyruğu, Supabase Storage/DB yedeğini ve oturumu temizler, başarısızlık kullanıcıya açıkça bildirilir. 5.2 (imzalı APK/AAB) ve 5.5 (kapalı beta) cihaz/keystore/katılımcı gerektirdiği için bekliyor; push yapılmadı.
+
 ## Notlar
 
 - YDS/YÖKDİL ana CEFR rotasına karıştırılmaz; temel sağlamlaştıktan sonra ayrı akademik kelime/okuma rotası olarak ele alınır.

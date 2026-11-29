@@ -52,3 +52,39 @@ Müfredat referans dosyaları `data/reference/` altında, kaynak attribution bil
 ## Mobil (Capacitor / Android)
 
 Android kaynak dosyaları depoda tutulur; `dist`, `node_modules`, `local.properties`, keystore dosyaları ve `android/app/src/main/assets/public/` gibi üretilmiş veya yerel dosyalar commit edilmez. Android derlemesinden önce web varlıkları üretim derlemesinden kopyalanır.
+
+## Tek doğrulama akışı
+
+```bash
+npm run check
+```
+
+Tek komut TypeScript derlemesi, production build, şema/referans/provenance denetimi, müfredat ve hedef-işlev raporları, kelime kalitesi denetimi, secret taraması ve regresyon testlerini çalıştırır. Aynı akış GitHub Actions’ta her push ve PR’da çalışır (`.github/workflows/ci.yml`). PowerShell’de npm engelleniyorsa:
+
+```bash
+node scripts/check_all.mjs
+```
+
+Performans ölçümü (salt okunur, rapor üretir):
+
+```bash
+node --expose-gc scripts/benchmark_vocab_load.mjs
+# veya: npm run bench:vocab
+```
+
+Ölçüm protokolü, eşikler ve gerçek cihaz sonuçları için `docs/PERFORMANCE_MEASUREMENT.md` dosyasına bakın.
+
+## Gizlilik ve veri yönetimi
+
+- Uygulama çevrimdışı çalışır; veriler cihazda tutulur. Supabase yalnızca `.env.local` içinde public anon anahtarlarla yapılandırıldığında bulut yedekleme açılır.
+- **Ayarlar → Veri** bölümünden JSON yedek dışa aktarılabilir, JSON yedek birleştirme/değiştirme ile içe aktarılabilir ve kelime listesi CSV olarak indirilebilir.
+- **Tüm verileri sil** işlemi yerel verileri (kelime, koleksiyon, günlük, oturum, hata defteri, ders ilerlemesi, çiftlik, widget/settings) sıfırlar; bekleyen bulut kuyruğunu temizler ve hesap bağlıysa bulut yedeğini silip oturumu kapatır. Bulut silme başarısız olursa kullanıcı açıkça uyarılır.
+- Depoda secret bulunup bulunmadığı `npm run scan:secrets` ile denetlenir; rapor `data/secret-scan-report.json` içindedir. `.env.example` yalnızca boş şablon değerleri içerir.
+
+## Sosyal öğrenme önizlemesi
+
+Ana Sayfa sağ üstteki compact arkadaşlar ikonu Arkadaşlar ekranını açar; alt navigasyon değişmez. Buddy Streak, arkadaşlar, haftalık meydan okumalar, aktivite akışı, arkadaş profili ve çiftlik ziyareti akışları `mockSocialData` üzerinden çalışır. Katıl/isteği kabul et/davet gönder işlemleri yalnızca yerel UI önizlemesidir ve açıkça işaretlenir. Production geçişi için `src/features/social/socialRepository.ts` arayüzünü gerçek bir backend adaptörüyle değiştirmek yeterlidir; API key/secret depoya eklenmez.
+
+## İçerik durumu
+
+`data/curriculum-alignment-report.md`, `data/learning-objectives-report.md` ve `data/provenance-report.json` güncel otomatik raporlardır. 22.194 kelime `unverified` olarak ayrı raporlanır; bu bir hata değildir, mevcut CEFR etiketleri otomatik değiştirilmez. Grammar/Speaking hedef ve iletişim işlevi alanları yazılmadığı için 78 ders için açık raporlanır; grammar veri setine dokunulmaz.

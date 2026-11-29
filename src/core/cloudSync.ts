@@ -1,9 +1,12 @@
 import type { BackupFile } from './store';
 import { isSupabaseConfigured } from './env';
 import {
+  clearSupabaseLocalState,
+  deleteUserBackup,
   downloadUserBackup,
   getCurrentSession,
   getSupabaseClient,
+  signOut,
   uploadUserBackup,
 } from './supabase';
 
@@ -255,4 +258,48 @@ export async function flushPendingCloudBackup(): Promise<boolean> {
   } catch {
     return false;
   }
+}
+
+export interface CloudDeleteResult {
+  localCleared: boolean;
+  remoteDeleted: boolean;
+  hadAccount: boolean;
+}
+
+/**
+ * Sprint 5.4: erases cloud-side and queued copies before the local store is
+ * reset, so a later retry cannot resurrect deleted data. Best-effort: each
+ * transport is isolated and the result is reported to the caller.
+ */
+export async function deleteAllCloudData(): Promise<CloudDeleteResult> {
+  let localCleared = true;
+  try {
+    localStorage.removeItem(PENDING_BACKUP_KEY);
+    localStorage.removeItem(LAST_SYNC_KEY);
+  } catch {
+    localCleared = false;
+  }
+  clearSupabaseLocalState();
+
+  const session = await getCurrentSession();
+  let remoteDeleted = false;
+  if (session?.user?.id) {
+    try {
+      const res = await fetch('/api/backup', {
+        method: 'DELETE',
+        headers: { Authorization: `Bearer ${session.access_token}` },
+      });
+      if (res.ok) remoteDeleted = true;
+    } catch {
+      // Static / Capacitor build without a serverless API route.
+    }
+    if (await deleteUserBackup(session.user.id)) remoteDeleted = true;
+    try {
+      await signOut();
+    } catch {
+      // Local sign-out failure does not invalidate a successful remote delete.
+    }
+  }
+
+  return { localCleared, remoteDeleted, hadAccount: Boolean(session?.user?.id) };
 }
