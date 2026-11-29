@@ -21,6 +21,7 @@ import { speakEnglish } from '../../core/audio';
 import WidgetPreview from '../widgets/WidgetPreview';
 import { pinWidget, syncWidgetSnapshot } from '../widgets/service';
 import CloudSyncCard from './CloudSyncCard';
+import DeleteAllModal from './DeleteAllModal';
 import {
   APP_VERSION, ReleaseInfo, UpdatePhase, fetchLatestRelease, isNewer, resolveRelease,
   downloadAndInstall, retryInstall, formatBytes,
@@ -154,10 +155,11 @@ export default function SettingsScreen() {
   };
 
   const eraseAll = async () => {
+    // Close the consent sheet immediately so the user cannot cancel mid-deletion.
+    setDelAllOpen(false);
     // Cloud data first: a queued backup could otherwise be flushed after reset.
     const cloud = await deleteAllCloudData();
     resetAll();
-    setDelAllOpen(false);
     if (!cloud.hadAccount) {
       toast(t('settings.deleteAllDone'));
     } else if (cloud.remoteDeleted) {
@@ -789,10 +791,11 @@ export default function SettingsScreen() {
       ) : null}
 
       {delAllOpen ? (
-        <ConfirmModal title={t('settings.deleteAll')} desc={t('settings.deleteAllConfirm')}
-          confirmLabel={t('common.delete')} danger
+        <DeleteAllModal
+          t={t}
           onConfirm={() => { void eraseAll(); }}
-          onClose={() => setDelAllOpen(false)} />
+          onClose={() => setDelAllOpen(false)}
+        />
       ) : null}
       {delSampleOpen ? (
         <ConfirmModal title={t('onboarding.removeSample')} desc={t('onboarding.removeSampleConfirm')}

@@ -54,7 +54,7 @@ Geçersiz veya boş bir `decision` kabul edilmez. `change` ve `ambiguous` satır
 - Exporter regression testi başlık, 583 satır, benzersiz imzalar ve kaynak dosya hash’lerinin değişmediğini doğrular.
 - 583 satırın tamamında `decision` üç geçerli değerden biri, `reviewer` dolu ve `notes` delil içeriyor.
 - Her `change` satırında hedef seviye ve en az bir doğrulanabilir kaynak/örnek var; her `ambiguous` satırında takip kimliği var.
-- Grammar veri setine ve mevcut otomatik etiketleme akışına dokunulmaz; `npm run check` 59/59 test dahil temiz geçer.
+- Grammar veri setine ve mevcut otomatik etiketleme akışına dokunulmaz; `npm run check` 61/61 test dahil temiz geçer.
 - İnceleme tamamlandığında sonuç sayıları (`keep` / `change` / `ambiguous`) ve tarih bu belgeye veya bağlı issue’ya kaydedilir; uygulanan değişiklikler ayrı PR’larda izlenebilir.
 
 ## Kapsam dışı

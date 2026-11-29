@@ -95,8 +95,9 @@
 | 6.8b | API rate limit, CSP/güvenlik başlıkları, PKCE, KVKK metni, import undo | Yapıldı | Redis + fallback rate limit (429 + Retry-After), `vercel.json` CSP, Supabase PKCE, `docs/PRIVACY_KVKK.md` taslağı + uygulama içi özet, tek kullanımlık import snapshot/undo |
 | 6.9 | Persist yazım maliyeti → serileştirme ertelemesi | Yapıldı | `deferredPersistStorage` 250 ms’lik pencerede tek yazı; pagehide/visibilitychange flush; `getItem` önce flush, `removeItem` bekleyen yazıyı iptal eder; disk biçimi aynı. `words` veri kaybı riski nedeniyle persist’ten çıkarılmadı |
 | 6.10 | Gerçek sosyal backend ve yazma işlemleri | Yapıldı (Sprint 7) | RLS’li sosyal tablolar, yazma RPC’leri ve repository adaptörü eklendi; offline mock önizlemesi korundu |
+| 6.11 | Silme öncesi açık rıza uyarı ekranı | Yapıldı | `DeleteAllModal` ilerleme sıfırlamasını ve kapsamı açıkça bildirir; onay kutusu işaretlenmeden Sil düğmesi devre dışıdır; TR/EN metinler ve kapı testi var |
 
-**Doğrulama:** `node scripts/check_all.mjs` temiz; 59 test geçti. Testler silme zincirini (405/401 + sosyal satırlar), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu, persist debounce/flush/iptal akışını, sosyal mapper/SQL korumalarını ve P0 içerik inceleme kuyruğunun salt-okunurluğunu kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
+**Doğrulama:** `node scripts/check_all.mjs` temiz; 61 test geçti. Testler silme zincirini (405/401 + sosyal satırlar), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu, persist debounce/flush/iptal akışını, sosyal mapper/SQL korumalarını, P0 içerik inceleme kuyruğunun salt-okunurluğunu ve silme öncesi açık rıza kapısını kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
 
 ## Sprint 7 — sosyal backend (kod tamamlandı, canlı DB bekliyor)
 

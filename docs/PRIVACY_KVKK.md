@@ -40,7 +40,7 @@ Uygulama **varsayılan olarak çevrimdışı** çalışır. Bulut yedekleme kull
 
 Kullanıcı; verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, eksik/yanlış verilerin düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, otomatik sistemlerle veri işlenmesine itiraz etme ve zararın giderilmesini talep etme haklarına sahiptir.
 
-Uygulama içinde **Ayarlar → Veri Yönetimi** yoluyla yedek indirilebilir, içe aktarma geri alınabilir ve tüm yerel/bulut veriler silinebilir. Bulut silme başarısız olursa kullanıcı açıkça uyarılır ve manuel kontrol yönlendirmesi gösterilir.
+Uygulama içinde **Ayarlar → Veri Yönetimi** yoluyla yedek indirilebilir, içe aktarma geri alınabilir ve tüm yerel/bulut veriler silinebilir. **Tüm verileri sil** seçildiğinde kullanıcıya ilerlemesinin sıfırlanacağını ve silinecek veri kategorilerini gösteren bir uyarı ekranı sunulur; açık rıza onayı verilmeden silme işlemi başlatılmaz. Bulut silme başarısız olursa kullanıcı açıkça uyarılır ve manuel kontrol yönlendirmesi gösterilir.
 
 Başvurular `[E-POSTA — yayın öncesi doldurulacak]` adresine yapılabilir.
 
