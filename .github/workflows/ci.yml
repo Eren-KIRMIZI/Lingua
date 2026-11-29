@@ -37,6 +37,10 @@ jobs:
   android:
     name: Android · API 36 build
     runs-on: ubuntu-latest
+    # Secrets are not available in `if:` expressions; expose a boolean flag
+    # via job-level env and keep the actual secret only in the steps that need it.
+    env:
+      HAS_UPLOAD_KEYSTORE: ${{ secrets.LINGUA_KEYSTORE_BASE64 != '' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -76,13 +80,13 @@ jobs:
       # Release artifacts are built only when the upload keystore secrets exist.
       # The keystore is written to the ephemeral runner temp dir and deleted after the job.
       - name: Decode upload keystore
-        if: ${{ secrets.LINGUA_KEYSTORE_BASE64 != '' }}
+        if: ${{ env.HAS_UPLOAD_KEYSTORE == 'true' }}
         env:
           LINGUA_KEYSTORE_BASE64: ${{ secrets.LINGUA_KEYSTORE_BASE64 }}
         run: printf '%s' "$LINGUA_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/lingua-upload.jks"
 
       - name: Build signed release AAB
-        if: ${{ secrets.LINGUA_KEYSTORE_BASE64 != '' }}
+        if: ${{ env.HAS_UPLOAD_KEYSTORE == 'true' }}
         working-directory: android
         env:
           LINGUA_KEYSTORE_FILE: ${{ runner.temp }}/lingua-upload.jks
