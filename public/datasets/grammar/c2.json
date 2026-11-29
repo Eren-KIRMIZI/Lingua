@@ -323,6 +323,516 @@
       "learningObjectiveEn": "Condense academic writing through nominalisation and grammatical metaphor.",
       "communicativeFunctionTr": "Akademik yoğunluk ve nesnellik kazandırma.",
       "communicativeFunctionEn": "Achieve academic density and objectivity in prose."
+    },
+    {
+      "id": "gram-formulaic-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Formulaic Subjunctive & Archaic Conditionals",
+      "titleTr": "Kalıplaşmış Subjunktif ve Arkaik Koşullar",
+      "summaryTr": "En üst seviyede sık kullanılmayan ama edebî, resmî ve retorik metinlerde karşılaşılan kalıplar yer alır. Bunlar anlamı yoğun ve kesin biçimde taşır.",
+      "formula": "come what may | be it that ... | were it not for ... | if it were not for ... | long live ...",
+      "rulesTr": [
+        "Formulaic subjunctive, kalıplaşmış ifadelerde \"-s\" almadan kullanılır: Come what may, we will continue.",
+        "Be it that ..., whether it be ... yapıları \"olsa da\" anlamı katar ve resmî bir ton oluşturur.",
+        "Were it not for / If it were not for, \"olmasaydı\" anlamında karşılıklı gerçek dışı koşul kurar.",
+        "Bu yapılar günlük konuşmada yapay kaçabilir; register bilgisi kadar anlam da önemlidir."
+      ],
+      "examples": [
+        {
+          "en": "Come what may, we'll finish the project.",
+          "tr": "Ne olursa olsun projeyi bitireceğiz.",
+          "highlight": "Come what may",
+          "explanationTr": "Kalıplaşmış subjunktif, \"-s\" almaz."
+        },
+        {
+          "en": "Were it not for your help, we would have failed.",
+          "tr": "Yardımın olmasaydı başarısız olurduk.",
+          "highlight": "Were it not for",
+          "explanationTr": "Ters çevirmeli karşılıklı gerçek dışı koşul."
+        },
+        {
+          "en": "Whether it be fact or fiction, the story spread.",
+          "tr": "Gerçek ya da kurgu olsun, hikâye yayıldı.",
+          "highlight": "Whether it be",
+          "explanationTr": "Resmî subjunktif yapı."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Comes what may, we will continue.",
+          "right": "Come what may, we will continue.",
+          "whyTr": "Kalıpta fiil yalın biçimde kalır."
+        },
+        {
+          "wrong": "If it was not for you, I would fail.",
+          "right": "If it were not for you, I would fail.",
+          "whyTr": "Gerçek dışı koşulda \"were\" kullanılır."
+        },
+        {
+          "wrong": "Were it not your help, we would fail.",
+          "right": "Were it not for your help, we would fail.",
+          "whyTr": "Yapıda \"for\" zorunludur."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "time",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ it not for your support, we'd be stuck.",
+          "options": [
+            "If",
+            "Were",
+            "Was",
+            "Had"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Ters çevirmeli koşul \"Were it not for\" ile kurulur."
+        },
+        {
+          "prompt": "___ what may, the decision stands.",
+          "options": [
+            "Come",
+            "Comes",
+            "Coming",
+            "Came"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Kalıplaşmış subjunktif yalın fiille kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Resmî ve edebî subjunktif kalıpları tanıyıp anlamını doğru çıkarabilir.",
+      "learningObjectiveEn": "Recognise and interpret formal subjunctive set phrases.",
+      "communicativeFunctionTr": "Yüksek register yapılarını anlama ve yerinde kullanma.",
+      "communicativeFunctionEn": "Handle archaic conditional forms in advanced texts."
+    },
+    {
+      "id": "gram-doublepassive-c2",
+      "category": "passiveCausative",
+      "level": "C2",
+      "title": "Double Passives & Layered Causatives",
+      "titleTr": "Çift Edilgen ve Katmanlı Ettirgen Yapılar",
+      "summaryTr": "Birden fazla edilgen veya ettirgen katman, sorumluluğu ve zaman ilişkisini gizler; akademik ve kurumsal dilde sık görülür.",
+      "formula": "be said/reported to have been V3 | have/get + object + V3 | have + object + V1 | get + object + V-ing",
+      "rulesTr": [
+        "It is said that the report was altered → The report is said to have been altered; bilgi ve olay iki edilgen katmana taşınır.",
+        "Have/get something done, bir işin başkasına yaptırıldığını gösterir: We had the system updated.",
+        "Have someone do, öznenin birine bir iş yaptırdığını gösterir; get someone to do daha günlük bir ton verir.",
+        "Katmanlar arttıkça ajan belirsizleşir; önemli olan sonuç ve sorumluluğun dağılımıdır."
+      ],
+      "examples": [
+        {
+          "en": "The minister is said to have been advised by the committee.",
+          "tr": "Bakanın komite tarafından tavsiye edildiği söyleniyor.",
+          "highlight": "is said to have been advised",
+          "explanationTr": "İki edilgen katman iç içe geçmiş."
+        },
+        {
+          "en": "We had the kitchen renovated last month.",
+          "tr": "Geçen ay mutfağımızı yeniledik.",
+          "highlight": "had the kitchen renovated",
+          "explanationTr": "İş başkasına yaptırılmış."
+        },
+        {
+          "en": "She got her assistant to send the invitations.",
+          "tr": "Asistanına davetleri göndertti.",
+          "highlight": "got her assistant to send",
+          "explanationTr": "Get + kişi + to V yapısı."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The report is said to be altered yesterday.",
+          "right": "The report is said to have been altered yesterday.",
+          "whyTr": "Geçmişe ait edilgen olay \"to have been + V3\" ile verilir."
+        },
+        {
+          "wrong": "We had the kitchen renovate.",
+          "right": "We had the kitchen renovated.",
+          "whyTr": "Ettirgen edilgen yapıda nesne sonrası V3 gerekir."
+        },
+        {
+          "wrong": "She got her assistant send the invitations.",
+          "right": "She got her assistant to send the invitations.",
+          "whyTr": "Get yapısında \"to + yalın fiil\" kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "report",
+        "work",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "The findings are believed ___ by an earlier team.",
+          "options": [
+            "to publish",
+            "to have been published",
+            "publishing",
+            "published"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Geçmiş edilgen olay \"to have been + V3\"."
+        },
+        {
+          "prompt": "We ___ the system updated by an external team.",
+          "options": [
+            "had",
+            "have",
+            "did",
+            "made"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Bir işi yaptırmak için \"have + nesne + V3\" kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Katmanlı edilgen ve ettirgen yapıları çözümleyip sorumluluğu doğru aktarabilir.",
+      "learningObjectiveEn": "Decode layered passive and causative structures.",
+      "communicativeFunctionTr": "Kurumsal anlatımda özne ve sorumluluk ilişkisini okuma.",
+      "communicativeFunctionEn": "Interpret agency in complex institutional statements."
+    },
+    {
+      "id": "gram-absolutes-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Absolute Constructions & Fronted Adverbials",
+      "titleTr": "Mutlak Yapılar ve Öne Alınmış Zarf Öbekleri",
+      "summaryTr": "Bir cümleye bağımsız bir durum çerçevesi eklemek için mutlak yapılar kullanılır. Öne alınan zarf öbekleri metinde cohesion sağlar.",
+      "formula": "noun + participle | with + noun + participle | That said, ... | With that in mind, ...",
+      "rulesTr": [
+        "Nominative absolute, cümlenin ana öznesinden bağımsız bir durum verir: Weather permitting, we'll leave at dawn.",
+        "With + noun + participle daha sık kullanılan bir alternatiftir: With the deadline approaching, we accelerated.",
+        "That said, All things considered, With that in mind gibi öbekler önceki söze bağlanır ve yeni bir yön açar.",
+        "Bu yapılar yazıda retorik bir çerçeve kurar; konuşmada ölçülü kullanılmalıdır."
+      ],
+      "examples": [
+        {
+          "en": "Weather permitting, we'll start at sunrise.",
+          "tr": "Hava uygun olursa gün doğumunda başlayacağız.",
+          "highlight": "Weather permitting",
+          "explanationTr": "Ana özneden bağımsız durum çerçevesi."
+        },
+        {
+          "en": "All things considered, the offer was fair.",
+          "tr": "Her şey düşünüldüğünde teklif adildi.",
+          "highlight": "All things considered",
+          "explanationTr": "Genel değerlendirme çerçevesi."
+        },
+        {
+          "en": "That said, I still have reservations.",
+          "tr": "Yine de hâlâ çekincelerim var.",
+          "highlight": "That said",
+          "explanationTr": "Önceki söze bağlanan geçiş öbeği."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Weather permits, we'll start at sunrise.",
+          "right": "Weather permitting, we'll start at sunrise.",
+          "whyTr": "Mutlak yapıda participle kullanılır."
+        },
+        {
+          "wrong": "With the deadline approach, we accelerated.",
+          "right": "With the deadline approaching, we accelerated.",
+          "whyTr": "With yapısında \"-ing\" participle gerekir."
+        },
+        {
+          "wrong": "That saying, I still disagree.",
+          "right": "That said, I still disagree.",
+          "whyTr": "Sabit geçiş kalıbı \"That said\"tır."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ permitting, the trip will go ahead.",
+          "options": [
+            "Weather",
+            "The weather",
+            "Weather's",
+            "Weathers"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Mutlak yapıda artikel kullanılmaz."
+        },
+        {
+          "prompt": "___ the deadline approaching, we hired more staff.",
+          "options": [
+            "With",
+            "By",
+            "For",
+            "At"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Durum çerçevesi \"with\" ile kurulur."
+        }
+      ],
+      "learningObjectiveTr": "Mutlak yapı ve geçiş öbekleriyle anlatıma retorik çerçeve kurabilir.",
+      "learningObjectiveEn": "Frame discourse with absolute constructions.",
+      "communicativeFunctionTr": "Önceki söze bağlanan üst düzey geçişler kullanma.",
+      "communicativeFunctionEn": "Set up discourse frames in formal writing and speech."
+    },
+    {
+      "id": "gram-gapping-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Advanced Ellipsis, Gapping & Stranding",
+      "titleTr": "İleri Atlama, Boşluk Bırakma ve Edat Sarkıtma",
+      "summaryTr": "Uzun metinlerde tekrar eden fiil ve yardımcılar atlanır; karşılaştırma ve koordinasyon yapılarında boşluk bırakma sık görülür.",
+      "formula": "as do/did/have ... | if so / if not | comparative ellipsis | stranded preposition",
+      "rulesTr": [
+        "Gapping, ikinci öbekte tekrar eden fiili atar: I chose tea; Alex, coffee.",
+        "As do/did/have, önceki fiili yardımcıyla temsil eder: The figures rose, as did costs.",
+        "Karşılaştırmada tekrar atlanabilir: The second option is cheaper than the first.",
+        "Resmî yazıda edat sona sarkabilir: the proposal I objected to; bu, \"to the proposal which I objected\"dan daha doğaldır."
+      ],
+      "examples": [
+        {
+          "en": "The figures rose sharply, as did costs.",
+          "tr": "Rakamlar keskin biçimde arttı, maliyetler de öyle.",
+          "highlight": "as did costs",
+          "explanationTr": "Tekrar eden fiil \"did\" ile temsil edilir."
+        },
+        {
+          "en": "I wanted the blue one; Alex, the red.",
+          "tr": "Ben mavisini istedim; Alex kırmızıyı.",
+          "highlight": "Alex, the red",
+          "explanationTr": "Koordinasyonda fiil atlanmış."
+        },
+        {
+          "en": "This is the issue I referred to earlier.",
+          "tr": "Bu, daha önce bahsettiğim konu.",
+          "highlight": "referred to",
+          "explanationTr": "Edat fiilin sonunda kalmış."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The figures rose, as costs did too.",
+          "right": "The figures rose, as did costs.",
+          "whyTr": "As yapısında yardımcı fiil özneye önce gelir."
+        },
+        {
+          "wrong": "This is the issue which I referred earlier.",
+          "right": "This is the issue I referred to earlier.",
+          "whyTr": "Refer, edat olmadan \"bahsetmek\" anlamı vermez."
+        },
+        {
+          "wrong": "I wanted the blue one; Alex, the red one.",
+          "right": "I wanted the blue one; Alex, the red.",
+          "whyTr": "İkinci öbekte tekrar eden \"one\" atlanabilir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "problem",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Sales increased, as ___ profits.",
+          "options": [
+            "did",
+            "do",
+            "are",
+            "were"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Geçmişteki fiil \"did\" ile temsil edilir."
+        },
+        {
+          "prompt": "The matter I referred ___ is urgent.",
+          "options": [
+            "to",
+            "at",
+            "on",
+            "for"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Refer to kalıbında edat zorunludur."
+        }
+      ],
+      "learningObjectiveTr": "Tekrarları atlayarak uzun anlatımları akıcı ve zarif biçimde kurabilir.",
+      "learningObjectiveEn": "Use gapping and stranded prepositions in advanced prose.",
+      "communicativeFunctionTr": "Uzun metinlerde ekonomik ve doğal bağ kurma.",
+      "communicativeFunctionEn": "Maintain cohesion through ellipsis and preposition stranding."
+    },
+    {
+      "id": "gram-rhetorical-c2",
+      "category": "sentenceForms",
+      "level": "C2",
+      "title": "Rhetorical Questions & Appositive Framing",
+      "titleTr": "Retorik Sorular ve Apposition Çerçevesi",
+      "summaryTr": "Konuşmacı, cevap beklemeden soru sorarak bir noktayı vurgular; appositive yapı ise aynı öğeyi yeniden adlandırarak odağı güçlendirir.",
+      "formula": "But is that enough? | The question is whether ... | noun, appositive, verb",
+      "rulesTr": [
+        "Retorik soru cevap istemez; dinleyiciyi düşünmeye davet eder ve argümanın yönünü belirler.",
+        "The question is whether / What matters is ... yapıları tartışmanın eksenini kurar.",
+        "Appositive, virgüllerle ayrılan bir isim öbeğiyle özneyi yeniden tanımlar: the plan, a modest compromise, was rejected.",
+        "Bu araçlar ikna edici konuşmanın parçasıdır; aşırı kullanım yapay bir ton yaratır."
+      ],
+      "examples": [
+        {
+          "en": "But is that enough to justify the risk?",
+          "tr": "Ama bu riski haklı çıkarmak için yeterli mi?",
+          "highlight": "is that enough",
+          "explanationTr": "Cevap beklenmeyen vurgu sorusu."
+        },
+        {
+          "en": "The question is whether we can afford the delay.",
+          "tr": "Soru, bu gecikmeyi karşılayıp karşılayamayacağımız.",
+          "highlight": "The question is whether",
+          "explanationTr": "Tartışmanın ekseni kuruluyor."
+        },
+        {
+          "en": "The proposal, a modest compromise, was rejected.",
+          "tr": "Öneri, mütevazı bir uzlaşma, reddedildi.",
+          "highlight": "a modest compromise",
+          "explanationTr": "Appositive yeniden adlandırma yapar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "But is that enough? Yes, it is enough.",
+          "right": "But is that enough?",
+          "whyTr": "Retorik soruya cevap verilmez; vurgu asıl noktadadır."
+        },
+        {
+          "wrong": "The question is that we can afford it.",
+          "right": "The question is whether we can afford it.",
+          "whyTr": "Belirsiz seçenek \"whether\" ile verilir."
+        },
+        {
+          "wrong": "The proposal a modest compromise was rejected.",
+          "right": "The proposal, a modest compromise, was rejected.",
+          "whyTr": "Appositive virgüllerle ayrılır."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "question",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ is whether the plan will work.",
+          "options": [
+            "The question",
+            "Question",
+            "A question",
+            "Questions"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Kalıpta belirli artikel kullanılır."
+        },
+        {
+          "prompt": "The plan, ___ modest compromise, was accepted.",
+          "options": [
+            "a",
+            "the",
+            "an",
+            "—"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Sayılabilir tekil appositive \"a\" alır."
+        }
+      ],
+      "learningObjectiveTr": "Retorik soru ve appositive yapılarla ikna edici bir anlatım kurabilir.",
+      "learningObjectiveEn": "Use rhetorical questions and appositives for emphasis.",
+      "communicativeFunctionTr": "Dinleyiciyi yönlendiren retorik yapılar kullanma.",
+      "communicativeFunctionEn": "Shape an argument with emphasis and reframing."
+    },
+    {
+      "id": "gram-lexical-cohesion-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Lexical Cohesion & Reference Chains",
+      "titleTr": "Sözcüksel Bağlaşıklık ve Gönderme Zincirleri",
+      "summaryTr": "Uzun bir metinde tekrarı önlemek için eş anlamlı, üst kavram ve gönderme zincirleri kullanılır. Bu, C2 anlatımının ayırt edici özelliğidir.",
+      "formula": "the former / the latter | such + noun | respectively | a/this/that + summary noun",
+      "rulesTr": [
+        "The former / the latter, iki öğeden birine geri gönderir; sıralama karışırsa anlam kaybolur.",
+        "Such + isim, önceki bir açıklamayı özetler: Such measures require time.",
+        "Respectively, iki listeyi aynı sırayla eşleştirir; dikkatli kullanılmalıdır.",
+        "Özetleyici isimler (this approach, that decision, such a view) paragrafı birbirine bağlar."
+      ],
+      "examples": [
+        {
+          "en": "Two options were discussed; the former was cheaper.",
+          "tr": "İki seçenek tartışıldı; ilki daha ucuzdu.",
+          "highlight": "the former",
+          "explanationTr": "İlk öğeye gönderme yapar."
+        },
+        {
+          "en": "Such measures require careful planning.",
+          "tr": "Bu tür önlemler dikkatli planlama gerektirir.",
+          "highlight": "Such measures",
+          "explanationTr": "Önceki açıklamayı özetler."
+        },
+        {
+          "en": "The two reports were written by Smith and Jones, respectively.",
+          "tr": "İki rapor sırasıyla Smith ve Jones tarafından yazıldı.",
+          "highlight": "respectively",
+          "explanationTr": "Sıra eşleştirmesi yapar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Two options were discussed; the last was cheaper.",
+          "right": "Two options were discussed; the latter was cheaper.",
+          "whyTr": "İkinci öğe için \"the latter\" kullanılır."
+        },
+        {
+          "wrong": "Such a measures require planning.",
+          "right": "Such measures require planning.",
+          "whyTr": "Such sonrası çoğul isimde artikel kullanılmaz."
+        },
+        {
+          "wrong": "The reports were written by Smith and Jones, respectful.",
+          "right": "The reports were written by Smith and Jones, respectively.",
+          "whyTr": "Sıra bildiren sözcük \"respectively\"tır."
+        }
+      ],
+      "wordConnections": [
+        "report",
+        "result",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "Two plans were proposed; ___ was more realistic.",
+          "options": [
+            "the former",
+            "the first of",
+            "former",
+            "the formerly"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "İlk öğe için \"the former\" kalıbı kullanılır."
+        },
+        {
+          "prompt": "___ changes need time.",
+          "options": [
+            "Such",
+            "Such a",
+            "Such the",
+            "A such"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Çoğul isimden önce \"such\" kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Gönderme zincirleriyle uzun metinlerde tekrarı önleyip akıcılığı koruyabilir.",
+      "learningObjectiveEn": "Maintain cohesion with lexical reference chains.",
+      "communicativeFunctionTr": "Uzun anlatımda tekrarı zarif biçimde yönetme.",
+      "communicativeFunctionEn": "Link extended discourse through precise reference."
     }
   ]
 }

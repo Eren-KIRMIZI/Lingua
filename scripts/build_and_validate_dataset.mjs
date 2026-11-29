@@ -45,6 +45,7 @@ const VALID_GRAMMAR_CATS = [
 const VALID_SPEAKING_CATS = [
   'introductions', 'dailySituations', 'travelHousing', 'healthOfficial',
   'workInterviews', 'meetingsDebate', 'techEngineering', 'fluencyPronunciation',
+  'interactionStrategies', 'mediation',
 ];
 
 const VALID_MISTAKE_CATS = [

@@ -813,6 +813,431 @@
       "learningObjectiveEn": "Highlight the focused element of a message with cleft sentences.",
       "communicativeFunctionTr": "Vurgu ve odak yaratma.",
       "communicativeFunctionEn": "Shift emphasis to the information that matters most."
+    },
+    {
+      "id": "gram-narrative-b2",
+      "category": "tenses",
+      "level": "B2",
+      "title": "Narrative Tenses: Past Perfect Continuous",
+      "titleTr": "Anlatım Zamanları: Past Perfect Continuous",
+      "summaryTr": "Bir geçmiş olaydan önce başlayıp o ana kadar süren eylemleri anlatmak için past perfect continuous kullanılır; yazısal anlatımda Ayırıcı özelliktir.",
+      "formula": "S + had + been + V-ing | by the time + past simple | for/since + past point",
+      "rulesTr": [
+        "Had been V-ing, geçmişteki bir noktaya kadar devam eden süreci gösterir: She had been waiting for an hour when I arrived.",
+        "Past perfect (had done) sonucu, past perfect continuous (had been doing) süreci vurgular.",
+        "By the time, before, after gibi zaman bağlaçları olayların sırasını netleştirir.",
+        "Durum fiilleriyle continuous yerine past perfect kullanılır: I had known him for years."
+      ],
+      "examples": [
+        {
+          "en": "She had been working there for ten years before she moved.",
+          "tr": "Taşınmadan önce orada on yıl çalışmıştı.",
+          "highlight": "had been working",
+          "explanationTr": "Geçmiş bir noktaya kadar süren eylem."
+        },
+        {
+          "en": "By the time we arrived, the film had started.",
+          "tr": "Biz vardığımızda film başlamıştı.",
+          "highlight": "had started",
+          "explanationTr": "Tamamlanmış önceki eylem past perfect ile anlatılır."
+        },
+        {
+          "en": "He was tired because he had been driving all night.",
+          "tr": "Bütün gece sürüş yaptığı için yorgundu.",
+          "highlight": "had been driving",
+          "explanationTr": "Yorgunluğun nedeni olan süreç vurgulanır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She had work there for years before 2020.",
+          "right": "She had been working there for years before 2020.",
+          "whyTr": "had sonrası been + V-ing gerekir."
+        },
+        {
+          "wrong": "By the time I got there, he already left.",
+          "right": "By the time I got there, he had already left.",
+          "whyTr": "Önce tamamlanan eylem past perfect ister."
+        },
+        {
+          "wrong": "I had been knowing him since school.",
+          "right": "I had known him since school.",
+          "whyTr": "Durum fiili continuous ile kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "time",
+        "hour"
+      ],
+      "quiz": [
+        {
+          "prompt": "She ___ for an hour when the bus finally came.",
+          "options": [
+            "has waited",
+            "had been waiting",
+            "was waiting",
+            "waits"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Geçmiş bir ana kadar süren bekleme past perfect continuous olur."
+        },
+        {
+          "prompt": "By the time he arrived, we ___ dinner.",
+          "options": [
+            "finish",
+            "had finished",
+            "have finished",
+            "are finishing"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Önce tamamlanan eylem past perfect ile verilir."
+        }
+      ],
+      "learningObjectiveTr": "Bir olay örgüsünde eylemlerin önceliğini ve süresini açıkça kurabilir.",
+      "learningObjectiveEn": "Sequence past events with precise aspect and time clauses.",
+      "communicativeFunctionTr": "Geçmiş olayları nedensellik ve süreyle anlatma.",
+      "communicativeFunctionEn": "Narrate past events showing duration and earlier completion."
+    },
+    {
+      "id": "gram-futureperfect-b2",
+      "category": "tenses",
+      "level": "B2",
+      "title": "Future Perfect & Future Perfect Continuous",
+      "titleTr": "Future Perfect ve Future Perfect Continuous",
+      "summaryTr": "Belirli bir gelecek tarihe kadar tamamlanmış işleri veya o tarihe kadar sürmüş olan eylemleri anlatır.",
+      "formula": "S + will have + past participle | S + will have been + V-ing | by + future time",
+      "rulesTr": [
+        "Will have done, gelecekteki bir noktaya kadar bitmiş işi bildirir: I'll have finished it by Friday.",
+        "Will have been doing, o noktaya kadar devam eden süreci bildirir: I'll have been working here for ten years by June.",
+        "By, until ve before ile gelecek sınır belirtilir; bugünle karşılaştırma sık yapılır.",
+        "Kısa form \"I'll have\" yazılır; \"I will had\" yanlıştır."
+      ],
+      "examples": [
+        {
+          "en": "By next month, I'll have saved enough money.",
+          "tr": "Gelecek ayın sonuna kadar yeterince para biriktirmiş olacağım.",
+          "highlight": "'ll have saved",
+          "explanationTr": "Gelecek sınırda tamamlanma."
+        },
+        {
+          "en": "In December she'll have been teaching for twenty years.",
+          "tr": "Aralıkta yirmi yıldır öğretmenlik yapıyor olacak.",
+          "highlight": "'ll have been teaching",
+          "explanationTr": "Geleceğe kadar uzanan süreç."
+        },
+        {
+          "en": "Will you have finished the report before the meeting?",
+          "tr": "Toplantıdan önce raporu bitirmiş olacak mısın?",
+          "highlight": "Will you have finished",
+          "explanationTr": "Soruda yardımcı fiil öne geçer."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I will had finished by then.",
+          "right": "I will have finished by then.",
+          "whyTr": "will sonrası yalın \"have\" gelir."
+        },
+        {
+          "wrong": "She will have work here for a decade by 2030.",
+          "right": "She will have been working here for a decade by 2030.",
+          "whyTr": "Süreç için have been V-ing gerekir."
+        },
+        {
+          "wrong": "By tomorrow I finish it.",
+          "right": "By tomorrow I'll have finished it.",
+          "whyTr": "Gelecek tamamlanma future perfect ister."
+        }
+      ],
+      "wordConnections": [
+        "money",
+        "time",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "By Friday I ___ the project.",
+          "options": [
+            "will finish",
+            "will have finished",
+            "have finished",
+            "finished"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Gelecek sınırda tamamlanma future perfect ister."
+        },
+        {
+          "prompt": "By 2030 she ___ here for fifteen years.",
+          "options": [
+            "will work",
+            "will be working",
+            "will have been working",
+            "has worked"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Geleceğe kadar süren deneyim future perfect continuous olur."
+        }
+      ],
+      "learningObjectiveTr": "Gelecekteki tamamlanma ve süreçleri net zaman sınırlarıyla ifade edebilir.",
+      "learningObjectiveEn": "Express future completion and duration with by-phrases.",
+      "communicativeFunctionTr": "Gelecek hedefleri ve süreçleri planlama.",
+      "communicativeFunctionEn": "State what will be completed or ongoing by a future deadline."
+    },
+    {
+      "id": "gram-passives-b2",
+      "category": "passiveCausative",
+      "level": "B2",
+      "title": "Extended Passives: Progressive & Perfect",
+      "titleTr": "Genişletilmiş Edilgen Yapılar",
+      "summaryTr": "Edilgen yapı yalnızca basit zamanla sınırlı değildir; süren, tamamlanmış ve modal içeren biçimleri de vardır. Özne, eylemin alıcısıdır.",
+      "formula": "be + being + V3 | have + been + V3 | modal + be + V3 | it is said/reported that ...",
+      "rulesTr": [
+        "Present progressive passive: The room is being cleaned; süreç şu an devam ediyor.",
+        "Present perfect passive: The room has been cleaned; iş tamamlanmış ve sonucu önemli.",
+        "Modal passive: The work must be finished today; yükümlülük eylemin alıcısına yüklenir.",
+        "Genel bir inancı aktarmak için \"It is said/believed/reported that ...\" kalıbı kullanılır; ajan belirsiz veya önemsizdir."
+      ],
+      "examples": [
+        {
+          "en": "The report is being checked by the legal team.",
+          "tr": "Rapor şu an hukuk ekibi tarafından kontrol ediliyor.",
+          "highlight": "is being checked",
+          "explanationTr": "Süren edilgen eylem."
+        },
+        {
+          "en": "The issue has been fixed already.",
+          "tr": "Sorun zaten giderildi.",
+          "highlight": "has been fixed",
+          "explanationTr": "Tamamlanmış edilgen eylem sonucu vurgular."
+        },
+        {
+          "en": "It is widely believed that the policy will change.",
+          "tr": "Politikanın değişeceğine genişçe inanılıyor.",
+          "highlight": "It is widely believed",
+          "explanationTr": "Belirsiz ajanlı genel aktarım."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The room is being clean.",
+          "right": "The room is being cleaned.",
+          "whyTr": "Edilgen yapıda üçüncü biçim (past participle) gerekir."
+        },
+        {
+          "wrong": "The work must finished today.",
+          "right": "The work must be finished today.",
+          "whyTr": "Modal sonrası \"be + V3\" kurulur."
+        },
+        {
+          "wrong": "It says that the meeting was cancelled.",
+          "right": "It is said that the meeting was cancelled.",
+          "whyTr": "Genel aktarım edilgen kalıpla yapılır."
+        }
+      ],
+      "wordConnections": [
+        "report",
+        "work",
+        "meeting"
+      ],
+      "quiz": [
+        {
+          "prompt": "The road ___ right now.",
+          "options": [
+            "is repairing",
+            "is being repaired",
+            "has repaired",
+            "repairs"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Süren edilgen eylem \"is being + V3\" olur."
+        },
+        {
+          "prompt": "The decision ___ already.",
+          "options": [
+            "has made",
+            "has been made",
+            "is making",
+            "made"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Tamamlanan edilgen eylem \"has been + V3\"."
+        }
+      ],
+      "learningObjectiveTr": "Süreç, sonuç ve modal içeren edilgen yapıları ayırt ederek kullanabilir.",
+      "learningObjectiveEn": "Use progressive, perfect and modal passives accurately.",
+      "communicativeFunctionTr": "Süreç ve sonuç odaklı resmî anlatım.",
+      "communicativeFunctionEn": "Report processes and results without naming the agent."
+    },
+    {
+      "id": "gram-attitudinal-b2",
+      "category": "adjectivesAdverbs",
+      "level": "B2",
+      "title": "Attitudinal Adverbs & Comment Clauses",
+      "titleTr": "Tutum Zarfları ve Yorum Kalıpları",
+      "summaryTr": "Bazı zarflar fiilin nasıl yapıldığını değil, konuşanın cümleye tutumunu anlatır. Yorum kalıpları da aynı işlevi görür.",
+      "formula": "Sentence adverb + clause | Clause + sentence adverb | Comment clause, clause",
+      "rulesTr": [
+        "Fortunately, surprisingly, honestly gibi zarflar tüm cümleyi değerlendirir; cümle başında en doğal konumdadır.",
+        "Manner adverb ile karıştırılmamalıdır: She spoke carefully (nasıl) / Carefully, she opened the letter (tutum değil, dikkatli davranış).",
+        "Hopefully, regrettably, admittedly gibi zarflar konuşanın beklenti veya değerlendirmesini gösterir.",
+        "Yorum kalıpları: I think, as far as I know, to be honest, in my view; genellikle virgülle ayrılır."
+      ],
+      "examples": [
+        {
+          "en": "Fortunately, nobody was hurt in the accident.",
+          "tr": "Neyse ki kazada kimse yaralanmadı.",
+          "highlight": "Fortunately",
+          "explanationTr": "Tutum zarfı tüm cümleyi değerlendirir."
+        },
+        {
+          "en": "The proposal was, frankly, rather weak.",
+          "tr": "Teklif, açıkçası, oldukça zayıftı.",
+          "highlight": "frankly",
+          "explanationTr": "Orta konumda da kullanılabilir; virgüllerle ayrılır."
+        },
+        {
+          "en": "As far as I know, the office closes at six.",
+          "tr": "Bildiğim kadarıyla ofis altıda kapanıyor.",
+          "highlight": "As far as I know",
+          "explanationTr": "Yorum kalıbı bilgi kaynağını sınırlar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She spoke fortunately.",
+          "right": "Fortunately, she spoke clearly.",
+          "whyTr": "Tutum zarfı fiili değil cümleyi nitelendirir."
+        },
+        {
+          "wrong": "Honest, I don't agree.",
+          "right": "Honestly, I don't agree.",
+          "whyTr": "Tutum zarfı \"-ly\" ile oluşur."
+        },
+        {
+          "wrong": "In my view the plan is good.",
+          "right": "In my view, the plan is good.",
+          "whyTr": "Yorum kalıbı virgülle ayrılır."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "people",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "___, the train was cancelled, so we stayed home.",
+          "options": [
+            "Unfortunate",
+            "Unfortunately",
+            "Unfortunally",
+            "Unhappily"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Cümle tutumu \"-ly\" zarfıyla verilir."
+        },
+        {
+          "prompt": "___, this is the best option we have.",
+          "options": [
+            "To be honest",
+            "To honest",
+            "Honest speaking",
+            "Be honest"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Sabit yorum kalıbı \"to be honest\"tır."
+        }
+      ],
+      "learningObjectiveTr": "Konuşanın tutumunu zarflar ve yorum kalıplarıyla açıkça belirtebilir.",
+      "learningObjectiveEn": "Express viewpoint with sentence adverbs and comment clauses.",
+      "communicativeFunctionTr": "Görüş ve değerlendirme bildirme.",
+      "communicativeFunctionEn": "Signal attitude and degrees of commitment in speech."
+    },
+    {
+      "id": "gram-speculation-b2",
+      "category": "modals",
+      "level": "B2",
+      "title": "Modals of Speculation Across Time",
+      "titleTr": "Zamanlar Arası Tahmin Modalları",
+      "summaryTr": "Modal fiiller şu an, geçmiş ve devam eden durumlar için farklı biçimler alır. Kesinlik derecesi modal seçimiyle ayarlanır.",
+      "formula": "modal + V1 | modal + have + V3 | modal + be + V-ing",
+      "rulesTr": [
+        "Şu an için must be / might be / can't be; geçmiş için must have done / might have done / can't have done kullanılır.",
+        "Devam eden süreç için modal + be + V-ing kurulur: He must be working late.",
+        "Could have done hem geçmiş olasılık hem de gerçekleşmeyen fırsat anlamı taşır; bağlam ayırt eder.",
+        "Will have done, kanıta dayalı güçlü çıkarımda kullanılır: That'll be the postman."
+      ],
+      "examples": [
+        {
+          "en": "She must have forgotten the meeting.",
+          "tr": "Toplantıyı unutmuş olmalı.",
+          "highlight": "must have forgotten",
+          "explanationTr": "Geçmişe güçlü çıkarım."
+        },
+        {
+          "en": "They might be waiting at the station.",
+          "tr": "İstasyonda bekliyor olabilirler.",
+          "highlight": "might be waiting",
+          "explanationTr": "Devam eden olası durum."
+        },
+        {
+          "en": "He can't have finished already; it's too early.",
+          "tr": "Şimdiden bitirmiş olamaz; çok erken.",
+          "highlight": "can't have finished",
+          "explanationTr": "Geçmişe güçlü olumsuz çıkarım."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He must have went home.",
+          "right": "He must have gone home.",
+          "whyTr": "have sonrası üçüncü biçim (gone) gerekir."
+        },
+        {
+          "wrong": "She might has forgotten.",
+          "right": "She might have forgotten.",
+          "whyTr": "Modal sonrası yalın have kullanılır."
+        },
+        {
+          "wrong": "They must be work now.",
+          "right": "They must be working now.",
+          "whyTr": "Süren durum için be + V-ing gerekir."
+        }
+      ],
+      "wordConnections": [
+        "meeting",
+        "station",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "The lights are off. They ___ home.",
+          "options": [
+            "must have gone",
+            "must go",
+            "have gone",
+            "must has gone"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Geçmişe güçlü çıkarım \"must have + V3\"."
+        },
+        {
+          "prompt": "She ___ the report now; her computer is on.",
+          "options": [
+            "might be writing",
+            "might writing",
+            "might wrote",
+            "might has written"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Devam eden olası eylem \"might be V-ing\"."
+        }
+      ],
+      "learningObjectiveTr": "Şu an, geçmiş ve süren durumlar için kanıta dayalı tahmin yapabilir.",
+      "learningObjectiveEn": "Speculate about present, past and ongoing situations.",
+      "communicativeFunctionTr": "Belirsizlik derecesini dilbilgisine yansıtma.",
+      "communicativeFunctionEn": "Grade certainty while reconstructing past and present events."
     }
   ]
 }

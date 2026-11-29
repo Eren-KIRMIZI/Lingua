@@ -4,6 +4,9 @@
 > çözülür, CEFR etiketi değiştirilmez ve kelime silinmez; (2) hedef eğri
 > **C1 5.200 / C2 7.500**; (3) grammar + speaking'deki **312 hedef alanı**
 > doldurulur. Uygulama tamamlandı; aşağıdaki P0–P3 kapandı.
+> (4) Araştırma temelli denetim sonrası grammar **48 → 73**, speaking
+> **30 → 45** çıkarıldı; kelime hedefleri değişmedi. Dayanak ve kaynaklar:
+> [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md).
 
 ## 1. Neden gerekiyor?
 
@@ -97,7 +100,8 @@ dokunmayı gerektirir; bu yüzden ayrı onay kalemidir.
 | P2 | 312 hedef alanını doldurma (78 grammar/speaking dersi) | Grammar + speaking | ✅ Tamam (`scripts/fill_learning_objectives.mjs`) |
 | P3 | C1/C2 kelime yolu: 6 koleksiyon + inceleme CSV'si | Vocab `index.json` | ✅ Tamam (`scripts/build_curriculum_paths.mjs`) |
 | P4 | (Opsiyonel) Onaylı listeden C2 → C1 etiket güncellemesi | Vocab etiketleri | ⏸ Ayrı onay gerekirse |
-| P5 | Yeni grammar/speaking/reading/mistakes içeriği | İlgili modüller | ⏸ Beklemede |
+| P5a | Araştırma temelli grammar/speaking genişletmesi (25 + 15 ders) | Grammar + speaking | ✅ Tamam |
+| P5b | Yeni reading/mistakes içeriği | Reading + mistakes | ⏸ Beklemede |
 
 P1 tamamlandığında mevcut veri hedefleri karşılamadığı için doğrulama
 "bilgi" (warn) modunda çalışır; P2/P3 tamamlandıktan sonra **yol bütünlüğü ve
@@ -124,4 +128,9 @@ henüz ulaşılmadığı için P5'e kadar yalnızca uyarı verilir; CI kırmız�
    `c1-promote` / `c2-path` / `archive` kararını ve seçim skorunu içerir.
 6. `data/curriculum-validation.json`: her çalıştırmada yol bütünlüğü, oran ve
    hedef alan doluluğu raporu.
-7. P4 ve P5 yalnızca yeni, ayrı kullanıcı onayıyla başlar.
+7. P4 ve P5b yalnızca yeni, ayrı kullanıcı onayıyla başlar; P5a kullanıcının
+   "araştırıp ona göre ayarla" onayıyla tamamlandı.
+8. Araştırma temelli denetim: 25 grammar ve 15 speaking dersi eklendi;
+   118 grammar/speaking dersinde 472/472 hedef alanı dolu. Kelime yolu,
+   etiketler ve mevcut ders içeriği değişmedi. Ayrıntı:
+   [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md).

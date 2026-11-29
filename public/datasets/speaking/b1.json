@@ -570,6 +570,294 @@
       "learningObjectiveEn": "Narrate a past event with clear sequence and an unexpected turn.",
       "communicativeFunctionTr": "Hikâye anlatma ve akış kurma.",
       "communicativeFunctionEn": "Tell a story that holds the listener’s attention."
+    },
+    {
+      "id": "spk-repair-b1",
+      "category": "interactionStrategies",
+      "level": "B1",
+      "title": "Self-Correction, Reformulation & Smooth Repair",
+      "titleTr": "Kendini Düzeltme ve Yeniden İfade Etme",
+      "contextTr": "Konuşurken yanlış söylediğini fark ettiğinde akıcı kalarak düzeltmek; akıcılık ölçeğinin B1 basamağındaki temel beceri.",
+      "keyPhrases": [
+        {
+          "en": "I mean, not next week — this week.",
+          "tr": "Yani, gelecek hafta değil — bu hafta.",
+          "phonetic": "/aɪ miːn nɒt nekst wiːk ðɪs wiːk/",
+          "register": "daily",
+          "tipTr": "I mean ile yumuşak düzeltme yapılır."
+        },
+        {
+          "en": "Sorry, let me say that differently.",
+          "tr": "Özür dilerim, bunu farklı söyleyeyim.",
+          "phonetic": "/ˈsɒri let miː seɪ ðæt ˈdɪfrəntli/",
+          "register": "daily",
+          "tipTr": "Yeniden ifade sinyali verir."
+        },
+        {
+          "en": "What I meant was that we need more time.",
+          "tr": "Kastettiğimiz, daha fazla zamana ihtiyacımız olduğuydu.",
+          "phonetic": "/wɒt aɪ ment wɒz ðæt wiː niːd mɔː taɪm/",
+          "register": "daily",
+          "tipTr": "Önceki sözün niyetini açıklar."
+        },
+        {
+          "en": "Let me put it another way.",
+          "tr": "Bunu başka bir şekilde ifade edeyim.",
+          "phonetic": "/let miː pʊt ɪt əˈnʌðə weɪ/",
+          "register": "daily",
+          "tipTr": "Resmî olmayan ama profesyonel bir yeniden ifade kalıbı."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "So we'll deliver it on Friday, right?",
+          "tr": "Yani cuma teslim edeceğiz, değil mi?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Actually, I mean next Monday, not Friday. Sorry.",
+          "tr": "Aslında cuma değil, gelecek pazartesi demek istedim. Kusura bakma.",
+          "noteTr": "I mean ile düzeltme yapılır."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "That's a week later. Is that possible?",
+          "tr": "Bu bir hafta daha geç demek. Mümkün mü?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "What I meant was that the data arrives on Friday; we deliver on Monday.",
+          "tr": "Kastettiğim şu: veri cuma gelir, biz pazartesi teslim ederiz.",
+          "noteTr": "Yeniden ifade ile karışıklık giderilir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Repair prosody: pause and reset",
+        "ipa": "/aɪ miːn · wɒt aɪ ment wɒz/",
+        "tipTr": "Düzeltmeden önce kısa bir duraklama, dinleyicinin algısını kolaylaştırır.",
+        "words": [
+          "mean",
+          "differently",
+          "meant",
+          "way",
+          "Friday"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yanlış söylediğin bir tarihi düzelt.",
+          "sampleAnswerEn": "Sorry, I mean Tuesday, not Monday.",
+          "sampleAnswerTr": "Kusura bakma, pazartesi değil salı demek istedim."
+        },
+        {
+          "promptTr": "Bir cümleyi daha anlaşılır şekilde yeniden ifade et.",
+          "sampleAnswerEn": "Let me put it another way: we need two more days.",
+          "sampleAnswerTr": "Bunu başka şekilde söyleyeyim: iki güne daha ihtiyacımız var."
+        }
+      ],
+      "learningObjectiveTr": "Konuşma sırasında kendi hatanı akıcı biçimde düzeltebilir.",
+      "learningObjectiveEn": "Self-repair and reformulate without losing fluency.",
+      "communicativeFunctionTr": "Hataları akıcılık bozmadan yönetme.",
+      "communicativeFunctionEn": "Maintain flow while correcting your own speech."
+    },
+    {
+      "id": "spk-check-b1",
+      "category": "interactionStrategies",
+      "level": "B1",
+      "title": "Checking Understanding & Inviting Elaboration",
+      "titleTr": "Anlayıp Anlamadığını Kontrol Etme ve Ayrıntı İsteme",
+      "contextTr": "Karşı tarafın ne demek istediğini teyit etmek ve açılım istemek; CEFR'de B1 \"ask someone to clarify or elaborate\" becerisidir.",
+      "keyPhrases": [
+        {
+          "en": "So what you're saying is that we should delay it.",
+          "tr": "Yani demek istediğin bunu ertelememiz gerektiği.",
+          "phonetic": "/səʊ wɒt juːə ˈseɪɪŋ ɪz ðæt wiː ʃʊd dɪˈleɪ ɪt/",
+          "register": "daily",
+          "tipTr": "So ile özetleyerek teyit alınır."
+        },
+        {
+          "en": "Could you give me an example?",
+          "tr": "Bana bir örnek verebilir misin?",
+          "phonetic": "/kʊd juː ɡɪv miː ən ɪɡˈzɑːmpl/",
+          "register": "daily",
+          "tipTr": "Soyut bir açıklamayı somutlaştırır."
+        },
+        {
+          "en": "Do you mean the old version or the new one?",
+          "tr": "Eski sürümü mü, yenisini mi kastettin?",
+          "phonetic": "/duː juː miːn ðə əʊld ˈvɜːʒən ɔː ðə njuː wʌn/",
+          "register": "daily",
+          "tipTr": "Seçenekleri netleştirir."
+        },
+        {
+          "en": "Could you explain why that matters?",
+          "tr": "Bunun neden önemli olduğunu açıklayabilir misin?",
+          "phonetic": "/kʊd juː ɪkˈspleɪn waɪ ðæt ˈmætəz/",
+          "register": "daily",
+          "tipTr": "Gerekçe ister, cevabı derinleştirir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "The new process should reduce errors overall.",
+          "tr": "Yeni süreç genelde hataları azaltmalı.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "So what you're saying is that accuracy improves, but speed may drop. Is that right?",
+          "tr": "Yani doğruluğun arttığını ama hızın düşebileceğini söylüyorsun. Doğru mu?",
+          "noteTr": "Özet + onay sorusu."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Exactly. But the drop is small.",
+          "tr": "Aynen. Ama düşüş küçük.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Could you give me an example from last month?",
+          "tr": "Geçen aydan bir örnek verebilir misin?",
+          "noteTr": "Ayrıntı isteği tartışmayı somutlaştırır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Confirmation intonation",
+        "ipa": "/ɪz ðæt raɪt · ˈeksəktli/",
+        "tipTr": "Teyit sorusunda ton yükselir; özet kısmı düşük tonda kalır.",
+        "words": [
+          "saying",
+          "example",
+          "version",
+          "matters",
+          "right"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Duyduğun bir görüşü özetleyip teyit et.",
+          "sampleAnswerEn": "So you think we should wait. Is that right?",
+          "sampleAnswerTr": "Yani beklememiz gerektiğini düşünüyorsun. Doğru mu?"
+        },
+        {
+          "promptTr": "Bir iddiayı örnek isteyerek derinleştir.",
+          "sampleAnswerEn": "Could you give me a real example of that problem?",
+          "sampleAnswerTr": "Bu sorunun gerçek bir örneğini verebilir misin?"
+        }
+      ],
+      "learningObjectiveTr": "Başkasının sözünü özetleyip açıklama isteyebilir.",
+      "learningObjectiveEn": "Check understanding and invite elaboration.",
+      "communicativeFunctionTr": "Tartışmada karşılıklı anlayışı sağlama.",
+      "communicativeFunctionEn": "Confirm meaning and ask for supporting detail."
+    },
+    {
+      "id": "spk-relay-b1",
+      "category": "mediation",
+      "level": "B1",
+      "title": "Relaying Messages & Explaining Simple Information",
+      "titleTr": "Mesaj İletme ve Basit Bilgiyi Açıklama",
+      "contextTr": "Bir kişiden aldığın bilgiyi başkasına aktarmak; CEFR Companion Volume'ın mediasyon ölçeğinin B1 düzeyindeki karşılığı.",
+      "keyPhrases": [
+        {
+          "en": "Alex asked me to tell you the meeting is at three.",
+          "tr": "Alex toplantının üçte olduğunu bana iletti.",
+          "phonetic": "/ˈæleks ɑːskt miː tuː tel juː ðə ˈmiːtɪŋ ɪz æt θriː/",
+          "register": "daily",
+          "tipTr": "Asked me to tell you, aktarımı net gösterir."
+        },
+        {
+          "en": "According to the email, the office is closed tomorrow.",
+          "tr": "E-postaya göre ofis yarın kapalı.",
+          "phonetic": "/əˈkɔːdɪŋ tuː ði ˈiːmeɪl ðə ˈɒfɪs ɪz kləʊzd təˈmɒrəʊ/",
+          "register": "daily",
+          "tipTr": "Kaynak bildirmek aktarımı güvenilir kılar."
+        },
+        {
+          "en": "In short, we need to send it today.",
+          "tr": "Kısacası bugün göndermemiz gerekiyor.",
+          "phonetic": "/ɪn ʃɔːt wiː niːd tuː send ɪt təˈdeɪ/",
+          "register": "daily",
+          "tipTr": "Uzun bilgiyi kısaltır."
+        },
+        {
+          "en": "Would you like me to pass that on to the team?",
+          "tr": "Bunu ekibe ben iletmemi ister misin?",
+          "phonetic": "/wʊd juː laɪk miː tuː pɑːs ðæt ɒn tuː ðə tiːm/",
+          "register": "daily",
+          "tipTr": "Gönüllü aktarım teklifi."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Tell Sarah the client moved the call to 4 pm.",
+          "tr": "Sarah'a müşterinin görüşmeyi saat 4'e aldığını söyle.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Sure. According to you, the call is at four, not three.",
+          "tr": "Tamam. Sana göre görüşme üçte değil dörtte.",
+          "noteTr": "Aktarımda kaynağı ve değişikliği netleştir."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "And mention the file should be ready.",
+          "tr": "Ve dosyanın hazır olması gerektiğini de söyle.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "In short: the call is at four and the file must be ready. I'll pass that on.",
+          "tr": "Kısacası: görüşme dörtte ve dosya hazır olmalı. İleteceğim.",
+          "noteTr": "İki bilgiyi tek mesajda özetler."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Chunking a relayed message",
+        "ipa": "/ɪn ʃɔːt · əˈkɔːdɪŋ tuː/",
+        "tipTr": "Aktarımda kısa duraklamalar, alıcının bilgiyi işlemesini kolaylaştırır.",
+        "words": [
+          "meeting",
+          "email",
+          "team",
+          "client",
+          "ready"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir mesajı üçüncü bir kişiye aktar.",
+          "sampleAnswerEn": "Alex asked me to tell you that the meeting starts at three.",
+          "sampleAnswerTr": "Alex toplantının üçte başladığını bana iletti."
+        },
+        {
+          "promptTr": "Bir e-postanın özünü tek cümleyle aktar.",
+          "sampleAnswerEn": "According to the email, the office will be closed tomorrow.",
+          "sampleAnswerTr": "E-postaya göre ofis yarın kapalı olacak."
+        }
+      ],
+      "learningObjectiveTr": "Başkasından aldığın bilgiyi kaynağını belirterek aktarabilir.",
+      "learningObjectiveEn": "Relay a short message with accurate source and summary.",
+      "communicativeFunctionTr": "Bilgiyi doğru ve sorumlu biçimde iletme.",
+      "communicativeFunctionEn": "Mediate simple information between speakers."
     }
   ]
 }

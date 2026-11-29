@@ -571,6 +571,294 @@
       "learningObjectiveEn": "Weigh trade-offs and answer counterarguments without overstating.",
       "communicativeFunctionTr": "Argüman değerlendirme ve yanıtlama.",
       "communicativeFunctionEn": "Evaluate arguments and respond fairly."
+    },
+    {
+      "id": "spk-fluency-b2",
+      "category": "fluencyPronunciation",
+      "level": "B2",
+      "title": "Fluency Under Pressure: Pausing & Reformulating",
+      "titleTr": "Baskı Altında Akıcılık: Duraklama ve Yeniden Kurma",
+      "contextTr": "Düşünmek için zaman kazanmak, bilgiyi parçalara bölmek ve yarım kalan cümleyi toparlamak; B2 akıcılık ölçeğinin pratik karşılığı.",
+      "keyPhrases": [
+        {
+          "en": "Let me think for a second.",
+          "tr": "Bir saniye düşüneyim.",
+          "phonetic": "/let miː θɪŋk fɔːr ə ˈsekənd/",
+          "register": "daily",
+          "tipTr": "Duraklamayı doğal kılan short filler."
+        },
+        {
+          "en": "There are two things to consider here.",
+          "tr": "Burada dikkate alınacak iki şey var.",
+          "phonetic": "/ðer ɑː tuː θɪŋz tuː kənˈsɪdə hɪər/",
+          "register": "daily",
+          "tipTr": "Yapıyı önceden haber vererek akıcılığı korur."
+        },
+        {
+          "en": "Sorry, I lost my train of thought.",
+          "tr": "Kusura bakma, düşüncemi kaybettim.",
+          "phonetic": "/ˈsɒri aɪ lɒst maɪ treɪn əv θɔːt/",
+          "register": "daily",
+          "tipTr": "Konu kopmasını dürüstçe onarır."
+        },
+        {
+          "en": "Where was I? Ah yes, the budget.",
+          "tr": "Nerede kalmıştım? Ha evet, bütçe.",
+          "phonetic": "/weər wɒz aɪ ɑː jes ðə ˈbʌdʒɪt/",
+          "register": "daily",
+          "tipTr": "Kaldığın yere dönmeyi sağlar."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Can you explain the delay in one minute?",
+          "tr": "Gecikmeyi bir dakikada açıklar mısın?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Sure. Let me think for a second. There are two things to consider: the data and the approval.",
+          "tr": "Tabii. Bir saniye düşüneyim. İki şey var: veri ve onay.",
+          "noteTr": "Duraklama + yapı sinyali."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "And which one is the real problem?",
+          "tr": "Hangisi asıl sorun?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Sorry, I lost my train of thought. Where was I? Ah yes — the approval took ten days.",
+          "tr": "Kusura bakma, düşüncemi kaybettim. Neredeydim? Ha evet — onay on gün sürdü.",
+          "noteTr": "Onarım sonrası ana noktaya dönüş."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Chunking and pausing",
+        "ipa": "/let miː θɪŋk · ðer ɑː tuː θɪŋz/",
+        "tipTr": "Uzun cümleyi iki-üç parçaya böl; her parçada bir ana fikir olsun.",
+        "words": [
+          "second",
+          "consider",
+          "budget",
+          "approval",
+          "delay"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir dakikalık açıklamaya yapı sinyaliyle başla.",
+          "sampleAnswerEn": "There are two reasons for this: timing and cost.",
+          "sampleAnswerTr": "Bunun iki nedeni var: zamanlama ve maliyet."
+        },
+        {
+          "promptTr": "Düşüncen koptuğunda konuşmayı toparla.",
+          "sampleAnswerEn": "Where was I? Ah yes, the client's decision came late.",
+          "sampleAnswerTr": "Nerede kalmıştım? Ha evet, müşterinin kararı geç geldi."
+        }
+      ],
+      "learningObjectiveTr": "Zaman baskısı altında duraklayıp yeniden yapılandırarak akıcı konuşabilir.",
+      "learningObjectiveEn": "Maintain fluency under pressure with pauses and reformulation.",
+      "communicativeFunctionTr": "Akıcılığı düşünme süresiyle birlikte yönetme.",
+      "communicativeFunctionEn": "Keep speaking coherently while organising your thoughts."
+    },
+    {
+      "id": "spk-signpost-b2",
+      "category": "interactionStrategies",
+      "level": "B2",
+      "title": "Signposting & Structuring a Spoken Argument",
+      "titleTr": "Sözlü Argümanı Yönlendirme ve Yapılandırma",
+      "contextTr": "Dinleyiciyi giriş, ana noktalar ve sonuç arasında taşımak; B2 sunum ve tartışma becerisinin çekirdeği.",
+      "keyPhrases": [
+        {
+          "en": "I'd like to make three points.",
+          "tr": "Üç noktaya değinmek istiyorum.",
+          "phonetic": "/aɪd laɪk tuː meɪk θriː pɔɪnts/",
+          "register": "daily",
+          "tipTr": "Dinleyiciye yapıyı önceden verir."
+        },
+        {
+          "en": "Turning to the second issue...",
+          "tr": "İkinci konuya geçerken...",
+          "phonetic": "/ˈtɜːnɪŋ tuː ðə ˈsekənd ˈɪʃuː/",
+          "register": "formal",
+          "tipTr": "Geçişi açıkça işaretler."
+        },
+        {
+          "en": "Let me illustrate that with a number.",
+          "tr": "Bunu bir rakamla örneklendireyim.",
+          "phonetic": "/let miː ˈɪləstreɪt ðæt wɪð ə ˈnʌmbər/",
+          "register": "daily",
+          "tipTr": "Soyut iddiayı somut kanıtla destekler."
+        },
+        {
+          "en": "To wrap up, the safest option is the second one.",
+          "tr": "Özetle, en güvenli seçenek ikincisi.",
+          "phonetic": "/tuː ræp ʌp ðə ˈseɪfɪst ˈɒpʃən ɪz ðə ˈsekənd wʌn/",
+          "register": "daily",
+          "tipTr": "Sonuç sinyali verir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "How would you defend the new proposal?",
+          "tr": "Yeni öneriyi nasıl savunursun?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I'd like to make three points: cost, risk and timing.",
+          "tr": "Üç noktaya değineceğim: maliyet, risk ve zamanlama.",
+          "noteTr": "Yapı sinyali."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Start with cost.",
+          "tr": "Maliyetle başla.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Turning to cost, we save around fifteen percent. To wrap up, the proposal is worth testing.",
+          "tr": "Maliyete gelince yaklaşık yüzde on beş tasarruf ediyoruz. Özetle öneri denenmeye değer.",
+          "noteTr": "Geçiş + sonuç."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Signpost stress",
+        "ipa": "/ˈfɜːst · ˈsekənd · tuː ræp ʌp/",
+        "tipTr": "Yönlendirici sözcüklere vurgu yap; aralarında kısa duraklama bırak.",
+        "words": [
+          "first",
+          "second",
+          "proposal",
+          "cost",
+          "wrap"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Üç ana noktalı kısa bir argüman kur.",
+          "sampleAnswerEn": "I'd like to make three points: price, support and timing.",
+          "sampleAnswerTr": "Üç noktaya değinmek istiyorum: fiyat, destek ve zamanlama."
+        },
+        {
+          "promptTr": "Bir argümanı sonuç cümlesiyle kapat.",
+          "sampleAnswerEn": "To wrap up, I recommend a small pilot first.",
+          "sampleAnswerTr": "Özetle, önce küçük bir pilot öneriyorum."
+        }
+      ],
+      "learningObjectiveTr": "Sözlü argümanı açık giriş, geçiş ve sonuçla yapılandırabilir.",
+      "learningObjectiveEn": "Signpost a spoken argument for a listener.",
+      "communicativeFunctionTr": "Dinleyiciyi bir sunumda yönlendirme.",
+      "communicativeFunctionEn": "Organise extended speech into clear stages."
+    },
+    {
+      "id": "spk-summary-b2",
+      "category": "mediation",
+      "level": "B2",
+      "title": "Summarising a Text, Chart or Conversation",
+      "titleTr": "Metin, Tablo veya Sohbeti Özetleme",
+      "contextTr": "Bir kaynağın ana noktalarını seçip başka bir dinleyiciye aktarmak; mediasyon ölçeğinin B2 düzeyi.",
+      "keyPhrases": [
+        {
+          "en": "The main point is that costs have doubled.",
+          "tr": "Ana nokta maliyetlerin iki katına çıktığı.",
+          "phonetic": "/ðə meɪn pɔɪnt ɪz ðæt kɒsts həv ˈdʌbəld/",
+          "register": "daily",
+          "tipTr": "Tek cümlelik ana mesaj."
+        },
+        {
+          "en": "The chart shows a sharp rise after June.",
+          "tr": "Grafik Haziran'dan sonra keskin bir artış gösteriyor.",
+          "phonetic": "/ðə tʃɑːt ʃəʊz ə ʃɑːp raɪz ˈɑːftə ˈdʒuːn/",
+          "register": "academic",
+          "tipTr": "Görsel veriyi söze çevirir."
+        },
+        {
+          "en": "Two details are worth mentioning.",
+          "tr": "İki ayrıntı değinmeye değer.",
+          "phonetic": "/tuː ˈdɪteɪlz ɑː wɜːθ ˈmenʃənɪŋ/",
+          "register": "daily",
+          "tipTr": "Seçici özet sinyali."
+        },
+        {
+          "en": "I've left out the figures because they're not final.",
+          "tr": "Rakamları dahil etmedim çünkü kesin değiller.",
+          "phonetic": "/aɪv left aʊt ðə ˈfɪɡəz bɪˈkɒz ðeə nɒt ˈfaɪnəl/",
+          "register": "daily",
+          "tipTr": "Neden atlandığını açıklamak şeffaflığı artırır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Read this short report and tell me what matters.",
+          "tr": "Bu kısa raporu oku ve önemli olanı bana söyle.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "The main point is that costs have doubled. The chart shows a sharp rise after June.",
+          "tr": "Ana nokta maliyetlerin iki katına çıktığı. Grafik Haziran'dan sonra keskin artış gösteriyor.",
+          "noteTr": "Ana fikir + görsel kanıt."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "What about the recommendations?",
+          "tr": "Öneriler ne?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Two details are worth mentioning: a pilot and a later review. I've left out the figures because they're not final.",
+          "tr": "İki ayrıntı önemli: pilot ve sonraki gözden geçirme. Kesin olmadığı için rakamları atladım.",
+          "noteTr": "Seçim gerekçesiyle birlikte aktarım."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Summary stress on key nouns",
+        "ipa": "/ˈmeɪn pɔɪnt · ʃɑːp raɪz/",
+        "tipTr": "Özetin ana isimlerine vurgu yap; yardımcı sözcükleri hızlı geç.",
+        "words": [
+          "report",
+          "costs",
+          "chart",
+          "rise",
+          "pilot"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir grafiği iki cümleyle özetle.",
+          "sampleAnswerEn": "The chart shows a rise in March and a fall in July.",
+          "sampleAnswerTr": "Grafik Mart'ta artış, Temmuz'da düşüş gösteriyor."
+        },
+        {
+          "promptTr": "Bir metnin ana noktasını aktar ve bir ayrıntıyı atla.",
+          "sampleAnswerEn": "The main point is the delay; I've left out the prices because they may change.",
+          "sampleAnswerTr": "Ana nokta gecikme; fiyatların değişebileceği için onları atladım."
+        }
+      ],
+      "learningObjectiveTr": "Bir kaynağın özünü seçip başka birine doğru aktarabilir.",
+      "learningObjectiveEn": "Summarise source material for another listener.",
+      "communicativeFunctionTr": "Bilgiyi süzüp yeniden sunma.",
+      "communicativeFunctionEn": "Mediate written or visual information into speech."
     }
   ]
 }

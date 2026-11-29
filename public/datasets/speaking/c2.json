@@ -286,6 +286,308 @@
       "learningObjectiveEn": "Deliver crisis briefings with understatement and persuasive restraint.",
       "communicativeFunctionTr": "Kriz iletişimi ve ölçülü ikna.",
       "communicativeFunctionEn": "Guide others through a crisis with calm precision."
+    },
+    {
+      "id": "spk-improv-c2",
+      "category": "fluencyPronunciation",
+      "level": "C2",
+      "title": "Extended Improvised Discourse with Minimal Repair",
+      "titleTr": "Minimal Düzeltmeyle Uzun Doğaçlama Konuşma",
+      "contextTr": "Uzun, yapılandırılmış ve akıcı bir anlatımı önceden hazırlanmadan sürdürmek; C2 genel sözlü üretimin ayırt edici özelliği.",
+      "keyPhrases": [
+        {
+          "en": "Let me set this out in three parts.",
+          "tr": "Bunu üç bölümde açayım.",
+          "phonetic": "/let miː set ðɪs aʊt ɪn θriː pɑːts/",
+          "register": "formal",
+          "tipTr": "Uzun anlatım için hemen bir çerçeve kurar."
+        },
+        {
+          "en": "The first point follows from what we saw earlier.",
+          "tr": "İlk nokta önce gördüğümüzden kaynaklanıyor.",
+          "phonetic": "/ðə fɜːst pɔɪnt ˈfɒləʊz frɒm wɒt wiː sɔː ˈɜːliər/",
+          "register": "academic",
+          "tipTr": "Bölümler arası mantıksal bağ kurar."
+        },
+        {
+          "en": "I should qualify that slightly.",
+          "tr": "Bunu biraz sınırlandırmam gerekiyor.",
+          "phonetic": "/aɪ ʃʊd ˈkwɒlɪfaɪ ðæt ˈslaɪtli/",
+          "register": "formal",
+          "tipTr": "İnce ayar, düzeltme değil."
+        },
+        {
+          "en": "Having said that, the conclusion remains unchanged.",
+          "tr": "Yine de sonuç değişmiyor.",
+          "phonetic": "/ˈhævɪŋ sed ðæt ðə kənˈkluːʒən rɪˈmeɪnz ʌnˈtʃeɪndʒd/",
+          "register": "formal",
+          "tipTr": "Ödünleşme sonrası ana yargıyı korur."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Could you walk us through the whole decision, without notes?",
+          "tr": "Notlar olmadan tüm kararı anlatır mısın?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Let me set this out in three parts: evidence, constraints and outcome. The first point follows from the data we saw in June.",
+          "tr": "Üç bölümde açayım: kanıt, kısıtlar ve sonuç. İlk nokta Haziran'da gördüğümüz veriden kaynaklanıyor.",
+          "noteTr": "Erken çerçeve + mantıksal bağ."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "And the risk?",
+          "tr": "Risk ne?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I should qualify that slightly: the risk is real, but it is concentrated in one phase. Having said that, the conclusion remains unchanged.",
+          "tr": "Bunu biraz sınırlandırayım: risk gerçek ama tek bir aşamada yoğunlaşmış. Yine de sonuç değişmiyor.",
+          "noteTr": "İnce ayar ve ana yargının korunması."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Extended chunking with falling cadence",
+        "ipa": "/let miː set ðɪs aʊt · ðə fɜːst pɔɪnt/",
+        "tipTr": "Her bölüm düşen tonla kapanır; bu dinleyiciye yapıyı hissettirir.",
+        "words": [
+          "evidence",
+          "constraints",
+          "outcome",
+          "phase",
+          "conclusion"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Üç bölümlü bir çerçeveyle uzun bir açıklama yap.",
+          "sampleAnswerEn": "Let me set this out in three parts: context, evidence and result.",
+          "sampleAnswerTr": "Üç bölümde açayım: bağlam, kanıt ve sonuç."
+        },
+        {
+          "promptTr": "Bir iddiayı inceltip ana yargını koru.",
+          "sampleAnswerEn": "I should qualify that slightly; the conclusion still holds.",
+          "sampleAnswerTr": "Bunu biraz sınırlandırmalıyım; sonuç yine geçerli."
+        }
+      ],
+      "learningObjectiveTr": "Hazırlıksız uzun ve yapılandırılmış bir konuşmayı akıcı sürdürebilir.",
+      "learningObjectiveEn": "Sustain long improvised discourse with minimal repair.",
+      "communicativeFunctionTr": "Uzun konuşmayı zahmetsizce yapılandırma.",
+      "communicativeFunctionEn": "Deliver extended spontaneous speech coherently."
+    },
+    {
+      "id": "spk-mediation-c2",
+      "category": "mediation",
+      "level": "C2",
+      "title": "Mediating Stance, Register & Cultural Assumptions",
+      "titleTr": "Tutum, Register ve Kültürel Varsayımları Aracılık Etme",
+      "contextTr": "İki konuşmacının farklı üslup ve varsayımlarını birbirine çevirmek; C2 mediasyonun en incelikli biçimi.",
+      "keyPhrases": [
+        {
+          "en": "What she means by \"direct\" is firm but polite.",
+          "tr": "Onun \"doğrudan\" derken kastettiği şey net ama kibar.",
+          "phonetic": "/wɒt ʃiː miːnz baɪ ˈdɑːrekt ɪz fɜːm bʌt ˈpəlaɪt/",
+          "register": "daily",
+          "tipTr": "Bir terimi kültürel olarak açıklar."
+        },
+        {
+          "en": "He's not being rude; that's just how feedback is framed here.",
+          "tr": "Kaba davranmıyor; burada geri bildirim böyle çerçeveleniyor.",
+          "phonetic": "/hiːz nɒt biːɪŋ ruːd ðæts dʒʌst haʊ ˈfiːdbæk ɪz ˈfreɪmd hɪər/",
+          "register": "daily",
+          "tipTr": "Yanlış yorumu kültürel bağlamla düzeltir."
+        },
+        {
+          "en": "Let me put that in less formal terms.",
+          "tr": "Bunu daha az resmî bir dille ifade edeyim.",
+          "phonetic": "/let miː pʊt ðæt ɪn les ˈfɔːməl tɜːmz/",
+          "register": "daily",
+          "tipTr": "Register'ı dinleyiciye uyarlar."
+        },
+        {
+          "en": "The underlying concern is about trust, not speed.",
+          "tr": "Altındaki kaygı hız değil, güvenle ilgili.",
+          "phonetic": "/ði ˌʌndəˈlaɪɪŋ kənˈsɜːn ɪz əˈbaʊt trʌst nɒt spiːd/",
+          "register": "formal",
+          "tipTr": "Yüzeydeki itirazın nedenini ortaya çıkarır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Her reply felt cold. Why was she so direct?",
+          "tr": "Cevabı soğuk geldi. Neden bu kadar doğrudan?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "What she means by \"direct\" is firm but polite. In her team that's normal feedback.",
+          "tr": "Onun \"doğrudan\" derken kastettiği net ama kibar. Ekibinde bu normal geri bildirim.",
+          "noteTr": "Terimi ve kültürel çerçeveyi açıklar."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "I still think it was abrupt.",
+          "tr": "Yine de bana ani geldi.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Let me put that in less formal terms: she was brief, not dismissive. The underlying concern is about trust, not speed.",
+          "tr": "Daha sade söyleyeyim: kısa konuştu, küçümsemedi. Asıl kaygı hız değil güven.",
+          "noteTr": "Register uyarlaması + derin neden."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Register-shifting cadence",
+        "ipa": "/les ˈfɔːməl tɜːmz · ˈʌndəˈlaɪɪŋ/",
+        "tipTr": "Resmî terimden günlük ifadeye geçerken tempo biraz yavaşlar.",
+        "words": [
+          "direct",
+          "feedback",
+          "polite",
+          "trust",
+          "brief"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir terimi kültürel bağlamıyla açıkla.",
+          "sampleAnswerEn": "By \"direct\" she means clear, not unkind.",
+          "sampleAnswerTr": "\"Doğrudan\" derken kastettiği açık olmak, kabalık değil."
+        },
+        {
+          "promptTr": "Bir itirazın altındaki nedeni göster.",
+          "sampleAnswerEn": "The real concern seems to be trust rather than timing.",
+          "sampleAnswerTr": "Asıl kaygı zamanlama değil, güven gibi görünüyor."
+        }
+      ],
+      "learningObjectiveTr": "Farklı üslup ve kültürel varsayımları taraflara anlaşılır biçimde aktarabilir.",
+      "learningObjectiveEn": "Mediate register and cultural assumptions between speakers.",
+      "communicativeFunctionTr": "İki üslup arasında anlam köprüsü kurma.",
+      "communicativeFunctionEn": "Bridge pragmatic and cultural gaps in advanced interaction."
+    },
+    {
+      "id": "spk-restraint-c2",
+      "category": "fluencyPronunciation",
+      "level": "C2",
+      "title": "Understatement, Irony & Strategic Pause",
+      "titleTr": "Ölçülü Anlatım, İroni ve Stratejik Duraklama",
+      "contextTr": "Az söyleyerek çok anlatmak, ton ve duraklamayla ima yaratmak; C2 retorik inceliğin sesli karşılığı.",
+      "keyPhrases": [
+        {
+          "en": "It's not ideal.",
+          "tr": "Pek ideal değil.",
+          "phonetic": "/ɪts nɒt aɪˈdɪəl/",
+          "register": "daily",
+          "tipTr": "Understatement: ciddi bir sorunu yumuşak ifade eder."
+        },
+        {
+          "en": "That's one way of putting it.",
+          "tr": "Bunun bir ifade biçimi.",
+          "phonetic": "/ðæts wʌn weɪ əv ˈpʊtɪŋ ɪt/",
+          "register": "daily",
+          "tipTr": "İronik mesafe yaratır, doğrudan itiraz etmez."
+        },
+        {
+          "en": "I wouldn't go that far.",
+          "tr": "O kadar ileri gitmem.",
+          "phonetic": "/aɪ ˈwʊdnt ɡəʊ ðæt fɑː/",
+          "register": "daily",
+          "tipTr": "Kısmi katılım ve sınır çizer."
+        },
+        {
+          "en": "...and that, I think, is the whole problem.",
+          "tr": "...ve bence asıl sorun bu.",
+          "phonetic": "/ənd ðæt aɪ θɪŋk ɪz ðə həʊl ˈprɒbləm/",
+          "register": "formal",
+          "tipTr": "Duraklama sonrası vurgu, sonucu ağırlaştırır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "The launch was a complete disaster, wouldn't you say?",
+          "tr": "Lansman tam bir felaketti, değil mi?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "It's not ideal. We did learn something, though.",
+          "tr": "Pek ideal değil. Yine de bir şey öğrendik.",
+          "noteTr": "Ölçülü ifade tonu düşürür."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "You're being too diplomatic.",
+          "tr": "Fazla diplomatik davranıyorsun.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "That's one way of putting it. I wouldn't go that far, but the timeline was unrealistic.",
+          "tr": "Öyle de söylenebilir. O kadar ileri gitmem ama takvim gerçekçi değildi.",
+          "noteTr": "İronik mesafe + sınır çizgisi."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "So what do we do now?",
+          "tr": "Peki şimdi ne yapıyoruz?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "...and that, I think, is the whole problem. We planned for a perfect week.",
+          "tr": "...ve bence asıl sorun bu. Mükemmel bir hafta için plan yaptık.",
+          "noteTr": "Stratejik duraklama sonucu vurgular."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Pause as punctuation",
+        "ipa": "/ænd ðæt · aɪ θɪŋk · ɪz ðə həʊl ˈprɒbləm/",
+        "tipTr": "Kritik sözcükten önce yarım saniyelik duraklama, dinleyicinin dikkatini toplar.",
+        "words": [
+          "ideal",
+          "diplomatic",
+          "timeline",
+          "problem",
+          "perfect"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Ciddi bir sorunu ölçülü bir ifadeyle anlat.",
+          "sampleAnswerEn": "It's not quite what we promised, but it works.",
+          "sampleAnswerTr": "Tam vaat ettiğimiz gibi değil ama çalışıyor."
+        },
+        {
+          "promptTr": "Bir iddiaya nazik mesafeyle katılma.",
+          "sampleAnswerEn": "I wouldn't go that far, but I see your point.",
+          "sampleAnswerTr": "O kadar ileri gitmem ama haklısın."
+        }
+      ],
+      "learningObjectiveTr": "İroni, ölçülülük ve duraklamayla anlamı incelikli biçimde taşıyabilir.",
+      "learningObjectiveEn": "Use understatement, irony and pause for rhetorical effect.",
+      "communicativeFunctionTr": "Azla çok anlatma sanatını sesle yansıtma.",
+      "communicativeFunctionEn": "Convey nuanced stance through restraint and timing."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T17:22:17.923Z",
+  "generatedAt": "2026-11-29T17:55:46.734Z",
   "method": {
     "key": "lowercase(trim(headword)) + normalized POS",
     "posAliases": {
@@ -49,33 +49,34 @@
     "lines": [
       "- Ham veri: A1 1.097 · A2 1.638 · B1 2.871 · B2 3.289 · C1 1.900 · C2 17.778",
       "- **Müfredat yolu:** A1 1.097 · A2 1.638 · B1 2.871 · B2 3.289 · C1 5.200 · C2 7.500",
-      "- 23 koleksiyon (6'sı müfredat yolu), 48 grammar dersi, 30 speaking modülü, 58 hata kaydı, 12 okuma metni",
-      "- 78 grammar/speaking dersinde 4'er hedef alan dolu (312/312); geri kalan içerik hedefleri spesifikasyonda"
+      "- 23 koleksiyon (6'sı müfredat yolu), **73 grammar dersi**, **45 speaking modülü**, 58 hata kaydı, 12 okuma metni",
+      "- 118 grammar/speaking dersinde 4'er hedef alan dolu (**472/472**); geri kalan içerik hedefleri spesifikasyonda",
+      "- 25 yeni grammar ve 15 yeni speaking dersi, yayımlanmış araştırmanın **kapsamı** temel alınarak Lingua tarafından özgün olarak yazıldı; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Ayrıntı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)"
     ],
     "qaReferenceNote": "Level comparison uses an internal QA reference only; it is not shipped with the app and carries no attribution duty."
   },
   "coverage": {
     "grammarLessonsByLevel": {
-      "A1": 8,
-      "A2": 10,
-      "B1": 10,
-      "B2": 10,
-      "C1": 6,
-      "C2": 4
+      "A1": 10,
+      "A2": 12,
+      "B1": 14,
+      "B2": 15,
+      "C1": 12,
+      "C2": 10
     },
     "speakingLessonsByLevel": {
-      "A1": 5,
-      "A2": 6,
-      "B1": 6,
-      "B2": 6,
-      "C1": 4,
-      "C2": 3
+      "A1": 6,
+      "A2": 8,
+      "B1": 9,
+      "B2": 9,
+      "C1": 7,
+      "C2": 6
     },
     "grammarStatuses": {
-      "(yok)": 48
+      "(yok)": 73
     },
     "speakingStatuses": {
-      "(yok)": 30
+      "(yok)": 45
     }
   },
   "counts": {
@@ -89,20 +90,20 @@
     },
     "currentVocabTotal": 28573,
     "grammarLessonsByLevel": {
-      "A1": 8,
-      "A2": 10,
-      "B1": 10,
-      "B2": 10,
-      "C1": 6,
-      "C2": 4
+      "A1": 10,
+      "A2": 12,
+      "B1": 14,
+      "B2": 15,
+      "C1": 12,
+      "C2": 10
     },
     "speakingLessonsByLevel": {
-      "A1": 5,
-      "A2": 6,
-      "B1": 6,
-      "B2": 6,
-      "C1": 4,
-      "C2": 3
+      "A1": 6,
+      "A2": 8,
+      "B1": 9,
+      "B2": 9,
+      "C1": 7,
+      "C2": 6
     },
     "backboneByLevel": {
       "A1": 1164,

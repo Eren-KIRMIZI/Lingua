@@ -813,6 +813,346 @@
       "learningObjectiveEn": "Use common verb and adjective plus preposition patterns accurately.",
       "communicativeFunctionTr": "İlişki, ilgi ve sorumluluk bildirme.",
       "communicativeFunctionEn": "Express interest, dependence and responsibility patterns."
+    },
+    {
+      "id": "gram-ppcont-b1",
+      "category": "tenses",
+      "level": "B1",
+      "title": "Present Perfect Continuous & For/Since",
+      "titleTr": "Present Perfect Continuous ve For/Since",
+      "summaryTr": "Bir eylemin geçmişte başlayıp şu ana kadar sürdüğünü veya yakın zamanda yoğun biçimde devam ettiğini anlatır.",
+      "formula": "S + have/has + been + V-ing | for + süre | since + başlangıç noktası",
+      "rulesTr": [
+        "Present perfect continuous, süreç ve devamlılığı vurgular: I've been studying for three hours.",
+        "For bir süre miktarı, since ise başlangıç anını verir: for two days / since Monday.",
+        "Sonuç tamamlanmışsa present perfect, süreç öne çıkıyorsa continuous kullanılır: I've written the report / I've been writing the report.",
+        "Know, believe, own gibi durum fiilleri genellikle continuous kullanılmaz; \"I've known her for years\" denir."
+      ],
+      "examples": [
+        {
+          "en": "I've been working on this problem since morning.",
+          "tr": "Sabahından beri bu problem üzerinde çalışıyorum.",
+          "highlight": "'ve been working / since",
+          "explanationTr": "Süreç since ile başlangıç noktasından bildirilir."
+        },
+        {
+          "en": "She has been learning English for six years.",
+          "tr": "İngilizceyi altı yıldır öğreniyor.",
+          "highlight": "has been learning / for",
+          "explanationTr": "For süre miktarını verir."
+        },
+        {
+          "en": "I've finished the report, so we can send it.",
+          "tr": "Raporu bitirdim, gönderebiliriz.",
+          "highlight": "'ve finished",
+          "explanationTr": "Tamamlanan sonuçta continuous değil simple kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I've been knowing her for years.",
+          "right": "I've known her for years.",
+          "whyTr": "Durum fiilleri continuous ile kullanılmaz."
+        },
+        {
+          "wrong": "I am studying here since January.",
+          "right": "I have been studying here since January.",
+          "whyTr": "Geçmişten süregelen durumda present perfect continuous gerekir."
+        },
+        {
+          "wrong": "She has been work here for a year.",
+          "right": "She has been working here for a year.",
+          "whyTr": "been sonrası \"-ing\"li fiil gelir."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "time",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "I ___ here since 2020.",
+          "options": [
+            "have been working",
+            "am working",
+            "was working",
+            "work"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "since ile geçmişten süren eylem present perfect continuous ister."
+        },
+        {
+          "prompt": "She's tired because she ___ all day.",
+          "options": [
+            "has been studying",
+            "studies",
+            "is study",
+            "has study"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Süreç vurgusu için have been V-ing kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Bir durumun ne zamandır sürdüğünü for/since ile açıklayabilir.",
+      "learningObjectiveEn": "Explain ongoing activities with for and since.",
+      "communicativeFunctionTr": "Süre bildiren açıklamalar yapma.",
+      "communicativeFunctionEn": "Describe how long an activity has been in progress."
+    },
+    {
+      "id": "gram-futurecont-b1",
+      "category": "tenses",
+      "level": "B1",
+      "title": "Future Continuous & Future in the Past",
+      "titleTr": "Future Continuous ve Geçmişten Gelecek Planı",
+      "summaryTr": "Gelecekte belirli bir anda sürmekte olacak eylemleri ve eskiden planlanıp iptal edilmiş durumları anlatır.",
+      "formula": "S + will be + V-ing | S + was/were going to + V1",
+      "rulesTr": [
+        "Future continuous, gelecekteki bir zaman diliminde devam edecek eylemi gösterir: I'll be driving at 8.",
+        "Genellikle \"at this time tomorrow\", \"this time next week\" gibi zaman işaretleriyle kullanılır.",
+        "Niyet değil, o andaki süreç anlatılır; \"I'll be at home\" ile \"I'll be working\" farklıdır.",
+        "Was/were going to, geçmişte planlanmış ama gerçekleşmemiş işler için kullanılır: We were going to call you."
+      ],
+      "examples": [
+        {
+          "en": "This time tomorrow I'll be flying to London.",
+          "tr": "Yarın bu saatte Londra'ya uçuyor olacağım.",
+          "highlight": "I'll be flying",
+          "explanationTr": "Gelecekteki belirli anda süren eylem."
+        },
+        {
+          "en": "Don't call at nine; we'll be having dinner.",
+          "tr": "Dokuzda arama; akşam yemeği yiyor olacağız.",
+          "highlight": "we'll be having",
+          "explanationTr": "O anda sürecek eylem continuous ile anlatılır."
+        },
+        {
+          "en": "We were going to visit them, but it rained.",
+          "tr": "Onları ziyaret etmeye gidiyorduk ama yağmur yağdı.",
+          "highlight": "were going to visit",
+          "explanationTr": "Gerçekleşmeyen eski plan."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I will be work tomorrow at this time.",
+          "right": "I will be working tomorrow at this time.",
+          "whyTr": "will be sonrası \"-ing\"li fiil gelir."
+        },
+        {
+          "wrong": "I was going to called you.",
+          "right": "I was going to call you.",
+          "whyTr": "going to sonrası yalın fiil gelir."
+        },
+        {
+          "wrong": "I'll be at home and work on my report.",
+          "right": "I'll be working on my report at home.",
+          "whyTr": "Süreç anlatımı için continuous gerekir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "meeting"
+      ],
+      "quiz": [
+        {
+          "prompt": "At 8pm tonight we ___ dinner.",
+          "options": [
+            "will have",
+            "will be having",
+            "are have",
+            "will be have"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Belirli gelecek zamanda süren eylem future continuous olur."
+        },
+        {
+          "prompt": "We ___ you, but the train was cancelled.",
+          "options": [
+            "are going to call",
+            "were going to call",
+            "will call",
+            "call"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Gerçekleşmeyen geçmiş plan \"was/were going to\" ile anlatılır."
+        }
+      ],
+      "learningObjectiveTr": "Gelecek planlarını ve iptal edilmiş niyetleri doğru zamanla anlatabilir.",
+      "learningObjectiveEn": "Talk about future-in-progress events and abandoned plans.",
+      "communicativeFunctionTr": "Gelecekteki o anı ve değişen planları tarif etme.",
+      "communicativeFunctionEn": "Describe what will be happening and what no longer will happen."
+    },
+    {
+      "id": "gram-tags-b1",
+      "category": "sentenceForms",
+      "level": "B1",
+      "title": "Question Tags & Short Responses",
+      "titleTr": "Soru Etiketleri ve Kısa Cevaplar",
+      "summaryTr": "Bir cümleye eklenen kısa soru, karşı tarafı onay almaya davet eder. Kısa cevaplar ise teyit ve ortak fikir bildirir.",
+      "formula": "positive statement + negative tag | negative statement + positive tag | So do I / Neither do I",
+      "rulesTr": [
+        "Olumlu cümlenin etiketi olumsuz, olumsuz cümlenin etiketi olumlu olur: It's cold, isn't it?",
+        "Etikette özne zamire, fiil ise aynı yardımcı fiile dönüşür: have, do, can, will vb.",
+        "Yükselen ton gerçek soru, düşen ton ise teyit beklentisi verir; yazıda anlam bağlamdan çıkar.",
+        "Ortak fikir için \"So do I\", ortak olumsuzluk için \"Neither do I\" kullanılır; yardımcı fiil özneye göre değişir."
+      ],
+      "examples": [
+        {
+          "en": "You've finished the report, haven't you?",
+          "tr": "Raporu bitirdin, değil mi?",
+          "highlight": "haven't you",
+          "explanationTr": "Have ile kurulan cümlenin etiketi haven't olur."
+        },
+        {
+          "en": "She doesn't work here, does she?",
+          "tr": "Burada çalışmıyor, değil mi?",
+          "highlight": "does she",
+          "explanationTr": "Olumsuz cümlede etiket olumlu olur."
+        },
+        {
+          "en": "I love coffee. — So do I.",
+          "tr": "Kahveyi seviyorum. — Ben de.",
+          "highlight": "So do I",
+          "explanationTr": "Ortak olumlu fikirde so + yardımcı fiil + özne."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "You are coming, aren't I?",
+          "right": "You are coming, aren't you?",
+          "whyTr": "I am için etiket \"aren't I\" biçiminde özel olarak kurulur."
+        },
+        {
+          "wrong": "He likes tea, doesn't him?",
+          "right": "He likes tea, doesn't he?",
+          "whyTr": "Etiketteki özne daima zamir olur; \"him\" nesne zamiridir."
+        },
+        {
+          "wrong": "I don't like it. — So do I.",
+          "right": "I don't like it. — Neither do I.",
+          "whyTr": "Olumsuz ortaklık \"Neither do I\" ister."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "people",
+        "question"
+      ],
+      "quiz": [
+        {
+          "prompt": "She can speak French, ___?",
+          "options": [
+            "can't she",
+            "doesn't she",
+            "isn't she",
+            "can she"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Can ile kurulan olumlu cümlenin etiketi can't olur."
+        },
+        {
+          "prompt": "They didn't call, ___?",
+          "options": [
+            "did they",
+            "didn't they",
+            "do they",
+            "were they"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Olumsuz cümlede etiket olumlu kurulur."
+        }
+      ],
+      "learningObjectiveTr": "Onay soruları ve kısa ortaklık cevaplarıyla sohbeti sürdürebilir.",
+      "learningObjectiveEn": "Confirm information and respond with short agreement turns.",
+      "communicativeFunctionTr": "Fikri teyit etme ve katılma bildirme.",
+      "communicativeFunctionEn": "Check assumptions and show agreement in conversation."
+    },
+    {
+      "id": "gram-deduction-b1",
+      "category": "modals",
+      "level": "B1",
+      "title": "Present Deduction: must, can't, might",
+      "titleTr": "Şu An İçin Çıkarım: must, can't, might",
+      "summaryTr": "Kanıta dayanarak şu anki bir durumun ne olduğunu tahmin etmek için modal fiiller kullanılır. Kesinlik derecesi seçilen modal ile belirlenir.",
+      "formula": "must be | can't be | might/may be | probably is",
+      "rulesTr": [
+        "Must be, güçlü olumlu çıkarım bildirir: The lights are on — she must be at home.",
+        "Can't be, güçlü olumsuz çıkarım bildirir; \"mustn't be\" bu anlamda kullanılmaz.",
+        "Might be veya may be, düşük veya orta olasılığı gösterir; kesin yargı vermez.",
+        "Çıkarım şu an için \"modal + yalın fiil\", geçmiş için \"modal + have + past participle\" kurulur; ikincisi B2'de ayrıntılı işlenir."
+      ],
+      "examples": [
+        {
+          "en": "The door is open — someone must be inside.",
+          "tr": "Kapı açık — biri içeride olmalı.",
+          "highlight": "must be",
+          "explanationTr": "Güçlü kanıta dayanan olumlu çıkarım."
+        },
+        {
+          "en": "That can't be Alex; he's on holiday.",
+          "tr": "Bu Alex olamaz; tatile gitti.",
+          "highlight": "can't be",
+          "explanationTr": "Güçlü olumsuz çıkarımda can't kullanılır."
+        },
+        {
+          "en": "She might be in the library, but I'm not sure.",
+          "tr": "Kütüphanede olabilir ama emin değilim.",
+          "highlight": "might be",
+          "explanationTr": "Belirsiz olasılık might ile verilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He mustn't be at home; his car is gone.",
+          "right": "He can't be at home; his car is gone.",
+          "whyTr": "Yasak anlamındaki mustn't, çıkarım için kullanılmaz."
+        },
+        {
+          "wrong": "She must is tired.",
+          "right": "She must be tired.",
+          "whyTr": "Modal sonrası yalın \"be\" gelir."
+        },
+        {
+          "wrong": "It can be him — I saw him here.",
+          "right": "It must be him — I saw him here.",
+          "whyTr": "Güçlü kanıtta can değil must gerekir."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "work",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "His bag is here, so he ___ be nearby.",
+          "options": [
+            "must",
+            "mustn't",
+            "can't",
+            "needn't"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Güçlü olumlu çıkarım için must kullanılır."
+        },
+        {
+          "prompt": "That ___ be true — the numbers are wrong.",
+          "options": [
+            "must",
+            "can't",
+            "may",
+            "should"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Güçlü olumsuz çıkarım can't ile yapılır."
+        }
+      ],
+      "learningObjectiveTr": "Kanıt derecesine göre şu anki durumları çıkarımla anlatabilir.",
+      "learningObjectiveEn": "Make present deductions with different degrees of certainty.",
+      "communicativeFunctionTr": "Belirsiz durumlar hakkında gerekçeli tahmin yürütme.",
+      "communicativeFunctionEn": "Speculate about present situations using evidence."
     }
   ]
 }

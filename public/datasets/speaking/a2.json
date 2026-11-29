@@ -571,6 +571,198 @@
       "learningObjectiveEn": "Describe your job and daily routine in clear simple sentences.",
       "communicativeFunctionTr": "Meslek ve rutin hakkında konuşma.",
       "communicativeFunctionEn": "Talk about work and daily routine."
+    },
+    {
+      "id": "spk-turntaking-a2",
+      "category": "interactionStrategies",
+      "level": "A2",
+      "title": "Keeping a Short Conversation Going",
+      "titleTr": "Kısa Bir Sohbeti Sürdürme",
+      "contextTr": "Sırayı beklemek, kısa bir takip sorusu sormak ve sohbeti nazikçe kapatmak; CEFR etkileşim ölçeğinin A2+ basamağı.",
+      "keyPhrases": [
+        {
+          "en": "That sounds interesting. Tell me more!",
+          "tr": "Bu ilginç görünüyor. Daha fazlasını anlat!",
+          "phonetic": "/ðæt saʊndz ˈɪntrəstɪŋ tel miː mɔː/",
+          "register": "daily",
+          "tipTr": "İlgi gösteren kısa dönüşler sohbeti açar."
+        },
+        {
+          "en": "What about you?",
+          "tr": "Sen ne dersin?",
+          "phonetic": "/wɒt ˈaʊt juː/",
+          "register": "daily",
+          "tipTr": "Sözü karşı tarafa vermek için doğal bir kalıp."
+        },
+        {
+          "en": "Sorry, go ahead.",
+          "tr": "Özür dilerim, sen devam et.",
+          "phonetic": "/ˈsɒri ɡəʊ əˈhed/",
+          "register": "daily",
+          "tipTr": "Söz kesildiğinde sırayı geri verir."
+        },
+        {
+          "en": "Anyway, I should get back to work.",
+          "tr": "Her neyse, işe dönmem gerekiyor.",
+          "phonetic": "/ˈeniweɪ aɪ ʃʊd ɡet bæk tuː wɜːk/",
+          "register": "daily",
+          "tipTr": "Sohbeti nazikçe bitirme yolu."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "I went to a concert last night.",
+          "tr": "Dün gece bir konsere gittim.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Really? What was the music like?",
+          "tr": "Gerçekten mi? Müzik nasıldı?",
+          "noteTr": "Kısa tepki + takip sorusu."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "It was great. The singer was amazing.",
+          "tr": "Harikaydı. Şarkıcı muhteşemdi.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Nice! Anyway, I should get back to work. Let's talk later.",
+          "tr": "Güzel! Her neyse, işe dönmem gerekiyor. Sonra konuşalım.",
+          "noteTr": "Kapanış dönüşü nazik ve net."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Turn-taking chunking",
+        "ipa": "/ˈriːəli · wɒts ðə mjuːzɪk laɪk/",
+        "tipTr": "Kısa dönüşlerde vurgu tek sözcüğe düşer; soruda ton yükselir.",
+        "words": [
+          "Really",
+          "concert",
+          "music",
+          "later",
+          "work"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Arkadaşının anlattığı bir olaya iki kısa dönüşle tepki ver.",
+          "sampleAnswerEn": "Really? What happened next?",
+          "sampleAnswerTr": "Gerçekten mi? Sonra ne oldu?"
+        },
+        {
+          "promptTr": "Sohbeti nazikçe bitir.",
+          "sampleAnswerEn": "Anyway, I should go now. Let's talk tomorrow!",
+          "sampleAnswerTr": "Her neyse, şimdi gitmem gerekiyor. Yarın konuşalım!"
+        }
+      ],
+      "learningObjectiveTr": "Sohbet sırasını koruyup kısa takip sorularıyla konuşmayı sürdürebilir.",
+      "learningObjectiveEn": "Take turns and keep a simple conversation going.",
+      "communicativeFunctionTr": "Sohbet başlatma, sürdürme ve bitirme.",
+      "communicativeFunctionEn": "Manage short face-to-face exchanges politely."
+    },
+    {
+      "id": "spk-clarify-a2",
+      "category": "interactionStrategies",
+      "level": "A2",
+      "title": "Asking for Repetition, Clarification & Advice",
+      "titleTr": "Tekrar, Açıklama ve Tavsiye İsteme",
+      "contextTr": "Anlamadığında tekrar istemek, bir sözcüğün anlamını sormak ve basit tavsiye almak; işbirliği stratejisinin temel parçası.",
+      "keyPhrases": [
+        {
+          "en": "Sorry, could you say that again, please?",
+          "tr": "Özür dilerim, bunu tekrar söyler misin?",
+          "phonetic": "/ˈsɒri kʊd juː seɪ ðæt əˈɡen pliːz/",
+          "register": "daily",
+          "tipTr": "Could, say ve again yumuşak bir istek kurar."
+        },
+        {
+          "en": "What does \"deadline\" mean?",
+          "tr": "\"Deadline\" ne demek?",
+          "phonetic": "/wɒt dʌz ðə ˈdedlaɪn miːn/",
+          "register": "daily",
+          "tipTr": "Kelime anlamı sormak için \"mean\" kullanılır."
+        },
+        {
+          "en": "Do you mean tomorrow morning?",
+          "tr": "Yarın sabahı mı kastettin?",
+          "phonetic": "/duː juː miːn təˈmɒrəʊ ˈmɔːnɪŋ/",
+          "register": "daily",
+          "tipTr": "Anladığını doğrulamak için kullanılır."
+        },
+        {
+          "en": "What should I do?",
+          "tr": "Ne yapmalıyım?",
+          "phonetic": "/wɒt ʃʊd aɪ duː/",
+          "register": "daily",
+          "tipTr": "Basit tavsiye isteği."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Send me the file before the deadline.",
+          "tr": "Dosyayı teslim tarihinden önce gönder bana.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Sorry, what does \"deadline\" mean?",
+          "tr": "Özür dilerim, \"deadline\" ne demek?",
+          "noteTr": "Bilinmeyen sözcüğü doğrudan sor."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "It means the last day to send it.",
+          "tr": "Göndermek için son gün demek.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Do you mean Friday? What should I do first?",
+          "tr": "Cuma gününü mü kastettin? Önce ne yapmalıyım?",
+          "noteTr": "Doğrulama + tavsiye isteği birleşir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Polite request intonation",
+        "ipa": "/kʊd juː ˈriːpiːt ðæt/",
+        "tipTr": "Could ile istekte ton yumuşak düşer; zorlayıcı \"Repeat!\" denmez.",
+        "words": [
+          "Sorry",
+          "again",
+          "mean",
+          "should",
+          "Friday"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Anlamadığın bir cümle için nazikçe tekrar iste.",
+          "sampleAnswerEn": "Sorry, could you say that again a bit more slowly?",
+          "sampleAnswerTr": "Özür dilerim, bunu biraz daha yavaş tekrar söyler misin?"
+        },
+        {
+          "promptTr": "Bir sözcüğün anlamını sor ve doğrula.",
+          "sampleAnswerEn": "What does \"reschedule\" mean? Do you mean we move it to Monday?",
+          "sampleAnswerTr": "\"Reschedule\" ne demek? Pazartesiye alacağımızı mı kastettin?"
+        }
+      ],
+      "learningObjectiveTr": "Anlama güçlüğünü nazikçe ifade edip basit tavsiye isteyebilir.",
+      "learningObjectiveEn": "Request repetition, clarify meaning and ask for simple advice.",
+      "communicativeFunctionTr": "İletişim kopukluğunu onarma.",
+      "communicativeFunctionEn": "Use repair strategies in everyday interactions."
     }
   ]
 }

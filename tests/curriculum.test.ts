@@ -91,6 +91,6 @@ test('all grammar and speaking lessons carry the four objective fields', () => {
       }
     }
   }
-  assert.equal(lessons, 78);
-  assert.equal(lessons * fields.length, 312);
+  assert.equal(lessons, 118);
+  assert.equal(lessons * fields.length, 472);
 });

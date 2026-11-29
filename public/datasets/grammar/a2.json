@@ -805,6 +805,176 @@
       "learningObjectiveEn": "Form zero and first conditional sentences for real situations.",
       "communicativeFunctionTr": "Koşul ve sonuç ilişkisi kurma.",
       "communicativeFunctionEn": "Link conditions to likely results."
+    },
+    {
+      "id": "gram-usedto-a2",
+      "category": "tenses",
+      "level": "A2",
+      "title": "Used to for Past Habits & States",
+      "titleTr": "Used to ile Geçmiş Alışkanlıklar",
+      "summaryTr": "Artık yapmadığın eski alışkanlıkları ve geçmişteki durumları anlatmak için used to kullanılır. Bu yapı B1'deki be used to ile karıştırılmamalıdır.",
+      "formula": "S + used to + V1 | S + didn't use to + V1 | Did + S + use to + V1?",
+      "rulesTr": [
+        "Used to + fiil, geçmişte tekrarlanan alışkanlık veya eski bir durumu anlatır: I used to live in Izmir.",
+        "Olumsuz ve soru biçiminde \"use to\" yazılır çünkü yardımcı did zaten geçmişi gösterir: I didn't use to smoke.",
+        "Used to yalnızca geçmiş içindir; şu anki alışkanlık için present simple kullanılır.",
+        "B1'de göreceğin be used to V-ing \"buna alışkın olmak\", get used to V-ing ise \"buna alışmak\" anlamına gelir; üçü birbirinden ayrıdır."
+      ],
+      "examples": [
+        {
+          "en": "I used to take the bus, but now I walk.",
+          "tr": "Eskiden otobüse binerdim ama şimdi yürüyorum.",
+          "highlight": "used to take",
+          "explanationTr": "Eski alışkanlık used to ile anlatılır."
+        },
+        {
+          "en": "She didn't use to like coffee.",
+          "tr": "Kahveyi eskiden sevmezdi.",
+          "highlight": "didn't use to like",
+          "explanationTr": "did sonrası \"used\" değil \"use\" gelir."
+        },
+        {
+          "en": "Did you use to play basketball at school?",
+          "tr": "Okulda basketbol oynar mıydın?",
+          "highlight": "Did you use to",
+          "explanationTr": "Soruda did kullanıldığı için use to yazılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I used to going there every summer.",
+          "right": "I used to go there every summer.",
+          "whyTr": "used to'dan sonra fiil yalın biçimde gelir."
+        },
+        {
+          "wrong": "I didn't used to live here.",
+          "right": "I didn't use to live here.",
+          "whyTr": "Olumsuzda did kullanıldığı için ikinci \"d\" kalkar."
+        },
+        {
+          "wrong": "I am used to wake up early.",
+          "right": "I am used to waking up early.",
+          "whyTr": "Be used to, \"-ing\" ister; bu ayrı bir yapıdır."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "city"
+      ],
+      "quiz": [
+        {
+          "prompt": "I ___ to live near the sea when I was a child.",
+          "options": [
+            "use",
+            "used",
+            "am used",
+            "using"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Geçmiş alışkanlık için \"used to\" gerekir."
+        },
+        {
+          "prompt": "She didn't ___ coffee before she moved to Rome.",
+          "options": [
+            "used to drink",
+            "use to drink",
+            "uses to drink",
+            "using to drink"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "did sonrası yalın \"use to drink\" gelir."
+        }
+      ],
+      "learningObjectiveTr": "Geçmiş alışkanlıklarını used to ile anlatıp bugünle karşılaştırabilir.",
+      "learningObjectiveEn": "Describe past habits and contrast them with present routines.",
+      "communicativeFunctionTr": "Geçmişteki alışkanlık ve durumları aktarma.",
+      "communicativeFunctionEn": "Talk about how habits and situations have changed."
+    },
+    {
+      "id": "gram-phrasal-a2",
+      "category": "verbsAuxiliaries",
+      "level": "A2",
+      "title": "Common Phrasal Verbs & Particle Meaning",
+      "titleTr": "Yaygın Phrasal Verbler ve Edat Anlamı",
+      "summaryTr": "Bir fiil ve küçük bir edatın birleşmesi yeni bir anlam üretir. Bazıları ayrılabilir, bazıları hiç ayrılmaz; nesne zamiri her zaman araya girer.",
+      "formula": "verb + particle | verb + object + particle | verb + particle + object",
+      "rulesTr": [
+        "Phrasal verb, fiil + edat/zarflı parçacıktan oluşur: turn off = kapatmak, look after = bakmak.",
+        "Ayrılabilir yapılarda nesne isim ise iki yere de konabilir: turn off the light / turn the light off.",
+        "Nesne zamir ise zorunlu olarak araya girer: turn it off, değil turn off it.",
+        "Ayrılamayan yapılarda nesne parçacıktan sonra gelir: look after the children; look after them."
+      ],
+      "examples": [
+        {
+          "en": "Please turn off the lights before you leave.",
+          "tr": "Çıkmadan önce lütfen ışıkları kapat.",
+          "highlight": "turn off",
+          "explanationTr": "Ayrılabilir phrasal verb; nesne isim sona konabilir."
+        },
+        {
+          "en": "Can you turn it down? The music is too loud.",
+          "tr": "Sesi kısabilir misin? Müzik çok yüksek.",
+          "highlight": "turn it down",
+          "explanationTr": "Zamir nesne fiil ile parçacık arasına girer."
+        },
+        {
+          "en": "I look after my little brother after school.",
+          "tr": "Okuldan sonra küçük kardeşime bakıyorum.",
+          "highlight": "look after",
+          "explanationTr": "Bu phrasal verb ayrılamaz."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Please turn off it.",
+          "right": "Please turn it off.",
+          "whyTr": "Zamir nesne araya girmek zorundadır."
+        },
+        {
+          "wrong": "I look my brother after.",
+          "right": "I look after my brother.",
+          "whyTr": "Look after ayrılamayan bir yapıdır."
+        },
+        {
+          "wrong": "She gave up to smoke.",
+          "right": "She gave up smoking.",
+          "whyTr": "Give up'tan sonra \"-ing\" gelir."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "time",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "The music is too loud. Can you ___?",
+          "options": [
+            "turn down it",
+            "turn it down",
+            "turn down",
+            "turn it off"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Zamir nesne araya girer."
+        },
+        {
+          "prompt": "Who does your sister ___ at home?",
+          "options": [
+            "look after",
+            "look afters",
+            "look after to",
+            "looks after"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Ayrılamayan yapıda nesne parçacıktan sonra gelir."
+        }
+      ],
+      "learningObjectiveTr": "Günlük phrasal verleri ayırma kurallarına dikkat ederek kullanabilir.",
+      "learningObjectiveEn": "Use common phrasal verbs with correct pronoun placement.",
+      "communicativeFunctionTr": "Günlük eylemleri doğal phrasal verlerle anlatma.",
+      "communicativeFunctionEn": "Handle everyday actions using separable and inseparable phrasal verbs."
     }
   ]
 }

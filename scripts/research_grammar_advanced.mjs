@@ -1,0 +1,370 @@
+#!/usr/bin/env node
+/* Research-backed grammar additions: B2 and C1. Original Lingua copy. */
+import { g } from './lib/curriculum_builders.mjs';
+
+export default [
+  // ── B2 (+5) ────────────────────────────────────────────────────────────────
+  g([
+    `gram-narrative-b2`, `tenses`, `B2`,
+    `Narrative Tenses: Past Perfect Continuous`,
+    `Anlatım Zamanları: Past Perfect Continuous`,
+    `Bir geçmiş olaydan önce başlayıp o ana kadar süren eylemleri anlatmak için past perfect continuous kullanılır; yazısal anlatımda Ayırıcı özelliktir.`,
+    `S + had + been + V-ing | by the time + past simple | for/since + past point`,
+    [
+      `Had been V-ing, geçmişteki bir noktaya kadar devam eden süreci gösterir: She had been waiting for an hour when I arrived.`,
+      `Past perfect (had done) sonucu, past perfect continuous (had been doing) süreci vurgular.`,
+      `By the time, before, after gibi zaman bağlaçları olayların sırasını netleştirir.`,
+      `Durum fiilleriyle continuous yerine past perfect kullanılır: I had known him for years.`,
+    ],
+    [
+      [`She had been working there for ten years before she moved.`, `Taşınmadan önce orada on yıl çalışmıştı.`, `had been working`, `Geçmiş bir noktaya kadar süren eylem.`],
+      [`By the time we arrived, the film had started.`, `Biz vardığımızda film başlamıştı.`, `had started`, `Tamamlanmış önceki eylem past perfect ile anlatılır.`],
+      [`He was tired because he had been driving all night.`, `Bütün gece sürüş yaptığı için yorgundu.`, `had been driving`, `Yorgunluğun nedeni olan süreç vurgulanır.`],
+    ],
+    [
+      [`She had work there for years before 2020.`, `She had been working there for years before 2020.`, `had sonrası been + V-ing gerekir.`],
+      [`By the time I got there, he already left.`, `By the time I got there, he had already left.`, `Önce tamamlanan eylem past perfect ister.`],
+      [`I had been knowing him since school.`, `I had known him since school.`, `Durum fiili continuous ile kullanılmaz.`],
+    ],
+    [`work`, `time`, `hour`, `film`, `problem`],
+    [
+      [`She ___ for an hour when the bus finally came.`, [`has waited`, `had been waiting`, `was waiting`, `waits`], 1, `Geçmiş bir ana kadar süren bekleme past perfect continuous olur.`],
+      [`By the time he arrived, we ___ dinner.`, [`finish`, `had finished`, `have finished`, `are finishing`], 1, `Önce tamamlanan eylem past perfect ile verilir.`],
+    ],
+    `Bir olay örgüsünde eylemlerin önceliğini ve süresini açıkça kurabilir.`,
+    `Sequence past events with precise aspect and time clauses.`,
+    `Geçmiş olayları nedensellik ve süreyle anlatma.`,
+    `Narrate past events showing duration and earlier completion.`,
+  ]),
+
+  g([
+    `gram-futureperfect-b2`, `tenses`, `B2`,
+    `Future Perfect & Future Perfect Continuous`,
+    `Future Perfect ve Future Perfect Continuous`,
+    `Belirli bir gelecek tarihe kadar tamamlanmış işleri veya o tarihe kadar sürmüş olan eylemleri anlatır.`,
+    `S + will have + past participle | S + will have been + V-ing | by + future time`,
+    [
+      `Will have done, gelecekteki bir noktaya kadar bitmiş işi bildirir: I'll have finished it by Friday.`,
+      `Will have been doing, o noktaya kadar devam eden süreci bildirir: I'll have been working here for ten years by June.`,
+      `By, until ve before ile gelecek sınır belirtilir; bugünle karşılaştırma sık yapılır.`,
+      `Kısa form "I'll have" yazılır; "I will had" yanlıştır.`,
+    ],
+    [
+      [`By next month, I'll have saved enough money.`, `Gelecek ayın sonuna kadar yeterince para biriktirmiş olacağım.`, `'ll have saved`, `Gelecek sınırda tamamlanma.`],
+      [`In December she'll have been teaching for twenty years.`, `Aralıkta yirmi yıldır öğretmenlik yapıyor olacak.`, `'ll have been teaching`, `Geleceğe kadar uzanan süreç.`],
+      [`Will you have finished the report before the meeting?`, `Toplantıdan önce raporu bitirmiş olacak mısın?`, `Will you have finished`, `Soruda yardımcı fiil öne geçer.`],
+    ],
+    [
+      [`I will had finished by then.`, `I will have finished by then.`, `will sonrası yalın "have" gelir.`],
+      [`She will have work here for a decade by 2030.`, `She will have been working here for a decade by 2030.`, `Süreç için have been V-ing gerekir.`],
+      [`By tomorrow I finish it.`, `By tomorrow I'll have finished it.`, `Gelecek tamamlanma future perfect ister.`],
+    ],
+    [`money`, `time`, `work`, `meeting`, `report`],
+    [
+      [`By Friday I ___ the project.`, [`will finish`, `will have finished`, `have finished`, `finished`], 1, `Gelecek sınırda tamamlanma future perfect ister.`],
+      [`By 2030 she ___ here for fifteen years.`, [`will work`, `will be working`, `will have been working`, `has worked`], 2, `Geleceğe kadar süren deneyim future perfect continuous olur.`],
+    ],
+    `Gelecekteki tamamlanma ve süreçleri net zaman sınırlarıyla ifade edebilir.`,
+    `Express future completion and duration with by-phrases.`,
+    `Gelecek hedefleri ve süreçleri planlama.`,
+    `State what will be completed or ongoing by a future deadline.`,
+  ]),
+
+  g([
+    `gram-passives-b2`, `passiveCausative`, `B2`,
+    `Extended Passives: Progressive & Perfect`,
+    `Genişletilmiş Edilgen Yapılar`,
+    `Edilgen yapı yalnızca basit zamanla sınırlı değildir; süren, tamamlanmış ve modal içeren biçimleri de vardır. Özne, eylemin alıcısıdır.`,
+    `be + being + V3 | have + been + V3 | modal + be + V3 | it is said/reported that ...`,
+    [
+      `Present progressive passive: The room is being cleaned; süreç şu an devam ediyor.`,
+      `Present perfect passive: The room has been cleaned; iş tamamlanmış ve sonucu önemli.`,
+      `Modal passive: The work must be finished today; yükümlülük eylemin alıcısına yüklenir.`,
+      `Genel bir inancı aktarmak için "It is said/believed/reported that ..." kalıbı kullanılır; ajan belirsiz veya önemsizdir.`,
+    ],
+    [
+      [`The report is being checked by the legal team.`, `Rapor şu an hukuk ekibi tarafından kontrol ediliyor.`, `is being checked`, `Süren edilgen eylem.`],
+      [`The issue has been fixed already.`, `Sorun zaten giderildi.`, `has been fixed`, `Tamamlanmış edilgen eylem sonucu vurgular.`],
+      [`It is widely believed that the policy will change.`, `Politikanın değişeceğine genişçe inanılıyor.`, `It is widely believed`, `Belirsiz ajanlı genel aktarım.`],
+    ],
+    [
+      [`The room is being clean.`, `The room is being cleaned.`, `Edilgen yapıda üçüncü biçim (past participle) gerekir.`],
+      [`The work must finished today.`, `The work must be finished today.`, `Modal sonrası "be + V3" kurulur.`],
+      [`It says that the meeting was cancelled.`, `It is said that the meeting was cancelled.`, `Genel aktarım edilgen kalıpla yapılır.`],
+    ],
+    [`report`, `work`, `meeting`, `problem`, `people`],
+    [
+      [`The road ___ right now.`, [`is repairing`, `is being repaired`, `has repaired`, `repairs`], 1, `Süren edilgen eylem "is being + V3" olur.`],
+      [`The decision ___ already.`, [`has made`, `has been made`, `is making`, `made`], 1, `Tamamlanan edilgen eylem "has been + V3".`],
+    ],
+    `Süreç, sonuç ve modal içeren edilgen yapıları ayırt ederek kullanabilir.`,
+    `Use progressive, perfect and modal passives accurately.`,
+    `Süreç ve sonuç odaklı resmî anlatım.`,
+    `Report processes and results without naming the agent.`,
+  ]),
+
+  g([
+    `gram-attitudinal-b2`, `adjectivesAdverbs`, `B2`,
+    `Attitudinal Adverbs & Comment Clauses`,
+    `Tutum Zarfları ve Yorum Kalıpları`,
+    `Bazı zarflar fiilin nasıl yapıldığını değil, konuşanın cümleye tutumunu anlatır. Yorum kalıpları da aynı işlevi görür.`,
+    `Sentence adverb + clause | Clause + sentence adverb | Comment clause, clause`,
+    [
+      `Fortunately, surprisingly, honestly gibi zarflar tüm cümleyi değerlendirir; cümle başında en doğal konumdadır.`,
+      `Manner adverb ile karıştırılmamalıdır: She spoke carefully (nasıl) / Carefully, she opened the letter (tutum değil, dikkatli davranış).`,
+      `Hopefully, regrettably, admittedly gibi zarflar konuşanın beklenti veya değerlendirmesini gösterir.`,
+      `Yorum kalıpları: I think, as far as I know, to be honest, in my view; genellikle virgülle ayrılır.`,
+    ],
+    [
+      [`Fortunately, nobody was hurt in the accident.`, `Neyse ki kazada kimse yaralanmadı.`, `Fortunately`, `Tutum zarfı tüm cümleyi değerlendirir.`],
+      [`The proposal was, frankly, rather weak.`, `Teklif, açıkçası, oldukça zayıftı.`, `frankly`, `Orta konumda da kullanılabilir; virgüllerle ayrılır.`],
+      [`As far as I know, the office closes at six.`, `Bildiğim kadarıyla ofis altıda kapanıyor.`, `As far as I know`, `Yorum kalıbı bilgi kaynağını sınırlar.`],
+    ],
+    [
+      [`She spoke fortunately.`, `Fortunately, she spoke clearly.`, `Tutum zarfı fiili değil cümleyi nitelendirir.`],
+      [`Honest, I don't agree.`, `Honestly, I don't agree.`, `Tutum zarfı "-ly" ile oluşur.`],
+      [`In my view the plan is good.`, `In my view, the plan is good.`, `Yorum kalıbı virgülle ayrılır.`],
+    ],
+    [`problem`, `people`, `work`, `question`, `report`],
+    [
+      [`___, the train was cancelled, so we stayed home.`, [`Unfortunate`, `Unfortunately`, `Unfortunally`, `Unhappily`], 1, `Cümle tutumu "-ly" zarfıyla verilir.`],
+      [`___, this is the best option we have.`, [`To be honest`, `To honest`, `Honest speaking`, `Be honest`], 0, `Sabit yorum kalıbı "to be honest"tır.`],
+    ],
+    `Konuşanın tutumunu zarflar ve yorum kalıplarıyla açıkça belirtebilir.`,
+    `Express viewpoint with sentence adverbs and comment clauses.`,
+    `Görüş ve değerlendirme bildirme.`,
+    `Signal attitude and degrees of commitment in speech.`,
+  ]),
+
+  g([
+    `gram-speculation-b2`, `modals`, `B2`,
+    `Modals of Speculation Across Time`,
+    `Zamanlar Arası Tahmin Modalları`,
+    `Modal fiiller şu an, geçmiş ve devam eden durumlar için farklı biçimler alır. Kesinlik derecesi modal seçimiyle ayarlanır.`,
+    `modal + V1 | modal + have + V3 | modal + be + V-ing`,
+    [
+      `Şu an için must be / might be / can't be; geçmiş için must have done / might have done / can't have done kullanılır.`,
+      `Devam eden süreç için modal + be + V-ing kurulur: He must be working late.`,
+      `Could have done hem geçmiş olasılık hem de gerçekleşmeyen fırsat anlamı taşır; bağlam ayırt eder.`,
+      `Will have done, kanıta dayalı güçlü çıkarımda kullanılır: That'll be the postman.`,
+    ],
+    [
+      [`She must have forgotten the meeting.`, `Toplantıyı unutmuş olmalı.`, `must have forgotten`, `Geçmişe güçlü çıkarım.`],
+      [`They might be waiting at the station.`, `İstasyonda bekliyor olabilirler.`, `might be waiting`, `Devam eden olası durum.`],
+      [`He can't have finished already; it's too early.`, `Şimdiden bitirmiş olamaz; çok erken.`, `can't have finished`, `Geçmişe güçlü olumsuz çıkarım.`],
+    ],
+    [
+      [`He must have went home.`, `He must have gone home.`, `have sonrası üçüncü biçim (gone) gerekir.`],
+      [`She might has forgotten.`, `She might have forgotten.`, `Modal sonrası yalın have kullanılır.`],
+      [`They must be work now.`, `They must be working now.`, `Süren durum için be + V-ing gerekir.`],
+    ],
+    [`meeting`, `station`, `work`, `time`, `problem`],
+    [
+      [`The lights are off. They ___ home.`, [`must have gone`, `must go`, `have gone`, `must has gone`], 0, `Geçmişe güçlü çıkarım "must have + V3".`],
+      [`She ___ the report now; her computer is on.`, [`might be writing`, `might writing`, `might wrote`, `might has written`], 0, `Devam eden olası eylem "might be V-ing".`],
+    ],
+    `Şu an, geçmiş ve süren durumlar için kanıta dayalı tahmin yapabilir.`,
+    `Speculate about present, past and ongoing situations.`,
+    `Belirsizlik derecesini dilbilgisine yansıtma.`,
+    `Grade certainty while reconstructing past and present events.`,
+  ]),
+
+  // ── C1 (+6) ────────────────────────────────────────────────────────────────
+  g([
+    `gram-nounphrases-c1`, `complexStructures`, `C1`,
+    `Advanced Noun Phrases & Postmodification`,
+    `İleri İsim Öbekleri ve Son Eklemeler`,
+    `Akademik ve mesleki metinlerde isim öbekleri oldukça yoğunlaşır; ana isimden sonra gelen yapılar bilgiyi sıkıştırır.`,
+    `determiner + modifier + head + postmodifier | noun + of + noun | noun + participle phrase`,
+    [
+      `İsim öbeğinin çekirdeği head noun'dur; önünde sıfat veya başka isim, arkasında edat öbeği veya participle gelir.`,
+      `Postmodifier olarak "the results published last week", "students interested in the topic" gibi participle yapıları kullanılır.`,
+      `Art arda "of" öbekleri yerine zinciri kırarak okunabilirlik korunur: the director of the institute in Rome.`,
+      `Appositive yapı, aynı öğeyi başka bir isim öbeğiyle yeniden adlandırır: our flagship product, a lightweight laptop.`,
+    ],
+    [
+      [`The report published last week changed the debate.`, `Geçen hafta yayımlanan rapor tartışmayı değiştirdi.`, `published last week`, `Geçmiş participle son ekleme olarak işlev görür.`],
+      [`Students interested in the programme should apply online.`, `Programla ilgilenen öğrenciler çevrimiçi başvurmalı.`, `interested in the programme`, `Sıfat öbeği isimden sonra gelir.`],
+      [`Our flagship product, a lightweight laptop, sold well.`, `Amiral gemisi ürünümüz olan hafif bir dizüstü iyi sattı.`, `a lightweight laptop`, `Appositive yeniden adlandırma yapar.`],
+    ],
+    [
+      [`The results of the research of the team of the institute were clear.`, `The institute team's research results were clear.`, `Art arda of öbekleri okunabilirliği düşürür; iyelik veya daha sade yapı tercih edilir.`],
+      [`The report publishing last week was useful.`, `The report published last week was useful.`, `Pasif anlamda geçmiş participle gerekir.`],
+      [`Students interesting in the topic attended.`, `Students interested in the topic attended.`, `Durumu bildiren participle "interested"tır.`],
+    ],
+    [`research`, `report`, `result`, `program`, `product`],
+    [
+      [`The study ___ in 2024 is still cited.`, [`publishing`, `published`, `publishes`, `to publish`], 1, `Pasif son ekleme için geçmiş participle gerekir.`],
+      [`The director ___ the institute announced the change.`, [`of`, `in`, `at`, `by`], 0, `Kurum bağlantısı "of" ile kurulur.`],
+    ],
+    `Yoğun isim öbeklerini çözümleyip kendi yazınında sade biçimde kurabilir.`,
+    `Parse and produce dense noun phrases in academic prose.`,
+    `Karmaşık bilgiyi isim öbeklerinde düzenleme.`,
+    `Compress information into clear postmodified noun phrases.`,
+  ]),
+
+  g([
+    `gram-ellipsis-c1`, `complexStructures`, `C1`,
+    `Ellipsis & Substitution in Connected Discourse`,
+    `Bağlamlı Anlatımda Atlama ve Yerine Koyma`,
+    `Tekrar eden bilgi atlanır veya do, so, one gibi sözcüklerle yerine konur. Bu, akıcı ve doğal bir anlatımın parçasıdır.`,
+    `do/does/did + so | one/ones | if so / if not | auxiliary-only clauses`,
+    [
+      `Tekrarlanan fiil öbeği yardımcı fiille kısaltılır: I didn't call, but Alex did.`,
+      `Sayılabilir isim tekrarı "one/ones" ile yerine konur: Take this pen; I'll use the other one.`,
+      `So ve not, önceki cümleyi gösterir: If so, we can start; if not, we'll wait.`,
+      `Atlama yalnızca anlam geri kazanılabilir olduğunda güvenlidir; belirsizlik varsa tekrar edilmelidir.`,
+    ],
+    [
+      [`I didn't attend the workshop, but my colleague did.`, `Atölyeye katılmadım ama meslektaşım katıldı.`, `did`, `Tekrar edilen fiil yardımcı fiille kısaltılır.`],
+      [`These laptops are older; take the new ones.`, `Bu dizüstüler daha eski; yenilerini al.`, `ones`, `Çoğul sayılabilir isim "ones" ile yerine konur.`],
+      [`Are you ready? If so, let's begin.`, `Hazır mısın? Öyleyse başlayalım.`, `If so`, `Önceki olumlu cümleyi gösterir.`],
+    ],
+    [
+      [`I didn't go and he didn't too.`, `I didn't go and neither did he.`, `Olumsuz ortaklık "neither did he" ile kurulur.`],
+      [`I bought the blue pens and the red one.`, `I bought the blue pens and the red ones.`, `Çoğul sayılabilir isimlerin yerine "ones" kullanılır.`],
+      [`She said she would help, and so she is.`, `She said she would help, and so she did.`, `Yardımcı fiil önceki fiile uymalıdır: would → did.`],
+    ],
+    [`work`, `people`, `problem`, `time`, `result`],
+    [
+      [`I didn't finish, but Alex ___.`, [`did`, `does`, `was`, `finished it`], 0, `Geçmişteki fiil "did" ile yerine konur.`],
+      [`This file is large; use the smaller ___.`, [`one`, `ones`, `it`, `that`], 0, `Tekil sayılabilir isim "one" ile yerine konur.`],
+    ],
+    `Tekrarı azaltarak konuşma ve yazını daha akıcı hale getirebilir.`,
+    `Avoid repetition with ellipsis and substitution.`,
+    `Anlatımda ekonomik ve doğal bağ kurma.`,
+    `Link ideas without repeating whole clauses.`,
+  ]),
+
+  g([
+    `gram-stance-c1`, `adjectivesAdverbs`, `C1`,
+    `Stance Adverbials & Evidential Hedging`,
+    `Tutum Zarfları ve Kaynak Belirten Çekimserlik`,
+    `İleri seviyede bilginin kaynağını ve kesinlik derecesini göstermek gerekir. Bu, hem akademik hem de mesleki anlatımın parçasıdır.`,
+    `reportedly/allegedly/apparently | it is widely believed that ... | tend to / appear to / arguably`,
+    [
+      `Reportedly, allegedly, apparently gibi zarflar bilginin doğrudan doğrulanmadığını gösterir.`,
+      `It is said/reported/believed that ... yapısı kaynağı belirsiz bırakarak iddiayı aktarır.`,
+      `Seem, appear, tend, suggest gibi fiiller iddiayı yumuşatır; "proves that" çok güçlü bir iddiadır.`,
+      `Arguably, arguably speaking, in many respects gibi ifadeler değerlendirmeyi sınırlar ve tartışmaya açık bırakır.`,
+    ],
+    [
+      [`The policy was reportedly introduced without consultation.`, `Politikanın danışma olmaksızın getirildiği bildirildi.`, `reportedly`, `Bilgi ikinci kaynağa dayandırılır.`],
+      [`The findings appear to support the earlier model.`, `Bulgular önceki modeli destekliyor gibi görünüyor.`, `appear to support`, `Güçlü olmayan ama makul bir iddia.`],
+      [`It is widely believed that the measure will fail.`, `Önlemin başarısız olacağına genişçe inanılıyor.`, `It is widely believed`, `Kaynak belirsiz, iddia aktarılmış.`],
+    ],
+    [
+      [`The study prove that the theory is right.`, `The study suggests that the theory may be right.`, `Aşırı kesin iddia yerine kaynak ve olasılık belirtilmelidir.`],
+      [`Alleged, the minister resigned.`, `Allegedly, the minister resigned.`, `Cümle tutumu "-ly" zarfıyla verilir.`],
+      [`It is said that the company will merged.`, `It is said that the company will merge.`, `will sonrası yalın fiil gelir.`],
+    ],
+    [`research`, `result`, `report`, `evidence`, `problem`],
+    [
+      [`The data ___ to support the hypothesis.`, [`appears`, `is appearing`, `appear`, `appeared to be`], 0, `Özne "data" burada tekil olarak ele alınır; "appears to" çekimserlik katar.`],
+      [`___, the decision was made too quickly.`, [`Argue`, `Arguably`, `Argument`, `Argued`], 1, `Tutum zarfı "-ly" ile oluşur.`],
+    ],
+    `İddiaların kaynağını ve kesinliğini dilbilgisel olarak işaretleyebilir.`,
+    `Hedge claims and attribute evidence in advanced discourse.`,
+    `Bilgi kaynağını ve güvenilirliği belirtme.`,
+    `Express cautious, evidence-aware positions.`,
+  ]),
+
+  g([
+    `gram-concession-c1`, `conditionals`, `C1`,
+    `Condensed Concession, Purpose & Result`,
+    `Yoğunlaştırılmış Ödünleşme, Amaç ve Sonuç`,
+    `İleri anlatımda zıtlık, amaç ve sonuç ilişkileri tek bir yapıda sıkıştırılır; bu, akıcılığı ve yoğunluğu artırır.`,
+    `while/although + clause | despite + noun/V-ing | so that / in order that | such ... that`,
+    [
+      `Although/while zıtlığı, despite/in spite of ise isim öbeğiyle aynı işlevi görür: Despite the cost, we continued.`,
+      `So that ve in order that amaç bildirir; olumsuz amaç "so that ... doesn't / for fear that ..." ile verilir.`,
+      `Such + noun phrase + that ve so + adjective/adverb + that sonuç bildirir.`,
+      `Given that, granted that, seeing that gibi bağlaçlar ön kabulü gösterir ve gerekçe sunar.`,
+    ],
+    [
+      [`While the plan is ambitious, the budget is realistic.`, `Plan iddialı olsa da bütçe gerçekçi.`, `While`, `Ödünleşme yapısı cümle başında kullanılır.`],
+      [`Despite the delay, the team finished on time.`, `Gecikmeye rağmen ekip zamanında bitirdi.`, `Despite the delay`, `Despite sonrası isim öbeği gelir.`],
+      [`The design was so complex that users gave up.`, `Tasarım o kadar karmaşıktı ki kullanıcılar vazgeçti.`, `so complex that`, `Sonuç yapısı "so + sıfat + that".`],
+    ],
+    [
+      [`Despite of the rain, we went out.`, `Despite the rain, we went out.`, `Despite sonrası "of" gelmez; "in spite of" kullanılabilir.`],
+      [`Although the cost, we continued.`, `Despite the cost, we continued.`, `Although sonrası cümle, despite sonrası isim öbeği ister.`],
+      [`It was such difficult that we stopped.`, `It was so difficult that we stopped.`, `Sıfat sonrası "so", isim öbeği sonrası "such" kullanılır.`],
+    ],
+    [`problem`, `time`, `work`, `result`, `money`],
+    [
+      [`___ the cost, the team continued.`, [`Although`, `Despite`, `Though`, `Even`], 1, `İsim öbeği sonrası "despite" gerekir.`],
+      [`The task was ___ difficult ___ we needed help.`, [`such / that`, `so / that`, `so / as`, `such / as`], 1, `Sıfatla "so ... that" kurulur.`],
+    ],
+    `Zıtlık, amaç ve sonuç ilişkilerini yoğun ve doğru yapılarla kurabilir.`,
+    `Compress contrast, purpose and result in advanced clauses.`,
+    `Karmaşık mantıksal ilişkileri tek cümlede ifade etme.`,
+    `Express concession and consequence with precise connectors.`,
+  ]),
+
+  g([
+    `gram-comparatives-c1`, `adjectivesAdverbs`, `C1`,
+    `Complex Comparatives & Correlative Patterns`,
+    `Karmaşık Karşılaştırma ve Bağıntı Kalıpları`,
+    `İki öğeyi aynı anda karşılaştırmak veya orantısal bir ilişki kurmak için bağıntısal yapılar kullanılır. Bunlar ileri anlatımda sık görülür.`,
+    `the + comparative, the + comparative | as + adj + as | no sooner ... than | rather/too/enough`,
+    [
+      `The more ..., the more ... yapısı iki değişkenin birlikte arttığını gösterir: The more you read, the easier it gets.`,
+      `As ... as eşitlik, not as/so ... as fark bildirir; karşılaştırmada paralel yapı korunmalıdır.`,
+      `No sooner ... than ve hardly/scarcely ... when yapıları çoğunlukla ters çevirme (inversion) ile kullanılır.`,
+      `Too + adjective + to V ve adjective + enough + to V, sonuç ve yeterlilik bildirir.`,
+    ],
+    [
+      [`The more I practise, the more confident I feel.`, `Ne kadar çok çalışırsam, o kadar kendinden emin hissediyorum.`, `The more / the more`, `Orantısal artış bağıntısal yapıyla verilir.`],
+      [`This route is not as slow as the old one.`, `Bu rota eskisi kadar yavaş değil.`, `not as slow as`, `Eşitlik karşılaştırmasının olumsuzu.`],
+      [`No sooner had we left than it started to rain.`, `Ayrılmamızla yağmur başladı.`, `No sooner had`, `Olumsuz zarf cümle başına gelince ters çevirme gerekir.`],
+    ],
+    [
+      [`The more you will read, the more you will know.`, `The more you read, the more you know.`, `Bağıntısal yapıda ek yardımcı fiil kullanılmaz.`],
+      [`This is more better than that.`, `This is better than that.`, `Better zaten karşılaştırmalıdır; "more" eklenmez.`],
+      [`He is too young driving.`, `He is too young to drive.`, `Too sonrası "to + yalın fiil" gelir.`],
+    ],
+    [`time`, `work`, `problem`, `result`, `language`],
+    [
+      [`___ you wait, ___ you'll learn.`, [`The longer / the more`, `Longer / more`, `The long / the much`, `As long / as much`], 0, `Orantısal yapı "the + karşılaştırma, the + karşılaştırma".`],
+      [`No sooner ___ than the phone rang.`, [`we had left`, `had we left`, `we left`, `did we leave`], 1, `No sooner cümle başında ters çevirme ister.`],
+    ],
+    `Orantısal ve eşitlik karşılaştırmalarını doğru yapılarla kurabilir.`,
+    `Build correlative comparisons and balanced structures.`,
+    `İki değişken arasındaki ilişkiyi net biçimde anlatma.`,
+    `Express proportional and equality relations precisely.`,
+  ]),
+
+  g([
+    `gram-reducedrel-c1`, `complexStructures`, `C1`,
+    `Reduced Relative Clauses & Participle Postmodifiers`,
+    `Kısaltılmış İlişkili Cümleler ve Participle Eklemeleri`,
+    `Who/which + be yapısı kaldırılarak isim öbekleri daha sıkıştırılır. Bu yapı özellikle akademik yazıda yoğun kullanılır.`,
+    `noun + V-ing | noun + V3 | with + noun + participle | noun + to V`,
+    [
+      `The students who were sitting outside → The students sitting outside; ilişkili cümle participle'e indirgenir.`,
+      `Pasif anlamda geçmiş participle kullanılır: The book which was written in 2010 → The book written in 2010.`,
+      `With + isim + participle, eşzamanlı bir durumu ekler: With the team working late, the deadline was met.`,
+      `Kısaltma yalnızca anlam açıksa yapılır; zaman veya modal anlamı kaybolacaksa tam cümle korunur.`,
+    ],
+    [
+      [`The people waiting outside are from the research team.`, `Dışarıda bekleyen insanlar araştırma ekibinden.`, `waiting outside`, `Who were waiting kısaltılmış.`],
+      [`The data collected in 2023 is still relevant.`, `2023'te toplanan veri hâlâ geçerli.`, `collected in 2023`, `Pasif ilişkili cümle participle'e indirgenmiş.`],
+      [`With the deadline approaching, we hired two more people.`, `Teslim tarihi yaklaşırken iki kişi daha işe aldık.`, `With ... approaching`, `with yapısı bağlam durumu ekler.`],
+    ],
+    [
+      [`The man which was standing there left.`, `The man standing there left.`, `Kısaltmada "which/that" kaldırılır; participle kullanılır.`],
+      [`The book writing in 2010 is famous.`, `The book written in 2010 is famous.`, `Pasif anlam için geçmiş participle gerekir.`],
+      [`With the team worked late, we finished.`, `With the team working late, we finished.`, `Etken süreç için "-ing" participle gerekir.`],
+    ],
+    [`research`, `data`, `people`, `time`, `result`],
+    [
+      [`The results ___ last year are still used.`, [`publishing`, `published`, `publish`, `to publish`], 1, `Pasif anlamda geçmiş participle kullanılır.`],
+      [`The students ___ outside are waiting for you.`, [`stood`, `standing`, `stand`, `to stand`], 1, `Şu anki durum için "-ing" participle gerekir.`],
+    ],
+    `İlişkili cümleleri kısaltarak anlatımı yoğunlaştırabilir ve anlamı koruyabilir.`,
+    `Reduce relative clauses without losing meaning.`,
+    `Bilgiyi sıkıştırmadan akıcı anlatım kurma.`,
+    `Use participle postmodifiers in concise academic prose.`,
+  ]),
+];

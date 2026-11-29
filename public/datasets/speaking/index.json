@@ -49,6 +49,16 @@
       "id": "fluencyPronunciation",
       "name": "Fluency & Pronunciation",
       "nameTr": "C1–C2 Akıcılık & Telaffuz"
+    },
+    {
+      "id": "interactionStrategies",
+      "name": "Interaction Strategies",
+      "nameTr": "Etkileşim Stratejileri"
+    },
+    {
+      "id": "mediation",
+      "name": "Mediation & Summarising",
+      "nameTr": "Aracılık ve Özetleme"
     }
   ]
 }

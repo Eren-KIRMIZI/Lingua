@@ -475,6 +475,102 @@
       "learningObjectiveEn": "Check in at a hotel and state your reservation and room preference.",
       "communicativeFunctionTr": "Konaklama işlemlerini başlatma.",
       "communicativeFunctionEn": "Handle a simple hotel check-in."
+    },
+    {
+      "id": "spk-describe-a1",
+      "category": "introductions",
+      "level": "A1",
+      "title": "Describing Where You Live & People You Know",
+      "titleTr": "Yaşadığın Yeri ve Tanıdıklarını Anlatma",
+      "contextTr": "Kısa ve basit cümlelerle evini, mahalleni ve yakınındaki insanları tarif etme; CEFR A1 konuşma üretiminin temel işlevi.",
+      "keyPhrases": [
+        {
+          "en": "I live in a small apartment near the station.",
+          "tr": "İstasyonun yakınında küçük bir dairede yaşıyorum.",
+          "phonetic": "/aɪ lɪv ɪn ə smɔːl əˈpɑːtmənt nɪər ðə ˈsteɪʃən/",
+          "register": "daily",
+          "tipTr": "null"
+        },
+        {
+          "en": "My sister works at a hospital.",
+          "tr": "Kız kardeşim bir hastanede çalışıyor.",
+          "phonetic": "/maɪ ˈsɪstər wɜːks æt ə ˈhɒspɪtəl/",
+          "register": "daily",
+          "tipTr": "null"
+        },
+        {
+          "en": "There is a park opposite my building.",
+          "tr": "Binamın karşısında bir park var.",
+          "phonetic": "/ðer ɪz ə pɑːk ˈɒpəzɪt maɪ ˈbɪldɪŋ/",
+          "register": "daily",
+          "tipTr": "There is ile tekil, there are ile çoğul kullanılır."
+        },
+        {
+          "en": "It's quiet, but it's a bit far from work.",
+          "tr": "Sessiz ama işe biraz uzak.",
+          "phonetic": "/ɪts ˈkwaɪət bʌt ɪts ə bɪt fɑː frɒm wɜːk/",
+          "register": "daily",
+          "tipTr": "But ile zıtlık eklemek konuşmayı doğallaştırır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Where do you live? Is it far from here?",
+          "tr": "Nerede yaşıyorsun? Buradan uzak mı?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "I live near the central station. It takes me twenty minutes to get here.",
+          "tr": "Merkez istasyonun yakınında yaşıyorum. Buraya gelmem yirmi dakika sürüyor.",
+          "noteTr": "near ile mesafe, takes ile süre verilir."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "Who lives with you?",
+          "tr": "Seninle kim yaşıyor?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "My brother and I live with our mother. Our flat is small but bright.",
+          "tr": "Kardeşim ve ben annemizle yaşıyoruz. Dairemiz küçük ama aydınlık.",
+          "noteTr": "Kısa sıfatlarla tanıtım yapılır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Sentence stress on content words",
+        "ipa": "/ˈsteɪʃən · ˈhɒspɪtəl · ˈpɑːk/",
+        "tipTr": "Yer ve kişi adlarına vurgu yap; artikel ve edatları hızlı geç.",
+        "words": [
+          "station",
+          "hospital",
+          "park",
+          "apartment",
+          "brother"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yaşadığın yeri ve oradaki bir özelliği iki cümleyle anlat.",
+          "sampleAnswerEn": "I live in a quiet neighbourhood near the park. It's small, but I like it.",
+          "sampleAnswerTr": "Sessiz bir mahallede, parkın yakınında yaşıyorum. Küçük ama seviyorum."
+        },
+        {
+          "promptTr": "Ailenizden birini tanıt: nerede çalışıyor veya ne yapıyor?",
+          "sampleAnswerEn": "My sister is a nurse. She works at the hospital near my home.",
+          "sampleAnswerTr": "Kız kardeşim hemşire. Evimin yakınındaki hastanede çalışıyor."
+        }
+      ],
+      "learningObjectiveTr": "Yaşadığın yeri ve tanıdıklarını basit cümlelerle tanıtabilir.",
+      "learningObjectiveEn": "Describe your home and people you know in simple sentences.",
+      "communicativeFunctionTr": "Kendin ve yakın çevren hakkında kısa konuşma yapma.",
+      "communicativeFunctionEn": "Give a short personal description at A1 level."
     }
   ]
 }

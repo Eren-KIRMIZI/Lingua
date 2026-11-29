@@ -381,6 +381,301 @@
       "learningObjectiveEn": "Protect scope in high-stakes negotiation and escalate issues professionally.",
       "communicativeFunctionTr": "Kapsam koruma ve eskalasyon.",
       "communicativeFunctionEn": "Hold your position and escalate when needed."
+    },
+    {
+      "id": "spk-synthesis-c1",
+      "category": "mediation",
+      "level": "C1",
+      "title": "Synthesising Viewpoints & Building on Contributions",
+      "titleTr": "Farklı Görüşleri Birleştirme ve Sözü Geliştirme",
+      "contextTr": "Birden fazla konuşmacının katkısını bir araya getirip tartışmayı ileri taşımak; C1 etkileşim ve mediasyonun birleştiği nokta.",
+      "keyPhrases": [
+        {
+          "en": "Building on what Alex said, there's a second constraint.",
+          "tr": "Alex'in söylediğinin üzerine, ikinci bir kısıt var.",
+          "phonetic": "/ˈbɪldɪŋ ɒn wɒt ˈæleks sed ðerz ə ˈsekənd kənˈstreɪnt/",
+          "register": "daily",
+          "tipTr": "Önceki katkıya açıkça dayanır."
+        },
+        {
+          "en": "To bring the threads together, both risks point to timing.",
+          "tr": "Bağları bir araya getirmek gerekirse, iki risk de zamanlamaya işaret ediyor.",
+          "phonetic": "/tuː brɪŋ ðə θriːdz təˈɡeðə bəʊθ rɪsks pɔɪnt tuː ˈtaɪmɪŋ/",
+          "register": "formal",
+          "tipTr": "Dağınık fikirleri tek sonuçta birleştirir."
+        },
+        {
+          "en": "I see it slightly differently.",
+          "tr": "Ben biraz farklı görüyorum.",
+          "phonetic": "/aɪ siː ɪt ˈslaɪtli ˈdɪfrəntli/",
+          "register": "daily",
+          "tipTr": "Nazık muhalefet bildirir."
+        },
+        {
+          "en": "That connects with the point Mina made earlier.",
+          "tr": "Bu, Mina'nın önceki noktasıyla bağlantılı.",
+          "phonetic": "/ðæt kəˈnekts wɪð ðə pɔɪnt ˈmiːnə meɪd ˈɜːliər/",
+          "register": "daily",
+          "tipTr": "Katılımcılar arasında köprü kurar."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "The budget is the biggest risk in my view.",
+          "tr": "Bence bütçe en büyük risk.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "Mina",
+          "role": "partner",
+          "en": "I'd say the timeline is more urgent.",
+          "tr": "Zaman çizelgesinin daha acil olduğunu söylerim.",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Building on what you both said, the real issue is timing because it affects the budget too.",
+          "tr": "İkinizin söylediğinden yola çıkarak asıl sorun zamanlama; çünkü bütçeyi de etkiliyor.",
+          "noteTr": "İki görüşü tek bir çerçevede birleştirir."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "So we should renegotiate the deadline?",
+          "tr": "Yani teslim tarihini yeniden müzakere etmeliyiz?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "To bring the threads together: yes, but with a smaller scope. I see it slightly differently on cost.",
+          "tr": "Bağları toparlamak gerekirse: evet, ama daha küçük kapsamla. Maliyette biraz farklı görüyorum.",
+          "noteTr": "Sonuç + farklılık bildirimi."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Synthesis intonation",
+        "ipa": "/tuː brɪŋ ðə θriːdz təˈɡeðə/",
+        "tipTr": "Birleştirme cümlesinde ton düşer; yeni katkıda hafifçe yükselir.",
+        "words": [
+          "threads",
+          "constraint",
+          "timeline",
+          "budget",
+          "scope"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "İki farklı görüşü tek bir noktada birleştir.",
+          "sampleAnswerEn": "Building on both views, the main risk is the schedule.",
+          "sampleAnswerTr": "İki görüşü de dikkate alınca ana risk takvim."
+        },
+        {
+          "promptTr": "Daha önce söylenen bir noktaya nazikçe katılma.",
+          "sampleAnswerEn": "That connects with the concern Mina raised earlier.",
+          "sampleAnswerTr": "Bu, Mina'nın daha önce gündeme getirdiği kaygıyla bağlantılı."
+        }
+      ],
+      "learningObjectiveTr": "Birden fazla görüşü sentezleyip tartışmayı yeni bir noktaya taşıyabilir.",
+      "learningObjectiveEn": "Synthesise several contributions in a discussion.",
+      "communicativeFunctionTr": "Çok sesli tartışmayı yönetme.",
+      "communicativeFunctionEn": "Integrate others' ideas into a coherent position."
+    },
+    {
+      "id": "spk-prosody-c1",
+      "category": "fluencyPronunciation",
+      "level": "C1",
+      "title": "Prosody for Nuance: Stress, Intonation & Implicature",
+      "titleTr": "İncelik İçin Prozodi: Vurgu, Tonlama ve İma",
+      "contextTr": "Aynı cümlede vurgunun yerini değiştirerek anlamı inceltmek; CEFR fonolojik kontrol ölçeğinin C1 düzeyindeki hedefi.",
+      "keyPhrases": [
+        {
+          "en": "I never said she took the money.",
+          "tr": "Parayı aldığını hiç söylemedim.",
+          "phonetic": "/aɪ ˈnevər sed ʃiː tʊk ðə ˈmʌni/",
+          "register": "daily",
+          "tipTr": "Vurgu değişince ima değişir."
+        },
+        {
+          "en": "I never said she took the money.",
+          "tr": "Ben değil, başkası söyledi anlamı.",
+          "phonetic": "/aɪ ˈnevər sed ʃiː tʊk ðə ˈmʌni/",
+          "register": "daily",
+          "tipTr": "I'ye vurgu, \"ben söylemedim\" anlamı verir."
+        },
+        {
+          "en": "I never said she took the money.",
+          "tr": "Onun aldığını söylemedim, başkasının olduğunu söyledim.",
+          "phonetic": "/aɪ ˈnevər sed ʃiː tʊk ðə ˈmʌni/",
+          "register": "daily",
+          "tipTr": "She'ye vurgu özneyi değiştirir."
+        },
+        {
+          "en": "I never said she took it — I said she borrowed it.",
+          "tr": "Almadığını söyledim — ödünç aldığını söyledim.",
+          "phonetic": "/aɪ ˈnevər sed ʃiː tʊk ɪt aɪ sed ʃiː ˈbɒrəʊd ɪt/",
+          "register": "daily",
+          "tipTr": "Zıtlık vurgusu anlamı düzeltir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "You said she stole the money!",
+          "tr": "Onun parayı çaldığını söyledin!",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "No — I never said she TOOK it. I said she borrowed it.",
+          "tr": "Hayır — onun ALDIĞINI söylemedim. Ödünç aldığını söyledim.",
+          "noteTr": "TOOK vurgusu yanlış anlamayı düzeltir."
+        },
+        {
+          "speaker": "Alex",
+          "role": "partner",
+          "en": "So who told you?",
+          "tr": "Peki sana kim söyledi?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Mina did. I never SAID it myself.",
+          "tr": "Mina. Bunu ben kendim SÖYLEMEDİM.",
+          "noteTr": "SAID vurgusu kaynağı ayırır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Contrastive sentence stress",
+        "ipa": "/aɪ ˈnevər sed ʃiː tʊk ðə ˈmʌni/",
+        "tipTr": "Aynı cümleyi dört farklı sözcüğe vurgu yaparak söyle; anlamın nasıl değiştiğini duy.",
+        "words": [
+          "never",
+          "said",
+          "took",
+          "money",
+          "borrowed"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Aynı cümleyi iki farklı vurguyla söyle ve anlam farkını açıkla.",
+          "sampleAnswerEn": "I never promised YOU. / I never PROMISED.",
+          "sampleAnswerTr": "Sana söz vermedim. / Söz vermedim."
+        },
+        {
+          "promptTr": "Bir yanlış anlamayı vurguyla düzelt.",
+          "sampleAnswerEn": "I said they REQUESTED it, not demanded it.",
+          "sampleAnswerTr": "Bunu talep etmediler, rica ettiler dedim."
+        }
+      ],
+      "learningObjectiveTr": "Vurgu ve tonlamayla ima inceliklerini ifade edebilir.",
+      "learningObjectiveEn": "Use prosody to signal finer shades of meaning.",
+      "communicativeFunctionTr": "Söylenmeyen anlamı sesle taşıma.",
+      "communicativeFunctionEn": "Control stress and intonation for precise intent."
+    },
+    {
+      "id": "spk-online-c1",
+      "category": "interactionStrategies",
+      "level": "C1",
+      "title": "Turn Management in Remote & Online Meetings",
+      "titleTr": "Uzaktan Toplantılarda Söz Yönetimi",
+      "contextTr": "Gecikme, bağlantı sorunu ve yazı kanalı nedeniyle oluşan kopmaları onarmak; CEFR Companion Volume'ın çevrimiçi etkileşim ölçeğiyle uyumlu bir beceri.",
+      "keyPhrases": [
+        {
+          "en": "Sorry, you're breaking up. Could you repeat the last part?",
+          "tr": "Özur dilerim, sesin kesiliyor. Son kısmı tekrar eder misin?",
+          "phonetic": "/ˈsɒri juːə ˈbreɪkɪŋ ʌp kʊd juː riˈpiːt ðə lɑːst pɑːt/",
+          "register": "daily",
+          "tipTr": "Teknik kopmayı suçlamadan bildirir."
+        },
+        {
+          "en": "Can you put that in the chat?",
+          "tr": "Bunu sohbete yazabilir misin?",
+          "phonetic": "/kæn juː pʊt ðæt ɪn ðə tʃæt/",
+          "register": "daily",
+          "tipTr": "Sözlü bilgiyi yazılı kanala taşır."
+        },
+        {
+          "en": "I think we have a hand raised — go ahead, Mina.",
+          "tr": "Kaldırılmış bir el var gibi — buyur Mina.",
+          "phonetic": "/aɪ θɪŋk wiː həv ə hænd reɪzd ɡəʊ əˈhed ˈmiːnə/",
+          "register": "daily",
+          "tipTr": "Görsel sıra sinyalini söze çevirir."
+        },
+        {
+          "en": "Just to check, we agreed on Friday, right?",
+          "tr": "Kontrol etmek için, cuma konusunda anlaştık, değil mi?",
+          "phonetic": "/dʒʌst tuː tʃek wiː əˈɡriːd ɒn ˈfraɪdeɪ raɪt/",
+          "register": "daily",
+          "tipTr": "Yazılı kanaldaki kararı teyit eder."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "Mina",
+          "role": "partner",
+          "en": "I think the deadline should be—",
+          "tr": "Teslim tarihi şu olmalı—",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Sorry, you're breaking up. Could you repeat the last part?",
+          "tr": "Özür dilerim, sesin kesiliyor. Son kısmı tekrar eder misin?",
+          "noteTr": "Kopmayı nazikçe onarır."
+        },
+        {
+          "speaker": "Mina",
+          "role": "partner",
+          "en": "Friday. Can you put that in the chat?",
+          "tr": "Cuma. Bunu sohbete yazabilir misin?",
+          "noteTr": "null"
+        },
+        {
+          "speaker": "You",
+          "role": "self",
+          "en": "Done. Just to check, we agreed on Friday, right?",
+          "tr": "Yazdım. Kontrol etmek için, cuma diye anlaştık, değil mi?",
+          "noteTr": "Yazı kanalıyla sözü birleştirir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Online turn-taking rhythm",
+        "ipa": "/ˈbreɪkɪŋ ʌp · ɡəʊ əˈhed/",
+        "tipTr": "Teknik onarım kısa ve sakin söylenir; sıra devri net vurgulanır.",
+        "words": [
+          "chat",
+          "Friday",
+          "repeat",
+          "raised",
+          "agreed"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bağlantı kesildiğinde konuşmacıyı nazikçe durdur.",
+          "sampleAnswerEn": "Sorry, you're breaking up. Could you say that once more?",
+          "sampleAnswerTr": "Özür dilerim, sesin kesiliyor. Bunu bir kez daha söyler misin?"
+        },
+        {
+          "promptTr": "Kararı yazılı kanala taşı ve teyit et.",
+          "sampleAnswerEn": "I'll put the date in the chat. Just to check: Friday?",
+          "sampleAnswerTr": "Tarihi sohbete yazacağım. Kontrol: cuma, değil mi?"
+        }
+      ],
+      "learningObjectiveTr": "Çevrimiçi toplantılarda sıra ve anlayışı teknik kopmalara rağmen koruyabilir.",
+      "learningObjectiveEn": "Manage turns and repair breakdowns in online interaction.",
+      "communicativeFunctionTr": "Dijital ortamda etkili iletişim kurma.",
+      "communicativeFunctionEn": "Handle overlap, latency and chat in remote meetings."
     }
   ]
 }

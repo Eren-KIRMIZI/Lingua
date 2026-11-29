@@ -239,7 +239,9 @@ export type SpeakingCategory =
   | 'workInterviews'
   | 'meetingsDebate'
   | 'techEngineering'
-  | 'fluencyPronunciation';
+  | 'fluencyPronunciation'
+  | 'interactionStrategies'
+  | 'mediation';
 
 export interface SpeakingPhrase {
   en: string;

@@ -662,6 +662,176 @@
       "learningObjectiveEn": "Ask everyday questions with Wh-words and give simple instructions.",
       "communicativeFunctionTr": "Bilgi sorma ve kısaca yönlendirme.",
       "communicativeFunctionEn": "Ask for information and give short directions."
+    },
+    {
+      "id": "gram-havegot-a1",
+      "category": "verbsAuxiliaries",
+      "level": "A1",
+      "title": "Have Got, Demonstratives & Possessive 's",
+      "titleTr": "Have Got, İşaret Zamirleri ve İyelik Eki",
+      "summaryTr": "Türkçede \"var\" tek bir sözcükle anlatılır; İngilizcede hem have got hem de have kullanılır. Aynı şekilde işaret zamirleri yakınlığa göre dört biçime ayrılır.",
+      "formula": "I/you/we/they have got ... | he/she/it has got ... | this/that/these/those | noun + 's",
+      "rulesTr": [
+        "Have got, sahip olma ve varlık anlatımında have ile aynı anlamı taşır; günlük konuşmada daha yaygındır: I've got a phone.",
+        "Olumsuzda haven't got / hasn't got, soruda Have you got ...? / Has she got ...? kullanılır; \"Do you have got?\" denmez.",
+        "This/these konuşana yakın, that/those uzaktaki şeyleri gösterir; çoğulde these/those ve fiil are olur.",
+        "İyelik, isimden sonra 's ile kurulur: Alex's book. Çoğul isimde sadece kesme işareti konur: the students' books."
+      ],
+      "examples": [
+        {
+          "en": "I've got a new phone, but my brother has got an old one.",
+          "tr": "Yeni bir telefonum var ama kardeşimin eski bir telefonu var.",
+          "highlight": "I've got / has got",
+          "explanationTr": "Birinci kişi have got, üçüncü tekil şahıs has got alır."
+        },
+        {
+          "en": "These are my books and those are Alex's.",
+          "tr": "Bunlar benim kitaplarım, şunlar Alex'in.",
+          "highlight": "These / those / Alex's",
+          "explanationTr": "Yakın çoğul these, uzak çoğul those; iyelikte isme 's eklenir."
+        },
+        {
+          "en": "Have you got an umbrella? It's raining.",
+          "tr": "Şemsiyen var mı? Yağmur yağıyor.",
+          "highlight": "Have you got",
+          "explanationTr": "Soru have ile kurulur; \"Have got you?\" yanlıştır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have got a bike.",
+          "right": "I have got a bike. → I've got a bike.",
+          "whyTr": "Kısa biçim günlük konuşmada standarttır; uzun biçim yazılışta da doğrudur ama konuşmada yapay kaçar."
+        },
+        {
+          "wrong": "This are my friends.",
+          "right": "These are my friends.",
+          "whyTr": "Çoğul işaret zamiri these'dir ve fiil are ile uyum sağlar."
+        },
+        {
+          "wrong": "The book of Alex is on the table.",
+          "right": "Alex's book is on the table.",
+          "whyTr": "Kişi sahipliği Türkçedeki gibi \"of\" ile değil, 's ile anlatılır."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "phone",
+        "book"
+      ],
+      "quiz": [
+        {
+          "prompt": "She ___ a laptop and a phone.",
+          "options": [
+            "have got",
+            "has got",
+            "have goted",
+            "is got"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Üçüncü tekil şahıs \"has got\" kullanır."
+        },
+        {
+          "prompt": "___ are my keys; ___ are yours over there.",
+          "options": [
+            "This / that",
+            "These / those",
+            "That / these",
+            "These / this"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Yakın çoğul these, uzak çoğul those olur."
+        }
+      ],
+      "learningObjectiveTr": "Yakın/uzak işaret zamirleri ve have got ile eşyalarını tanıtabilir.",
+      "learningObjectiveEn": "Introduce possessions and distinguish near/far objects using have got and demonstratives.",
+      "communicativeFunctionTr": "Eşya ve kişi sahipliğini günlük dille ifade etme.",
+      "communicativeFunctionEn": "Identify and talk about possessions and nearby people."
+    },
+    {
+      "id": "gram-frequency-a1",
+      "category": "adjectivesAdverbs",
+      "level": "A1",
+      "title": "Adverbs of Frequency & Basic Word Order",
+      "titleTr": "Sıklık Zarfları ve Temel Cümle Düzeni",
+      "summaryTr": "Ne sıklıkla bir şey yaptığını anlatmak için always, usually, often, sometimes, never gibi sözcükler kullanılır; bunların yeri cümlenin öğesine göre değişir.",
+      "formula": "S + frequency adverb + V | S + be + frequency adverb | How often + do/does + S + V?",
+      "rulesTr": [
+        "Sıklık zarfı, be fiili dışındaki fiilden önce gelir: I usually walk to work.",
+        "be, have veya yardımcı fiilden sonra gelir: She is always late; I have never tried it.",
+        "Never ve hardly ever olumsuz anlam taşır; aynı cümlede \"not\" ile birlikte kullanılmaz.",
+        "Soru How often ...? ile sorulur; cevapta \"once a week\", \"every day\" gibi süre ifadeleri gelir."
+      ],
+      "examples": [
+        {
+          "en": "I usually get up at seven, but I sometimes get up at eight.",
+          "tr": "Genellikle yedide kalkarım ama bazen sekizde kalkarım.",
+          "highlight": "usually / sometimes",
+          "explanationTr": "Sıklık zarfı ana fiilin önünde yer alır."
+        },
+        {
+          "en": "She is never late for meetings.",
+          "tr": "Toplantılara hiç geç kalmaz.",
+          "highlight": "is never",
+          "explanationTr": "be fiilinden sonra gelir; \"never is\" yanlıştır."
+        },
+        {
+          "en": "How often do you exercise? — Three times a week.",
+          "tr": "Ne sıklıkla egzersiz yaparsın? — Haftada üç kez.",
+          "highlight": "How often",
+          "explanationTr": "Soru sıklığı, cevap süre ifadesini verir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I don't never drink coffee.",
+          "right": "I never drink coffee.",
+          "whyTr": "\"never\" zaten olumsuzdur; \"don't\" ile tekrar olumsuzlama yapılmaz."
+        },
+        {
+          "wrong": "He goes often to the gym.",
+          "right": "He often goes to the gym.",
+          "whyTr": "Tekil ana fiil öncesinde zarf gelir."
+        },
+        {
+          "wrong": "She always is helpful.",
+          "right": "She is always helpful.",
+          "whyTr": "be fiili zarfı önce alır."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "time",
+        "hour"
+      ],
+      "quiz": [
+        {
+          "prompt": "She ___ late.",
+          "options": [
+            "is always",
+            "always is",
+            "always",
+            "is ever"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "be fiili sıklık zarfından önce gelir."
+        },
+        {
+          "prompt": "___ do you visit your parents? — Every weekend.",
+          "options": [
+            "How long",
+            "How often",
+            "How much",
+            "How many"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Sıklık sorusu How often ile yapılır."
+        }
+      ],
+      "learningObjectiveTr": "Günlük alışkanlıklarını sıklık zarflarıyla doğru sırada anlatabilir.",
+      "learningObjectiveEn": "Describe routines with frequency adverbs in correct position.",
+      "communicativeFunctionTr": "Rutin ve alışkanlıkları doğal biçimde tarif etme.",
+      "communicativeFunctionEn": "Talk about everyday habits and their frequency."
     }
   ]
 }

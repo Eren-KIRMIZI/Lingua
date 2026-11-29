@@ -486,6 +486,516 @@
       "learningObjectiveEn": "Adjust certainty with modal nuance, past deduction and hedging.",
       "communicativeFunctionTr": "İddia gücünü ayarlama ve ihtiyatlı konuşma.",
       "communicativeFunctionEn": "Calibrate claims and speak with appropriate caution."
+    },
+    {
+      "id": "gram-nounphrases-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Advanced Noun Phrases & Postmodification",
+      "titleTr": "İleri İsim Öbekleri ve Son Eklemeler",
+      "summaryTr": "Akademik ve mesleki metinlerde isim öbekleri oldukça yoğunlaşır; ana isimden sonra gelen yapılar bilgiyi sıkıştırır.",
+      "formula": "determiner + modifier + head + postmodifier | noun + of + noun | noun + participle phrase",
+      "rulesTr": [
+        "İsim öbeğinin çekirdeği head noun'dur; önünde sıfat veya başka isim, arkasında edat öbeği veya participle gelir.",
+        "Postmodifier olarak \"the results published last week\", \"students interested in the topic\" gibi participle yapıları kullanılır.",
+        "Art arda \"of\" öbekleri yerine zinciri kırarak okunabilirlik korunur: the director of the institute in Rome.",
+        "Appositive yapı, aynı öğeyi başka bir isim öbeğiyle yeniden adlandırır: our flagship product, a lightweight laptop."
+      ],
+      "examples": [
+        {
+          "en": "The report published last week changed the debate.",
+          "tr": "Geçen hafta yayımlanan rapor tartışmayı değiştirdi.",
+          "highlight": "published last week",
+          "explanationTr": "Geçmiş participle son ekleme olarak işlev görür."
+        },
+        {
+          "en": "Students interested in the programme should apply online.",
+          "tr": "Programla ilgilenen öğrenciler çevrimiçi başvurmalı.",
+          "highlight": "interested in the programme",
+          "explanationTr": "Sıfat öbeği isimden sonra gelir."
+        },
+        {
+          "en": "Our flagship product, a lightweight laptop, sold well.",
+          "tr": "Amiral gemisi ürünümüz olan hafif bir dizüstü iyi sattı.",
+          "highlight": "a lightweight laptop",
+          "explanationTr": "Appositive yeniden adlandırma yapar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The results of the research of the team of the institute were clear.",
+          "right": "The institute team's research results were clear.",
+          "whyTr": "Art arda of öbekleri okunabilirliği düşürür; iyelik veya daha sade yapı tercih edilir."
+        },
+        {
+          "wrong": "The report publishing last week was useful.",
+          "right": "The report published last week was useful.",
+          "whyTr": "Pasif anlamda geçmiş participle gerekir."
+        },
+        {
+          "wrong": "Students interesting in the topic attended.",
+          "right": "Students interested in the topic attended.",
+          "whyTr": "Durumu bildiren participle \"interested\"tır."
+        }
+      ],
+      "wordConnections": [
+        "research",
+        "report",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "The study ___ in 2024 is still cited.",
+          "options": [
+            "publishing",
+            "published",
+            "publishes",
+            "to publish"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Pasif son ekleme için geçmiş participle gerekir."
+        },
+        {
+          "prompt": "The director ___ the institute announced the change.",
+          "options": [
+            "of",
+            "in",
+            "at",
+            "by"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Kurum bağlantısı \"of\" ile kurulur."
+        }
+      ],
+      "learningObjectiveTr": "Yoğun isim öbeklerini çözümleyip kendi yazınında sade biçimde kurabilir.",
+      "learningObjectiveEn": "Parse and produce dense noun phrases in academic prose.",
+      "communicativeFunctionTr": "Karmaşık bilgiyi isim öbeklerinde düzenleme.",
+      "communicativeFunctionEn": "Compress information into clear postmodified noun phrases."
+    },
+    {
+      "id": "gram-ellipsis-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Ellipsis & Substitution in Connected Discourse",
+      "titleTr": "Bağlamlı Anlatımda Atlama ve Yerine Koyma",
+      "summaryTr": "Tekrar eden bilgi atlanır veya do, so, one gibi sözcüklerle yerine konur. Bu, akıcı ve doğal bir anlatımın parçasıdır.",
+      "formula": "do/does/did + so | one/ones | if so / if not | auxiliary-only clauses",
+      "rulesTr": [
+        "Tekrarlanan fiil öbeği yardımcı fiille kısaltılır: I didn't call, but Alex did.",
+        "Sayılabilir isim tekrarı \"one/ones\" ile yerine konur: Take this pen; I'll use the other one.",
+        "So ve not, önceki cümleyi gösterir: If so, we can start; if not, we'll wait.",
+        "Atlama yalnızca anlam geri kazanılabilir olduğunda güvenlidir; belirsizlik varsa tekrar edilmelidir."
+      ],
+      "examples": [
+        {
+          "en": "I didn't attend the workshop, but my colleague did.",
+          "tr": "Atölyeye katılmadım ama meslektaşım katıldı.",
+          "highlight": "did",
+          "explanationTr": "Tekrar edilen fiil yardımcı fiille kısaltılır."
+        },
+        {
+          "en": "These laptops are older; take the new ones.",
+          "tr": "Bu dizüstüler daha eski; yenilerini al.",
+          "highlight": "ones",
+          "explanationTr": "Çoğul sayılabilir isim \"ones\" ile yerine konur."
+        },
+        {
+          "en": "Are you ready? If so, let's begin.",
+          "tr": "Hazır mısın? Öyleyse başlayalım.",
+          "highlight": "If so",
+          "explanationTr": "Önceki olumlu cümleyi gösterir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I didn't go and he didn't too.",
+          "right": "I didn't go and neither did he.",
+          "whyTr": "Olumsuz ortaklık \"neither did he\" ile kurulur."
+        },
+        {
+          "wrong": "I bought the blue pens and the red one.",
+          "right": "I bought the blue pens and the red ones.",
+          "whyTr": "Çoğul sayılabilir isimlerin yerine \"ones\" kullanılır."
+        },
+        {
+          "wrong": "She said she would help, and so she is.",
+          "right": "She said she would help, and so she did.",
+          "whyTr": "Yardımcı fiil önceki fiile uymalıdır: would → did."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "people",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "I didn't finish, but Alex ___.",
+          "options": [
+            "did",
+            "does",
+            "was",
+            "finished it"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Geçmişteki fiil \"did\" ile yerine konur."
+        },
+        {
+          "prompt": "This file is large; use the smaller ___.",
+          "options": [
+            "one",
+            "ones",
+            "it",
+            "that"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Tekil sayılabilir isim \"one\" ile yerine konur."
+        }
+      ],
+      "learningObjectiveTr": "Tekrarı azaltarak konuşma ve yazını daha akıcı hale getirebilir.",
+      "learningObjectiveEn": "Avoid repetition with ellipsis and substitution.",
+      "communicativeFunctionTr": "Anlatımda ekonomik ve doğal bağ kurma.",
+      "communicativeFunctionEn": "Link ideas without repeating whole clauses."
+    },
+    {
+      "id": "gram-stance-c1",
+      "category": "adjectivesAdverbs",
+      "level": "C1",
+      "title": "Stance Adverbials & Evidential Hedging",
+      "titleTr": "Tutum Zarfları ve Kaynak Belirten Çekimserlik",
+      "summaryTr": "İleri seviyede bilginin kaynağını ve kesinlik derecesini göstermek gerekir. Bu, hem akademik hem de mesleki anlatımın parçasıdır.",
+      "formula": "reportedly/allegedly/apparently | it is widely believed that ... | tend to / appear to / arguably",
+      "rulesTr": [
+        "Reportedly, allegedly, apparently gibi zarflar bilginin doğrudan doğrulanmadığını gösterir.",
+        "It is said/reported/believed that ... yapısı kaynağı belirsiz bırakarak iddiayı aktarır.",
+        "Seem, appear, tend, suggest gibi fiiller iddiayı yumuşatır; \"proves that\" çok güçlü bir iddiadır.",
+        "Arguably, arguably speaking, in many respects gibi ifadeler değerlendirmeyi sınırlar ve tartışmaya açık bırakır."
+      ],
+      "examples": [
+        {
+          "en": "The policy was reportedly introduced without consultation.",
+          "tr": "Politikanın danışma olmaksızın getirildiği bildirildi.",
+          "highlight": "reportedly",
+          "explanationTr": "Bilgi ikinci kaynağa dayandırılır."
+        },
+        {
+          "en": "The findings appear to support the earlier model.",
+          "tr": "Bulgular önceki modeli destekliyor gibi görünüyor.",
+          "highlight": "appear to support",
+          "explanationTr": "Güçlü olmayan ama makul bir iddia."
+        },
+        {
+          "en": "It is widely believed that the measure will fail.",
+          "tr": "Önlemin başarısız olacağına genişçe inanılıyor.",
+          "highlight": "It is widely believed",
+          "explanationTr": "Kaynak belirsiz, iddia aktarılmış."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The study prove that the theory is right.",
+          "right": "The study suggests that the theory may be right.",
+          "whyTr": "Aşırı kesin iddia yerine kaynak ve olasılık belirtilmelidir."
+        },
+        {
+          "wrong": "Alleged, the minister resigned.",
+          "right": "Allegedly, the minister resigned.",
+          "whyTr": "Cümle tutumu \"-ly\" zarfıyla verilir."
+        },
+        {
+          "wrong": "It is said that the company will merged.",
+          "right": "It is said that the company will merge.",
+          "whyTr": "will sonrası yalın fiil gelir."
+        }
+      ],
+      "wordConnections": [
+        "research",
+        "result",
+        "report"
+      ],
+      "quiz": [
+        {
+          "prompt": "The data ___ to support the hypothesis.",
+          "options": [
+            "appears",
+            "is appearing",
+            "appear",
+            "appeared to be"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Özne \"data\" burada tekil olarak ele alınır; \"appears to\" çekimserlik katar."
+        },
+        {
+          "prompt": "___, the decision was made too quickly.",
+          "options": [
+            "Argue",
+            "Arguably",
+            "Argument",
+            "Argued"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Tutum zarfı \"-ly\" ile oluşur."
+        }
+      ],
+      "learningObjectiveTr": "İddiaların kaynağını ve kesinliğini dilbilgisel olarak işaretleyebilir.",
+      "learningObjectiveEn": "Hedge claims and attribute evidence in advanced discourse.",
+      "communicativeFunctionTr": "Bilgi kaynağını ve güvenilirliği belirtme.",
+      "communicativeFunctionEn": "Express cautious, evidence-aware positions."
+    },
+    {
+      "id": "gram-concession-c1",
+      "category": "conditionals",
+      "level": "C1",
+      "title": "Condensed Concession, Purpose & Result",
+      "titleTr": "Yoğunlaştırılmış Ödünleşme, Amaç ve Sonuç",
+      "summaryTr": "İleri anlatımda zıtlık, amaç ve sonuç ilişkileri tek bir yapıda sıkıştırılır; bu, akıcılığı ve yoğunluğu artırır.",
+      "formula": "while/although + clause | despite + noun/V-ing | so that / in order that | such ... that",
+      "rulesTr": [
+        "Although/while zıtlığı, despite/in spite of ise isim öbeğiyle aynı işlevi görür: Despite the cost, we continued.",
+        "So that ve in order that amaç bildirir; olumsuz amaç \"so that ... doesn't / for fear that ...\" ile verilir.",
+        "Such + noun phrase + that ve so + adjective/adverb + that sonuç bildirir.",
+        "Given that, granted that, seeing that gibi bağlaçlar ön kabulü gösterir ve gerekçe sunar."
+      ],
+      "examples": [
+        {
+          "en": "While the plan is ambitious, the budget is realistic.",
+          "tr": "Plan iddialı olsa da bütçe gerçekçi.",
+          "highlight": "While",
+          "explanationTr": "Ödünleşme yapısı cümle başında kullanılır."
+        },
+        {
+          "en": "Despite the delay, the team finished on time.",
+          "tr": "Gecikmeye rağmen ekip zamanında bitirdi.",
+          "highlight": "Despite the delay",
+          "explanationTr": "Despite sonrası isim öbeği gelir."
+        },
+        {
+          "en": "The design was so complex that users gave up.",
+          "tr": "Tasarım o kadar karmaşıktı ki kullanıcılar vazgeçti.",
+          "highlight": "so complex that",
+          "explanationTr": "Sonuç yapısı \"so + sıfat + that\"."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Despite of the rain, we went out.",
+          "right": "Despite the rain, we went out.",
+          "whyTr": "Despite sonrası \"of\" gelmez; \"in spite of\" kullanılabilir."
+        },
+        {
+          "wrong": "Although the cost, we continued.",
+          "right": "Despite the cost, we continued.",
+          "whyTr": "Although sonrası cümle, despite sonrası isim öbeği ister."
+        },
+        {
+          "wrong": "It was such difficult that we stopped.",
+          "right": "It was so difficult that we stopped.",
+          "whyTr": "Sıfat sonrası \"so\", isim öbeği sonrası \"such\" kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "time",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ the cost, the team continued.",
+          "options": [
+            "Although",
+            "Despite",
+            "Though",
+            "Even"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İsim öbeği sonrası \"despite\" gerekir."
+        },
+        {
+          "prompt": "The task was ___ difficult ___ we needed help.",
+          "options": [
+            "such / that",
+            "so / that",
+            "so / as",
+            "such / as"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Sıfatla \"so ... that\" kurulur."
+        }
+      ],
+      "learningObjectiveTr": "Zıtlık, amaç ve sonuç ilişkilerini yoğun ve doğru yapılarla kurabilir.",
+      "learningObjectiveEn": "Compress contrast, purpose and result in advanced clauses.",
+      "communicativeFunctionTr": "Karmaşık mantıksal ilişkileri tek cümlede ifade etme.",
+      "communicativeFunctionEn": "Express concession and consequence with precise connectors."
+    },
+    {
+      "id": "gram-comparatives-c1",
+      "category": "adjectivesAdverbs",
+      "level": "C1",
+      "title": "Complex Comparatives & Correlative Patterns",
+      "titleTr": "Karmaşık Karşılaştırma ve Bağıntı Kalıpları",
+      "summaryTr": "İki öğeyi aynı anda karşılaştırmak veya orantısal bir ilişki kurmak için bağıntısal yapılar kullanılır. Bunlar ileri anlatımda sık görülür.",
+      "formula": "the + comparative, the + comparative | as + adj + as | no sooner ... than | rather/too/enough",
+      "rulesTr": [
+        "The more ..., the more ... yapısı iki değişkenin birlikte arttığını gösterir: The more you read, the easier it gets.",
+        "As ... as eşitlik, not as/so ... as fark bildirir; karşılaştırmada paralel yapı korunmalıdır.",
+        "No sooner ... than ve hardly/scarcely ... when yapıları çoğunlukla ters çevirme (inversion) ile kullanılır.",
+        "Too + adjective + to V ve adjective + enough + to V, sonuç ve yeterlilik bildirir."
+      ],
+      "examples": [
+        {
+          "en": "The more I practise, the more confident I feel.",
+          "tr": "Ne kadar çok çalışırsam, o kadar kendinden emin hissediyorum.",
+          "highlight": "The more / the more",
+          "explanationTr": "Orantısal artış bağıntısal yapıyla verilir."
+        },
+        {
+          "en": "This route is not as slow as the old one.",
+          "tr": "Bu rota eskisi kadar yavaş değil.",
+          "highlight": "not as slow as",
+          "explanationTr": "Eşitlik karşılaştırmasının olumsuzu."
+        },
+        {
+          "en": "No sooner had we left than it started to rain.",
+          "tr": "Ayrılmamızla yağmur başladı.",
+          "highlight": "No sooner had",
+          "explanationTr": "Olumsuz zarf cümle başına gelince ters çevirme gerekir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The more you will read, the more you will know.",
+          "right": "The more you read, the more you know.",
+          "whyTr": "Bağıntısal yapıda ek yardımcı fiil kullanılmaz."
+        },
+        {
+          "wrong": "This is more better than that.",
+          "right": "This is better than that.",
+          "whyTr": "Better zaten karşılaştırmalıdır; \"more\" eklenmez."
+        },
+        {
+          "wrong": "He is too young driving.",
+          "right": "He is too young to drive.",
+          "whyTr": "Too sonrası \"to + yalın fiil\" gelir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ you wait, ___ you'll learn.",
+          "options": [
+            "The longer / the more",
+            "Longer / more",
+            "The long / the much",
+            "As long / as much"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Orantısal yapı \"the + karşılaştırma, the + karşılaştırma\"."
+        },
+        {
+          "prompt": "No sooner ___ than the phone rang.",
+          "options": [
+            "we had left",
+            "had we left",
+            "we left",
+            "did we leave"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "No sooner cümle başında ters çevirme ister."
+        }
+      ],
+      "learningObjectiveTr": "Orantısal ve eşitlik karşılaştırmalarını doğru yapılarla kurabilir.",
+      "learningObjectiveEn": "Build correlative comparisons and balanced structures.",
+      "communicativeFunctionTr": "İki değişken arasındaki ilişkiyi net biçimde anlatma.",
+      "communicativeFunctionEn": "Express proportional and equality relations precisely."
+    },
+    {
+      "id": "gram-reducedrel-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Reduced Relative Clauses & Participle Postmodifiers",
+      "titleTr": "Kısaltılmış İlişkili Cümleler ve Participle Eklemeleri",
+      "summaryTr": "Who/which + be yapısı kaldırılarak isim öbekleri daha sıkıştırılır. Bu yapı özellikle akademik yazıda yoğun kullanılır.",
+      "formula": "noun + V-ing | noun + V3 | with + noun + participle | noun + to V",
+      "rulesTr": [
+        "The students who were sitting outside → The students sitting outside; ilişkili cümle participle'e indirgenir.",
+        "Pasif anlamda geçmiş participle kullanılır: The book which was written in 2010 → The book written in 2010.",
+        "With + isim + participle, eşzamanlı bir durumu ekler: With the team working late, the deadline was met.",
+        "Kısaltma yalnızca anlam açıksa yapılır; zaman veya modal anlamı kaybolacaksa tam cümle korunur."
+      ],
+      "examples": [
+        {
+          "en": "The people waiting outside are from the research team.",
+          "tr": "Dışarıda bekleyen insanlar araştırma ekibinden.",
+          "highlight": "waiting outside",
+          "explanationTr": "Who were waiting kısaltılmış."
+        },
+        {
+          "en": "The data collected in 2023 is still relevant.",
+          "tr": "2023'te toplanan veri hâlâ geçerli.",
+          "highlight": "collected in 2023",
+          "explanationTr": "Pasif ilişkili cümle participle'e indirgenmiş."
+        },
+        {
+          "en": "With the deadline approaching, we hired two more people.",
+          "tr": "Teslim tarihi yaklaşırken iki kişi daha işe aldık.",
+          "highlight": "With ... approaching",
+          "explanationTr": "with yapısı bağlam durumu ekler."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The man which was standing there left.",
+          "right": "The man standing there left.",
+          "whyTr": "Kısaltmada \"which/that\" kaldırılır; participle kullanılır."
+        },
+        {
+          "wrong": "The book writing in 2010 is famous.",
+          "right": "The book written in 2010 is famous.",
+          "whyTr": "Pasif anlam için geçmiş participle gerekir."
+        },
+        {
+          "wrong": "With the team worked late, we finished.",
+          "right": "With the team working late, we finished.",
+          "whyTr": "Etken süreç için \"-ing\" participle gerekir."
+        }
+      ],
+      "wordConnections": [
+        "research",
+        "data",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "The results ___ last year are still used.",
+          "options": [
+            "publishing",
+            "published",
+            "publish",
+            "to publish"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Pasif anlamda geçmiş participle kullanılır."
+        },
+        {
+          "prompt": "The students ___ outside are waiting for you.",
+          "options": [
+            "stood",
+            "standing",
+            "stand",
+            "to stand"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Şu anki durum için \"-ing\" participle gerekir."
+        }
+      ],
+      "learningObjectiveTr": "İlişkili cümleleri kısaltarak anlatımı yoğunlaştırabilir ve anlamı koruyabilir.",
+      "learningObjectiveEn": "Reduce relative clauses without losing meaning.",
+      "communicativeFunctionTr": "Bilgiyi sıkıştırmadan akıcı anlatım kurma.",
+      "communicativeFunctionEn": "Use participle postmodifiers in concise academic prose."
     }
   ]
 }
