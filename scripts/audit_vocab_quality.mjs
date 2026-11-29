@@ -68,6 +68,11 @@ const IRREGULAR = new Map([
   ['flung', 'fling'], ['hamstrung', 'hamstring'], ['befell', 'befall'], ['begot', 'beget'],
   ['ephemerides', 'ephemeris'], ['outran', 'outrun'], ['overdid', 'overdo'],
   ['smitten', 'smite'], ['underlaid', 'underlay'],
+  ['drew', 'draw'], ['drawn', 'draw'], ['paid', 'pay'], ['said', 'say'],
+  ['bit', 'bite'], ['bitten', 'bite'], ['lying', 'lie'], ['wept', 'weep'],
+  ['fought', 'fight'], ['lit', 'light'], ['rose', 'rise'], ['risen', 'rise'],
+  ['sank', 'sink'], ['sunk', 'sink'], ['struck', 'strike'], ['stricken', 'strike'],
+  ['tore', 'tear'], ['torn', 'tear'], ['slid', 'slide'], ['swung', 'swing'],
 ]);
 
 const lemmas = (value) => {
