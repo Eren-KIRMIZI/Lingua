@@ -11,7 +11,7 @@ Bu dosya, imzalı APK/AAB üretimi için gerekenleri ve mevcut depodaki tam nokt
 - `androidResources.ignoreAssetsPattern` modern AGP söz dizimi kullanılıyor (`aaptOptions` kaldırıldı).
 - Release artık `signingConfigs.release` kullanıyor (`android/app/build.gradle`); değerler yoksa release görevi açık hata veriyor, debug anahtarına düşülmüyor.
 - `.gitignore` `*.jks`, `*.keystore`, `android/local.properties` zaten hariç tutuyor.
-- `android/gradle.properties` içinde makineye özel `org.gradle.java.home` kaldırıldı; JDK 17 CI’da `actions/setup-java`, yerelde `~/.gradle/gradle.properties` veya `android/local.properties` ile seçilir.
+- `android/gradle.properties` içinde makineye özel `org.gradle.java.home` kaldırıldı; JDK 21 (Capacitor 7, `android/app/capacitor.build.gradle` source/target 21) CI’da `actions/setup-java`, yerelde `~/.gradle/gradle.properties` veya `android/local.properties` ile seçilir.
 
 ## 1. Anahtar hazırlığı (kullanıcıdan gelecek)
 
