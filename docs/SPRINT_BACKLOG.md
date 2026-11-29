@@ -28,6 +28,8 @@
 | 1.4 | Reading referans temizliği ve eski etiket denetimi | 1 gün | `scripts/validate_content_references.mjs` | Tüm odak kelime/grammar referansları çözümlenir; bozuk etiket kalmaz |
 | 1.5 | Placement sonucunu 3 soruluk örneklem olarak sunma; güven aralığı/not | 1 gün | `src/core/placement.ts`, `src/features/learning/PlacementScreen.tsx` | Sonuç "ön tahmin" olarak etiketlenir; kesin seviye iddiası kaldırılır |
 
+**Sprint 1 uygulama notu:** Müfredat raporu (`scripts/analyze_curriculum_gaps.mjs`) ve hedef/işlev açığı raporu (`scripts/audit_learning_objectives.mjs`) `npm run check` içine bağlandı. C2 yoğunluğu (17.778 / 28.573) mevcut etiketlerden gelir; otomatik yeniden etiketleme yapılmaz, A1–B2 yolu (1.097 / 1.638 / 2.871 / 3.289) korunur. Grammar veri setine dokunulmaması nedeniyle hedef/işlev alanları yazılmadı; 78 ders için açık raporlanır ve uyarılar non-blocking kalır. Placement sonucu artık her seviye için 3 soruluk örneklem ve "ön tahmin" olarak açıkça işaretlidir.
+
 ## Sprint 2 — Öğrenme döngüsü (P1 · 2 sprint)
 
 | # | İş | Tahmin | Dosya / modül | Kabul kriteri |
@@ -37,6 +39,8 @@
 | 2.3 | Speaking modülünü doğru tanımla: TTS, gölgeleme, manuel tamamlama | 0.5 gün | `src/features/learning/SpeakingScreen.tsx`, localization | Otomatik telaffuz puanı/idiası yok; metin + ses birlikte sunulur |
 | 2.4 | Yanlış cevaplardan kişisel tekrar listesi ve mini oturum | 1.5 gün | `src/features/learning/MistakesScreen.tsx`, `src/core/store.ts` | Hatalı kayıtlar tekrar listesine dönüşür; mevcut hata defteri korunur |
 | 2.5 | SRS, günlük hedef, coin ve istatistiklerin aynı olaya tutarlı tepkisi | 1 gün | `tests/store.regression.test.ts` | Tek review olayında 4 sistem tutarlı güncellenir |
+
+**Sprint 2 uygulama notu:** Grammar/Reading ders ödülü artık quiz doğruluğuna bağlı (`≥%70` ve en az bir soru); yalnızca tamamlama veya Speaking’de manuel tamamlama jeton vermez. Oturum sonucu kaydedilen `correctWordIds`/`reviewWordIds` alanlarından "öğrendiklerin / tekrar etmelilerin" listeleri üretilir; SRS bu özet tarafından değiştirilmez. Yanlış cevaplar hata defterine ve kişisel tekrar listesine eklenir; hata defterinden mini oturum başlatılabilir. Eski oturum kayıtlarında word ID alanı yoksa özet boş döner, hata verilmez.
 
 ## Sprint 3 — Mobil performans ve çiftlik (P1 · 2 sprint)
 

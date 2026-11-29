@@ -56,7 +56,8 @@ export default function GrammarScreen({
     const next = { ...answers, [qIdx]: optIdx };
     setAnswers(next);
     if (Object.keys(next).length === activeLesson.quiz.length) {
-      markLessonCompleted(activeLesson.id);
+      const correct = activeLesson.quiz.reduce((n, q, qi) => n + (next[qi] === q.answerIndex ? 1 : 0), 0);
+      markLessonCompleted(activeLesson.id, { correct, total: activeLesson.quiz.length });
     }
   };
 

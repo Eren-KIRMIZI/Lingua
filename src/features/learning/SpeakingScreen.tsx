@@ -168,6 +168,9 @@ export default function SpeakingScreen({
             >
               <CheckCircle2 size={16} /> {isDone ? 'Tekrar Tamamlandı İşaretle' : 'Pratiği Tamamla'}
             </button>
+            <p className="muted-3" style={{ fontSize: '0.7rem', marginTop: '0.45rem', lineHeight: 1.4 }}>
+              Gölgeleme ve manuel tamamlama ödül kazandırmaz; jeton yalnızca doğru cevaplardan gelir.
+            </p>
           </div>
         </div>
       </div>

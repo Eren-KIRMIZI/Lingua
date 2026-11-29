@@ -6,13 +6,21 @@ import {
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
 import { useI18n, useMeaning } from '../../localization';
-import { Level, Rating, StudyMode, Word, uid } from '../../core/types';
+import { Level, Rating, SessionRecord, StudyMode, Word, uid } from '../../core/types';
 import { isStruggling } from '../../core/srs';
+import { sessionSummary, type SessionSummary } from '../../core/selectors';
 import { LevelBadge, PosBadge, TopBar, Modal, EmptyState, PronunciationLine } from '../../shared/ui';
 import { playTone, speakEnglish } from '../../core/audio';
 import { toast } from '../../shared/toastStore';
 
-interface Tally { correct: number; wrong: number; hard: number; answered: number; }
+interface Tally {
+  correct: number;
+  wrong: number;
+  hard: number;
+  answered: number;
+  correctWordIds: string[];
+  reviewWordIds: string[];
+}
 
 const shuffle = <T,>(arr: T[]): T[] => [...arr].sort(() => Math.random() - 0.5);
 
@@ -34,6 +42,8 @@ export default function SessionScreen({
   const settings = useStore((s) => s.settings);
   const review = useStore((s) => s.review);
   const addSession = useStore((s) => s.addSession);
+  const addMistake = useStore((s) => s.addMistake);
+  const addToReviewList = useStore((s) => s.addToReviewList);
   const { back, push } = useNav();
 
   const queue = useMemo(
@@ -47,7 +57,10 @@ export default function SessionScreen({
   const [picked, setPicked] = useState<string | null>(null);
   const [answerText, setAnswerText] = useState('');
   const [feedback, setFeedback] = useState<null | { ok: boolean; answer: string }>(null);
-  const [tally, setTally] = useState<Tally>({ correct: 0, wrong: 0, hard: 0, answered: 0 });
+  const [tally, setTally] = useState<Tally>({
+    correct: 0, wrong: 0, hard: 0, answered: 0, correctWordIds: [], reviewWordIds: [],
+  });
+  const [lastSummary, setLastSummary] = useState<SessionSummary>({ learned: [], review: [] });
   const [done, setDone] = useState(false);
   const [exitOpen, setExitOpen] = useState(false);
   const [ttsFailed, setTtsFailed] = useState(false);
@@ -92,11 +105,32 @@ export default function SessionScreen({
   const record = (w: Word, rating: Rating, correct: boolean) => {
     review(w.id, rating, mode === 'hard' ? 'flashcard' : mode, correct);
     playTone(correct ? 'correct' : 'wrong', settings.soundOn);
+    if (!correct) {
+      // Sprint 2.4: wrong answers feed the personal mistake book + review list.
+      const alreadyTracked = useStore.getState().mistakes.some(
+        (m) => m.wordId === w.id && !m.resolved,
+      );
+      if (!alreadyTracked) {
+        addMistake({
+          category: 'vocabulary',
+          userText: w.word,
+          correction: meaning(w) || w.word,
+          explanationTr: `Oturumda yanlış cevaplandı: ${w.word} → ${meaning(w) || w.word}.`,
+          level: w.level,
+          wordId: w.id,
+        });
+      }
+      addToReviewList([w.id]);
+    }
     setTally((prev) => ({
       correct: prev.correct + (correct ? 1 : 0),
       wrong: prev.wrong + (correct ? 0 : 1),
       hard: prev.hard + (rating <= 1 ? 1 : 0),
       answered: prev.answered + 1,
+      correctWordIds: correct ? [...prev.correctWordIds, w.id] : prev.correctWordIds,
+      reviewWordIds: !correct || rating <= 1
+        ? [...new Set([...prev.reviewWordIds, w.id])]
+        : prev.reviewWordIds,
     }));
   };
 
@@ -117,12 +151,16 @@ export default function SessionScreen({
   useEffect(() => {
     if (done && !savedRef.current && tally.answered > 0) {
       savedRef.current = true;
-      addSession({
+      const session: SessionRecord = {
         id: uid(), mode, ts: Date.now(),
         total: tally.answered, correct: tally.correct, wrong: tally.wrong, hard: tally.hard,
         durationSec: Math.round((Date.now() - startedAt.current) / 1000),
         level: level ?? null,
-      });
+        correctWordIds: tally.correctWordIds,
+        reviewWordIds: tally.reviewWordIds,
+      };
+      addSession(session);
+      setLastSummary(sessionSummary(session, allWords));
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done]);
@@ -232,6 +270,7 @@ export default function SessionScreen({
   if (done) {
     const pct = tally.answered > 0 ? Math.round((tally.correct / tally.answered) * 100) : 0;
     const hardWords = allWords.filter(isStruggling);
+    const reviewWords = lastSummary.review.length > 0 ? lastSummary.review : hardWords;
     const emoji = pct >= 85 ? '🏆' : pct >= 60 ? '🎉' : '💪';
     const sessionBonus = tally.correct > 0
       ? Math.min(20, Math.max(5, Math.round((tally.correct / Math.max(1, tally.answered)) * 15)))
@@ -272,15 +311,32 @@ export default function SessionScreen({
             <div className="card result-stat"><div className="n" style={{ color: 'var(--rose)' }}>{tally.wrong}</div><div className="l">{t('learn.wrongCount')}</div></div>
             <div className="card result-stat"><div className="n" style={{ color: 'var(--amber)' }}>{tally.hard}</div><div className="l">{t('learn.hardOnes')}</div></div>
           </div>
-          {pct < 70 && hardWords.length > 0 ? (
-            <div className="card" style={{ padding: '0.9rem 1rem', marginTop: '0.85rem' }}>
-              <div className="muted-3" style={{ fontSize: '0.7rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em' }}>{t('learn.nextSuggested')}</div>
-              <button className="btn danger-outline block" style={{ marginTop: '0.6rem' }}
-                onClick={() => push({ name: 'session', mode: 'flashcard', wordIds: hardWords.slice(0, 15).map((w) => w.id) })}>
-                <Zap size={16} /> {t('learn.reviewHard')}
-              </button>
-            </div>
-          ) : null}
+          <div className="card anim-in-2" style={{ padding: '0.9rem 1rem', marginTop: '0.85rem' }}>
+            <div className="muted-3" style={{ fontSize: '0.7rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em' }}>{t('learn.sessionLearned')}</div>
+            {lastSummary.learned.length > 0 ? (
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginTop: '0.5rem' }}>
+                {lastSummary.learned.slice(0, 8).map((w) => <span key={w.id} className="chip green">{w.word}</span>)}
+                {lastSummary.learned.length > 8 ? <span className="chip">+{lastSummary.learned.length - 8}</span> : null}
+              </div>
+            ) : (
+              <p className="muted" style={{ fontSize: '0.78rem', marginTop: '0.45rem' }}>{t('learn.sessionEmpty')}</p>
+            )}
+            <div className="muted-3" style={{ fontSize: '0.7rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '0.9rem' }}>{t('learn.sessionReview')}</div>
+            {reviewWords.length > 0 ? (
+              <>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginTop: '0.5rem' }}>
+                  {reviewWords.slice(0, 8).map((w) => <span key={w.id} className="chip rose">{w.word}</span>)}
+                  {reviewWords.length > 8 ? <span className="chip">+{reviewWords.length - 8}</span> : null}
+                </div>
+                <button className="btn danger-outline block" style={{ marginTop: '0.6rem' }}
+                  onClick={() => push({ name: 'session', mode: 'flashcard', wordIds: reviewWords.slice(0, 15).map((w) => w.id) })}>
+                  <Zap size={16} /> {lastSummary.review.length > 0 ? t('learn.reviewThese') : t('learn.reviewHard')}
+                </button>
+              </>
+            ) : (
+              <p className="muted" style={{ fontSize: '0.78rem', marginTop: '0.45rem' }}>{t('learn.sessionEmpty')}</p>
+            )}
+          </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginTop: '1.2rem' }} className="anim-in-3">
             <button className="btn gradient block lg" onClick={() => push({ name: 'session', mode, wordIds: shuffle(wordIds) })}>
               <RotateCcw size={16} /> {t('learn.studyAgain')}

@@ -112,6 +112,26 @@ test('backup replace restores progress; merge never duplicates and never loses h
   assert.equal(useStore.getState().farm.totalEarned, 200, 'older farm snapshot must not overwrite progress');
 });
 
+test('lesson coins require a passing quiz result, never mere completion', () => {
+  reset();
+  const before = useStore.getState().farm.coins;
+
+  useStore.getState().markLessonCompleted('grammar-pass', { correct: 3, total: 3 });
+  assert.ok(useStore.getState().completedLessonIds.includes('grammar-pass'));
+  assert.equal(useStore.getState().farm.coins, before + 20);
+
+  useStore.getState().markLessonCompleted('grammar-pass', { correct: 3, total: 3 });
+  assert.equal(useStore.getState().farm.coins, before + 20, 'recompletion must not pay twice');
+
+  useStore.getState().markLessonCompleted('reading-fail', { correct: 1, total: 3 });
+  assert.ok(useStore.getState().completedLessonIds.includes('reading-fail'));
+  assert.equal(useStore.getState().farm.coins, before + 20, 'failing quiz must not pay');
+
+  useStore.getState().markLessonCompleted('speaking-manual');
+  assert.ok(useStore.getState().completedLessonIds.includes('speaking-manual'));
+  assert.equal(useStore.getState().farm.coins, before + 20, 'manual speaking completion must not pay');
+});
+
 test('one review updates SRS, stats, logs, daily goal and coins consistently', () => {
   reset();
   useStore.setState({

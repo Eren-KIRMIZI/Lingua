@@ -54,6 +54,9 @@ export interface SessionRecord {
   hard: number;
   durationSec: number;
   level?: Level | null;
+  /** Word-level outcomes captured from the session itself (Sprint 2.1). */
+  correctWordIds?: string[];
+  reviewWordIds?: string[];
 }
 
 export type WidgetType = 'word' | 'list' | 'compact' | 'goal' | 'review' | 'quiz';

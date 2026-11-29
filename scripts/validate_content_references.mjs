@@ -18,6 +18,10 @@ import { foldEnglish, resolveSurfaceForm, surfaceFormsFor } from './lib/lookup_m
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const datasetsDir = join(root, 'public', 'datasets');
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const READING_TOPICS = new Set([
+  'daily life', 'travel', 'food', 'community', 'environment',
+  'work', 'psychology', 'academic', 'literature', 'technology',
+]);
 const errors = [];
 const warnings = [];
 const stats = {};
@@ -152,6 +156,12 @@ for (const { item: tx, loc } of loadShards('reading', 'texts')) {
   readingIds.add(tx.id);
   readingTextCount += 1;
   for (const field of ['title', 'titleTr', 'topic']) assertText(tx[field], `${loc}.${field}`);
+  // Sprint 1.4: eski / bilinmeyen seviye ve konu etiketleri sessizce geçmez.
+  if (!LEVELS.includes(tx.level)) err(`${loc}.level: unknown/legacy CEFR label "${tx.level}"`);
+  if (!READING_TOPICS.has(tx.topic)) err(`${loc}.topic: unknown/legacy topic label "${tx.topic}"`);
+  for (const legacyField of ['cefr', 'levelName', 'difficultyLabel', 'seviye']) {
+    if (tx[legacyField] !== undefined) err(`${loc}: legacy label field "${legacyField}" must be removed`);
+  }
   if (!Array.isArray(tx.paragraphs) || tx.paragraphs.length === 0) err(`${loc}: paragraphs must be non-empty`);
   tx.paragraphs?.forEach((p, i) => assertText(p, `${loc}.paragraphs[${i}]`));
   if (!Array.isArray(tx.translations) || tx.translations.length !== (tx.paragraphs?.length ?? -1)) {

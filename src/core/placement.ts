@@ -23,7 +23,13 @@ export interface PlacementResult {
   total: number;
   byLevel: Record<CEFRLevel, { correct: number; total: number; passed: boolean }>;
   passedSteps: number;
+  /** A result is always a small sample estimate, never a certified level. */
+  sampleSizePerLevel: number;
+  preliminary: true;
 }
+
+/** 3 questions per level is a sample, not a reliable certified placement. */
+export const PLACEMENT_SAMPLE_SIZE = 3;
 
 const EMPTY_STEP = { correct: 0, total: 0, passed: false };
 
@@ -113,7 +119,7 @@ export function scorePlacement(questions: PlacementQuestion[], answers: Placemen
     if (passedSteps < LEVELS.indexOf(q.level)) continue;
     step.total += 1;
     if (byId.get(q.id) === q.answerIndex) step.correct += 1;
-    if (step.total === 3) {
+    if (step.total === PLACEMENT_SAMPLE_SIZE) {
       step.passed = step.correct >= 2;
       if (step.passed) passedSteps += 1;
     }
@@ -122,7 +128,11 @@ export function scorePlacement(questions: PlacementQuestion[], answers: Placemen
   const level = LEVELS[Math.min(passedSteps, LEVELS.length - 1)];
   const total = Object.values(byLevel).reduce((n, s) => n + s.total, 0);
   const correct = Object.values(byLevel).reduce((n, s) => n + s.correct, 0);
-  return { level, correct, total, byLevel, passedSteps };
+  return {
+    level, correct, total, byLevel, passedSteps,
+    sampleSizePerLevel: PLACEMENT_SAMPLE_SIZE,
+    preliminary: true,
+  };
 }
 
 /** Returns the next question in the level-gated flow, or null when the test is finished. */
@@ -132,7 +142,7 @@ export function nextPlacementQuestion(questions: PlacementQuestion[], answers: P
     const level = LEVELS[step];
     const levelQuestions = questions.filter((q) => q.level === level);
     const answered = levelQuestions.filter((q) => answerMap.has(q.id));
-    if (answered.length < Math.min(3, levelQuestions.length)) {
+    if (answered.length < Math.min(PLACEMENT_SAMPLE_SIZE, levelQuestions.length)) {
       return levelQuestions.find((q) => !answerMap.has(q.id)) ?? null;
     }
     const correct = answered.filter((q) => answerMap.get(q.id) === q.answerIndex).length;

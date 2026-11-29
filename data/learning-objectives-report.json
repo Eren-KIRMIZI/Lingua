@@ -1,0 +1,768 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T13:14:31.271Z",
+  "method": {
+    "readOnly": true,
+    "fields": [
+      "learningObjectiveTr",
+      "learningObjectiveEn",
+      "communicativeFunctionTr",
+      "communicativeFunctionEn"
+    ],
+    "note": "No dataset entry or level label is modified. Groups are keyed by level + category, not lesson count alone."
+  },
+  "totals": {
+    "lessons": 78,
+    "lessonsWithMissingFields": 78,
+    "fieldChecks": 312,
+    "missingFieldChecks": 312
+  },
+  "modules": [
+    {
+      "id": "grammar",
+      "totalLessons": 48,
+      "fieldCounts": {
+        "learningObjectiveTr": {
+          "present": 0,
+          "missing": 48
+        },
+        "learningObjectiveEn": {
+          "present": 0,
+          "missing": 48
+        },
+        "communicativeFunctionTr": {
+          "present": 0,
+          "missing": 48
+        },
+        "communicativeFunctionEn": {
+          "present": 0,
+          "missing": 48
+        }
+      },
+      "groups": [
+        {
+          "level": "A1",
+          "category": "modals",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A1",
+          "category": "nounsArticles",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A1",
+          "category": "prepositions",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A1",
+          "category": "pronounsDeterminers",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A1",
+          "category": "sentenceForms",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "A1",
+          "category": "tenses",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A1",
+          "category": "verbsAuxiliaries",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "adjectivesAdverbs",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "conditionals",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "modals",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "nounsArticles",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "prepositions",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "pronounsDeterminers",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "tenses",
+          "lessons": 4,
+          "missingByField": {
+            "learningObjectiveTr": 4,
+            "learningObjectiveEn": 4,
+            "communicativeFunctionTr": 4,
+            "communicativeFunctionEn": 4
+          }
+        },
+        {
+          "level": "B1",
+          "category": "complexStructures",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "conditionals",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "modals",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "passiveCausative",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "prepositions",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "reportedSpeech",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "sentenceForms",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "tenses",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "B1",
+          "category": "verbsAuxiliaries",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B2",
+          "category": "complexStructures",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "B2",
+          "category": "conditionals",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "B2",
+          "category": "modals",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "B2",
+          "category": "passiveCausative",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B2",
+          "category": "reportedSpeech",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B2",
+          "category": "sentenceForms",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B2",
+          "category": "tenses",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C1",
+          "category": "complexStructures",
+          "lessons": 4,
+          "missingByField": {
+            "learningObjectiveTr": 4,
+            "learningObjectiveEn": 4,
+            "communicativeFunctionTr": 4,
+            "communicativeFunctionEn": 4
+          }
+        },
+        {
+          "level": "C1",
+          "category": "modals",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C1",
+          "category": "passiveCausative",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C2",
+          "category": "complexStructures",
+          "lessons": 3,
+          "missingByField": {
+            "learningObjectiveTr": 3,
+            "learningObjectiveEn": 3,
+            "communicativeFunctionTr": 3,
+            "communicativeFunctionEn": 3
+          }
+        },
+        {
+          "level": "C2",
+          "category": "nounsArticles",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        }
+      ],
+      "missingLessonIds": [
+        "gram-nouns-a1",
+        "gram-tenses-a1-present",
+        "gram-tobe-a1",
+        "gram-pronouns-a1",
+        "gram-there-is-a1",
+        "gram-modals-a1-can",
+        "gram-prep-a1-time-place",
+        "gram-sentence-a1-wh",
+        "gram-nouns-a2",
+        "gram-pronouns-a2",
+        "gram-tenses-a2-past",
+        "gram-adj-adv-a2",
+        "gram-prep-a2",
+        "gram-tenses-a2-future",
+        "gram-tenses-a2-prescont-future",
+        "gram-modals-a2-obligation",
+        "gram-tenses-a2-presperf",
+        "gram-cond-a2-first",
+        "gram-verbs-b1",
+        "gram-tenses-b1-perfect",
+        "gram-modals-b1",
+        "gram-questions-b1",
+        "gram-passive-b1-b2",
+        "gram-used-to-b1",
+        "gram-relative-b1",
+        "gram-reported-b1",
+        "gram-cond-b1-second",
+        "gram-prepositions-b1",
+        "gram-tenses-b2-past-perfect",
+        "gram-modals-b2-past",
+        "gram-conditionals-b1-b2",
+        "gram-reported-b2",
+        "gram-complex-b2-relative",
+        "gram-participle-b2",
+        "gram-cond-b2-third-mixed",
+        "gram-wish-b2",
+        "gram-causative-b2",
+        "gram-cleft-emphasis-b2",
+        "gram-complex-c1-inversion",
+        "gram-subjunctive-c1",
+        "gram-discourse-c1",
+        "gram-nominal-c1",
+        "gram-passive-c1",
+        "gram-modals-c1",
+        "gram-complex-c2-nuance",
+        "gram-hedging-c2",
+        "gram-fronting-so-such-c2",
+        "gram-nominalisation-c2"
+      ]
+    },
+    {
+      "id": "speaking",
+      "totalLessons": 30,
+      "fieldCounts": {
+        "learningObjectiveTr": {
+          "present": 0,
+          "missing": 30
+        },
+        "learningObjectiveEn": {
+          "present": 0,
+          "missing": 30
+        },
+        "communicativeFunctionTr": {
+          "present": 0,
+          "missing": 30
+        },
+        "communicativeFunctionEn": {
+          "present": 0,
+          "missing": 30
+        }
+      },
+      "groups": [
+        {
+          "level": "A1",
+          "category": "dailySituations",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "A1",
+          "category": "introductions",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A1",
+          "category": "travelHousing",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "A2",
+          "category": "dailySituations",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "A2",
+          "category": "healthOfficial",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "A2",
+          "category": "travelHousing",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "A2",
+          "category": "workInterviews",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "dailySituations",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "B1",
+          "category": "healthOfficial",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B1",
+          "category": "meetingsDebate",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "B1",
+          "category": "workInterviews",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B2",
+          "category": "meetingsDebate",
+          "lessons": 3,
+          "missingByField": {
+            "learningObjectiveTr": 3,
+            "learningObjectiveEn": 3,
+            "communicativeFunctionTr": 3,
+            "communicativeFunctionEn": 3
+          }
+        },
+        {
+          "level": "B2",
+          "category": "techEngineering",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "B2",
+          "category": "workInterviews",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 2,
+            "learningObjectiveEn": 2,
+            "communicativeFunctionTr": 2,
+            "communicativeFunctionEn": 2
+          }
+        },
+        {
+          "level": "C1",
+          "category": "fluencyPronunciation",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C1",
+          "category": "meetingsDebate",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C1",
+          "category": "techEngineering",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C1",
+          "category": "workInterviews",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C2",
+          "category": "fluencyPronunciation",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C2",
+          "category": "meetingsDebate",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        },
+        {
+          "level": "C2",
+          "category": "workInterviews",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 1,
+            "learningObjectiveEn": 1,
+            "communicativeFunctionTr": 1,
+            "communicativeFunctionEn": 1
+          }
+        }
+      ],
+      "missingLessonIds": [
+        "spk-intro-a1",
+        "spk-daily-cafe-a1",
+        "spk-directions-a1",
+        "spk-shopping-a1",
+        "spk-hotel-a1",
+        "spk-daily-a2",
+        "spk-travel-a2",
+        "spk-health-a2",
+        "spk-invitations-a2",
+        "spk-airport-a2",
+        "spk-work-routine-a2",
+        "spk-health-b1",
+        "spk-work-b1",
+        "spk-meetings-b1",
+        "spk-problem-solving-b1",
+        "spk-opinion-b1",
+        "spk-narrating-b1",
+        "spk-meetings-b2",
+        "spk-tech-b2",
+        "spk-work-b2",
+        "spk-negotiation-b2",
+        "spk-presentation-b2",
+        "spk-debate-b2",
+        "spk-fluency-c1",
+        "spk-tech-c1",
+        "spk-debate-c1",
+        "spk-work-c1",
+        "spk-fluency-c2",
+        "spk-debate-c2",
+        "spk-work-c2"
+      ]
+    }
+  ]
+}

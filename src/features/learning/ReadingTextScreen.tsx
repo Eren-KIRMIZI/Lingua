@@ -57,7 +57,8 @@ export default function ReadingTextScreen({ id }: { id: string }) {
 
   useEffect(() => {
     if (text && text.questions.length > 0 && Object.keys(answers).length === text.questions.length && !completed.includes(text.id)) {
-      markLessonCompleted(text.id);
+      const correct = text.questions.reduce((n, q) => n + (answers[q.id] === q.answerIndex ? 1 : 0), 0);
+      markLessonCompleted(text.id, { correct, total: text.questions.length });
     }
   }, [answers, text, completed, markLessonCompleted]);
 

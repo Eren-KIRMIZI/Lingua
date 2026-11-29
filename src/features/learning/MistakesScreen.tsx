@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { AlertTriangle, CheckCircle2, Plus, Volume2 } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, Plus, Volume2, Zap } from 'lucide-react';
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
 import { loadMistakesDataset } from '../../core/datasetLoaders';
@@ -22,7 +22,7 @@ export default function MistakesScreen() {
   const settings = useStore((s) => s.settings);
   const toggleMistakeResolved = useStore((s) => s.toggleMistakeResolved);
   const addMistake = useStore((s) => s.addMistake);
-  const { back } = useNav();
+  const { back, push } = useNav();
 
   const [cat, setCat] = useState<'all' | MistakeCategory>('all');
   const [levelFilter, setLevelFilter] = useState<'all' | Level>('all');
@@ -61,6 +61,13 @@ export default function MistakesScreen() {
     [mergedMistakes, cat, levelFilter],
   );
 
+  const miniIds = useMemo(
+    () => [...new Set(
+      mergedMistakes.filter((m) => !m.resolved && m.wordId).map((m) => m.wordId as string),
+    )].slice(0, 15),
+    [mergedMistakes],
+  );
+
   const speak = (text: string) =>
     speakEnglish(text, settings.ttsRate, settings.ttsAccent, () => toast('İngilizce ses bulunamadı', 'err'));
 
@@ -93,6 +100,13 @@ export default function MistakesScreen() {
         <p className="muted anim-in" style={{ fontSize: '0.84rem', margin: '0.85rem 0' }}>
           Türkçe düşünmekten kaynaklanan en yaygın hatalar, False Friends (sahte dost kelimeler) ve kişisel düzeltmelerin.
         </p>
+
+        {miniIds.length > 0 ? (
+          <button className="btn gradient block anim-in-1" style={{ marginBottom: '0.85rem' }}
+            onClick={() => push({ name: 'session', mode: 'flashcard', wordIds: miniIds })}>
+            <Zap size={16} /> Yanlışlarımla mini oturum ({miniIds.length})
+          </button>
+        ) : null}
 
         <div className="filter-row anim-in-1">
           <button className={`filter-chip ${levelFilter === 'all' ? 'active' : ''}`} onClick={() => setLevelFilter('all')}>Tümü</button>

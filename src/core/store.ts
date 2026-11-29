@@ -135,7 +135,7 @@ interface AppState {
   addSession: (s: SessionRecord) => void;
   toggleMistakeResolved: (id: string) => void;
   addMistake: (m: Omit<MistakeEntry, 'id' | 'count' | 'lastSeenAt' | 'resolved'>) => void;
-  markLessonCompleted: (lessonId: string) => void;
+  markLessonCompleted: (lessonId: string, result?: { correct: number; total: number }) => void;
   buyAndPlaceFarmItem: (itemId: string, x: number, y: number) => string | null;
   moveFarmItem: (placedUid: string, x: number, y: number) => void;
   flipFarmItem: (placedUid: string) => void;
@@ -304,12 +304,17 @@ export const useStore = create<AppState>()(
             ...s.mistakes,
           ],
         })),
-      markLessonCompleted: (lessonId) =>
+      markLessonCompleted: (lessonId, result) =>
         set((s) => {
           if (s.completedLessonIds.includes(lessonId)) return s;
+          // Sprint 2.2: completion alone never pays. A quiz result is required,
+          // and only a passing result earns the lesson coin reward.
+          const earned = result && result.total > 0 && result.correct / result.total >= 0.7 ? 20 : 0;
           return {
             completedLessonIds: [...s.completedLessonIds, lessonId],
-            farm: { ...s.farm, coins: s.farm.coins + 20, totalEarned: s.farm.totalEarned + 20 },
+            farm: earned > 0
+              ? { ...s.farm, coins: s.farm.coins + earned, totalEarned: s.farm.totalEarned + earned }
+              : s.farm,
           };
         }),
       buyAndPlaceFarmItem: (itemId, x, y) => {

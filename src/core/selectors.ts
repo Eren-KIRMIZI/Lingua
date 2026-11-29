@@ -1,4 +1,4 @@
-import { CEFR_LEVELS, DAY, Level, ReviewLog, SrsState, Word, startOfDay } from './types';
+import { CEFR_LEVELS, DAY, Level, ReviewLog, SessionRecord, SrsState, Word, startOfDay } from './types';
 import { isStruggling, recallRate } from './srs';
 
 export function todayProgress(logs: ReviewLog[], now: number): number {
@@ -73,6 +73,26 @@ export function cefrDistribution(words: Word[]): { level: Level; count: number; 
     const ws = words.filter((w) => w.level === level);
     return { level, count: ws.length, learned: ws.filter((w) => w.srs.state === 'learned').length };
   });
+}
+
+export interface SessionSummary {
+  learned: Word[];
+  review: Word[];
+}
+
+/**
+ * Builds the post-session "what I learned / what to review" lists from the
+ * saved session's own word outcomes. Read-only: SRS is never touched here.
+ */
+export function sessionSummary(session: SessionRecord | null, words: Word[]): SessionSummary {
+  if (!session) return { learned: [], review: [] };
+  const byId = new Map(words.map((w) => [w.id, w]));
+  const resolve = (ids: string[] | undefined) =>
+    [...new Set(ids ?? [])].map((id) => byId.get(id)).filter((w): w is Word => !!w);
+  return {
+    learned: resolve(session.correctWordIds),
+    review: resolve(session.reviewWordIds),
+  };
 }
 
 export function writingAccuracy(logs: ReviewLog[]): number {

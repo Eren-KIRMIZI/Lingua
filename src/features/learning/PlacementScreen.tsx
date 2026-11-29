@@ -7,7 +7,7 @@ import { GrammarLesson, LEVELS } from '../../core/types';
 import { loadGrammarDataset } from '../../core/datasetLoaders';
 import {
   buildPlacementQuestions, nextPlacementQuestion, scorePlacement,
-  PlacementAnswer, PlacementQuestion,
+  PLACEMENT_SAMPLE_SIZE, PlacementAnswer, PlacementQuestion,
 } from '../../core/placement';
 import { LevelBadge, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
@@ -77,6 +77,7 @@ export default function PlacementScreen() {
             <h1>{t('placement.title')}</h1>
             <p>{t('placement.intro')}</p>
             <p className="placement-detail">{t('placement.introDetail')}</p>
+            <p className="placement-detail">{t('placement.sampleNote', { n: PLACEMENT_SAMPLE_SIZE })}</p>
             <p className="placement-current">{t('placement.current', { level: settings.currentLevel })}</p>
             <button className="btn primary wide" onClick={start}>{t('placement.start')} <ArrowRight size={17} /></button>
           </div>
@@ -121,6 +122,12 @@ export default function PlacementScreen() {
             <div className="placement-hero"><CheckCircle2 size={34} /></div>
             <h1>{t('placement.result', { level: result.level })}</h1>
             <p>{t('placement.resultDesc', { correct: result.correct, total: result.total })}</p>
+            {result.preliminary ? (
+              <p className="placement-detail">
+                <span className="chip">{t('placement.sampleBadge')}</span>{' '}
+                {t('placement.sampleNote', { n: result.sampleSizePerLevel })}
+              </p>
+            ) : null}
             <div className="placement-levels">
               {LEVELS.map((l) => {
                 const s = result.byLevel[l];
