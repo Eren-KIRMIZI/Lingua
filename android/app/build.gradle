@@ -1,5 +1,31 @@
 apply plugin: 'com.android.application'
 
+// Release signing values come from the environment or android/local.properties.
+// Nothing secret is stored in this file. Debug builds stay unaffected when absent.
+def envOrProp = { String key ->
+    System.getenv(key) ?: project.findProperty(key)?.toString()
+}
+
+gradle.taskGraph.whenReady { graph ->
+    def releaseRequested = graph.allTasks.any { task ->
+        def name = task.name.toLowerCase()
+        name.contains('release') && (name.contains('assemble') || name.contains('bundle') || name.contains('sign'))
+    }
+    if (!releaseRequested) return
+    def required = [
+        'LINGUA_KEYSTORE_FILE',
+        'LINGUA_KEYSTORE_PASSWORD',
+        'LINGUA_KEY_ALIAS',
+        'LINGUA_KEY_PASSWORD',
+    ]
+    def missing = required.findAll { !envOrProp(it) }
+    if (missing) {
+        throw new org.gradle.api.GradleException(
+            "Release signing needs ${missing.join(', ')} (env or android/local.properties)."
+        )
+    }
+}
+
 android {
     namespace "com.lingua.app"
     compileSdk rootProject.ext.compileSdkVersion
@@ -16,10 +42,19 @@ android {
             ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        release {
+            def keystorePath = envOrProp('LINGUA_KEYSTORE_FILE')
+            if (keystorePath) storeFile file(keystorePath)
+            storePassword envOrProp('LINGUA_KEYSTORE_PASSWORD')
+            keyAlias envOrProp('LINGUA_KEY_ALIAS')
+            keyPassword envOrProp('LINGUA_KEY_PASSWORD')
+        }
+    }
     buildTypes {
         release {
             minifyEnabled false
-            signingConfig signingConfigs.debug
+            signingConfig signingConfigs.release
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }

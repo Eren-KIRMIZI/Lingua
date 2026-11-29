@@ -7,7 +7,7 @@ Bu dosya, imzalı APK/AAB üretimi için gerekenleri ve mevcut depodaki tam nokt
 - `applicationId` / `namespace`: `com.lingua.app` (`capacitor.config.ts`, `android/app/build.gradle`)
 - `versionCode 5`, `versionName "1.1.1"`
 - `minSdk 23`, `compileSdk 35`, `targetSdk 35` (`android/variables.gradle`)
-- **Release hâlâ `signingConfigs.debug` kullanıyor** (`android/app/build.gradle:22`) → yayın öncesi mutlaka değiştirilmeli.
+- Release artık `signingConfigs.release` kullanıyor (`android/app/build.gradle`); değerler yoksa release görevi açık hata veriyor, debug anahtarına düşülmüyor.
 - `.gitignore` `*.jks`, `*.keystore`, `android/local.properties` zaten hariç tutuyor.
 - `android/gradle.properties` içinde `org.gradle.java.home=C:/Program Files/Android/openjdk/jdk-21.0.8` makineye özel; CI’da kullanılmamalı, `actions/setup-java` tercih edilmeli.
 
@@ -36,19 +36,19 @@ LINGUA_KEY_ALIAS=lingua-upload
 LINGUA_KEY_PASSWORD=...
 ```
 
-`android/app/build.gradle` içinde `android { }` bloğuna eklenecek yapı:
+`android/app/build.gradle` içinde bu yapı **zaten uygulandı**: ortam değişkeni veya `local.properties` değeri okunur, `buildTypes.release` `signingConfigs.release` kullanır. Eksik değerler `gradle.taskGraph.whenReady` içinde yakalanır ve yalnızca release/assemble/bundle/sign görevi istenirse `GradleException` fırlatılır; debug derlemesi etkilenmez.
 
 ```groovy
+def envOrProp = { String key -> System.getenv(key) ?: project.findProperty(key)?.toString() }
+
+// android { ... }
 signingConfigs {
     release {
-        storeFile file(System.getenv('LINGUA_KEYSTORE_FILE')
-            ?: project.findProperty('LINGUA_KEYSTORE_FILE'))
-        storePassword System.getenv('LINGUA_KEYSTORE_PASSWORD')
-            ?: project.findProperty('LINGUA_KEYSTORE_PASSWORD')
-        keyAlias System.getenv('LINGUA_KEY_ALIAS')
-            ?: project.findProperty('LINGUA_KEY_ALIAS')
-        keyPassword System.getenv('LINGUA_KEY_PASSWORD')
-            ?: project.findProperty('LINGUA_KEY_PASSWORD')
+        def keystorePath = envOrProp('LINGUA_KEYSTORE_FILE')
+        if (keystorePath) storeFile file(keystorePath)
+        storePassword envOrProp('LINGUA_KEYSTORE_PASSWORD')
+        keyAlias envOrProp('LINGUA_KEY_ALIAS')
+        keyPassword envOrProp('LINGUA_KEY_PASSWORD')
     }
 }
 buildTypes {
@@ -60,7 +60,7 @@ buildTypes {
 }
 ```
 
-Dosya yolu `file(...)` için mutlak yol veya `android/app`’e göreli yol olmalı. Değerler eksikse Gradle açıkça hata vermeli; debug anahtarına sessizce düşülmemeli.
+Dosya yolu `file(...)` için mutlak yol veya `android/app`’e göreli yol olmalı. Şifreler depoda değil, yalnızca env/`local.properties`/CI secret içinde tutulmalı.
 
 ## 3. Derleme ve doğrulama
 
