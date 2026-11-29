@@ -31,6 +31,7 @@ type QueryError = { message?: string } | null;
 function socialError(error: QueryError): Error {
   const message = (error?.message ?? '').toLowerCase();
   if (message.includes('rate_limited')) return new Error('socialRateLimited');
+  if (message.includes('recipient_limit')) return new Error('socialRecipientLimit');
   if (message.includes('invalid_code')) return new Error('socialInvalidCode');
   if (message.includes('self_invite')) return new Error('socialSelfInvite');
   if (message.includes('already_related')) return new Error('socialAlreadyFriends');
@@ -226,25 +227,67 @@ export const supabaseSocialRepository: SocialRepository = {
     const sb = getSupabaseClient();
     const userId = await currentUserId();
     if (!sb || !userId) throw new Error('socialSignInRequired');
-    const table = sb.from('lingua_challenge_progress');
-    const existing = await table.select('challenge_id')
-      .eq('user_id', userId).eq('challenge_id', challengeId).maybeSingle();
-    if (existing.error) throw socialError(existing.error);
-    if (existing.data) {
-      const { error } = await table.update({ joined, updated_at: new Date().toISOString() })
-        .eq('user_id', userId).eq('challenge_id', challengeId);
-      if (error) throw socialError(error);
-      return;
-    }
-    const { error } = await table.insert({ user_id: userId, challenge_id: challengeId, progress: 0, joined });
+    const now = new Date();
+    const localDate = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    const { data, error } = await sb.rpc('lingua_set_challenge_joined', {
+      p_challenge_id: challengeId,
+      p_joined: joined,
+      p_local_date: localDate,
+    });
     if (error) throw socialError(error);
+    const awarded = typeof data === 'number' ? data : Number(data ?? 0);
+    if (Number.isFinite(awarded) && awarded > 0) {
+      useStore.setState((s) => ({
+        farm: {
+          ...s.farm,
+          coins: s.farm.coins + awarded,
+          totalEarned: s.farm.totalEarned + awarded,
+        },
+      }));
+    }
   },
 
   completeBuddyDay: async (): Promise<void> => {
     const sb = getSupabaseClient();
     const userId = await currentUserId();
     if (!sb || !userId) throw new Error('socialSignInRequired');
-    const { error } = await sb.rpc('lingua_complete_buddy_day');
+    const now = new Date();
+    const localDate = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    const { error } = await sb.rpc('lingua_complete_buddy_day', { p_local_date: localDate });
     if (error) throw socialError(error);
+  },
+
+  removeFriend: async (friendId: string): Promise<void> => {
+    const sb = getSupabaseClient();
+    const userId = await currentUserId();
+    if (!sb || !userId) throw new Error('socialSignInRequired');
+    const { error } = await sb.from('lingua_friendships').delete()
+      .eq('status', 'accepted')
+      .or(`and(requester_id.eq.${userId},addressee_id.eq.${friendId}),and(requester_id.eq.${friendId},addressee_id.eq.${userId})`);
+    if (error) throw socialError(error);
+  },
+
+  recordChallengeSession: async ({ words, readingMinutes }: { words: number; readingMinutes: number }): Promise<void> => {
+    const sb = getSupabaseClient();
+    const userId = await currentUserId();
+    if (!sb || !userId) return;
+    const now = new Date();
+    const localDate = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    const { data, error } = await sb.rpc('lingua_record_challenge_session', {
+      p_words: Math.max(0, Math.floor(words)),
+      p_reading_minutes: Math.max(0, Math.floor(readingMinutes)),
+      p_local_date: localDate,
+    });
+    if (error) throw socialError(error);
+    const awarded = typeof data === 'number' ? data : Number(data ?? 0);
+    if (Number.isFinite(awarded) && awarded > 0) {
+      useStore.setState((s) => ({
+        farm: {
+          ...s.farm,
+          coins: s.farm.coins + awarded,
+          totalEarned: s.farm.totalEarned + awarded,
+        },
+      }));
+    }
   },
 };

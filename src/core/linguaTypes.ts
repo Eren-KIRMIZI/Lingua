@@ -127,6 +127,8 @@ export interface VocabularyWord {
   usageGoal?: UsageGoal;
   grammar?: WordGrammar;
   usageNotes?: WordUsageNotes;
+  /** Set by built-in pack installation; such words are reproducible from datasets. */
+  sourcePackId?: string;
   favorite: boolean;
   notes?: string;
   createdAt: number;

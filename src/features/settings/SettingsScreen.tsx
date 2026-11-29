@@ -3,7 +3,7 @@ import {
   Settings as SettingsIcon, Languages, GraduationCap, Target, Palette, Sun, Moon, Monitor,
   Type, LayoutList, Sparkles, Volume2, Bell, Database, Download, Upload, FileSpreadsheet,
   Trash2, Info, ChevronRight, Check, Eye, PenLine, Clock, MoonStar, Smartphone, Plus, X,
-  RefreshCw, CheckCircle2, AlertCircle, MonitorSmartphone, BarChart3, Flame,
+  RefreshCw, CheckCircle2, AlertCircle, MonitorSmartphone, BarChart3, Flame, Scale,
 } from 'lucide-react';
 import { Capacitor } from '@capacitor/core';
 import { useStore } from '../../core/store';
@@ -70,6 +70,7 @@ export default function SettingsScreen() {
   const [delSampleOpen, setDelSampleOpen] = useState(false);
   const [dbInfoOpen, setDbInfoOpen] = useState(false);
   const [privacyOpen, setPrivacyOpen] = useState(false);
+  const [licensesOpen, setLicensesOpen] = useState(false);
   const [designId, setDesignId] = useState<string>(settings.widgets[0]?.id ?? '');
   const [manualOpen, setManualOpen] = useState(false);
   const [delDesignOpen, setDelDesignOpen] = useState(false);
@@ -749,6 +750,16 @@ export default function SettingsScreen() {
             <p className="muted-3" style={{ fontSize: '0.72rem', marginTop: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
               <Info size={12} /> {t('settings.madeWith')}
             </p>
+            <button
+              type="button"
+              className="setting-row"
+              style={{ minHeight: 44 }}
+              onClick={() => setLicensesOpen(true)}
+            >
+              <span className="setting-icon" style={{ background: 'var(--blue-tint)', color: 'var(--blue)' }}><Scale size={16} /></span>
+              <span className="setting-label">{t('settings.licenses')}</span>
+              <ChevronRight size={16} style={{ color: 'var(--text-3)' }} />
+            </button>
           </div>
         </div>
       </div>
@@ -785,6 +796,14 @@ export default function SettingsScreen() {
       {privacyOpen ? (
         <Modal title={t('settings.privacyNotice')} onClose={() => setPrivacyOpen(false)}>
           {(['privacyText1', 'privacyText2', 'privacyText3', 'privacyText4'] as const).map((key) => (
+            <p key={key} className="modal-desc" style={{ marginBottom: '0.7rem' }}>{t(`settings.${key}`)}</p>
+          ))}
+        </Modal>
+      ) : null}
+
+      {licensesOpen ? (
+        <Modal title={t('settings.licenses')} desc={t('settings.licensesIntro')} onClose={() => setLicensesOpen(false)}>
+          {(['licensesCefrj', 'licensesOctanove', 'licensesWordAtlas', 'licensesWordnet', 'licensesPending', 'licensesPackaging'] as const).map((key) => (
             <p key={key} className="modal-desc" style={{ marginBottom: '0.7rem' }}>{t(`settings.${key}`)}</p>
           ))}
         </Modal>

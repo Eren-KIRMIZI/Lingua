@@ -1,6 +1,9 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { BACKUP_VERSION, type BackupFile } from './backup';
+import {
+  BACKUP_VERSION, applyWordProgress, buildWordProgress, resetPackWord,
+  type BackupFile, type WordProgressMap,
+} from './backup';
 import {
   Collection, MistakeEntry, Rating, ReviewLog, SessionRecord, Settings, StudyMode, Word,
   localDateKey, uid,
@@ -102,15 +105,43 @@ interface UndoBuffer {
 
 export type { BackupFile } from './backup';
 
+const CORE_PACK_PREFIX = 'lingua-en-core-v';
+
 /** State slices written to storage; see partialize() below. */
 type PersistedState = Pick<
   AppState,
-  'words' | 'collections' | 'reviewLogs' | 'sessions' | 'settings' | 'sampleData'
+  'collections' | 'reviewLogs' | 'sessions' | 'settings' | 'sampleData'
   | 'installedPacks' | 'mistakes' | 'completedLessonIds' | 'farm'
->;
+> & {
+  /** v2: user-created words only; pack words are re-read from the dataset. */
+  words: Word[];
+  wordProgress: WordProgressMap;
+};
+
+/**
+ * Overlay waiting for a pack that is not installed yet (e.g. right after a v3
+ * import on a fresh device). Ephemeral: it is derived from live words on every
+ * persist write and re-created from persisted `wordProgress` during merge().
+ */
+let pendingPackProgress: WordProgressMap = {};
+export function setPendingPackProgress(entries: WordProgressMap = {}): void {
+  pendingPackProgress = entries && typeof entries === 'object' && !Array.isArray(entries) ? { ...entries } : {};
+}
+export function getPendingPackProgress(): WordProgressMap {
+  return pendingPackProgress;
+}
+
+/** Built-inPack registers this so a v3 import can re-load missing datasets. */
+let packReloader: (() => void) | null = null;
+export function registerPackReloader(fn: (() => void) | null): void {
+  packReloader = fn;
+}
+function requestPackReload(): void {
+  if (packReloader) queueMicrotask(packReloader);
+}
 
 /** Bump when the persisted state shape changes; old states go through migrate(). */
-export const PERSIST_VERSION = 1;
+export const PERSIST_VERSION = 2;
 
 /** Normalizes pre-versioned and partially written persisted state. */
 export function migratePersistedState(persisted: unknown, fromVersion: number): Partial<AppState> {
@@ -118,7 +149,10 @@ export function migratePersistedState(persisted: unknown, fromVersion: number): 
   if (fromVersion >= PERSIST_VERSION) return p;
   return {
     ...p,
-    installedPacks: Array.isArray(p.installedPacks) ? p.installedPacks : [],
+    // Drop stale core pack ids so the loader can re-install and tag those
+    // words with sourcePackId; their SRS state is preserved by installBuiltInPack.
+    installedPacks: (Array.isArray(p.installedPacks) ? p.installedPacks : [])
+      .filter((id) => !id.startsWith(CORE_PACK_PREFIX)),
     mistakes: Array.isArray(p.mistakes) && p.mistakes.length > 0 ? p.mistakes : DEFAULT_TURKISH_MISTAKES,
     completedLessonIds: Array.isArray(p.completedLessonIds) ? p.completedLessonIds : [],
     settings: { ...defaultSettings, ...(p.settings ?? {}) },
@@ -429,6 +463,7 @@ export const useStore = create<AppState>()(
       installBuiltInPack: (packId, packWords, packCollections, retirePackIds = []) => {
         const s = get();
         if (s.installedPacks.includes(packId)) return 0;
+        const overlay = new Map(Object.entries(pendingPackProgress));
 
         const existingIds = new Set(s.words.map((w) => w.id));
         const existingByKey = new Map<string, string>();
@@ -453,7 +488,7 @@ export const useStore = create<AppState>()(
             continue;
           }
           idRemap.set(pw.id, pw.id);
-          toAdd.push(pw);
+          toAdd.push({ ...pw, sourcePackId: packId });
         }
 
         const updatedWords = s.words.map((w) => {
@@ -462,6 +497,7 @@ export const useStore = create<AppState>()(
           // Refresh pack metadata (meanings/examples/grammar/usageNotes) while preserving user SRS & favorites
           return {
             ...w,
+            sourcePackId: packId,
             phonetic: pw.phonetic ?? w.phonetic,
             meanings: pw.meanings.length >= w.meanings.length ? pw.meanings : w.meanings,
             examples: pw.examples.length >= w.examples.length ? pw.examples : w.examples,
@@ -495,8 +531,15 @@ export const useStore = create<AppState>()(
           }
         }
 
+        // A v3 restore may arrive before the dataset is available. Link the
+        // saved progress to the freshly installed word ids, then drop only
+        // those overlay entries (entries for other packs stay pending).
+        const linkedWords = [...updatedWords, ...toAdd].map((w) => applyWordProgress(w, overlay.get(w.id)));
+        const linkedIds = new Set(linkedWords.map((w) => w.id));
+        for (const id of linkedIds) delete pendingPackProgress[id];
+
         set({
-          words: [...updatedWords, ...toAdd],
+          words: linkedWords,
           collections: nextCols,
           installedPacks: [...new Set([...s.installedPacks.filter((id) => !retirePackIds.includes(id)), packId])],
         });
@@ -506,6 +549,7 @@ export const useStore = create<AppState>()(
       resetAll: () => {
         // Sprint 5.4: a local erase must include every user-owned slice, not
         // just words. UI language is kept so the confirmation stays readable.
+        setPendingPackProgress({});
         const { uiLang } = get().settings;
         set({
           words: [], collections: [], reviewLogs: [], sessions: [],
@@ -521,7 +565,9 @@ export const useStore = create<AppState>()(
         const s = get();
         return {
           app: 'lingua', version: BACKUP_VERSION, exportedAt: Date.now(),
-          words: s.words, collections: s.collections,
+          words: s.words.filter((w) => !w.sourcePackId),
+          wordProgress: buildWordProgress(s.words),
+          collections: s.collections,
           reviewLogs: s.reviewLogs, sessions: s.sessions, settings: s.settings, farm: s.farm,
           mistakes: s.mistakes, completedLessonIds: s.completedLessonIds,
           installedPacks: s.installedPacks,
@@ -533,16 +579,44 @@ export const useStore = create<AppState>()(
         if (incoming.app !== 'lingua' || !Array.isArray(incoming.words)) return 0;
         const snapshot = get().exportBackup();
 
-        const words = incoming.words;
+        const isV3 = incoming.version === 3;
+        const progress: WordProgressMap = isV3 && incoming.wordProgress
+          && typeof incoming.wordProgress === 'object' && !Array.isArray(incoming.wordProgress)
+          ? incoming.wordProgress
+          : {};
+        const overlay = new Map(Object.entries(progress));
+        const incomingPacks = Array.isArray(incoming.installedPacks) ? incoming.installedPacks : [];
         const collections = Array.isArray(incoming.collections) ? incoming.collections : [];
         const reviewLogs = Array.isArray(incoming.reviewLogs) ? incoming.reviewLogs : [];
         const sessions = Array.isArray(incoming.sessions) ? incoming.sessions : [];
         const mistakes = Array.isArray(incoming.mistakes) ? incoming.mistakes : null;
         const completedLessonIds = Array.isArray(incoming.completedLessonIds) ? incoming.completedLessonIds : null;
-        const installedPacks = Array.isArray(incoming.installedPacks) ? incoming.installedPacks : null;
         const incomingFarm = incoming.farm as Partial<FarmState> | undefined;
 
+        // v3 packs are reproducible: keep the local copy, reset user state and
+        // replay the compact overlay. v1/v2 keep their full legacy word list.
+        const keptPackWords = isV3
+          ? s.words
+            .filter((w) => Boolean(w.sourcePackId) && incomingPacks.includes(w.sourcePackId!))
+            .map((w) => applyWordProgress(resetPackWord(w), overlay.get(w.id)))
+          : [];
+        const presentPackIds = new Set(keptPackWords.map((w) => w.sourcePackId!));
+        const missingPacks = isV3
+          ? incomingPacks.filter((id) => id.startsWith(CORE_PACK_PREFIX) && !presentPackIds.has(id))
+          : [];
+        setPendingPackProgress(isV3 && missingPacks.length > 0 ? progress : {});
+        if (missingPacks.length > 0) requestPackReload();
+        const nextPacks = (current: string[]) => [
+          ...new Set([
+            ...current.filter((id) => !missingPacks.includes(id)),
+            ...incomingPacks.filter((id) => !missingPacks.includes(id)),
+          ]),
+        ];
+
         if (mode === 'replace') {
+          const words = isV3
+            ? [...incoming.words, ...keptPackWords]
+            : incoming.words;
           set({
             words, collections, reviewLogs, sessions,
             settings: incoming.settings && typeof incoming.settings === 'object'
@@ -559,7 +633,7 @@ export const useStore = create<AppState>()(
               : { ...defaultFarmState, items: defaultFarmState.items.map((it) => ({ ...it })) },
             mistakes: mistakes ?? DEFAULT_TURKISH_MISTAKES,
             completedLessonIds: completedLessonIds ?? [],
-            installedPacks: installedPacks ?? [],
+            installedPacks: isV3 ? nextPacks([]) : (incomingPacks.length ? incomingPacks : []),
             sampleData: false,
             undoBuffer: null,
             importSnapshot: snapshot,
@@ -568,7 +642,10 @@ export const useStore = create<AppState>()(
         }
 
         const existing = new Set(s.words.map((w) => w.id));
-        const newWords = words.filter((w) => !existing.has(w.id));
+        const newWords = incoming.words.filter((w) => !existing.has(w.id));
+        const linkedWords = isV3
+          ? [...newWords, ...s.words.map((w) => (overlay.has(w.id) ? applyWordProgress(w, overlay.get(w.id)) : w))]
+          : [...newWords, ...s.words];
         const existingColsMap = new Map(s.collections.map((c) => [c.id, c]));
         const mergedCols = [...s.collections];
         for (const c of collections) {
@@ -583,7 +660,7 @@ export const useStore = create<AppState>()(
         const existingLogs = new Set(s.reviewLogs.map((l) => l.id));
         const existingMistakes = new Set(s.mistakes.map((m) => m.id));
         set({
-          words: [...newWords, ...s.words],
+          words: linkedWords,
           collections: mergedCols,
           reviewLogs: [...s.reviewLogs, ...reviewLogs.filter((l) => !existingLogs.has(l.id))],
           sessions: [...sessions, ...s.sessions],
@@ -596,9 +673,7 @@ export const useStore = create<AppState>()(
           completedLessonIds: completedLessonIds
             ? [...new Set([...s.completedLessonIds, ...completedLessonIds])]
             : s.completedLessonIds,
-          installedPacks: installedPacks
-            ? [...new Set([...s.installedPacks, ...installedPacks])]
-            : s.installedPacks,
+          installedPacks: isV3 ? nextPacks(s.installedPacks) : (incomingPacks.length ? [...new Set([...s.installedPacks, ...incomingPacks])] : s.installedPacks),
           importSnapshot: snapshot,
         });
         return newWords.length;
@@ -618,7 +693,14 @@ export const useStore = create<AppState>()(
       // merge() below fills any slice the migration did not touch.
       migrate: (persisted, fromVersion) => migratePersistedState(persisted, fromVersion) as PersistedState,
       merge: (persisted, current) => {
-        const p = (persisted ?? {}) as Partial<AppState>;
+        const p = (persisted ?? {}) as Partial<AppState> & Partial<PersistedState>;
+        // Progress for pack words must survive a reload even when the dataset
+        // is fetched later. installBuiltInPack() relinks and clears it.
+        setPendingPackProgress(
+          p.wordProgress && typeof p.wordProgress === 'object' && !Array.isArray(p.wordProgress)
+            ? p.wordProgress
+            : {},
+        );
         const learnedCount = Array.isArray(p.words) ? p.words.filter((w) => w.srs?.state === 'learned').length : 0;
         const reviewCount = Array.isArray(p.reviewLogs) ? p.reviewLogs.length : 0;
         const retroactive = 60 + learnedCount * 10 + reviewCount * 2;
@@ -648,7 +730,10 @@ export const useStore = create<AppState>()(
         };
       },
       partialize: (s): PersistedState => ({
-        words: s.words, collections: s.collections, reviewLogs: s.reviewLogs,
+        // Built-in word bodies are reproducible; only user words are written.
+        words: s.words.filter((w) => !w.sourcePackId),
+        wordProgress: buildWordProgress(s.words),
+        collections: s.collections, reviewLogs: s.reviewLogs,
         sessions: s.sessions, settings: s.settings, sampleData: s.sampleData,
         installedPacks: s.installedPacks, mistakes: s.mistakes,
         completedLessonIds: s.completedLessonIds, farm: s.farm,

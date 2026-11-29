@@ -110,7 +110,7 @@ create index if not exists lingua_friendship_addressee_idx
 
 create table if not exists public.lingua_challenges (
   id uuid primary key default gen_random_uuid(),
-  slug text not null unique,
+  slug text not null,
   title_tr text not null,
   title_en text not null,
   description_tr text not null,
@@ -120,7 +120,8 @@ create table if not exists public.lingua_challenges (
   unit_en text not null,
   reward integer not null default 0 check (reward >= 0),
   week_start date not null,
-  active boolean not null default true
+  active boolean not null default true,
+  unique (slug, week_start)
 );
 
 create table if not exists public.lingua_challenge_progress (
@@ -128,6 +129,8 @@ create table if not exists public.lingua_challenge_progress (
   challenge_id uuid not null references public.lingua_challenges (id) on delete cascade,
   progress integer not null default 0 check (progress >= 0),
   joined boolean not null default false,
+  rewarded boolean not null default false,
+  last_progressed_on date,
   updated_at timestamptz not null default now(),
   primary key (user_id, challenge_id)
 );
@@ -136,8 +139,8 @@ create table if not exists public.lingua_activities (
   id uuid primary key default gen_random_uuid(),
   actor_id uuid not null references auth.users (id) on delete cascade,
   kind text not null check (kind in ('words', 'goal', 'farm', 'streak')),
-  text_tr text not null,
-  text_en text not null,
+  text_tr text not null check (char_length(text_tr) <= 280),
+  text_en text not null check (char_length(text_en) <= 280),
   created_at timestamptz not null default now()
 );
 create index if not exists lingua_activities_feed_idx
@@ -156,7 +159,7 @@ create table if not exists public.lingua_buddy_streaks (
 create table if not exists public.lingua_social_seen (
   user_id uuid primary key references auth.users (id) on delete cascade,
   last_seen_at timestamptz,
-  seen_request_ids jsonb not null default '[]'::jsonb,
+  seen_request_ids jsonb not null default '[]'::jsonb check (jsonb_array_length(seen_request_ids) <= 200),
   updated_at timestamptz not null default now()
 );
 
@@ -199,10 +202,11 @@ begin
     v_code := 'LG-' || upper(substr(md5(new.id::text || random()::text), 1, 8));
     exit when not exists (select 1 from public.lingua_profiles where invite_code = v_code);
   end loop;
+  -- Never derive display_name from email: invite/peer surfaces show this value.
   insert into public.lingua_profiles (user_id, display_name, avatar_tone, invite_code)
   values (
     new.id,
-    coalesce(nullif(split_part(coalesce(new.email, ''), '@', 1), ''), 'Lingua Learner'),
+    'Lingua Learner',
     v_tones[1 + (abs(hashtext(new.id::text)::bigint) % 6)::int],
     v_code
   )
@@ -254,12 +258,16 @@ create policy "Authenticated users read challenges" on public.lingua_challenges 
   using (auth.role() = 'authenticated');
 
 alter table public.lingua_challenge_progress enable row level security;
+-- Direct client writes are denied; progress changes go through SECURITY DEFINER RPCs
+-- so ownership, week validation, and idempotent rewards are enforced server-side.
 drop policy if exists "Own challenge progress" on public.lingua_challenge_progress;
-create policy "Own challenge progress" on public.lingua_challenge_progress for all
-  using (user_id = auth.uid()) with check (user_id = auth.uid());
 drop policy if exists "Read own and friend challenge progress" on public.lingua_challenge_progress;
 create policy "Read own and friend challenge progress" on public.lingua_challenge_progress for select
   using (user_id = auth.uid() or public.lingua_is_accepted_friend(user_id));
+-- Account deletion removes own rows; progress values are still RPC-only.
+drop policy if exists "Delete own challenge progress" on public.lingua_challenge_progress;
+create policy "Delete own challenge progress" on public.lingua_challenge_progress for delete
+  using (user_id = auth.uid());
 
 alter table public.lingua_activities enable row level security;
 drop policy if exists "Read own and friend activities" on public.lingua_activities;
@@ -302,6 +310,13 @@ begin
        and created_at > now() - interval '1 hour';
     if v_recent >= 10 then
       raise exception 'rate_limited';
+    end if;
+    select count(*) into v_recent
+      from public.lingua_friendships
+     where addressee_id = new.addressee_id
+       and status = 'pending';
+    if v_recent >= 20 then
+      raise exception 'recipient_limit';
     end if;
   elsif tg_op = 'UPDATE' then
     -- The addressee may only respond once, and may not rewrite the pair.
@@ -368,6 +383,13 @@ begin
   if v_recent >= 10 then
     raise exception 'rate_limited';
   end if;
+  select count(*) into v_recent
+    from public.lingua_friendships
+   where addressee_id = v_target
+     and status = 'pending';
+  if v_recent >= 20 then
+    raise exception 'recipient_limit';
+  end if;
   select id into v_existing
     from public.lingua_friendships
    where status in ('pending', 'accepted')
@@ -420,14 +442,20 @@ revoke all on function public.lingua_respond_friend_request(uuid, boolean) from 
 grant execute on function public.lingua_respond_friend_request(uuid, boolean) to authenticated;
 
 -- Idempotent daily buddy check-in; a missed day restarts the streak at 1.
-create or replace function public.lingua_complete_buddy_day()
+-- p_local_date is the client's local day, validated within ±1 day of server
+-- date so timezone boundaries are handled without allowing arbitrary backdating.
+create or replace function public.lingua_complete_buddy_day(p_local_date date default null)
 returns boolean language plpgsql security definer set search_path = public as $$
 declare
   v_row public.lingua_buddy_streaks%rowtype;
-  v_today date := current_date;
+  v_server_today date := current_date;
+  v_today date := coalesce(p_local_date, v_server_today);
 begin
   if auth.uid() is null then
     raise exception 'not_authenticated';
+  end if;
+  if v_today < v_server_today - 1 or v_today > v_server_today + 1 then
+    raise exception 'invalid_request';
   end if;
   select * into v_row from public.lingua_buddy_streaks where user_id = auth.uid();
   if not found then
@@ -444,23 +472,175 @@ begin
    where user_id = auth.uid();
   return true;
 end $$;
-revoke all on function public.lingua_complete_buddy_day() from public;
-grant execute on function public.lingua_complete_buddy_day() to authenticated;
+revoke all on function public.lingua_complete_buddy_day(date) from public;
+grant execute on function public.lingua_complete_buddy_day(date) to authenticated;
 
--- Seed one week of challenges. Safe to re-run.
-insert into public.lingua_challenges
-  (slug, title_tr, title_en, description_tr, description_en, target, unit_tr, unit_en, reward, week_start)
-values
-  ('streak-5', '5 gün üst üste çalış', 'Study 5 days in a row',
-   'Her gün en az bir kelime tekrar et.', 'Review at least one word every day.',
-   5, 'gün', 'days', 60, date_trunc('week', now())::date),
-  ('words-100', '100 yeni kelime öğren', 'Learn 100 new words',
-   'Bu hafta yeni kelime defterini büyüt.', 'Grow your new-word notebook this week.',
-   100, 'kelime', 'words', 80, date_trunc('week', now())::date),
-  ('reading-30', '30 dakika Reading tamamla', 'Complete 30 minutes of reading',
-   'Okuma atölyesinde dereceli metinleri bitir.', 'Finish graded texts in the reading studio.',
-   30, 'dk', 'min', 50, date_trunc('week', now())::date),
-  ('buddy-7', 'Arkadaşınla 7 günlük seri', '7-day streak with a friend',
-   'Buddy Streak''i birlikte tamamla.', 'Complete the buddy streak together.',
-   7, 'gün', 'days', 100, date_trunc('week', now())::date)
-on conflict (slug) do nothing;
+-- Weekly challenges are week-scoped. Seeding/upsert creates the current week row;
+-- progress rows reference challenge_id, so a new week starts fresh.
+create or replace function public.lingua_ensure_weekly_challenges(p_week_start date)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.lingua_challenges
+    (slug, title_tr, title_en, description_tr, description_en, target, unit_tr, unit_en, reward, week_start)
+  values
+    ('streak-5', '5 gün üst üste çalış', 'Study 5 days in a row',
+     'Her gün en az bir kelime tekrar et.', 'Review at least one word every day.',
+     5, 'gün', 'days', 60, p_week_start),
+    ('words-100', '100 yeni kelime öğren', 'Learn 100 new words',
+     'Bu hafta yeni kelime defterini büyüt.', 'Grow your new-word notebook this week.',
+     100, 'kelime', 'words', 80, p_week_start),
+    ('reading-30', '30 dakika Reading tamamla', 'Complete 30 minutes of reading',
+     'Okuma atölyesinde dereceli metinleri bitir.', 'Finish graded texts in the reading studio.',
+     30, 'dk', 'min', 50, p_week_start),
+    ('buddy-7', 'Arkadaşınla 7 günlük seri', '7-day streak with a friend',
+     'Buddy Streak''i birlikte tamamla.', 'Complete the buddy streak together.',
+     7, 'gün', 'days', 100, p_week_start)
+  on conflict (slug, week_start) do update set
+    title_tr = excluded.title_tr,
+    title_en = excluded.title_en,
+    description_tr = excluded.description_tr,
+    description_en = excluded.description_en,
+    target = excluded.target,
+    unit_tr = excluded.unit_tr,
+    unit_en = excluded.unit_en,
+    reward = excluded.reward,
+    active = true;
+end $$;
+revoke all on function public.lingua_ensure_weekly_challenges(date) from public;
+grant execute on function public.lingua_ensure_weekly_challenges(date) to authenticated;
+
+-- Join/leave is server-validated: ownership is auth.uid(), challenge must be in
+-- the current week, and direct client writes to progress are denied by RLS.
+create or replace function public.lingua_set_challenge_joined(
+  p_challenge_id uuid, p_joined boolean, p_local_date date default null
+)
+returns integer language plpgsql security definer set search_path = public as $$
+declare
+  v_server_today date := current_date;
+  v_local date := coalesce(p_local_date, v_server_today);
+  v_week_start date := date_trunc('week', v_local)::date;
+  v_challenge public.lingua_challenges%rowtype;
+  v_awarded integer := 0;
+begin
+  if auth.uid() is null then
+    raise exception 'not_authenticated';
+  end if;
+  if v_local < v_server_today - 1 or v_local > v_server_today + 1 then
+    raise exception 'invalid_request';
+  end if;
+  perform public.lingua_ensure_weekly_challenges(v_week_start);
+  select * into v_challenge from public.lingua_challenges where id = p_challenge_id;
+  if not found or v_challenge.active is not true or v_challenge.week_start <> v_week_start then
+    raise exception 'invalid_request';
+  end if;
+  insert into public.lingua_challenge_progress (user_id, challenge_id, progress, joined, rewarded, updated_at)
+  values (auth.uid(), p_challenge_id, 0, coalesce(p_joined, false), false, now())
+  on conflict (user_id, challenge_id) do update
+    set joined = excluded.joined,
+        updated_at = now();
+
+  -- If the user joins after reaching target, award idempotently.
+  if coalesce(p_joined, false) then
+    update public.lingua_challenge_progress p
+       set rewarded = true, updated_at = now()
+      from public.lingua_challenges c
+     where p.user_id = auth.uid()
+       and p.challenge_id = c.id
+       and p.challenge_id = p_challenge_id
+       and p.joined = true
+       and p.rewarded = false
+       and p.progress >= c.target
+     returning c.reward into v_awarded;
+    if v_awarded is null then v_awarded := 0; end if;
+  end if;
+  return v_awarded;
+end $$;
+revoke all on function public.lingua_set_challenge_joined(uuid, boolean, date) from public;
+grant execute on function public.lingua_set_challenge_joined(uuid, boolean, date) to authenticated;
+
+-- Records session-driven challenge progress for the current week. Week validation
+-- uses server week; p_local_date is validated within ±1 day of server date to
+-- avoid timezone edge cases while preventing arbitrary backdating.
+-- Reward granting is idempotent via progress.rewarded.
+create or replace function public.lingua_record_challenge_session(
+  p_words integer default 0,
+  p_reading_minutes integer default 0,
+  p_local_date date default null
+)
+returns integer language plpgsql security definer set search_path = public as $$
+declare
+  v_today date := current_date;
+  v_local date := coalesce(p_local_date, v_today);
+  v_week_start date;
+  v_row record;
+  v_progress integer;
+  v_awarded integer := 0;
+  v_buddy_days integer := 0;
+begin
+  if auth.uid() is null then
+    raise exception 'not_authenticated';
+  end if;
+  if v_local < v_today - 1 or v_local > v_today + 1 then
+    raise exception 'invalid_request';
+  end if;
+  v_week_start := date_trunc('week', v_local)::date;
+  perform public.lingua_ensure_weekly_challenges(v_week_start);
+
+  select coalesce(days, 0) into v_buddy_days
+    from public.lingua_buddy_streaks
+   where user_id = auth.uid();
+
+  for v_row in
+    select c.id, c.slug, c.target, c.reward, coalesce(p.progress, 0) as progress,
+           coalesce(p.joined, false) as joined, coalesce(p.rewarded, false) as rewarded,
+           p.last_progressed_on
+      from public.lingua_challenges c
+      left join public.lingua_challenge_progress p
+        on p.challenge_id = c.id and p.user_id = auth.uid()
+     where c.week_start = v_week_start and c.active = true
+  loop
+    v_progress := v_row.progress;
+    if v_row.slug = 'words-100' then
+      v_progress := v_progress + greatest(coalesce(p_words, 0), 0);
+    elsif v_row.slug = 'reading-30' then
+      v_progress := v_progress + greatest(coalesce(p_reading_minutes, 0), 0);
+    elsif v_row.slug = 'streak-5' then
+      if v_row.last_progressed_on is distinct from v_local then
+        v_progress := v_progress + 1;
+      end if;
+    elsif v_row.slug = 'buddy-7' then
+      v_progress := greatest(v_progress, v_buddy_days);
+    end if;
+    v_progress := least(v_progress, v_row.target);
+
+    if v_progress <> v_row.progress or (v_row.slug = 'streak-5' and v_row.last_progressed_on is distinct from v_local) then
+      insert into public.lingua_challenge_progress
+        (user_id, challenge_id, progress, joined, rewarded, last_progressed_on, updated_at)
+      values (
+        auth.uid(), v_row.id, v_progress, v_row.joined, v_row.rewarded,
+        case when v_row.slug = 'streak-5' then v_local else v_row.last_progressed_on end,
+        now()
+      )
+      on conflict (user_id, challenge_id) do update set
+        progress = excluded.progress,
+        last_progressed_on = coalesce(excluded.last_progressed_on, public.lingua_challenge_progress.last_progressed_on),
+        updated_at = now();
+    end if;
+
+    if v_row.joined and not v_row.rewarded and v_progress >= v_row.target then
+      update public.lingua_challenge_progress
+         set rewarded = true, progress = v_progress, updated_at = now()
+       where user_id = auth.uid() and challenge_id = v_row.id and rewarded = false;
+      if found then
+        v_awarded := v_awarded + greatest(v_row.reward, 0);
+      end if;
+    end if;
+  end loop;
+
+  return v_awarded;
+end $$;
+revoke all on function public.lingua_record_challenge_session(integer, integer, date) from public;
+grant execute on function public.lingua_record_challenge_session(integer, integer, date) to authenticated;
+
+-- Seed current week challenges. Safe to re-run.
+select public.lingua_ensure_weekly_challenges(date_trunc('week', now())::date);

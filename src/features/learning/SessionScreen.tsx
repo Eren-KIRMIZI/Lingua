@@ -12,6 +12,7 @@ import { sessionSummary, type SessionSummary } from '../../core/selectors';
 import { LevelBadge, PosBadge, TopBar, Modal, EmptyState, PronunciationLine } from '../../shared/ui';
 import { playTone, speakEnglish } from '../../core/audio';
 import { toast } from '../../shared/toastStore';
+import { getSocialRepository } from '../social/socialRepository';
 
 interface Tally {
   correct: number;
@@ -161,6 +162,10 @@ export default function SessionScreen({
       };
       addSession(session);
       setLastSummary(sessionSummary(session, allWords));
+      void getSocialRepository().recordChallengeSession({
+        words: tally.correctWordIds.length,
+        readingMinutes: 0,
+      }).catch(() => undefined);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done]);

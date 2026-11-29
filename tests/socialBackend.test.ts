@@ -73,7 +73,10 @@ test('mock adapter implements every write used by the screens', () => {
   assert.equal(mockSocialRepository.isMock, true);
   const before = mockSocialRepository.getSnapshot ? 1 : 0;
   assert.equal(before, 1);
-  for (const method of ['markSeen', 'sendRequestByCode', 'respondToRequest', 'joinChallenge', 'completeBuddyDay'] as const) {
+  for (const method of [
+    'markSeen', 'sendRequestByCode', 'respondToRequest', 'joinChallenge', 'completeBuddyDay',
+    'removeFriend', 'recordChallengeSession',
+  ] as const) {
     assert.equal(typeof mockSocialRepository[method], 'function', `${method} must exist on the adapter`);
   }
   setSocialRepository(mockSocialRepository);
@@ -141,4 +144,35 @@ test('account deletion includes social rows and surfaces verification failures',
   assert.ok(cloud.includes('await deleteSocialData(session.user.id)'), 'delete-all must clear social rows');
   assert.ok(cloud.includes("'social-unverified'"), 'social delete failure must be a stable problem code');
   assert.ok(settings.includes("'social-unverified':"), 'social delete failure must be visible in the UI');
+});
+
+test('social hardening guards are present in schema and adapters', () => {
+  const root = process.cwd();
+  const sql = readFileSync(join(root, 'supabase', 'schema.sql'), 'utf8');
+  const adapter = readFileSync(join(root, 'src', 'features', 'social', 'supabaseSocialRepository.ts'), 'utf8');
+
+  assert.ok(sql.includes("'Lingua Learner'"), 'signup must use a neutral default display name');
+  assert.ok(!sql.includes("split_part(coalesce(new.email, '')"), 'signup must not derive display_name from email');
+
+  assert.ok(sql.includes('recipient_limit'), 'recipient pending cap error missing');
+  assert.match(sql, /addressee_id\s*=\s*v_target[\s\S]*status\s*=\s*'pending'/, 'recipient pending cap must count pending addressee requests');
+  assert.match(sql, /v_recent\s*>=\s*20[\s\S]*recipient_limit/, 'recipient pending cap must enforce 20');
+
+  assert.ok(sql.includes('function public.lingua_set_challenge_joined'), 'challenge join RPC missing');
+  assert.ok(sql.includes('function public.lingua_record_challenge_session'), 'challenge session RPC missing');
+  assert.ok(sql.includes('rewarded boolean not null default false'), 'challenge reward idempotency column missing');
+  assert.ok(sql.includes('Direct client writes are denied'), 'challenge progress direct-write denial comment missing');
+  assert.ok(!sql.includes('create policy "Own challenge progress" on public.lingua_challenge_progress for all'), 'direct challenge progress writes must be removed');
+
+  assert.match(sql, /lingua_complete_buddy_day\(p_local_date date default null\)/, 'buddy day RPC must accept local date');
+  assert.match(sql, /v_today < v_server_today - 1 or v_today > v_server_today \+ 1/, 'buddy day RPC must validate local date window');
+
+  assert.ok(sql.includes('char_length(text_tr) <= 280'), 'activity text_tr length guard missing');
+  assert.ok(sql.includes('char_length(text_en) <= 280'), 'activity text_en length guard missing');
+  assert.ok(sql.includes('jsonb_array_length(seen_request_ids) <= 200'), 'seen_request_ids growth cap missing');
+
+  assert.ok(adapter.includes('lingua_set_challenge_joined'), 'adapter must use challenge join RPC');
+  assert.ok(adapter.includes('lingua_record_challenge_session'), 'adapter must expose challenge session recording');
+  assert.ok(adapter.includes('removeFriend'), 'adapter must implement friend removal');
+  assert.ok(adapter.includes('p_local_date: localDate'), 'adapter must send local date for buddy/challenge RPCs');
 });

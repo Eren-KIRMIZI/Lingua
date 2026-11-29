@@ -1,5 +1,6 @@
 import { isBackupFile, type BackupFile } from './backup';
 import { isSupabaseConfigured } from './env';
+import { useStore } from './store';
 import {
   clearSupabaseLocalState,
   deleteSocialData,
@@ -13,6 +14,8 @@ import {
 
 const PENDING_BACKUP_KEY = 'lingua-pending-cloud-backup';
 const LAST_SYNC_KEY = 'lingua-last-cloud-sync';
+
+const isTr = (): boolean => useStore.getState().settings.uiLang === 'tr';
 
 export interface CloudSyncResult {
   ok: boolean;
@@ -46,11 +49,13 @@ export function hasPendingCloudBackup(): boolean {
   }
 }
 
-function savePendingBackup(backup: BackupFile): void {
+/** Returns false on quota/serialization failure so callers cannot claim a queue write. */
+export function savePendingBackup(backup: BackupFile): boolean {
   try {
     localStorage.setItem(PENDING_BACKUP_KEY, JSON.stringify(backup));
+    return true;
   } catch {
-    // Ignore quota errors
+    return false;
   }
 }
 
@@ -161,8 +166,18 @@ export async function pushCloudBackup(backup: BackupFile): Promise<CloudSyncResu
     }
   }
 
-  // Tier 3: Offline / Outage Local Fallback Queue
-  savePendingBackup(backup);
+  // Tier 3: Offline / Outage Local Fallback Queue. A quota failure must be
+  // visible: otherwise the UI reports a saved backup that does not exist.
+  if (!savePendingBackup(backup)) {
+    return {
+      ok: false,
+      provider: 'none',
+      fallbackUsed: true,
+      error: isTr()
+        ? 'Yerel yedek kuyruğu dolu; yedek kaydedilemedi. Ayarlar → Veri Yönetimi → JSON yedeği indir ile elle yedek alın.'
+        : 'Local backup queue is full; the backup was not saved. Export a JSON backup manually from Settings → Data Management.',
+    };
+  }
   return {
     ok: false,
     provider: 'queued-local',

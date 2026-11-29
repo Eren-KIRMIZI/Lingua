@@ -1,0 +1,50 @@
+Lingua — third-party notices / üçüncü taraf bildirimleri
+========================================================
+
+Bu dosya, Lingua kelime verilerinin üretiminde kullanılan üçüncü taraf
+kaynakların kısa özetidir. Ayrıntılar: docs/THIRD_PARTY_LICENSES.md,
+docs/CURRICULUM_ATTRIBUTION.md ve docs/CONTENT_PROVENANCE.md.
+Bu metin hukuki görüş değildir; "bekliyor" işaretli konularda lisans/iddia
+yapılmaz.
+
+CEFR-J Wordlist v1.5
+  Compiled by Yukio Tono, Tokyo University of Foreign Studies
+  (Tono Laboratory, TUFS). http://www.cefr-j.org/download.html
+  Open Language Profiles deposu üzerinden alınmıştır:
+  https://github.com/openlanguageprofiles/olp-en-cefrj
+  Araştırma ve ticari kullanım ücretsizdir; doğru atıf koşuludur.
+  Kullanım: CEFR seviye referansı. Lingua'nın anlam/örnek içeriği bu
+  kaynaktan kopyalanmamıştır.
+
+Octanove Vocabulary Profile C1/C2 v1.0
+  Octanove Labs. CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+  Atıf, lisans bağlantısı ve değişiklik bildirimi gerekir. Share-alike:
+  C1/C2 satırları yeniden dağıtıldığında aynı lisans korunmalıdır; türev
+  veri setinin tamamına uygulanacak lisans kapsamı hukuki onaya açıktır.
+
+Word Atlas contributors
+  CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+  Seçili İngilizce örnek cümleler ve collocation'lar için kullanıldı.
+  Atıf, lisans bağlantısı ve değişikliklerin bildirimi gerekir; kaynağın
+  Çince çevirileri alınmadı, Türkçe karşılıklar ayrıca üretildi ve
+  değişiklikler bu depoda birlikte sunuldu.
+
+WordNet (Princeton)
+  Yalnızca üretim zamanında tanım, eş/zıt anlam ve türev ilişkileri için
+  kullanıldı; uygulamada çalışma zamanı bağımlılığı yoktur. Provenance
+  manifesti lisansı "permissive" olarak kaydeder; lisans metni depoya
+  dahil değildir ve yeniden dağıtım kapsamı incelemeye bırakılmıştır.
+
+wordfreq
+  Yalnızca üretim zamanında sıklık bandı ve kelime seçimi için kullanıldı;
+  uygulamada çalışma zamanı bağımlılığı yoktur.
+  LISANS DOĞRULAMASI BEKLİYOR — belirli bir lisans veya yeniden dağıtım
+  hakkı bu dosyada iddia edilmemektedir. Kaynak lisansının doğrulanması ve
+  hukuki onay gerekir.
+
+Yerel PDF kaynaklı girdiler (en-pdf-001–en-pdf-2382, 2.382 kayıt)
+  Zafer Hoca / Dil Akademisi A1–A2 ve YDT B1–B2 PDF listelerinden türetildi.
+  İZİN / HUKUKİ ONAY BEKLİYOR — yayın ve yeniden dağıtım izni doğrulanmadı.
+  Kaynak PDF'ler, Oxford/OPAL listeleri ve kullan/ klasörü .gitignore ile
+  depo dışındadır. Sürüm ZIP'lerini `git archive` ile oluşturun; bu komut
+  yalnızca izlenen dosyaları paketler.

@@ -8,6 +8,8 @@ export default defineConfig({
     // Three.js is loaded on demand by the farm; its core chunk is intentionally >500 kB.
     chunkSizeWarningLimit: 650,
     rollupOptions: {
+      // @upstash/redis is server-only (api/); never resolve it into a client chunk.
+      external: ['@upstash/redis'],
       output: {
         manualChunks(id) {
           if (!id.includes('node_modules')) return;

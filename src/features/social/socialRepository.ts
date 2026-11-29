@@ -20,6 +20,8 @@ export interface SocialRepository {
   respondToRequest: (requestId: string, accept: boolean) => Promise<void>;
   joinChallenge: (challengeId: string, joined: boolean) => Promise<void>;
   completeBuddyDay: () => Promise<void>;
+  removeFriend: (friendId: string) => Promise<void>;
+  recordChallengeSession: (input: { words: number; readingMinutes: number }) => Promise<void>;
 }
 
 const RECENT_ACTIVITY_MS = 60 * 60 * 1000;
@@ -94,6 +96,17 @@ export const mockSocialRepository: SocialRepository = {
     mutableMock.buddy.days += 1;
     mutableMock.buddy.weeklyDone += 1;
   },
+  removeFriend: async (friendId) => {
+    mutableMock.friends = mutableMock.friends.filter((friend) => friend.id !== friendId);
+    if (mutableMock.buddy?.friendId === friendId) mutableMock.buddy = null;
+  },
+  recordChallengeSession: async ({ words, readingMinutes }) => {
+    for (const challenge of mutableMock.challenges) {
+      if (!challenge.joined) continue;
+      if (challenge.id === 'challenge-words') challenge.progress = Math.min(challenge.target, challenge.progress + Math.max(0, words));
+      if (challenge.id === 'challenge-reading') challenge.progress = Math.min(challenge.target, challenge.progress + Math.max(0, readingMinutes));
+    }
+  },
 };
 
 let override: SocialRepository | null = null;
@@ -114,7 +127,7 @@ export async function markSocialSeen(): Promise<void> {
 }
 
 const SOCIAL_ERROR_KEYS = new Set([
-  'socialSignInRequired', 'socialRateLimited', 'socialInvalidCode', 'socialSelfInvite',
+  'socialSignInRequired', 'socialRateLimited', 'socialRecipientLimit', 'socialInvalidCode', 'socialSelfInvite',
   'socialAlreadyFriends', 'socialInvalidRequest', 'socialGenericError',
 ]);
 
@@ -123,6 +136,7 @@ const SOCIAL_ERROR_KEYS = new Set([
 const RAW_ERROR_KEYS: Record<string, string> = {
   not_authenticated: 'friends.socialSignInRequired',
   rate_limited: 'friends.socialRateLimited',
+  recipient_limit: 'friends.socialRecipientLimit',
   invalid_code: 'friends.socialInvalidCode',
   self_invite: 'friends.socialSelfInvite',
   already_related: 'friends.socialAlreadyFriends',

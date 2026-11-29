@@ -1,4 +1,4 @@
-import { useStore } from './store';
+import { registerPackReloader, useStore } from './store';
 import { freshSrs } from './srs';
 import { toast } from '../shared/toastStore';
 import type {
@@ -69,6 +69,9 @@ interface RawVocabShard {
 }
 
 let inFlight: Promise<number> | null = null;
+
+/** A v3 import may restore installedPacks before the dataset is on disk. */
+registerPackReloader(() => { void ensureBuiltInPackLoaded(); });
 
 function reportFailure(reason: string, packId?: string): number {
   lastPackError = { reason, packId, at: Date.now() };

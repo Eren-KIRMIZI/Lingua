@@ -7,11 +7,12 @@ def envOrProp = { String key ->
 }
 
 gradle.taskGraph.whenReady { graph ->
-    def releaseRequested = graph.allTasks.any { task ->
+    def signingRequested = graph.allTasks.any { task ->
         def name = task.name.toLowerCase()
-        name.contains('release') && (name.contains('assemble') || name.contains('bundle') || name.contains('sign'))
+        (name.contains('release') || name.contains('sideload')) &&
+            (name.contains('assemble') || name.contains('bundle') || name.contains('sign'))
     }
-    if (!releaseRequested) return
+    if (!signingRequested) return
     def required = [
         'LINGUA_KEYSTORE_FILE',
         'LINGUA_KEYSTORE_PASSWORD',
@@ -56,6 +57,11 @@ android {
             minifyEnabled false
             signingConfig signingConfigs.release
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+        // Sideload-only variant: adds REQUEST_INSTALL_PACKAGES from
+        // src/sideload/AndroidManifest.xml. Never upload this variant to Play.
+        sideload {
+            initWith release
         }
     }
 }

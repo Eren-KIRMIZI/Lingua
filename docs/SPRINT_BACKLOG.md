@@ -93,11 +93,11 @@
 | 6.7 | Bildirim noktası okundu state’i + 320–360px header | Yapıldı | `unreadCount`; Arkadaşlar açılınca `markSeen`; ikonlar 44px+, streak kompakt |
 | 6.8 | targetSdk 36 + uyumlu AGP/Gradle, CI Android job | Yapıldı (yapılandırma) | AGP 8.13 + Gradle 8.13, compile/target 36, CI her build’de debug APK; imzalı AAB secret’lara bağlı. Gerçek cihaz/Play doğrulaması bekliyor |
 | 6.8b | API rate limit, CSP/güvenlik başlıkları, PKCE, KVKK metni, import undo | Yapıldı | Redis + fallback rate limit (429 + Retry-After), `vercel.json` CSP, Supabase PKCE, `docs/PRIVACY_KVKK.md` taslağı + uygulama içi özet, tek kullanımlık import snapshot/undo |
-| 6.9 | Persist yazım maliyeti → serileştirme ertelemesi | Yapıldı | `deferredPersistStorage` 250 ms’lik pencerede tek yazı; pagehide/visibilitychange flush; `getItem` önce flush, `removeItem` bekleyen yazıyı iptal eder; disk biçimi aynı. `words` veri kaybı riski nedeniyle persist’ten çıkarılmadı |
+| 6.9 | Persist yazım maliyeti → serileştirme ertelemesi | Yapıldı | `deferredPersistStorage` 250 ms’lik pencerede tek yazı; pagehide/visibilitychange flush; `getItem` önce flush, `removeItem` bekleyen yazıyı iptal eder; disk biçimi korundu. Sprint 8’de `words` yalnızca kullanıcı kelimelerine indirildi, paket ilerlemesi `wordProgress` overlay’ine taşındı (bkz. 8.1) |
 | 6.10 | Gerçek sosyal backend ve yazma işlemleri | Yapıldı (Sprint 7) | RLS’li sosyal tablolar, yazma RPC’leri ve repository adaptörü eklendi; offline mock önizlemesi korundu |
 | 6.11 | Silme öncesi açık rıza uyarı ekranı | Yapıldı | `DeleteAllModal` ilerleme sıfırlamasını ve kapsamı açıkça bildirir; onay kutusu işaretlenmeden Sil düğmesi devre dışıdır; TR/EN metinler ve kapı testi var |
 
-**Doğrulama:** `node scripts/check_all.mjs` temiz; 61 test geçti. Testler silme zincirini (405/401 + sosyal satırlar), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu, persist debounce/flush/iptal akışını, sosyal mapper/SQL korumalarını, P0 içerik inceleme kuyruğunun salt-okunurluğunu ve silme öncesi açık rıza kapısını kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
+**Doğrulama:** Sprint 6 sonunda `node scripts/check_all.mjs` temizdi; 61 test geçiyordu. Testler silme zincirini (405/401 + sosyal satırlar), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu, persist debounce/flush/iptal akışını, sosyal mapper/SQL korumalarını, P0 içerik inceleme kuyruğunun salt-okunurluğunu ve silme öncesi açık rıza kapısını kapsıyordu. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak. Güncel doğrulama Sprint 8 notunda.
 
 ## Sprint 7 — sosyal backend (kod tamamlandı, canlı DB bekliyor)
 
@@ -108,6 +108,17 @@
 | 7.3 | Yazma işlemleri + davet spam koruması | Kod tamam | İstek gönder/kabul-ret, meydan okumaya katıl, günlük buddy tamamla; SQL tetikleyicisi doğrudan insert/update’da da saatte 10 istek sınırını ve sahiplik kontrolünü zorunlu kılıyor |
 | 7.4 | Silme zinciri | Kod tamam | `deleteAllCloudData` sosyal satırları da silip doğruluyor; arkadaşlık silme tetikleyicisi karşı tarafın buddy kaydını temizliyor; hata kodu UI’da görünür |
 | 7.5 | Canlı Supabase uygulaması | Bekliyor | `supabase/schema.sql` gerçek projede çalıştırılıp anon JWT + iki test kullanıcısıyla RLS/RPC akışları doğrulanmalı; yerel ortamda DB yok |
+
+## Sprint 8 — yayın öncesi sağlamlaştırma (bu partide)
+
+| # | İş | Durum | Kabul kriteri |
+|---|---|---|---|
+| 8.1 | Yedek boyutu v3 | Kod tamam | `BACKUP_VERSION = 3`; `words` yalnızca kullanıcı kelimeleri, paket kelimeleri `sourcePackId` ile etiketli; ilerleme `wordProgress` kompakt tuple overlay’i; v1/v2 geri yükleme uyumlu; `partialize` paket gövdelerini yazmıyor; ölçüm 41,38 MB → 2,81 MB (%93,2) ve 4 MB API sınırı altında; kota hatası `provider: 'none'` + görünür mesaj |
+| 8.2 | Sosyal yazma güvenliği | Kod tamam | Challenge progress yalnızca RPC ile yazılıyor (select/delete RLS); nötr `display_name`; alıcı başına 20 bekleyen istek; haftalık challenge yenileme; idempotent ödül; buddy/challenge yerel tarih ±1 gün doğrulaması; aktivite uzunluğu sınırı; arkadaş silme UI’ı; oturum bitiminde progress hook’u |
+| 8.3 | Lisans ve atıflar | Kod tamam | `NOTICE`, `docs/THIRD_PARTY_LICENSES.md`, Ayarlar → “Lisanslar ve atıflar” modalı, TR/EN anahtarları; 2.382 `en-pdf-*` girdisi ve “hukuki onay bekliyor” uyarısı. Hukuki izin kararları B7/B8’de bekliyor |
+| 8.4 | Android / RLS / rapor iskeleti | Kod tamam | `REQUEST_INSTALL_PACKAGES` yalnızca sideload manifest/build type’ında; `docs/ANDROID_RELEASE_SYNC.md`, `docs/SUPABASE_MIGRATION_PLAN.md`, `docs/RELEASE_READINESS_REVIEW.md`; `supabase/tests/social_rls.test.sql` iskelet; `vite.config.ts` Upstash external. Gerçek DB/CI/canlı cihaz/Play doğrulaması bekliyor |
+
+**Doğrulama:** `node scripts/check_all.mjs` temiz; **69/69 test** geçti (TypeScript, production build, 5 veri doğrulayıcı, secret scan, regression). Yeni testler v3 yedek şemasını/kompakt boyutu/v1-v2 uyumluluğunu/undo’yu, kota hatasını, sideload/sosyal SQL korumalarını ve silme rıza kapısını kapsıyor. `node scripts/measure_backup_size.mjs` salt-okunur ölçümü yukarıdaki değerleri üretiyor. Canlı Supabase + Android cihaz/Play doğrulaması ve 🟦 hukuki/ürün kararları hâlâ açık. Değişiklikler henüz commit/push edilmedi.
 
 ## Notlar
 

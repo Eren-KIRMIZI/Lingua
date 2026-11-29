@@ -2,24 +2,28 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BACKUP_VERSION, isBackupFile, type BackupFile } from '../src/core/backup';
 import {
-  PERSIST_VERSION, defaultFarmState, defaultSettings, migratePersistedState, useStore,
+  PERSIST_VERSION, defaultFarmState, defaultSettings, migratePersistedState,
+  setPendingPackProgress, useStore,
 } from '../src/core/store';
 import { freshSrs } from '../src/core/srs';
 import { localDateKey } from '../src/core/types';
 
-const makeWord = (id: string) => ({
+const PACK_ID = 'lingua-en-core-v23';
+
+const makeWord = (id: string, sourcePackId?: string) => ({
   id,
   word: id,
   phonetic: '/wɜːd/',
   level: 'A2',
   partOfSpeech: 'noun',
-  meanings: [{ id: `m-${id}`, senseType: 'primary', tr: 'kelime', en: 'word', register: 'daily', context: null }],
+  meanings: [{ id: 'm1', senseType: 'primary', tr: 'kelime', en: 'word', register: 'daily', context: null }],
   examples: [],
   synonyms: [],
   antonyms: [],
   collocations: [],
   relatedWords: [],
   tags: [],
+  sourcePackId,
   favorite: false,
   createdAt: 1000,
   srs: freshSrs(),
@@ -27,6 +31,7 @@ const makeWord = (id: string) => ({
 }) as any;
 
 function reset() {
+  setPendingPackProgress({});
   useStore.setState({
     words: [], collections: [], reviewLogs: [], sessions: [],
     settings: { ...defaultSettings, onboarded: true },
@@ -37,22 +42,54 @@ function reset() {
   });
 }
 
-test('exportBackup writes v2 with mistakes, lesson progress and installed packs', () => {
+test('exportBackup writes v3 with compact progress and installed packs', () => {
   reset();
+  const packWord = makeWord('en-core-1', PACK_ID);
+  packWord.srs = { ...freshSrs(), state: 'learning', repetitions: 2, lastReview: 42 };
+  packWord.favorite = true;
+  packWord.notes = 'özel not';
   useStore.setState({
-    words: [makeWord('w1')],
+    words: [makeWord('w1'), packWord],
     mistakes: [{ id: 'm-private', category: 'vocabulary', userText: 'x', correction: 'y', explanationTr: 'z', count: 2, lastSeenAt: 1, resolved: false }] as any,
     completedLessonIds: ['lesson-1'],
-    installedPacks: ['lingua-en-core-v23'],
+    installedPacks: [PACK_ID],
   });
 
   const backup = useStore.getState().exportBackup();
   assert.equal(backup.version, BACKUP_VERSION);
-  assert.equal(backup.version, 2);
+  assert.equal(backup.version, 3);
+  assert.deepEqual(backup.words.map((w) => w.id), ['w1'], 'pack words are not serialized');
+  assert.equal(backup.wordProgress?.['en-core-1']?.[0], 'learning');
+  assert.equal(backup.wordProgress?.['en-core-1']?.[10], 1, 'favorite is stored in the tuple');
+  assert.equal(backup.wordProgress?.['en-core-1']?.[11], 'özel not');
+  assert.equal(backup.wordProgress?.['w1'], undefined, 'user words live in words[]');
   assert.equal(backup.mistakes?.length, 1);
   assert.deepEqual(backup.completedLessonIds, ['lesson-1']);
-  assert.deepEqual(backup.installedPacks, ['lingua-en-core-v23']);
+  assert.deepEqual(backup.installedPacks, [PACK_ID]);
   assert.ok(isBackupFile(backup), 'exported backup must pass its own validator');
+});
+
+test('v3 backup avoids a dictionary-sized payload', () => {
+  reset();
+  const packWords = Array.from({ length: 400 }, (_, i) => makeWord(`en-core-${i}`, PACK_ID));
+  packWords[0].srs = { ...freshSrs(), state: 'review', repetitions: 3 };
+  useStore.setState({ words: [makeWord('user-1'), ...packWords], installedPacks: [PACK_ID] });
+
+  const backup = useStore.getState().exportBackup();
+  const compactBytes = JSON.stringify(backup).length;
+  const legacyBytes = JSON.stringify({ ...backup, words: useStore.getState().words }).length;
+  assert.ok(compactBytes < legacyBytes / 10, `v3 ${compactBytes} chars must be far below ${legacyBytes}`);
+});
+
+test('partialize persists user words only, with the progress overlay', () => {
+  reset();
+  const packWord = makeWord('en-core-1', PACK_ID);
+  packWord.srs = { ...freshSrs(), state: 'learned', repetitions: 5 };
+  useStore.setState({ words: [makeWord('user-1'), packWord], installedPacks: [PACK_ID] });
+  const options = (useStore as any).persist.getOptions();
+  const persisted = options.partialize(useStore.getState());
+  assert.deepEqual(persisted.words.map((w: any) => w.id), ['user-1']);
+  assert.equal(persisted.wordProgress['en-core-1'][0], 'learned');
 });
 
 test('v1 backups without personalisation fields restore safely in replace and merge', () => {
@@ -85,6 +122,8 @@ test('v2 replace restores every user-owned slice', () => {
   const backup = useStore.getState().exportBackup();
   const full: BackupFile = {
     ...backup,
+    version: 2,
+    wordProgress: undefined,
     words: [makeWord('new-1')],
     mistakes: [{ id: 'm-1', category: 'vocabulary', userText: 'a', correction: 'b', explanationTr: 'c', count: 1, lastSeenAt: 5, resolved: false }] as any,
     completedLessonIds: ['done-1', 'done-2'],
@@ -99,6 +138,68 @@ test('v2 replace restores every user-owned slice', () => {
   assert.deepEqual(s.installedPacks, ['pack-a']);
   assert.equal(s.settings.uiLang, 'en');
   assert.equal(s.settings.dailyGoal, 42);
+});
+
+test('v3 replace relinks saved progress when the pack becomes available', () => {
+  reset();
+  const packWord = makeWord('en-core-1', PACK_ID);
+  packWord.srs = { ...freshSrs(), state: 'learned', repetitions: 7, lapses: 1 };
+  packWord.stats = { reviews: 9, correct: 8, wrong: 1 };
+  packWord.favorite = true;
+  packWord.notes = 'not';
+  useStore.setState({ words: [makeWord('user-1'), packWord], installedPacks: [PACK_ID] });
+  const backup = useStore.getState().exportBackup();
+
+  // Fresh device: no packed words yet, so the overlay waits for the dataset.
+  useStore.setState({ words: [], installedPacks: [] });
+  setPendingPackProgress({});
+  useStore.getState().importBackup(backup, 'replace');
+  assert.deepEqual(useStore.getState().words.map((w) => w.id), ['user-1']);
+  assert.equal(useStore.getState().installedPacks.includes(PACK_ID), false, 'missing pack is queued for re-install');
+  assert.ok(useStore.getState().words.length >= 1);
+
+  // Simulate the dataset loader installing the pack after the import.
+  useStore.getState().installBuiltInPack(PACK_ID, [makeWord('en-core-1')], [], []);
+  const restored = useStore.getState().words.find((w) => w.id === 'en-core-1');
+  assert.ok(restored);
+  assert.equal(restored.srs.state, 'learned');
+  assert.equal(restored.srs.repetitions, 7);
+  assert.deepEqual(restored.stats, { reviews: 9, correct: 8, wrong: 1 });
+  assert.equal(restored.favorite, true);
+  assert.equal(restored.notes, 'not');
+  assert.equal(restored.sourcePackId, PACK_ID);
+  assert.deepEqual(useStore.getState().installedPacks, [PACK_ID]);
+});
+
+test('v3 replace resets local pack progress to the imported snapshot', () => {
+  reset();
+  const pristine = makeWord('en-core-2', PACK_ID);
+  useStore.setState({ words: [pristine], installedPacks: [PACK_ID] });
+  const backup = useStore.getState().exportBackup();
+
+  const dirty = makeWord('en-core-2', PACK_ID);
+  dirty.favorite = true;
+  dirty.stats = { reviews: 50, correct: 1, wrong: 49 };
+  useStore.setState({ words: [dirty], installedPacks: [PACK_ID] });
+  useStore.getState().importBackup(backup, 'replace');
+
+  const restored = useStore.getState().words.find((w) => w.id === 'en-core-2');
+  assert.equal(restored?.favorite, false);
+  assert.deepEqual(restored?.stats, { reviews: 0, correct: 0, wrong: 0 });
+});
+
+test('v3 merge applies the overlay to local pack words without duplicating', () => {
+  reset();
+  const packWord = makeWord('en-core-3', PACK_ID);
+  packWord.srs = { ...freshSrs(), state: 'review', repetitions: 4 };
+  useStore.setState({ words: [packWord, makeWord('user-2')], installedPacks: [PACK_ID] });
+  const backup = useStore.getState().exportBackup();
+
+  useStore.setState({ words: [makeWord('en-core-3', PACK_ID)], installedPacks: [PACK_ID] });
+  const added = useStore.getState().importBackup(backup, 'merge');
+  assert.equal(added, 1, 'only the user-owned word is new');
+  assert.equal(useStore.getState().words.filter((w) => w.id === 'en-core-3').length, 1);
+  assert.equal(useStore.getState().words.find((w) => w.id === 'en-core-3')?.srs.repetitions, 4);
 });
 
 test('a replace import can be undone from its pre-import snapshot', () => {
@@ -129,12 +230,20 @@ test('isBackupFile rejects malformed input before replace can wipe state', () =>
     app: 'lingua', version: 2, exportedAt: 1,
     words: {}, collections: [], reviewLogs: [], sessions: [], settings: {},
   }), false);
+  assert.equal(isBackupFile({
+    app: 'lingua', version: 3, exportedAt: 1,
+    words: [], collections: [], reviewLogs: [], sessions: [], settings: {},
+    wordProgress: { 'en-core-1': { id: 'en-core-1' } },
+  }), false, 'v3 progress must use tuple values');
 });
 
 test('persist migration fills slices introduced after the unversioned store', () => {
-  assert.equal(PERSIST_VERSION, 1);
-  const migrated = migratePersistedState({ settings: { dailyGoal: 3 } }, 0);
-  assert.deepEqual(migrated.installedPacks, []);
+  assert.equal(PERSIST_VERSION, 2);
+  const migrated = migratePersistedState({
+    settings: { dailyGoal: 3 },
+    installedPacks: [PACK_ID, 'other-pack'],
+  }, 0);
+  assert.deepEqual(migrated.installedPacks, ['other-pack'], 'stale core pack is re-installed and re-tagged');
   assert.deepEqual(migrated.completedLessonIds, []);
   assert.equal(migrated.settings?.dailyGoal, 3);
   assert.equal(migrated.settings?.uiLang, 'tr', 'defaults fill missing settings keys');
