@@ -47,7 +47,13 @@ node scripts/audit_vocab_quality.mjs
 
 Rapor `data/quality-audit.json` dosyasına yazılır; şema doğrulamasından bağımsız, üretim zamanında kullanılan bir içerik kontrolüdür.
 
-Müfredat referans dosyaları `data/reference/` altında, kaynak attribution bilgisi `docs/CURRICULUM_ATTRIBUTION.md` içindedir.
+Müfredat referans dosyaları `data/reference/` altında, kaynak attribution bilgisi `docs/CURRICULUM_ATTRIBUTION.md` içindedir. 583 P0 seviye uyuşmazlığının tamamını (JSON’daki 500 öğelik liste sınırını aşarak) manuel incelemeye çıkaran salt-okunur CSV için:
+
+```bash
+npm run export:review-queue -- --out reviews/p0-cefr-queue.csv
+```
+
+Karar seçenekleri, delil gereksinimleri ve kabul kriterleri `docs/CONTENT_REVIEW_PLAN.md` içindedir; hiçbir CEFR etiketi otomatik değiştirilmez.
 
 ## Mobil (Capacitor / Android)
 

@@ -27,8 +27,9 @@
 | 1.3 | Grammar/Speaking için öğrenme hedefi ve iletişim işlevi alanları | 2 gün | `public/datasets/grammar/*`, `public/datasets/speaking/*`, validator | Ders sayısı değil, hedef + işlev bazında eksikler raporlanır; mevcut grammar içeriği korunur |
 | 1.4 | Reading referans temizliği ve eski etiket denetimi | 1 gün | `scripts/validate_content_references.mjs` | Tüm odak kelime/grammar referansları çözümlenir; bozuk etiket kalmaz |
 | 1.5 | Placement sonucunu 3 soruluk örneklem olarak sunma; güven aralığı/not | 1 gün | `src/core/placement.ts`, `src/features/learning/PlacementScreen.tsx` | Sonuç "ön tahmin" olarak etiketlenir; kesin seviye iddiası kaldırılır |
+| 1.6 | 583 P0 uyuşmazlığı için tam, salt-okunur inceleme kuyruğu ve triage planı | 0.5 gün | `scripts/export_content_review_queue.mjs`, `docs/CONTENT_REVIEW_PLAN.md`, `tests/contentReviewQueue.test.ts` | CSV 583 satır ve sabit başlık üretir; kaynak veri/etiketler değişmez; karar alanları manuel doldurulur |
 
-**Sprint 1 uygulama notu:** Müfredat raporu (`scripts/analyze_curriculum_gaps.mjs`) ve hedef/işlev açığı raporu (`scripts/audit_learning_objectives.mjs`) `npm run check` içine bağlandı. C2 yoğunluğu (17.778 / 28.573) mevcut etiketlerden gelir; otomatik yeniden etiketleme yapılmaz, A1–B2 yolu (1.097 / 1.638 / 2.871 / 3.289) korunur. Grammar veri setine dokunulmaması nedeniyle hedef/işlev alanları yazılmadı; 78 ders için açık raporlanır ve uyarılar non-blocking kalır. Placement sonucu artık her seviye için 3 soruluk örneklem ve "ön tahmin" olarak açıkça işaretlidir.
+**Sprint 1 uygulama notu:** Müfredat raporu (`scripts/analyze_curriculum_gaps.mjs`) ve hedef/işlev açığı raporu (`scripts/audit_learning_objectives.mjs`) `npm run check` içine bağlandı. C2 yoğunluğu (17.778 / 28.573) mevcut etiketlerden gelir; otomatik yeniden etiketleme yapılmaz, A1–B2 yolu (1.097 / 1.638 / 2.871 / 3.289) korunur. Grammar veri setine dokunulmaması nedeniyle hedef/işlev alanları yazılmadı; 78 ders için açık raporlanır ve uyarılar non-blocking kalır. Placement sonucu artık her seviye için 3 soruluk örneklem ve "ön tahmin" olarak açıkça işaretlidir. 1.6 için `npm run export:review-queue` 500 öğelik JSON liste sınırını aşan 583 P0 satırını salt-okunur CSV’ye çıkarır; `docs/CONTENT_REVIEW_PLAN.md` karar/delil/kabul kurallarını tanımlar, `tests/contentReviewQueue.test.ts` kuyruğu ve kaynak dosya hash’lerini korur.
 
 ## Sprint 2 — Öğrenme döngüsü (P1 · 2 sprint)
 
@@ -95,7 +96,7 @@
 | 6.9 | Persist yazım maliyeti → serileştirme ertelemesi | Yapıldı | `deferredPersistStorage` 250 ms’lik pencerede tek yazı; pagehide/visibilitychange flush; `getItem` önce flush, `removeItem` bekleyen yazıyı iptal eder; disk biçimi aynı. `words` veri kaybı riski nedeniyle persist’ten çıkarılmadı |
 | 6.10 | Gerçek sosyal backend ve yazma işlemleri | Yapıldı (Sprint 7) | RLS’li sosyal tablolar, yazma RPC’leri ve repository adaptörü eklendi; offline mock önizlemesi korundu |
 
-**Doğrulama:** `node scripts/check_all.mjs` temiz; 58 test geçti. Testler silme zincirini (405/401 + sosyal satırlar), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu, persist debounce/flush/iptal akışını ve sosyal mapper/SQL korumalarını kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
+**Doğrulama:** `node scripts/check_all.mjs` temiz; 59 test geçti. Testler silme zincirini (405/401 + sosyal satırlar), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu, persist debounce/flush/iptal akışını, sosyal mapper/SQL korumalarını ve P0 içerik inceleme kuyruğunun salt-okunurluğunu kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
 
 ## Sprint 7 — sosyal backend (kod tamamlandı, canlı DB bekliyor)
 
