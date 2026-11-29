@@ -106,6 +106,106 @@
           "explanationTr": "\"tried a new recipe for dinner\" doğru cevabı verir."
         }
       ]
+    },
+    {
+      "id": "read-a2-03",
+      "level": "A2",
+      "title": "A trip to the coast",
+      "titleTr": "Sahile yolculuk",
+      "topic": "travel",
+      "minutes": 3,
+      "paragraphs": [
+        "Last summer, our family took a train to the coast. We bought our tickets a week before the trip. The journey took four hours, and my brother slept for most of it.",
+        "At the station, a woman helped us find the right platform. In the afternoon we walked along the beach and had dinner in a small restaurant. I took photos of the sea and the old town."
+      ],
+      "translations": [
+        "Geçen yaz ailemiz sahile trenle gitti. Yolculuktan bir hafta önce biletlerimizi aldık. Yolculuk dört saat sürdü ve kardeşimin çoğunda uyudu.",
+        "İstasyonda bir kadın doğru peronu bulmamıza yardım etti. Öğleden sonra sahil boyunca yürüdük ve küçük bir restoranda akşam yemeği yedik. Denizin ve eski şehrin fotoğraflarını çektim."
+      ],
+      "focusWords": [
+        "station",
+        "ticket",
+        "train",
+        "coast"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-prep-a2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Biletleri ne zaman aldılar?",
+          "optionsTr": [
+            "Yolculuktan bir hafta önce.",
+            "Yolculuk günü.",
+            "Yolculuktan sonra."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"a week before the trip\" zamanı net biçimde belirtir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "İstasyonda kim yardım etti?",
+          "optionsTr": [
+            "Bir kadın.",
+            "Bir çocuk.",
+            "Bir sürücü."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"a woman helped us find the right platform\" cevabı verir."
+        }
+      ]
+    },
+    {
+      "id": "read-a2-04",
+      "level": "A2",
+      "title": "A garden for everyone",
+      "titleTr": "Herkes için bir bahçe",
+      "topic": "environment",
+      "minutes": 3,
+      "paragraphs": [
+        "Last spring, our street started a small garden. People brought plants and water, and a local shop gave us free seeds. Everyone worked for two hours on Saturday.",
+        "Now the garden has tomatoes and flowers. Children water the plants after school, and older neighbours sit there in the evening. The street is greener and quieter than before."
+      ],
+      "translations": [
+        "Geçen ilkbaharda sokağımız küçük bir bahçe kurdu. İnsanlar bitki ve su getirdi, yerel bir dükkân bize ücretsiz tohum verdi. Cumartesi günü herkes iki saat çalıştı.",
+        "Şimdi bahçede domatesler ve çiçekler var. Çocuklar okuldan sonra bitkileri suluyor, yaşlı komşular akşamları orada oturuyor. Sokak eskisinden daha yeşil ve daha sessiz."
+      ],
+      "focusWords": [
+        "garden",
+        "plant",
+        "water",
+        "people"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-adj-adv-a2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Dükkân ne verdi?",
+          "optionsTr": [
+            "Ücretsiz tohum.",
+            "Yeni bir bitki.",
+            "Bir su borusu."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"a local shop gave us free seeds\" ifadesi cevabı içerir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Bahçe şimdi nasıl?",
+          "optionsTr": [
+            "Eskisinden daha gürültülü.",
+            "Eskisinden daha yeşil.",
+            "Eskisinden daha küçük."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"greener and quieter than before\" karşılaştırmayı verir."
+        }
+      ]
     }
   ]
 }

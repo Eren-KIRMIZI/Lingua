@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:55:52.768Z",
+  "timestamp": "2026-11-29T18:18:01.969Z",
   "schemaVersion": "1.0",
   "layout": "split-by-cefr-level",
   "passed": true,
@@ -38,25 +38,25 @@
       }
     },
     "mistakes": {
-      "total": 58,
+      "total": 65,
       "byLevel": {
         "A1": 10,
         "A2": 12,
-        "B1": 12,
-        "B2": 10,
-        "C1": 8,
-        "C2": 6
+        "B1": 13,
+        "B2": 12,
+        "C1": 10,
+        "C2": 8
       }
     },
     "reading": {
-      "total": 12,
+      "total": 27,
       "byLevel": {
-        "A1": 2,
-        "A2": 2,
-        "B1": 2,
-        "B2": 2,
-        "C1": 2,
-        "C2": 2
+        "A1": 4,
+        "A2": 4,
+        "B1": 5,
+        "B2": 5,
+        "C1": 5,
+        "C2": 4
       }
     }
   },

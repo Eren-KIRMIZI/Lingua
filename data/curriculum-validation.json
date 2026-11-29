@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:55:47.574Z",
+  "generatedAt": "2026-11-29T18:17:56.775Z",
   "paths": {
     "A1": 1097,
     "A2": 1638,
@@ -14,15 +14,5 @@
   "lessons": 118,
   "objectiveFieldsChecked": 472,
   "errors": [],
-  "warnings": [
-    "reading/A1: 2 items, target 4 ±1",
-    "reading/A2: 2 items, target 4 ±1",
-    "reading/B1: 2 items, target 5 ±1",
-    "reading/B2: 2 items, target 5 ±1",
-    "reading/C1: 2 items, target 5 ±1",
-    "reading/C2: 2 items, target 4 ±1",
-    "mistakes/B2: 10 items, target 12 ±1",
-    "mistakes/C1: 8 items, target 10 ±1",
-    "mistakes/C2: 6 items, target 8 ±1"
-  ]
+  "warnings": []
 }

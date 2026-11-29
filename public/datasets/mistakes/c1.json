@@ -72,6 +72,24 @@
       "correction": "The quarterly compliance audit comprises five independent verification stages.",
       "turkishEquivalent": "Üç aylık uyum denetimi, beş bağımsız doğrulama aşamasından oluşmaktadır.",
       "explanationTr": "“consist of” edat alırken “comprise” kendi içinde “-den oluşmak / kapsamak” anlamını taşır; aktif yapıda arkasına asla “of” almaz!"
+    },
+    {
+      "id": "mk-c1-08",
+      "level": "C1",
+      "category": "grammar",
+      "userText": "The findings appear supporting the model.",
+      "correction": "The findings appear to support the model.",
+      "turkishEquivalent": "Bulgular modeli destekliyor gibi görünüyor.",
+      "explanationTr": "\"Appear\" gibi görünüm fiillerinden sonra \"to + yalın fiil\" gelir; \"-ing\" biçimi bu yapıda kullanılmaz. Bu aynı zamanda iddiayı yumuşatan bir çekimserlik aracıdır."
+    },
+    {
+      "id": "mk-c1-09",
+      "level": "C1",
+      "category": "grammar",
+      "userText": "No sooner we had left than it started to rain.",
+      "correction": "No sooner had we left than it started to rain.",
+      "turkishEquivalent": "Ayrılmamızla yağmur başladı.",
+      "explanationTr": "\"No sooner\" cümle başına gelirse yardımcı fiil özneye geçer (ters çevirme): \"No sooner had we left ...\". Ardından \"than\" gelir, \"when\" değil."
     }
   ]
 }

@@ -105,6 +105,106 @@
           "explanationTr": "\"talk about the weather and the journey\" cümlesi konuyu verir."
         }
       ]
+    },
+    {
+      "id": "read-a1-03",
+      "level": "A1",
+      "title": "At the market",
+      "titleTr": "Pazarda",
+      "topic": "food",
+      "minutes": 2,
+      "paragraphs": [
+        "On Saturday, Deniz goes to the market with her mother. They buy bread, apples and a bottle of water. The market is near their home, so they walk there.",
+        "Her mother has a small bag. Deniz puts the bread and the apples in it. They pay with cash and then drink a coffee at a small café."
+      ],
+      "translations": [
+        "Cumartesi günü Deniz annesiyle pazara gider. Ekmek, elma ve bir şişe su alırlar. Pazar evlerinin yakınında olduğu için oraya yürüyerek giderler.",
+        "Annesinin küçük bir çantası var. Deniz ekmeği ve elmaları içine koyar. Nakit ödeme yapar, sonra küçük bir kafede kahve içerler."
+      ],
+      "focusWords": [
+        "market",
+        "bread",
+        "apple",
+        "water"
+      ],
+      "focusGrammar": [
+        "gram-nouns-a1",
+        "gram-tenses-a1-present"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Deniz pazara kimle gider?",
+          "optionsTr": [
+            "Annesiyle.",
+            "Arkadaşıyla.",
+            "Öğretmeniyle."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"goes to the market with her mother\" ifadesi yol arkadaşını gösterir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Nasıl ödeme yaparlar?",
+          "optionsTr": [
+            "Kartla.",
+            "Nakit.",
+            "Telefonla."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"They pay with cash\" cümlesi ödeme biçimini verir."
+        }
+      ]
+    },
+    {
+      "id": "read-a1-04",
+      "level": "A1",
+      "title": "My neighbourhood",
+      "titleTr": "Mahallem",
+      "topic": "community",
+      "minutes": 2,
+      "paragraphs": [
+        "I live in a small neighbourhood near the station. There is a park, a school and two shops on my street. My friend lives in the same street.",
+        "Every morning, people walk to the park with their dogs. In the afternoon, children play there. I like this place because it is quiet and friendly."
+      ],
+      "translations": [
+        "İstasyonun yakınında küçük bir mahallede yaşıyorum. Sokağımda bir park, bir okul ve iki dükkân var. Arkadaşım aynı sokakta oturuyor.",
+        "Her sabah insanlar köpekleriyle parka yürür. Öğleden sonra çocuklar orada oynar. Burayı seviyorum çünkü sessiz ve samimi."
+      ],
+      "focusWords": [
+        "neighbourhood",
+        "station",
+        "friend",
+        "people"
+      ],
+      "focusGrammar": [
+        "gram-there-is-a1",
+        "gram-prep-a1-time-place"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Sokakta kaç dükkân var?",
+          "optionsTr": [
+            "Bir.",
+            "İki.",
+            "Üç."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"two shops on my street\" dükkân sayısını verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "İnsanlar sabah parka neyle gider?",
+          "optionsTr": [
+            "Köpekleriyle.",
+            "Bisikletle.",
+            "Trenle."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"walk to the park with their dogs\" ifadesi cevabı içerir."
+        }
+      ]
     }
   ]
 }

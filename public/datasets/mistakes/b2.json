@@ -90,6 +90,24 @@
       "correction": "We need more information and clearer criteria before deciding.",
       "turkishEquivalent": "Karar vermeden önce daha fazla bilgiye ve daha net ölçütlere ihtiyacımız var.",
       "explanationTr": "\"information\", \"advice\", \"feedback\", \"furniture\" ve \"equipment\" sayılamaz olduğu için \"-s\" almaz. \"criterion\" kelimesinin çoğulu ise \"criterias\" değil \"criteria\"dır."
+    },
+    {
+      "id": "mk-b2-09",
+      "level": "B2",
+      "category": "grammar",
+      "userText": "The report is being check by the team.",
+      "correction": "The report is being checked by the team.",
+      "turkishEquivalent": "Rapor ekip tarafından şu an kontrol ediliyor.",
+      "explanationTr": "Süren edilgen yapı \"be + being + V3\" kurulur. \"being\" sonrası yalın fiil değil, üçüncü biçim (checked) gerekir."
+    },
+    {
+      "id": "mk-b2-10",
+      "level": "B2",
+      "category": "preposition",
+      "userText": "Despite of the delay, we finished on time.",
+      "correction": "Despite the delay, we finished on time.",
+      "turkishEquivalent": "Gecikmeye rağmen zamanında bitirdik.",
+      "explanationTr": "\"Despite\" sonrası \"of\" gelmez; doğrudan isim öbeği alır. Aynı anlamı \"in spite of the delay\" ile verebilirsin, ama \"despite of\" yanlıştır."
     }
   ]
 }

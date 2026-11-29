@@ -18,28 +18,28 @@
       "id": "lingua-editorial-grammar",
       "label": "Lingua grammar editorial",
       "license": "Lingua internal original content",
-      "method": "elle yazılmış kural, örnek ve quiz içeriği",
+      "method": "YZ destekli özgün yazarlık + editör ve şema doğrulaması; kural, örnek ve quiz içeriği",
       "verification": "internal"
     },
     "speaking": {
       "id": "lingua-editorial-speaking",
       "label": "Lingua speaking editorial",
       "license": "Lingua internal original content",
-      "method": "TTS, gölgeleme ve manuel tamamlama için yazılmış diyaloglar",
+      "method": "YZ destekli özgün diyalog yazarlığı + editör doğrulama; TTS, gölgeleme ve manuel tamamlama için",
       "verification": "internal"
     },
     "reading": {
       "id": "lingua-editorial-reading",
       "label": "Lingua reading editorial",
       "license": "Lingua internal original content",
-      "method": "elle yazılmış dereceli metinler ve çeviriler",
+      "method": "YZ destekli özgün dereceli metin ve çeviri yazarlığı + editör doğrulama",
       "verification": "internal"
     },
     "mistakes": {
       "id": "lingua-editorial-mistakes",
       "label": "Lingua mistake book editorial",
       "license": "Lingua internal original content",
-      "method": "tipik hata/corrective feedback kayıtları",
+      "method": "YZ destekli özgün hata/corrective feedback kayıtları + editör doğrulama",
       "verification": "internal"
     }
   },

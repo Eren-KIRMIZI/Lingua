@@ -1,0 +1,82 @@
+# İçerik üretim politikası (YZ destekli özgün yazarlık)
+
+> Durum: Uygulandı. Grammar, speaking, reading ve mistakes modüllerindeki
+> **yeni** içerikler bu politika ile üretildi. Kaynak metin kopyalanmadı.
+
+## 1. Yöntem
+
+Yeni içerik üretiminde yapay zekâya **konu, seviye, kısıt ve hedef alan**
+verilir; telifli bir kaynağın metni, CEFR betimleyicisi, sözlük tanımı veya
+ders kitabı örneği **verilmez ve paraphrase ettirilmez**. Modelden istenen şey
+“şunu anlat”, örneğin:
+
+> “B1 seviyesinde question tag konusunu anlat; 3 kural, 3 örnek, 2 quiz yaz;
+> her alanı Türkçe ve İngilizce doldur.”
+
+Çıktı Lingua şablonlarına (`scripts/lib/*_builders.mjs`) sokulur ve zorunlu
+doğrulayıcılardan geçer:
+
+- `scripts/build_and_validate_dataset.mjs` — şema, ID benzersizliği, seviye uyumu,
+  referans çözümleme (`focusWords` gerçek kelime yüzey biçimine, `focusGrammar`
+  gerçek derse bağlanır).
+- `scripts/validate_content_references.mjs` — boş alan, kırık çapraz referans,
+  paragraf/çeviri hizası.
+- `scripts/validate_curriculum.mjs` — onaylı seviye hedefleri.
+- `scripts/validate_content_provenance.mjs` — her modülün kaynak/metot kaydı.
+- `node scripts/check_all.mjs` — hepsini tek kapıda çalıştırır.
+
+Üretim betikleri idempotenttir: aynı ID tekrar eklenmez, mevcut dersin kural,
+örnek veya quiz'i üzerine yazılmaz.
+
+| Modül | Üretim betiği | Eklenen |
+|---|---|---:|
+| Grammar | `scripts/expand_curriculum_research.mjs` + `scripts/research_grammar_*.mjs` | 25 ders |
+| Speaking | aynı betik + `scripts/research_speaking_*.mjs` | 15 modül |
+| Reading | `scripts/expand_curriculum_content.mjs` + `scripts/content_reading.mjs` | 15 metin |
+| Mistakes | aynı betik + `scripts/content_mistakes.mjs` | 7 kayıt |
+
+## 2. Yasal sınır
+
+- Telif, **fikir/bilgiyi değil ifade biçimini** korur. Dilbilgisi kuralı,
+  kelime anlamı ve tipik öğrenci hatası olgu/bilgidir; bunları anlatan belirli
+  bir kitabın cümleleri korunur. Biz ikincisini üretmiyoruz.
+- Kaynak metin verilip “bunu sadeleştir / değiştir” denmez; bu, türev eser
+  riski yaratır. Yalnızca araştırmanın **kapsam bulgusu** (hangi konu hangi
+  seviyede) kullanılır. Ayrıntı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md).
+- Ünlü alıntı, şarkı sözü, film repliği veya hazır örnek cümle kullanılmaz.
+- Uygulama, mağaza metni ve dokümanlarda **“English Profile informed”** veya
+  resmî CEFR onayı / akreditasyon iddiası yer almaz. CEFR etiketleri mevcut
+  dahili sınıflandırmadır.
+- Sağlayıcı tarafından üretilen metnin ticari kullanımına izin veren bir plan
+  kullanılmalı; telif tazminatı garantisi sunan plan tercih edilir. Bu, ürün
+  sahibinin doğrulaması gereken bir sözleşme koşuludur; üretim betikleri bunu
+  teknik olarak doğrulayamaz.
+- Saf YZ çıktısında münhasır telif hakkı iddia edilmez. Lingua'nın katkısı
+  yapı, kısıt, seçim, çeviri denetimi ve otomatik doğrulamadır; bu insan
+  editörlüğü provenans kaydına yansıtılır.
+
+## 3. Doğruluk ve kalite
+
+YZ üretimi yüksek doğruluk oranına sahip olsa da tek başına güvenilmez:
+IPA/phonetic alanları, çeviriler ve karmaşık kural açıklamaları hata
+barındırabilir. Bu yüzden:
+
+1. Otomatik kapılar **0 hata, 0 uyarı** vermeden içerik yayına alınmaz.
+2. Seviye uygunluğu ve pedagojik sıralama onaylı spesifikasyona göre denetlenir.
+3. Dilbilgisel doğruluk için öğretmen incelemesi önerilir; bu çalışma resmî
+   onay veya gerçek öğrenci verisiyle kalibrasyon içermez.
+4. Telaffuz alanları dinleme farkındalığı içindir; **otomatik telaffuz puanı**
+   iddiası yoktur.
+
+## 4. Provenans kaydı
+
+`data/provenance/vocab-v23.json` içindeki `contentSources` alanları artık
+gerçek üretim yöntemini yazıyor:
+
+- grammar → “YZ destekli özgün yazarlık + editör ve şema doğrulaması”
+- speaking → “YZ destekli özgün diyalog yazarlığı + editör doğrulama”
+- reading → “YZ destekli özgün dereceli metin ve çeviri yazarlığı + editör doğrulama”
+- mistakes → “YZ destekli özgün hata/corrective feedback kayıtları + editör doğrulama”
+
+`verification: "internal"` ve `license: "Lingua internal original content"`
+değişmedi; son `check_all` çalıştırmasında `unverified: 0`.

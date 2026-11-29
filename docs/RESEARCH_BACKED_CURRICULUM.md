@@ -107,12 +107,14 @@ eşiğine ulaşmasıdır.
 | Grammar | 48 | 73 | 73 | ✅ Tamam |
 | Speaking | 30 | 45 | 45 | ✅ Tamam |
 | Hedef alanı | 312 | 472 | 472 | ✅ 118 ders × 4 |
-| Reading | 12 | 12 | 27 | ⚠ P5 devam |
-| Mistakes | 58 | 58 | 65 | ⚠ P5 devam |
+| Reading | 12 | 27 | 27 | ✅ Tamam |
+| Mistakes | 58 | 65 | 65 | ✅ Tamam |
 
-Doğrulama: `node scripts/check_all.mjs` (0 hata; reading/mistakes için hedef
-uyarıları sürer). Yeni içerik üretimi `scripts/expand_curriculum_research.mjs`
-ve `scripts/research_*.mjs` modülleriyle tekrarlanabilir; betik idempotenttir.
+Doğrulama: `node scripts/check_all.mjs` (0 hata, 0 hedef uyarısı). Yeni içerik
+üretimi `scripts/expand_curriculum_research.mjs`, `scripts/research_*.mjs`,
+`scripts/expand_curriculum_content.mjs` ve `scripts/content_*.mjs` modülleriyle
+tekrarlanabilir; betikler idempotenttir. Üretim yöntemi ve yasal sınır:
+[`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md).
 
 **Sınırlar:** Bu çalışma literatür taraması ve dahili editörlük ürünüdür;
 öğretmen incelemesi, gerçek öğrenci verisiyle kalibrasyon veya resmî CEFR

@@ -106,6 +106,156 @@
           "explanationTr": "İkinci paragrafta bu üç unsur sayılıyor."
         }
       ]
+    },
+    {
+      "id": "read-b2-03",
+      "level": "B2",
+      "title": "Decisions in a remote team",
+      "titleTr": "Dağınık ekipte kararlar",
+      "topic": "technology",
+      "minutes": 4,
+      "paragraphs": [
+        "Our team works in four cities, so most decisions are made online. At first, meetings lasted too long because everyone spoke in turn. Now we share a short note before the call and discuss only the open questions.",
+        "Last month, a decision was reversed after someone had spotted an old figure in the report. Since then, every document is checked by two people before it is shared. It takes more time, but the team trusts the result."
+      ],
+      "translations": [
+        "Ekibimiz dört şehirde çalışıyor, bu yüzden kararların çoğu çevrimiçi alınıyor. Başlangıçta toplantılar çok uzun sürüyordu çünkü herkes sırayla konuşuyordu. Şimdi görüşmeden önce kısa bir not paylaşıyor ve sadece açık soruları tartışıyoruz.",
+        "Geçen ay raporda eski bir rakam fark edildikten sonra bir karar geri alındı. O zamandan beri her belge paylaşılmadan önce iki kişi tarafından kontrol ediliyor. Daha fazla zaman alıyor ama ekip sonuca güveniyor."
+      ],
+      "focusWords": [
+        "team",
+        "meeting",
+        "decision",
+        "report"
+      ],
+      "focusGrammar": [
+        "gram-passives-b2",
+        "gram-tenses-b2-past-perfect"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Toplantılar başlangıçta neden uzun sürüyordu?",
+          "optionsTr": [
+            "Herkes sırayla konuştuğu için.",
+            "Bağlantı kötü olduğu için.",
+            "Karar çok karmaşık olduğu için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"everyone spoke in turn\" nedeni verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Belgeler şimdi kaç kişi tarafından kontrol ediliyor?",
+          "optionsTr": [
+            "Bir kişi.",
+            "İki kişi.",
+            "Üç kişi."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"checked by two people\" sayıyı belirtir."
+        }
+      ]
+    },
+    {
+      "id": "read-b2-04",
+      "level": "B2",
+      "title": "How we remember words",
+      "titleTr": "Kelimeleri nasıl hatırlarız",
+      "topic": "academic",
+      "minutes": 4,
+      "paragraphs": [
+        "A recent study suggests that people remember a list better when they say it aloud. Researchers asked two groups to learn the same words; one group read them silently, while the other repeated them. The results were surprisingly different.",
+        "However, the effect was smaller for words that learners did not understand. This means that repetition helps only when the meaning is already clear. Teachers who rely on drilling alone may therefore miss the real problem."
+      ],
+      "translations": [
+        "Yakın tarihli bir çalışma, insanların bir listeyi yüksek sesle söylediklerinde daha iyi hatırladığını öne sürüyor. Araştırmacılar iki gruba aynı kelimeleri öğretmiş; bir grup sessizce okurken diğeri tekrar etmiş. Sonuçlar şaşırtıcı biçimde farklıydı.",
+        "Ancak öğrenenlerin anlamadığı kelimelerde etki daha küçüktü. Bu, tekrarın yalnızca anlam zaten açıksa yardımcı olduğu anlamına gelir. Sadece tekrar çalıştırmaya dayanan öğretmenler gerçek sorunu gözden kaçırabilir."
+      ],
+      "focusWords": [
+        "research",
+        "evidence",
+        "result",
+        "language"
+      ],
+      "focusGrammar": [
+        "gram-reported-b2",
+        "gram-attitudinal-b2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "İki grup neyi aynı şekilde yaptı?",
+          "optionsTr": [
+            "Aynı kelimeleri öğrendiler.",
+            "Aynı sesle okudular.",
+            "Aynı süre uyudular."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"learn the same words\" ortak noktayı verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Tekrar ne zaman daha az işe yarar?",
+          "optionsTr": [
+            "Anlam açıkken.",
+            "Anlam belirsizken.",
+            "Kelimeler kısayken."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"words that learners did not understand\" koşulu gösterir."
+        }
+      ]
+    },
+    {
+      "id": "read-b2-05",
+      "level": "B2",
+      "title": "The market moves outward",
+      "titleTr": "Pazar taşınıyor",
+      "topic": "food",
+      "minutes": 4,
+      "paragraphs": [
+        "For years, the city market was held in the main square. Traders arrived before sunrise and packed their stalls by noon. Last year, the council moved it to a covered building near the station.",
+        "Many customers complained at first, but the new hall has cleaner floors and better light. Farmers say that sales have improved since the move, although they miss the old square. The market is now open on three days instead of two."
+      ],
+      "translations": [
+        "Yıllar boyunca şehir pazarı ana meydanda kuruluyordu. Satıcılar gün doğumundan önce gelir, öğleye kadar tezgâhlarını toplardı. Geçen yıl belediye pazarı istasyonun yakınındaki kapalı bir binaya taşıdı.",
+        "Birçok müşteri önce şikâyet etti ama yeni salonun zeminleri daha temiz, ışığı daha iyi. Çiftçiler taşınmadan sonra satışların arttığını söylüyor, eski meydanı özlemelerine rağmen. Pazar artık iki gün yerine üç gün açık."
+      ],
+      "focusWords": [
+        "market",
+        "city",
+        "food",
+        "money"
+      ],
+      "focusGrammar": [
+        "gram-passive-b1-b2",
+        "gram-tenses-b1-perfect"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Pazar yıllar boyunca nerede kuruluyordu?",
+          "optionsTr": [
+            "Ana meydanda.",
+            "İstasyonda.",
+            "Bir okulda."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"was held in the main square\" yeri verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Çiftçiler satışlar hakkında ne diyor?",
+          "optionsTr": [
+            "Azaldığını.",
+            "Arttığını.",
+            "Değişmediğini."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"sales have improved since the move\" cevabı içerir."
+        }
+      ]
     }
   ]
 }

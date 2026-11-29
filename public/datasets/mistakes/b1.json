@@ -108,6 +108,15 @@
       "correction": "He is very interested in European history.",
       "turkishEquivalent": "Avrupa tarihine çok ilgi duyuyor.",
       "explanationTr": "\"interested\" sıfatı sabit olarak \"in\" edatıyla kullanılır (\"interested in sth\"). Türkçedeki \"-e ilgi duymak\" ekinden dolayı yanlışlıkla \"at/to\" kullanılmamalıdır."
+    },
+    {
+      "id": "mk-b1-08",
+      "level": "B1",
+      "category": "grammar",
+      "userText": "I am used to wake up early.",
+      "correction": "I am used to waking up early.",
+      "turkishEquivalent": "Erken kalkmaya alışkınım.",
+      "explanationTr": "\"be used to\" yapısındaki \"to\" bir edattır; ardından yalın fiil değil \"-ing\" biçimi gelir. \"Used to + V1\" ise geçmiş alışkanlık anlatır ve bu kullanımla karıştırılmamalıdır."
     }
   ]
 }

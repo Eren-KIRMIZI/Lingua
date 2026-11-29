@@ -106,6 +106,156 @@
           "explanationTr": "İkinci paragrafta beceri olarak tanımlanıyor."
         }
       ]
+    },
+    {
+      "id": "read-c1-03",
+      "level": "C1",
+      "title": "When instructions disagree",
+      "titleTr": "Talimatlar çeliştiğinde",
+      "topic": "work",
+      "minutes": 5,
+      "paragraphs": [
+        "In large organisations, a written policy and an informal habit often coexist. Employees follow the habit because it is faster, while the policy remains on the website for audit purposes. The gap is rarely discussed openly.",
+        "A manager who tries to close that gap must first understand why the shortcut appeared. If it saves time without creating risk, the policy may be the part that needs revision. Treating the habit as misconduct would only drive it underground."
+      ],
+      "translations": [
+        "Büyük kuruluşlarda yazılı bir politika ile gayriresmî bir alışkanlık sıklıkla yan yana var olur. Çalışanlar alışkanlığı izler çünkü daha hızlıdır; politika ise denetim amacıyla web sitesinde kalır. Bu uçurum nadiren açıkça tartışılır.",
+        "Bu uçurumu kapatmaya çalışan bir yöneticinin önce kestirmenin neden ortaya çıktığını anlaması gerekir. Risk yaratmadan zaman kazandırıyorsa, gözden geçirilmesi gereken politika olabilir. Alışkanlığı suç saymak onu sadece gizli hale getirir."
+      ],
+      "focusWords": [
+        "work",
+        "people",
+        "decision",
+        "report"
+      ],
+      "focusGrammar": [
+        "gram-nounphrases-c1",
+        "gram-concession-c1"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Çalışanlar neden alışkanlığı izler?",
+          "optionsTr": [
+            "Daha hızlı olduğu için.",
+            "Politika yazılmadığı için.",
+            "Denetim istediği için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"because it is faster\" gerekçeyi verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Yönetici önce neyi anlamalı?",
+          "optionsTr": [
+            "Kestirmenin nedenini.",
+            "Web sitesini.",
+            "Denetim tarihini."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"understand why the shortcut appeared\" cevabı içerir."
+        }
+      ]
+    },
+    {
+      "id": "read-c1-04",
+      "level": "C1",
+      "title": "Reading between the lines",
+      "titleTr": "Satırların arasını okumak",
+      "topic": "literature",
+      "minutes": 5,
+      "paragraphs": [
+        "A sentence in a novel rarely carries only its dictionary meaning. The choice of a single word can suggest a character's attitude, and the order of two clauses can quietly shift the blame. Readers who notice this follow the author's design rather than the plot alone.",
+        "Translations face a harder task: they must rebuild that design in another language without explaining it away. A literal version may preserve the words and lose the tension. This is why the best translations sometimes look surprisingly free."
+      ],
+      "translations": [
+        "Bir romandaki cümle nadiren yalnızca sözlük anlamını taşır. Tek bir sözcüğün seçimi bir karakterin tutumunu ima edebilir; iki cümlenin sırası ise suçu sessizce kaydırabilir. Bunu fark eden okuyucu yalnızca olay örgüsünü değil, yazarın kurgusunu izler.",
+        "Çeviriler daha zor bir işle karşı karşıyadır: o kurguyu açıklayıp tüketmeden başka bir dilde yeniden kurmalıdır. Kelimesi kelimesine bir çeviri sözcükleri koruyup gerilimi kaybedebilir. Bu yüzden en iyi çeviriler bazen şaşırtıcı derecede özgür görünür."
+      ],
+      "focusWords": [
+        "language",
+        "book",
+        "culture",
+        "evidence"
+      ],
+      "focusGrammar": [
+        "gram-nominal-c1",
+        "gram-reducedrel-c1"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "İki cümlenin sırası ne yapabilir?",
+          "optionsTr": [
+            "Suçu kaydırabilir.",
+            "Sayfa sayısını artırabilir.",
+            "Karakteri değiştirebilir."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"the order of two clauses can quietly shift the blame\" ifadesi cevabı verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Kelimesi kelimesine çeviri neyi kaybedebilir?",
+          "optionsTr": [
+            "Gerilimi.",
+            "Sayfaları.",
+            "Başlığı."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"preserve the words and lose the tension\" karşılaştırması cevabı verir."
+        }
+      ]
+    },
+    {
+      "id": "read-c1-05",
+      "level": "C1",
+      "title": "Designing for attention",
+      "titleTr": "Dikkat için tasarım",
+      "topic": "technology",
+      "minutes": 5,
+      "paragraphs": [
+        "Most phone apps are built to bring the user back. A small red mark or a short sound is enough to interrupt a conversation, and the effect is rarely noticed by the person holding the device. Designers call this attention capture, though users seldom describe it that way.",
+        "Research suggests that the cost is not the minutes lost but the fragments left behind. After an interruption, people return to a task with a weaker sense of where they stopped. If that finding holds, a quieter interface may be a feature rather than a limitation."
+      ],
+      "translations": [
+        "Çoğu telefon uygulaması kullanıcıyı geri çekmek için tasarlanır. Küçük bir kırmızı işaret veya kısa bir ses bir sohbeti bölmeye yeter; cihazı tutan kişi bunu genellikle fark etmez. Tasarımcılar buna dikkat yakalama der, kullanıcılar ise bunu pek öyle adlandırmaz.",
+        "Araştırma, maliyetin kaybedilen dakikalar değil geride kalan parçalar olduğunu gösteriyor. Bir kesintiden sonra insanlar işe nerede kaldıklarına dair zayıf bir hisle döner. Bu bulgu geçerliyse, sessiz bir arayüz bir kısıt değil, bir özellik olabilir."
+      ],
+      "focusWords": [
+        "phone",
+        "research",
+        "result",
+        "decision"
+      ],
+      "focusGrammar": [
+        "gram-stance-c1",
+        "gram-nominal-c1"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kesintinin asıl maliyeti nedir?",
+          "optionsTr": [
+            "Kaybedilen dakikalar.",
+            "Geride kalan parçalar.",
+            "Telefonun fiyatı."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"not the minutes lost but the fragments left behind\" cevabı verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Sessiz bir arayüz nasıl görülebilir?",
+          "optionsTr": [
+            "Bir kısıt olarak.",
+            "Bir özellik olarak.",
+            "Bir hata olarak."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"a feature rather than a limitation\" ifadesi cevabı içerir."
+        }
+      ]
     }
   ]
 }

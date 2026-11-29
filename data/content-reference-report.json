@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:55:51.259Z",
+  "timestamp": "2026-11-29T18:18:00.518Z",
   "passed": true,
   "errorCount": 0,
   "warningCount": 0,
@@ -8,8 +8,8 @@
     "vocabSurfaceForms": 66069,
     "grammarLessons": 73,
     "speakingLessons": 45,
-    "readingTexts": 12,
-    "mistakes": 58
+    "readingTexts": 27,
+    "mistakes": 65
   },
   "errors": [],
   "warnings": [],

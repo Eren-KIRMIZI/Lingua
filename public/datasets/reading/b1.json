@@ -106,6 +106,156 @@
           "explanationTr": "\"checked the boiler\" ifadesi teknisyenin işini anlatır."
         }
       ]
+    },
+    {
+      "id": "read-b1-03",
+      "level": "B1",
+      "title": "Cooking for a crowd",
+      "titleTr": "Kalabalık için yemek",
+      "topic": "food",
+      "minutes": 3,
+      "paragraphs": [
+        "Every year, our neighbourhood organises a dinner for new families. Volunteers cook at home and bring their dishes to a community hall. Nobody is paid; people simply enjoy helping.",
+        "Last week, I made a large pot of soup. I had never cooked for so many people before, so I asked my aunt for advice. In the end, the soup finished first and the recipes were shared by everyone."
+      ],
+      "translations": [
+        "Her yıl mahallemiz yeni aileler için bir akşam yemeği düzenler. Gönüllüler evde yemek yapar ve yemeklerini bir topluluk salonuna getirir. Kimseye para ödenmez; insanlar yardım etmekten hoşlanır.",
+        "Geçen hafta büyük bir tencere çorba yaptım. Daha önce bu kadar insan için hiç yemek yapmamıştım, bu yüzden teyzemden tavsiye istedim. Sonuçta çorba ilk biten yemek oldu ve tarifler herkes tarafından paylaşıldı."
+      ],
+      "focusWords": [
+        "food",
+        "people",
+        "help",
+        "question"
+      ],
+      "focusGrammar": [
+        "gram-passive-b1-b2",
+        "gram-tenses-b1-perfect"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Gönüllüler yemekleri nerede hazırlıyor?",
+          "optionsTr": [
+            "Evlerinde.",
+            "Bir restoranda.",
+            "Okulda."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"Volunteers cook at home\" ifadesi yeri gösterir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Anlatıcı neden teyzesine danıştı?",
+          "optionsTr": [
+            "Daha önce kalabalık için yemek yapmadığı için.",
+            "Tarifini unuttuğu için.",
+            "Çorbayı sevmediği için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"I had never cooked for so many people before\" gerekçeyi verir."
+        }
+      ]
+    },
+    {
+      "id": "read-b1-04",
+      "level": "B1",
+      "title": "Choosing a phone plan",
+      "titleTr": "Telefon planı seçmek",
+      "topic": "technology",
+      "minutes": 3,
+      "paragraphs": [
+        "I wanted to change my phone plan, but the options were confusing. One company offered unlimited messages; another one was cheaper but had less data. I wrote down the prices and compared them at home.",
+        "A friend told me to check the coverage map before signing. I did that and discovered that the cheap plan would not work in my neighbourhood. In the end, I chose the more expensive one and I have never regretted it."
+      ],
+      "translations": [
+        "Telefon planımı değiştirmek istedim ama seçenekler kafa karıştırıcıydı. Bir şirket sınırsız mesaj sunuyordu; diğeri daha ucuzdu ama daha az veri vardı. Fiyatları yazıp evde karşılaştırdım.",
+        "Bir arkadaşım imza atmadan önce kapsama haritasını kontrol etmemi söyledi. Bunu yaptım ve ucuz planın mahallemde çalışmayacağını gördüm. Sonuçta daha pahalı olanı seçtim ve hiç pişman olmadım."
+      ],
+      "focusWords": [
+        "phone",
+        "decision",
+        "problem",
+        "question"
+      ],
+      "focusGrammar": [
+        "gram-verbs-b1",
+        "gram-reported-b1"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Anlatıcı fiyatları nerede karşılaştırdı?",
+          "optionsTr": [
+            "Dükkânda.",
+            "Evde.",
+            "Telefonda."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"compared them at home\" yeri belirtir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ucuz planın sorunu neydi?",
+          "optionsTr": [
+            "Mahallede çalışmıyordu.",
+            "Hiç mesajı yoktu.",
+            "Çok pahalıydı."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"would not work in my neighbourhood\" cevabı verir."
+        }
+      ]
+    },
+    {
+      "id": "read-b1-05",
+      "level": "B1",
+      "title": "A first week at work",
+      "titleTr": "İşte ilk hafta",
+      "topic": "work",
+      "minutes": 3,
+      "paragraphs": [
+        "My first week at the new job was busy. Everyone was friendly, but I had many questions about the system. My manager asked me to write them down and promised to answer them on Friday.",
+        "By Wednesday, I had already learned the basic steps. I still made a small mistake in a report, but a colleague showed me how to fix it quickly. Now I feel more confident about asking for help."
+      ],
+      "translations": [
+        "Yeni işimdeki ilk haftam yoğundu. Herkes arkadaş canlısıydı ama sistemle ilgili birçok sorum vardı. Yöneticim bunları yazmamı istedi ve cuma günü cevaplayacağına söz verdi.",
+        "Çarşamba gününe kadar temel adımları öğrenmiştim. Yine de bir raporda küçük bir hata yaptım ama bir meslektaşım bunu hızlıca nasıl düzelteceğimi gösterdi. Şimdi yardım istemek konusunda daha güvenli hissediyorum."
+      ],
+      "focusWords": [
+        "work",
+        "question",
+        "report",
+        "help"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b1-perfect",
+        "gram-reported-b1"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Yönetici soruları ne zaman cevaplayacaktı?",
+          "optionsTr": [
+            "Pazartesi.",
+            "Cuma.",
+            "Çarşamba."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"promised to answer them on Friday\" günü belirtir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Anlatıcı hatasını nasıl düzeltti?",
+          "optionsTr": [
+            "Bir meslektaşı gösterdi.",
+            "Kendi başına buldu.",
+            "Yönetici düzeltti."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"a colleague showed me how to fix it\" cevabı içerir."
+        }
+      ]
     }
   ]
 }

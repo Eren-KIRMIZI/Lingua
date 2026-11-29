@@ -106,6 +106,106 @@
           "explanationTr": "\"a practice shaped by environment, habit and intention\" tanımdır."
         }
       ]
+    },
+    {
+      "id": "read-c2-03",
+      "level": "C2",
+      "title": "What institutions remember",
+      "titleTr": "Kurumlar neyi hatırlar",
+      "topic": "academic",
+      "minutes": 5,
+      "paragraphs": [
+        "Institutions rarely forget by accident. What they keep is selected by committees, stored in formats that favour some records over others, and eventually treated as the official past. The silence around the missing documents becomes part of the story.",
+        "Researchers who work with such archives must therefore read the gaps as carefully as the pages. If a decision was never written down, the absence may tell us more about the pressure of the time than any memo that survived. Evidence, in other words, is shaped before it is found."
+      ],
+      "translations": [
+        "Kurumlar nadiren kazara unutur. Sakladıkları şeyler komiteler tarafından seçilir, bazı kayıtları diğerlerine tercih eden biçimlerde depolanır ve sonunda resmî geçmiş olarak kabul edilir. Eksik belgelerin çevresindeki sessizlik de hikâyenin bir parçası olur.",
+        "Bu tür arşivlerle çalışan araştırmacıların boşlukları sayfalar kadar dikkatle okuması gerekir. Bir karar hiç yazılmadıysa, bu yokluk dönemin baskısı hakkında korunmuş herhangi bir nottan daha fazlasını anlatabilir. Başka bir deyişle kanıt, bulunmadan önce şekillenir."
+      ],
+      "focusWords": [
+        "research",
+        "evidence",
+        "history",
+        "report"
+      ],
+      "focusGrammar": [
+        "gram-nominalisation-c2",
+        "gram-lexical-cohesion-c2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kayıtlar nasıl seçilir?",
+          "optionsTr": [
+            "Komiteler tarafından.",
+            "Rastgele.",
+            "Ziyaretçiler tarafından."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"selected by committees\" ifadesi cevabı verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Bir kararın yazılmamış olması neden önemlidir?",
+          "optionsTr": [
+            "Dönemin baskısını gösterebilir.",
+            "Sayfayı uzatır.",
+            "Arşivi kapatır."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"the absence may tell us more about the pressure of the time\" cümlesi cevabı içerir."
+        }
+      ]
+    },
+    {
+      "id": "read-c2-04",
+      "level": "C2",
+      "title": "The quiet return of the neighbourhood",
+      "titleTr": "Mahallenin sessiz dönüşü",
+      "topic": "community",
+      "minutes": 5,
+      "paragraphs": [
+        "For a decade, the street had been defined by what it lacked: a shop, a bus, safe light at night. Then a few residents began meeting in a doorway, and the changes that followed were too small for any plan to claim. A bench appeared; someone painted the railings.",
+        "City officials later described the recovery as a strategy, but nobody had written one. What had actually happened was simpler: people started using the street as if it already belonged to them, and the institutions followed where the habits led. Change, here, was not commanded; it was permitted."
+      ],
+      "translations": [
+        "On yıl boyunca sokak, sahip olmadığı şeylerle tanımlanıyordu: bir dükkân, bir otobüs, geceleri güvenli bir ışık. Ardından birkaç kişi bir kapı önünde toplanmaya başladı ve sonraki değişiklikler hiçbir planın sahiplenemeyeceği kadar küçüktü. Bir bank geldi; biri korkulukları boyadı.",
+        "Şehir yetkilileri daha sonra toparlanmayı bir strateji olarak anlattı ama kimse böyle bir plan yazmamıştı. Olan şey daha basitti: insanlar sokağı sanki zaten kendilerinmiş gibi kullanmaya başladı, kurumlar da alışkanlıkların peşinden gitti. Değişim burada emredilmedi; izin verildi."
+      ],
+      "focusWords": [
+        "city",
+        "people",
+        "neighbourhood",
+        "change"
+      ],
+      "focusGrammar": [
+        "gram-absolutes-c2",
+        "gram-lexical-cohesion-c2"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Değişiklikler nasıl başladı?",
+          "optionsTr": [
+            "Küçük toplantılarla.",
+            "Büyük bir planla.",
+            "Belediye emriyle."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"a few residents began meeting in a doorway\" başlangıcı gösterir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Yetkililer toparlanmayı nasıl anlattı?",
+          "optionsTr": [
+            "Bir strateji olarak.",
+            "Bir hata olarak.",
+            "Bir tesadüf olarak."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"described the recovery as a strategy\" cevabı verir."
+        }
+      ]
     }
   ]
 }

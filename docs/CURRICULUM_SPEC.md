@@ -101,12 +101,14 @@ dokunmayı gerektirir; bu yüzden ayrı onay kalemidir.
 | P3 | C1/C2 kelime yolu: 6 koleksiyon + inceleme CSV'si | Vocab `index.json` | ✅ Tamam (`scripts/build_curriculum_paths.mjs`) |
 | P4 | (Opsiyonel) Onaylı listeden C2 → C1 etiket güncellemesi | Vocab etiketleri | ⏸ Ayrı onay gerekirse |
 | P5a | Araştırma temelli grammar/speaking genişletmesi (25 + 15 ders) | Grammar + speaking | ✅ Tamam |
-| P5b | Yeni reading/mistakes içeriği | Reading + mistakes | ⏸ Beklemede |
+| P5b | Yeni reading/mistakes içeriği (15 metin + 7 kayıt) | Reading + mistakes | ✅ Tamam (`scripts/expand_curriculum_content.mjs`) |
 
 P1 tamamlandığında mevcut veri hedefleri karşılamadığı için doğrulama
 "bilgi" (warn) modunda çalışır; P2/P3 tamamlandıktan sonra **yol bütünlüğü ve
-hedef alanları hata (error) modunda** doğrulanır. Ders sayısı hedeflerine
-henüz ulaşılmadığı için P5'e kadar yalnızca uyarı verilir; CI kırmızıya düşmez.
+hedef alanları hata (error) modunda** doğrulanır. P5a/P5b tamamlandıktan sonra
+tüm modül sayıları hedeflere ulaştı: `validate_curriculum` **0 hata, 0 uyarı**.
+Üretim yöntemi ve yasal sınırlar için
+[`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md).
 
 ## 6. Doğrulama kuralları
 
@@ -128,9 +130,13 @@ henüz ulaşılmadığı için P5'e kadar yalnızca uyarı verilir; CI kırmız�
    `c1-promote` / `c2-path` / `archive` kararını ve seçim skorunu içerir.
 6. `data/curriculum-validation.json`: her çalıştırmada yol bütünlüğü, oran ve
    hedef alan doluluğu raporu.
-7. P4 ve P5b yalnızca yeni, ayrı kullanıcı onayıyla başlar; P5a kullanıcının
-   "araştırıp ona göre ayarla" onayıyla tamamlandı.
+7. P4 (opsiyonel etiket güncellemesi) hâlâ ayrı kullanıcı onayı bekler; P5a ve
+   P5b kullanıcının "YZ ile üretmeye devam" onayıyla tamamlandı.
 8. Araştırma temelli denetim: 25 grammar ve 15 speaking dersi eklendi;
    118 grammar/speaking dersinde 472/472 hedef alanı dolu. Kelime yolu,
    etiketler ve mevcut ders içeriği değişmedi. Ayrıntı:
    [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md).
+9. P5b: 15 dereceli okuma metni ve 7 hata kaydı eklendi; reading 12 → 27,
+   mistakes 58 → 65. Tüm yeni içerik YZ destekli özgün yazarlıkla üretildi
+   ve şema/referans/hedef kapılarından geçti:
+   [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md).

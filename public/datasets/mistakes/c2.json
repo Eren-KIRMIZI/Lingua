@@ -54,6 +54,24 @@
       "correction": "So persuasive was his closing argument that even opposing counsel nodded.",
       "turkishEquivalent": "Kapanış savunması o kadar ikna ediciydi ki karşı avukat bile başını sallayarak onayladı.",
       "explanationTr": "“So + sıfat” vurgu amacıyla cümle başına çekildiğinde yardımcı fiil veya “be” fiili mutlaka öznenin önüne geçer (devrik yapı): “So persuasive was his closing argument...”."
+    },
+    {
+      "id": "mk-c2-06",
+      "level": "C2",
+      "category": "grammar",
+      "userText": "The policy is said being changed.",
+      "correction": "The policy is said to have been changed.",
+      "turkishEquivalent": "Politikanın değiştirildiği söyleniyor.",
+      "explanationTr": "Aktarılan bilgi edilgen ve geçmişe aitse \"is said to have been + V3\" kurulur. \"is said being\" biçimi dilbilgisel olarak geçersizdir."
+    },
+    {
+      "id": "mk-c2-07",
+      "level": "C2",
+      "category": "grammar",
+      "userText": "Weather permits, we will start at sunrise.",
+      "correction": "Weather permitting, we will start at sunrise.",
+      "turkishEquivalent": "Hava uygun olursa gün doğumunda başlayacağız.",
+      "explanationTr": "Mutlak yapıda fiil \"-ing\" biçiminde olur: \"Weather permitting\". Burada \"permits\" bir ana fiil olarak kullanılamaz; yapı cümlenin ana öznesinden bağımsız bir koşul çerçevesi kurar."
     }
   ]
 }
