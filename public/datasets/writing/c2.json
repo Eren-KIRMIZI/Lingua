@@ -1,0 +1,83 @@
+{
+  "level": "C2",
+  "tasks": [
+    {
+      "id": "write-c2-01",
+      "level": "C2",
+      "category": "academic",
+      "title": "An abstract on collective memory",
+      "titleTr": "Kolektif hafıza hakkında bir özet",
+      "topic": "abstract",
+      "promptTr": "Kolektif hafıza hakkında akademik bir özet yaz. Problem, yaklaşım, yöntem ve katkıyı 130 kelime civarında sun.",
+      "structureTr": [
+        "Araştırma problemini tek cümlede kur.",
+        "Kuramsal yaklaşımını açıkla.",
+        "Yöntemi ve veri kaynağını belirt.",
+        "Makalenin katkısını ölçülü bir dille yaz."
+      ],
+      "targetWords": 130,
+      "modelAnswerEn": "This article examines how communities turn disputed events into shared memory. Rather than treating memory as a store of fixed facts, it approaches remembering as a continuing negotiation between witnesses, institutions and narratives. The study analyses local newspaper archives, oral histories and school textbooks from two towns over a thirty-year period. It shows that consistency is often produced by repetition, not by agreement about details. When institutions repeat a simplified account, later generations inherit its structure even when they question its content. The article contributes a distinction between factual accuracy and narrative coherence, arguing that both matter but serve different social functions. It also suggests that archives should be read for silence as carefully as for statement. The claim is deliberately modest: memory is not simply manipulated from above, nor freely invented from below; it is assembled under conditions that reward some versions and quiet others.",
+      "modelAnswerTr": "Bu makale, toplulukların tartışmalı olayları nasıl ortak hafızaya dönüştürdüğünü inceliyor. Hafızayı sabit gerçeklerin deposu olarak görmek yerine, hatırlamayı tanıklar, kurumlar ve anlatılar arasındaki süregelen bir müzakere olarak ele alıyor. Çalışma, iki kasabadan yerel gazete arşivlerini, sözlü tarihleri ve okul ders kitaplarını otuz yıllık bir dönem boyunca analiz ediyor. Tutarlılığın genellikle ayrıntılar üzerinde uzlaşmadan değil, tekrardan doğduğunu gösteriyor. Kurumlar sadeleştirilmiş bir anlatımı tekrar ettiğinde, sonraki kuşaklar içeriğini sorgulasalar bile yapısını miras alıyor. Makale, olgusal doğruluk ile anlatı tutarlılığı arasında bir ayrım sunuyor; ikisinin de önemli olduğunu ama farklı sosyal işlevler gördüğünü savunuyor. Ayrıca arşivlerin, ifade edilen kadar ifade edilmeyen sessizlik için de okunması gerektiğini öne sürüyor. İddia bilinçli olarak ölçülü: hafıza ne yukarıdan basitçe yönetilir ne de aşağıdan özgürce icat edilir; bazı versiyonları ödüllendiren, diğerlerini susturan koşullarda bir araya getirilir.",
+      "checklistTr": [
+        "Araştırma problemi tek cümlede mi?",
+        "Yaklaşım ve yöntem ayrıldı mı?",
+        "Katkı ölçülü bir dille yazıldı mı?",
+        "Hedef kelime sayısına yaklaşıldı mı?"
+      ],
+      "focusWords": [
+        "memory",
+        "witness",
+        "institution",
+        "accuracy",
+        "coherence"
+      ],
+      "focusGrammar": [
+        "gram-nominalisation-c2",
+        "gram-hedging-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, akademik bir özette problem, yaklaşım, yöntem ve katkıyı ölçülü bir kayıtla birleştirebilir.",
+      "learningObjectiveEn": "Learners can combine problem, approach, method and contribution in a measured academic abstract.",
+      "communicativeFunctionTr": "Bir araştırmanın kapsamını ve katkısını dikkatli biçimde tanıtmak.",
+      "communicativeFunctionEn": "Presenting the scope and contribution of research with appropriate caution."
+    },
+    {
+      "id": "write-c2-02",
+      "level": "C2",
+      "category": "creative",
+      "title": "Editorial: the cost of convenience",
+      "titleTr": "Başyazı: Kolaylığın bedeli",
+      "topic": "editorial",
+      "promptTr": "Gündelik kolaylığın görünmeyen maliyeti hakkında kısa bir başyazı yaz. Kesin yargılardan kaçın, bir karşıt görüşü ciddiye al ve ölçülü bir sonuç çıkar.",
+      "structureTr": [
+        "Gözlemle başla, genel yargıyla değil.",
+        "Kolaylığın görünmeyen bedelini göster.",
+        "Karşıt görüşü güçlü biçimde sun.",
+        "Ölçülü ve somut bir öneriyle bitir."
+      ],
+      "targetWords": 130,
+      "modelAnswerEn": "A parcel arrives before noon and nobody thinks about the warehouse that made it possible. Convenience has become so ordinary that its costs are easy to overlook. The argument for speed is not shallow: it saves hours, widens choice and gives busy households a small measure of control. Yet the same system shifts work into places we rarely see and turns waiting into a defect rather than a normal part of life. It would be unfair to romanticise slower days; many people rely on fast delivery precisely because their time is not their own. The more honest question is who absorbs the pressure created by our expectations. A reasonable response is not to abandon convenience but to make its terms visible: clearer labour standards, realistic delivery promises and the option to wait. Small changes in design may protect attention without asking anyone to live an inconvenience they cannot afford.",
+      "modelAnswerTr": "Bir paket öğleden önce geliyor ve kimse bunu mümkün kılan depoyu düşünmüyor. Kolaylık o kadar sıradanlaştı ki maliyetleri gözden kaçırmak kolay. Hızdan yana olan argüman yüzeysel değil: saatler kazandırıyor, seçeneği artırıyor ve yoğun hanelere küçük bir kontrol alanı veriyor. Yine de aynı sistem işi nadiren gördüğümüz yerlere kaydırıyor ve beklemeyi hayatın normal bir parçası yerine bir kusur haline getiriyor. Yavaş günleri romantikleştirmek haksızlık olur; birçok insan hızlı teslimata tam da zamanı kendine ait olmadığı için güveniyor. Daha dürüst soru, beklentilerimizin yarattığı baskıyı kimin üstlendiği. Makul yanıt kolaylığı terk etmek değil, koşullarını görünür kılmak: daha net emek standartları, gerçekçi teslimat vaatleri ve bekleme seçeneği. Tasarımdaki küçük değişiklikler, kimsenin karşılayamayacağı bir zahmeti dayatmadan dikkati koruyabilir.",
+      "checklistTr": [
+        "Somut bir gözlemle başladım mı?",
+        "Karşıt görüşü güçlü biçimde sundum mu?",
+        "Kesin ve kanıtsız yargılardan kaçındım mı?",
+        "Önerim somut ve uygulanabilir mi?"
+      ],
+      "focusWords": [
+        "delivery",
+        "resource",
+        "intention",
+        "claim",
+        "decision"
+      ],
+      "focusGrammar": [
+        "gram-rhetorical-c2",
+        "gram-lexical-cohesion-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, karşıt görüşü ciddiye alan ve ölçülü bir öneriye varan bir başyazı yazabilir.",
+      "learningObjectiveEn": "Learners can write an editorial that takes an opposing view seriously and ends with a measured proposal.",
+      "communicativeFunctionTr": "Görünmeyen bir maliyeti kamuoyuna açıklamak ve tartışmayı yumuşak bir öneriye taşımak.",
+      "communicativeFunctionEn": "Raising an invisible cost in public discourse and steering the debate toward a nuanced proposal."
+    }
+  ]
+}

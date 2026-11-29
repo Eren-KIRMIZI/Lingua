@@ -1,0 +1,95 @@
+{
+  "level": "C2",
+  "items": [
+    {
+      "id": "listen-c2-01",
+      "level": "C2",
+      "category": "media",
+      "title": "The moral cost of convenience",
+      "titleTr": "Kolaylığın ahlaki maliyeti",
+      "topic": "debate",
+      "transcript": "Moderator: Tonight we are asking whether convenience has a moral cost. We have two guests. Ms Arslan, you argue that the cost is real but often hidden. Arslan: Thank you. A parcel arrives before noon and we praise the system. We rarely ask who worked through the night to make that speed possible. Convenience does not remove labour; it moves it out of view. Mr Kaya, I know you disagree. Kaya: I do, but not because I enjoy long queues. Speed saves hours for families and gives people with limited time more control. The mistake is to treat slower life as morally superior when many people cannot afford it. Arslan: I agree about affordability. My point is different. When companies promise instant everything, waiting becomes a defect. That pressure lands on workers first and on customers second. Kaya: That is fair, yet the answer is not to reject convenience. It is to make the terms visible: honest delivery windows, fair shift rules and a real option to wait. Moderator: So both of you want transparency rather than nostalgia? Kaya: Exactly. I would add that design matters. A checkout can encourage reflection or hurry. Arslan: And a label can tell us where the pressure is placed. If we see that, we can choose differently without pretending that everyone has the same choices.",
+      "transcriptTr": "Sunucu: Bu akşam kolaylığın ahlaki bir maliyeti olup olmadığını soruyoruz. İki konuğumuz var. Bayan Arslan, maliyetin gerçek ama çoğu zaman gizli olduğunu savunuyorsunuz. Arslan: Teşekkür ederim. Bir paket öğleden önce geliyor ve sistemi övüyoruz. Bu hızı mümkün kılmak için geceleri kimin çalıştığını nadiren soruyoruz. Kolaylık emeği ortadan kaldırmaz; onu görüş alanımızdan çıkarır. Bay Kaya, bana katılmadığınızı biliyorum. Kaya: Katılmıyorum, ama uzun kuyruklardan hoşlandığım için değil. Hız ailelere saatler kazandırıyor ve zamanı kısıtlı insanlara daha fazla kontrol veriyor. Hata, birçok insanın karşılayamayacağı yavaş yaşamı ahlaken üstün saymak. Arslan: Uygunluk konusunda hemfikirim. Noktam farklı. Şirketler her şeyin anında olacağını vaat ettiğinde bekleme bir kusura dönüşüyor. Bu baskı önce çalışanlara, sonra müşterilere yükleniyor. Kaya: Bu adil, ama yanıt kolaylığı reddetmek değil. Koşulları görünür kılmak: dürüst teslimat aralıkları, adil vardiya kuralları ve gerçek bir bekleme seçeneği. Sunucu: Yani ikiniz de nostalji yerine şeffaflık mı istiyorsunuz? Kaya: Tam olarak. Bir de tasarımın önemli olduğunu eklerim. Bir ödeme noktası düşünmeyi ya da aceleyi teşvik edebilir. Arslan: Bir etiket de baskının kime yüklendiğini gösterebilir. Bunu görürsek, herkesin aynı seçeneğe sahip olduğunu varsaymadan farklı seçebiliriz.",
+      "focusWords": [
+        "convenience",
+        "labour",
+        "delivery",
+        "design",
+        "pressure"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Bayan Arslan’ın ana argümanı ne?",
+          "optionsTr": [
+            "Kolaylık emeği görünmez kılar.",
+            "Hız her zaman kötüdür.",
+            "İnsanlar uzun kuyrukları sever."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"Convenience does not remove labour; it moves it out of view\" ifadesi tezdir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "İki konuk hangi noktada anlaşıyor?",
+          "optionsTr": [
+            "Kolaylığı tamamen reddetmekte.",
+            "Şeffaflık ve gerçek bir bekleme seçeneği istemekte.",
+            "Tüm mağazaları kapatmakta."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"both of you want transparency\" ve \"a real option to wait\" cümleleri ortak noktayı verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir tartışmada karşıt konumları ve ortak zemini ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish opposing positions and common ground in a debate.",
+      "communicativeFunctionTr": "Bir görüşü savunurken karşı tarafın kaygısını ciddiye almak.",
+      "communicativeFunctionEn": "Taking an opposing concern seriously while defending a position."
+    },
+    {
+      "id": "listen-c2-02",
+      "level": "C2",
+      "category": "academic",
+      "title": "How institutions remember",
+      "titleTr": "Kurumlar nasıl hatırlar?",
+      "topic": "conference",
+      "transcript": "Chair: We have been discussing how institutions remember disputed events. Professor Lale, your paper suggests that repetition creates consistency. Could you explain? Professor: Certainly. In two towns, I compared newspaper archives, school textbooks and oral histories over thirty years. The striking finding was not that everyone told the same story. It was that the same phrases reappeared even when speakers disagreed about facts. Repetition gave the account a shape. Chair: So coherence is not evidence of accuracy? Professor: Correct. They are different achievements. A narrative can be coherent and still leave out whole groups. In our material, silence was as informative as statement: certain voices appeared only as footnote. Chair: Does that mean archives are unreliable? Professor: No. It means they must be read critically. An archive records what an institution considered worth keeping, not simply what happened. The useful question is not whether a document is true or false, but what work it performs. Chair: And your final warning? Professor: That we should avoid two easy errors. The first is believing memory is manipulated entirely from above. The second is imagining communities freely invent whatever they like. Both are too simple. Memory is assembled under conditions that reward some versions and quiet others. If we want a fairer record, we need to change those conditions, not merely add another ceremony.",
+      "transcriptTr": "Başkan: Kurumların tartışmalı olayları nasıl hatırladığını tartışıyoruz. Profesör Lale, makaleniz tekrarın tutarlılık yarattığını öne sürüyor. Açıklar mısınız? Profesör: Elbette. İki kasabada gazete arşivlerini, okul ders kitaplarını ve sözlü tarihleri otuz yıl boyunca karşılaştırdım. Çarpıcı bulgu herkesin aynı öyküyü anlatması değildi. Aynı ifadeler, konuşmacılar olgular üzerinde anlaşmazlık içindeyken bile yeniden ortaya çıkıyordu. Tekrar anlatıya bir biçim verdi. Başkan: Yani tutarlılık doğruluğun kanıtı değil mi? Profesör: Doğru. Bunlar farklı başarılar. Bir anlatı tutarlı olabilir ve yine de tüm grupları dışarıda bırakabilir. Malzememizde sessizlik, ifade kadar bilgi vericiydi: bazı sesler yalnızca dipnot olarak görünüyordu. Başkan: Bu arşivlerin güvenilmez olduğu anlamına mı geliyor? Profesör: Hayır. Eleştirel okunmaları gerektiği anlamına geliyor. Bir arşiv, kurumun saklamaya değer gördüğü şeyi kaydeder; sadece olanı değil. Faydalı soru bir belgenin doğru mu yanlış mı olduğu değil, ne iş yaptığıdır. Başkan: Son uyarınız ne? Profesör: İki kolay hatadan kaçınmalıyız. Birincisi hafızanın tamamen yukarıdan yönetildiğine inanmak. İkincisi toplulukların istediklerini özgürce icat ettiğini hayal etmek. İkisi de fazla basit. Hafıza, bazı versiyonları ödüllendiren ve diğerlerini susturan koşullarda bir araya getirilir. Daha adil bir kayıt istiyorsak o koşulları değiştirmeliyiz, sadece bir tören daha eklemek değil.",
+      "focusWords": [
+        "institution",
+        "archive",
+        "accuracy",
+        "memory",
+        "evidence"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Profesörün çarpıcı bulgusu neydi?",
+          "optionsTr": [
+            "Herkes aynı öyküyü anlattı.",
+            "Aynı ifadeler, olgularda anlaşmazlık olsa bile tekrar etti.",
+            "Arşivler hiç kullanılmadı."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"the same phrases reappeared even when speakers disagreed about facts\" cümlesi bulguyu verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Arşivler nasıl okunmalı?",
+          "optionsTr": [
+            "Sadece doğru veya yanlış diye.",
+            "Kurumun neyi saklamaya değer gördüğünü sorarak.",
+            "Yalnızca törenler için."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"records what an institution considered worth keeping\" ve \"what work it performs\" ifadeleri cevabı verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir akademik konuşmada kurum hafızası, tutarlılık ve doğruluk ayrımını takip edebilir.",
+      "learningObjectiveEn": "Learners can follow a distinction between institutional memory, coherence and accuracy in an academic talk.",
+      "communicativeFunctionTr": "Bir kaynağın işlevini sorgulamak ve ölçülü bir uyarıyı değerlendirmek.",
+      "communicativeFunctionEn": "Questioning what a source does and weighing a cautious warning."
+    }
+  ]
+}

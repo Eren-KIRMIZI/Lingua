@@ -1143,6 +1143,196 @@
       "learningObjectiveEn": "Maintain brief neighbourly small talk.",
       "communicativeFunctionTr": "Beklenmedik bir karşılaşmada konuşmayı sürdürmek.",
       "communicativeFunctionEn": "Open and close a casual hallway conversation."
+    },
+    {
+      "id": "spk4-directions-a2",
+      "category": "travelHousing",
+      "level": "A2",
+      "title": "Asking for and Giving Directions",
+      "titleTr": "Yol Sorma ve Yol Tarifi Verme",
+      "contextTr": "Şehir merkezinde bir durak veya bina ararken yol sorma ve kısaca tarif alma.",
+      "keyPhrases": [
+        {
+          "en": "Excuse me, where is the station?",
+          "tr": "Affedersiniz, istasyon nerede?",
+          "phonetic": "/ɪkˈskjuːz miː, weər ɪz ðə ˈsteɪʃən/",
+          "register": "daily",
+          "tipTr": "Yol sormadan önce nazik bir başlangıç."
+        },
+        {
+          "en": "Go straight and turn left.",
+          "tr": "Düz git ve sola dön.",
+          "phonetic": "/ɡəʊ streɪt ænd tɜːn left/",
+          "register": "daily",
+          "tipTr": "Kısa ve net bir yol tarifi."
+        },
+        {
+          "en": "It is opposite the library.",
+          "tr": "Kütüphanenin karşısında.",
+          "phonetic": "/ɪt ɪz ˈɒpəzɪt ðə ˈlaɪbrəri/",
+          "register": "daily",
+          "tipTr": "Referans noktasıyla konum bildirir."
+        },
+        {
+          "en": "Is it far from here?",
+          "tr": "Buradan uzak mı?",
+          "phonetic": "/ɪz ɪt fɑː frɒm hɪə/",
+          "register": "daily",
+          "tipTr": "Mesafeyi kontrol eden soru."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Excuse me, where is the bus station?",
+          "tr": "Affedersiniz, otobüs istasyonu nerede?",
+          "noteTr": "Önce excuse me deyip hedefi söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Go straight, then turn right at the shop.",
+          "tr": "Düz gidin, sonra dükkânda sağa dönün.",
+          "noteTr": "Adımları then ile sıralayın."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Is it far from here?",
+          "tr": "Buradan uzak mı?",
+          "noteTr": "Yürüme mesafesini kısaca sorun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "No, it is opposite the library.",
+          "tr": "Hayır, kütüphanenin karşısında.",
+          "noteTr": "Yakınlık ve referans noktası verin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Go straight and turn left/right — Düz gidip sola/sağa dön",
+        "ipa": "/ɡəʊ streɪt ænd tɜːn/",
+        "tipTr": "Turn kelimesindeki /t/ sert, left sonundaki /t/ yumuşak biter; vurgu yöndedir.",
+        "words": [
+          "station",
+          "straight",
+          "turn",
+          "library"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir istasyonu nasıl sorarsın?",
+          "sampleAnswerEn": "Excuse me, where is the station?",
+          "sampleAnswerTr": "Affedersiniz, istasyon nerede?"
+        },
+        {
+          "promptTr": "Kısa bir yol tarifi nasıl verirsin?",
+          "sampleAnswerEn": "Go straight and turn left. It is opposite the library.",
+          "sampleAnswerTr": "Düz git ve sola dön. Kütüphanenin karşısında."
+        }
+      ],
+      "learningObjectiveTr": "Yol sorabilir ve kısa yol tarifi verebilir.",
+      "learningObjectiveEn": "Ask for and give simple directions.",
+      "communicativeFunctionTr": "Tanımadığın bir yerde hedefini bulmak için yardım istemek.",
+      "communicativeFunctionEn": "Find a place with clear, simple directions."
+    },
+    {
+      "id": "spk4-return-a2",
+      "category": "dailySituations",
+      "level": "A2",
+      "title": "Returning an Item in a Shop",
+      "titleTr": "Bir Ürünü Mağazaya İade Etme",
+      "contextTr": "Bir ürünün bedenini değiştirmek veya iade etmek için kısa bir mağaza konuşması.",
+      "keyPhrases": [
+        {
+          "en": "I would like to return this shirt.",
+          "tr": "Bu gömleği iade etmek istiyorum.",
+          "phonetic": "/aɪ wʊd laɪk tə rɪˈtɜːn ðɪs ʃɜːt/",
+          "register": "formal",
+          "tipTr": "İade isteğini net ve nazik söyler."
+        },
+        {
+          "en": "Do you have the receipt?",
+          "tr": "Fişiniz var mı?",
+          "phonetic": "/duː juː hæv ðə rɪˈsiːt/",
+          "register": "formal",
+          "tipTr": "Mağaza çalışanının standart sorusu."
+        },
+        {
+          "en": "It does not fit.",
+          "tr": "Üzerime olmadı.",
+          "phonetic": "/ɪt dʌz nɒt fɪt/",
+          "register": "daily",
+          "tipTr": "İade nedenini kısa verir."
+        },
+        {
+          "en": "Can I exchange it for a larger size?",
+          "tr": "Daha büyük bedenle değiştirebilir miyim?",
+          "phonetic": "/kæn aɪ ɪksˈtʃeɪndʒ ɪt fɔː ə ˈlɑːdʒə saɪz/",
+          "register": "formal",
+          "tipTr": "Değişim isteği için kullanılır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello. I would like to return this shirt. It does not fit.",
+          "tr": "Merhaba. Bu gömleği iade etmek istiyorum. Üzerime olmadı.",
+          "noteTr": "Önce isteği, sonra gerekçeyi söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Do you have the receipt?",
+          "tr": "Fişiniz var mı?",
+          "noteTr": "Fiş kontrolü yaygın bir adımdır."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes, here it is. Can I exchange it for a larger size?",
+          "tr": "Evet, buyurun. Daha büyük bedenle değiştirebilir miyim?",
+          "noteTr": "Fişi verip çözüm önerisini sorun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes, I can help you with that.",
+          "tr": "Evet, bunda size yardımcı olabilirim.",
+          "noteTr": "Olumlu ve kısa kapanış."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "return / exchange — iade etmek / değiştirmek",
+        "ipa": "/rɪˈtɜːn ɪksˈtʃeɪndʒ/",
+        "tipTr": "Return vurgusu ikinci hecede; exchange kelimesinde /tʃ/ sesini net çıkarın.",
+        "words": [
+          "return",
+          "receipt",
+          "fit",
+          "exchange"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir ürünü iade etmek istediğini nasıl söylersin?",
+          "sampleAnswerEn": "I would like to return this shirt.",
+          "sampleAnswerTr": "Bu gömleği iade etmek istiyorum."
+        },
+        {
+          "promptTr": "Beden değişimi nasıl istenir?",
+          "sampleAnswerEn": "Can I exchange it for a larger size?",
+          "sampleAnswerTr": "Daha büyük bedenle değiştirebilir miyim?"
+        }
+      ],
+      "learningObjectiveTr": "Bir ürünü iade edebilir veya değiştirebilir.",
+      "learningObjectiveEn": "Return or exchange an item politely.",
+      "communicativeFunctionTr": "Bir mağazada iade sürecini başlatmak.",
+      "communicativeFunctionEn": "Handle a simple return in a retail conversation."
     }
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "id": "lingua-writing",
+  "version": 1,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "categories": [
+    {
+      "id": "personal",
+      "name": "Kişisel / Personal",
+      "nameTr": "Kişisel",
+      "icon": "user"
+    },
+    {
+      "id": "everyday",
+      "name": "Günlük / Everyday",
+      "nameTr": "Günlük",
+      "icon": "sun"
+    },
+    {
+      "id": "workplace",
+      "name": "İş / Workplace",
+      "nameTr": "İş",
+      "icon": "briefcase"
+    },
+    {
+      "id": "academic",
+      "name": "Akademik / Academic",
+      "nameTr": "Akademik",
+      "icon": "graduation"
+    },
+    {
+      "id": "creative",
+      "name": "Yaratıcı / Creative",
+      "nameTr": "Yaratıcı",
+      "icon": "sparkles"
+    },
+    {
+      "id": "digital",
+      "name": "Dijital / Digital",
+      "nameTr": "Dijital",
+      "icon": "message"
+    }
+  ],
+  "totalTasks": 12,
+  "note": "Writing Studio görevleri; hedef kelimeler vocab, dilbilgisi referansları grammar veri setinden çözülür."
+}

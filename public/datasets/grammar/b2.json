@@ -1578,6 +1578,176 @@
       "learningObjectiveEn": "Use formal prepositional phrases to frame arguments.",
       "communicativeFunctionTr": "Bir değerlendirmeyi ölçüt ve yöntemle birlikte sunmak.",
       "communicativeFunctionEn": "Frame claims with precise formal prepositions."
+    },
+    {
+      "id": "gram4-second-conditional-b2",
+      "category": "conditionals",
+      "level": "B2",
+      "title": "Second Conditional for Hypothetical Present",
+      "titleTr": "Varsayımsal Şimdi için İkinci Koşul Cümlesi",
+      "summaryTr": "Gerçek olmayan veya olasılığı düşük şimdiki durumları if + past, would + base ile anlatırız.",
+      "formula": "If + past simple, would + base verb | If I were ..., I would ...",
+      "rulesTr": [
+        "Use past simple in the if-clause for an unreal present or future.",
+        "Use would + base verb in the result clause.",
+        "With be, were is common in formal hypothetical clauses: If I were you.",
+        "Could can replace would when the result is a possibility."
+      ],
+      "examples": [
+        {
+          "en": "If I had more time, I would travel more.",
+          "tr": "Daha fazla vaktim olsaydı daha çok seyahat ederdim.",
+          "highlight": "If I had, I would",
+          "explanationTr": "Varsayımsal şimdi için if + past ve would kullanıldı."
+        },
+        {
+          "en": "If she lived closer, we would see her often.",
+          "tr": "Daha yakın yaşasaydı onu sık görürdük.",
+          "highlight": "lived closer, would see",
+          "explanationTr": "Gerçek dışı durum if + past ile verildi."
+        },
+        {
+          "en": "If I were you, I would ask first.",
+          "tr": "Senin yerinde olsam önce sorardım.",
+          "highlight": "If I were you",
+          "explanationTr": "Formal varsayımda were kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If I have more time, I would travel.",
+          "right": "If I had more time, I would travel.",
+          "whyTr": "Varsayımda if sonrası past simple gerekir."
+        },
+        {
+          "wrong": "If I had time, I will travel.",
+          "right": "If I had time, I would travel.",
+          "whyTr": "Sonuç cümlesinde would kullanılır."
+        },
+        {
+          "wrong": "If I was you, I would ask.",
+          "right": "If I were you, I would ask.",
+          "whyTr": "Formal varsayımda were tercih edilir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "result",
+        "question"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct hypothetical sentence.",
+          "options": [
+            "If I have a car, I would drive.",
+            "If I had a car, I would drive.",
+            "If I had a car, I will drive.",
+            "If I will have a car, I would drive."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Varsayımda if + past, sonuç would + yalın fiildir."
+        },
+        {
+          "prompt": "Which form is formal with “I”?",
+          "options": [
+            "If I was you",
+            "If I were you",
+            "If I am you",
+            "If I would be you"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Formal varsayımda If I were kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Gerçek dışı şimdiki durumları ikinci koşulla ifade edebilir.",
+      "learningObjectiveEn": "Express unreal present situations with the second conditional.",
+      "communicativeFunctionTr": "Varsayımsal öneriler ve hayali sonuçlar üretmek.",
+      "communicativeFunctionEn": "Give hypothetical advice and imagine alternative outcomes."
+    },
+    {
+      "id": "gram4-simple-passive-b2",
+      "category": "passiveCausative",
+      "level": "B2",
+      "title": "Simple Passive: be + Past Participle",
+      "titleTr": "Basit Edilgen Çatı: be + Geçmiş Ortaklık",
+      "summaryTr": "Eylemi yapan kişi önemli olmadığında veya vurgulanmak istenmediğinde edilgen çatı kullanılır.",
+      "formula": "am/is/are/was/were + past participle | by + agent (optional)",
+      "rulesTr": [
+        "The object of the active sentence becomes the subject of the passive sentence.",
+        "Use the correct form of be and the past participle: is cleaned, were built.",
+        "The doer can be added with by: The room was cleaned by the team.",
+        "Keep the tense in the be-verb: was for past, is for present."
+      ],
+      "examples": [
+        {
+          "en": "The room is cleaned every morning.",
+          "tr": "Oda her sabah temizlenir.",
+          "highlight": "is cleaned",
+          "explanationTr": "Present passive için is + past participle."
+        },
+        {
+          "en": "The bridge was built in 1990.",
+          "tr": "Köprü 1990’da inşa edildi.",
+          "highlight": "was built",
+          "explanationTr": "Geçmiş tekil özne için was kullanıldı."
+        },
+        {
+          "en": "The emails were sent before noon.",
+          "tr": "E-postalar öğleden önce gönderildi.",
+          "highlight": "were sent",
+          "explanationTr": "Çoğul özneyle were + past participle kullanıldı."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The room is clean every morning.",
+          "right": "The room is cleaned every morning.",
+          "whyTr": "Edilgen çatıda past participle gerekir."
+        },
+        {
+          "wrong": "The bridge was build in 1990.",
+          "right": "The bridge was built in 1990.",
+          "whyTr": "Build fiilinin past participle biçimi built’tir."
+        },
+        {
+          "wrong": "The emails was sent before noon.",
+          "right": "The emails were sent before noon.",
+          "whyTr": "Emails çoğul olduğu için were gerekir."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "result",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct passive form.",
+          "options": [
+            "The report is write every week.",
+            "The report is written every week.",
+            "The report writes every week.",
+            "The report is writing every week."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "is + written doğru edilgen yapıdır."
+        },
+        {
+          "prompt": "Which sentence includes a by-phrase?",
+          "options": [
+            "The door was opened by the guard.",
+            "The guard opened the door.",
+            "The door opened.",
+            "The guard was opening the door."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "By the guard eylemi yapan kişiyi bildirir."
+        }
+      ],
+      "learningObjectiveTr": "Basit edilgen çatıyı doğru zaman ve participle ile kurabilir.",
+      "learningObjectiveEn": "Form the simple passive with the correct tense and participle.",
+      "communicativeFunctionTr": "Süreçleri ve sonuçları fail belirtmeden anlatmak.",
+      "communicativeFunctionEn": "Describe processes and results without naming the doer."
     }
   ]
 }

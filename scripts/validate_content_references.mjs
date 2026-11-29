@@ -195,6 +195,72 @@ for (const level of LEVELS.slice(0, -1)) {
 }
 stats.readingTexts = readingTextCount;
 
+// ── Writing: task schema, focus refs and objective fields ──────────────────
+const writingIndex = readJson('writing/index.json');
+const writingCategories = new Set((writingIndex?.categories ?? []).map((c) => c.id));
+const writingIds = new Set();
+let writingTaskCount = 0;
+for (const { item: task, loc } of loadShards('writing', 'tasks')) {
+  if (!task?.id) continue;
+  if (writingIds.has(task.id)) err(`${loc}: duplicate writing id "${task.id}"`);
+  writingIds.add(task.id);
+  writingTaskCount += 1;
+  if (!writingCategories.has(task.category)) err(`${loc}: unknown category "${task.category}"`);
+  for (const field of ['title', 'titleTr', 'topic', 'promptTr', 'modelAnswerEn', 'modelAnswerTr']) {
+    assertText(task[field], `${loc}.${field}`);
+  }
+  for (const [field, min] of [['structureTr', 3], ['checklistTr', 3], ['focusWords', 3]]) {
+    if (!Array.isArray(task[field]) || task[field].length < min) err(`${loc}.${field}: expected at least ${min} items`);
+    else task[field].forEach((value, i) => assertText(value, `${loc}.${field}[${i}]`));
+  }
+  if (!Number.isFinite(task.targetWords) || task.targetWords <= 0) err(`${loc}.targetWords: invalid target`);
+  (task.focusWords ?? []).forEach((fw, i) => {
+    if (!blank(fw) && !resolveSurfaceForm(fw, vocabForms)) {
+      err(`${loc}.focusWords[${i}] "${fw}" cannot be resolved to a vocabulary word`);
+    }
+  });
+  (task.focusGrammar ?? []).forEach((gid, i) => {
+    assertText(gid, `${loc}.focusGrammar[${i}]`);
+    if (!blank(gid) && !grammarIds.has(gid)) err(`${loc}.focusGrammar[${i}] "${gid}" does not exist in grammar dataset`);
+  });
+  for (const field of OBJECTIVE_FIELDS) assertText(task[field], `${loc}.${field}`);
+}
+stats.writingTasks = writingTaskCount;
+
+// ── Listening: item schema, transcript, questions and objective fields ─────
+const listeningIndex = readJson('listening/index.json');
+const listeningCategories = new Set((listeningIndex?.categories ?? []).map((c) => c.id));
+const listeningIds = new Set();
+let listeningItemCount = 0;
+for (const { item: entry, loc } of loadShards('listening', 'items')) {
+  if (!entry?.id) continue;
+  if (listeningIds.has(entry.id)) err(`${loc}: duplicate listening id "${entry.id}"`);
+  listeningIds.add(entry.id);
+  listeningItemCount += 1;
+  if (!listeningCategories.has(entry.category)) err(`${loc}: unknown category "${entry.category}"`);
+  for (const field of ['title', 'titleTr', 'topic', 'transcript', 'transcriptTr']) {
+    assertText(entry[field], `${loc}.${field}`);
+  }
+  if (!Array.isArray(entry.focusWords) || entry.focusWords.length < 3) err(`${loc}.focusWords: expected at least 3 items`);
+  (entry.focusWords ?? []).forEach((fw, i) => {
+    assertText(fw, `${loc}.focusWords[${i}]`);
+    if (!blank(fw) && !resolveSurfaceForm(fw, vocabForms)) {
+      err(`${loc}.focusWords[${i}] "${fw}" cannot be resolved to a vocabulary word`);
+    }
+  });
+  if (!Array.isArray(entry.questions) || entry.questions.length !== 2) err(`${loc}.questions: expected exactly 2 questions`);
+  (entry.questions ?? []).forEach((q, qi) => {
+    for (const field of ['promptTr', 'explanationTr']) assertText(q?.[field], `${loc}.questions[${qi}].${field}`);
+    if (!Array.isArray(q?.optionsTr) || q.optionsTr.length !== 3) err(`${loc}.questions[${qi}].optionsTr: expected 3 options`);
+    else q.optionsTr.forEach((o, oi) => assertText(o, `${loc}.questions[${qi}].optionsTr[${oi}]`));
+    if (!Number.isInteger(q?.answerIndex) || q.answerIndex < 0 || (Array.isArray(q?.optionsTr) && q.answerIndex >= q.optionsTr.length)) {
+      err(`${loc}.questions[${qi}].answerIndex: invalid answer index`);
+    }
+  });
+  for (const field of OBJECTIVE_FIELDS) assertText(entry[field], `${loc}.${field}`);
+}
+stats.listeningItems = listeningItemCount;
+
 // ── Mistakes: category refs and non-blank corrections ──────────────────────
 const mistakesIndex = readJson('mistakes/index.json');
 const mistakeCategories = new Set((mistakesIndex?.categories ?? []).map((c) => c.id));
@@ -222,6 +288,8 @@ const report = {
     'grammar: category + wordConnections resolve to vocabulary surface forms',
     'speaking: category + TTS/shadowing text fields',
     'reading: focusWords/focusGrammar references, paragraph/translation alignment',
+    'writing: category + plan/checklist + focus references + objective fields',
+    'listening: category + transcript/questions + focus references + objective fields',
     'mistakes: category + correction fields',
   ],
 };

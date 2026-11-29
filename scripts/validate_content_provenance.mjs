@@ -46,7 +46,7 @@ for (const [module, source] of Object.entries(manifest.contentSources ?? {})) {
   }
   if (!allowed.has(source?.verification)) err(`contentSources.${module}: invalid verification`);
 }
-for (const module of ['grammar', 'speaking', 'reading', 'mistakes']) {
+for (const module of ['grammar', 'speaking', 'reading', 'mistakes', 'writing', 'listening']) {
   if (!manifest.contentSources?.[module]) err(`contentSources.${module}: missing source rule`);
 }
 

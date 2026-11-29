@@ -1056,6 +1056,196 @@
       "learningObjectiveEn": "Disagree constructively without escalating tension.",
       "communicativeFunctionTr": "Bir ekip kararında riskleri ölçülü biçimde gündeme getirmek.",
       "communicativeFunctionEn": "Raise concerns while preserving collaboration."
+    },
+    {
+      "id": "spk4-mediation-c1",
+      "category": "mediation",
+      "level": "C1",
+      "title": "Mediating a Disagreement Between Colleagues",
+      "titleTr": "İki Meslektaş Arasındaki Anlaşmazlığı Arabuluculukla Çözme",
+      "contextTr": "İki ekip üyesi farklı yöntemleri savunurken ortak bir ölçüt önerip söz hakkı dengeleme.",
+      "keyPhrases": [
+        {
+          "en": "I can see both concerns here.",
+          "tr": "İki tarafın da kaygısını görebiliyorum.",
+          "phonetic": "/aɪ kæn siː bəʊθ kənˈsɜːnz hɪə/",
+          "register": "formal",
+          "tipTr": "Tarafsız bir başlangıç cümlesi."
+        },
+        {
+          "en": "Could we separate the goal from the method?",
+          "tr": "Amacı yöntemden ayırabilir miyiz?",
+          "phonetic": "/kʊd wiː ˈsepəreɪt ðə ɡəʊl frɒm ðə ˈmeθəd/",
+          "register": "formal",
+          "tipTr": "Anlaşmazlığı yapıcı biçimde yeniden çerçeveler."
+        },
+        {
+          "en": "What would satisfy both teams?",
+          "tr": "İki ekibi de ne memnun eder?",
+          "phonetic": "/wɒt wʊd ˈsætɪsfaɪ bəʊθ tiːmz/",
+          "register": "formal",
+          "tipTr": "Ortak çözüme yönlendirir."
+        },
+        {
+          "en": "Let us record the agreed step and revisit it later.",
+          "tr": "Kabul edilen adımı kaydedelim ve sonra tekrar bakalım.",
+          "phonetic": "/let ʌs ˈrekɔːd ðə əˈɡriːd step ænd rɪˈvɪzɪt ɪt ˈleɪtə/",
+          "register": "formal",
+          "tipTr": "Kararı izlenebilir kılar."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I can see both concerns here. Could we separate the goal from the method?",
+          "tr": "İki tarafın da kaygısını görebiliyorum. Amacı yöntemden ayırabilir miyiz?",
+          "noteTr": "Önce iki tarafı kabul edip konuyu yeniden çerçeveleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "The deadline matters, but so does quality.",
+          "tr": "Teslim tarihi önemli, ama kalite de öyle.",
+          "noteTr": "Bir taraf kendi önceliğini net söyler."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "What would satisfy both teams? A smaller first release could work.",
+          "tr": "İki ekibi de ne memnun eder? Daha küçük bir ilk sürüm işe yarayabilir.",
+          "noteTr": "Somut bir seçenek sunun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is fair. Let us record the agreed step and revisit it later.",
+          "tr": "Bu adil. Kabul edilen adımı kaydedelim ve sonra tekrar bakalım.",
+          "noteTr": "Kayıt ve gözden geçirmeyle kapanın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "both ... and ... — hem ... hem ...",
+        "ipa": "/bəʊθ ... ænd .../",
+        "tipTr": "Both kelimesindeki /θ/ diş arası çıkarılır; concerns ve quality eşit vurgulanır.",
+        "words": [
+          "concerns",
+          "goal",
+          "method",
+          "teams"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "İki tarafın kaygısını nasıl kabul edersin?",
+          "sampleAnswerEn": "I can see both concerns here.",
+          "sampleAnswerTr": "İki tarafın da kaygısını görebiliyorum."
+        },
+        {
+          "promptTr": "Anlaşmazlığı nasıl ortak çözüme çevirirsin?",
+          "sampleAnswerEn": "Could we separate the goal from the method?",
+          "sampleAnswerTr": "Amacı yöntemden ayırabilir miyiz?"
+        }
+      ],
+      "learningObjectiveTr": "İki tarafın görüşünü dengeleyerek arabuluculuk yapabilir.",
+      "learningObjectiveEn": "Mediate between colleagues with balanced framing.",
+      "communicativeFunctionTr": "Bir ekip anlaşmazlığında tarafsız bir çerçeve sunmak.",
+      "communicativeFunctionEn": "Reframe a conflict around shared goals and a recorded step."
+    },
+    {
+      "id": "spk4-data-story-c1",
+      "category": "fluencyPronunciation",
+      "level": "C1",
+      "title": "Signposting a Data Story",
+      "titleTr": "Veri Hikâyesini Yönlendirerek Anlatma",
+      "contextTr": "Bir sunumda verinin bağlamını, örüntüsünü ve sınırını akıcı bir sırayla aktarma.",
+      "keyPhrases": [
+        {
+          "en": "Let me start with the context.",
+          "tr": "Bağlamla başlayayım.",
+          "phonetic": "/let miː stɑːt wɪð ðə ˈkɒntekst/",
+          "register": "formal",
+          "tipTr": "Sunumda ilk yönlendirme ifadesi."
+        },
+        {
+          "en": "The pattern is clear across three quarters.",
+          "tr": "Örüntü üç çeyrekte de açık.",
+          "phonetic": "/ðə ˈpætən ɪz klɪər əˈkrɒs θriː ˈkwɔːtəz/",
+          "register": "academic",
+          "tipTr": "Bulguyu ölçülü biçimde sunar."
+        },
+        {
+          "en": "What stands out is the final rise.",
+          "tr": "Dikkat çeken şey sonraki artış.",
+          "phonetic": "/wɒt stændz aʊt ɪz ðə ˈfaɪnəl raɪz/",
+          "register": "academic",
+          "tipTr": "Öne çıkan noktayı işaret eder."
+        },
+        {
+          "en": "I will come to the limitation after the chart.",
+          "tr": "Sınırlılığa grafikten sonra geleceğim.",
+          "phonetic": "/aɪ wɪl kʌm tə ðə ˌlɪmɪˈteɪʃən ˈɑːftə ðə tʃɑːt/",
+          "register": "formal",
+          "tipTr": "Yapıyı dinleyiciye önceden bildirir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Let me start with the context. The survey ran for six weeks.",
+          "tr": "Bağlamla başlayayım. Anket altı hafta sürdü.",
+          "noteTr": "Bağlamı ilk cümlede netleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Before the chart, can you say what the sample was?",
+          "tr": "Grafikten önce örneklemin ne olduğunu söyleyebilir misiniz?",
+          "noteTr": "Dinleyici yöntemi sorabilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The sample was mixed. The pattern is clear across three quarters; what stands out is the final rise. I will come to the limitation after the chart.",
+          "tr": "Örneklem karışıktı. Örüntü üç çeyrekte de açık; dikkat çeken şey sonraki artış. Sınırlılığa grafikten sonra geleceğim.",
+          "noteTr": "Örüntü, vurgu ve sıra bildirimi birlikte gelir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That helps. Please continue with the chart.",
+          "tr": "Bu yardımcı oldu. Lütfen grafikle devam edin.",
+          "noteTr": "Kısa onay sunum akışını korur."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "what stands out is ... — öne çıkan şey ...",
+        "ipa": "/wɒt stændz aʊt ɪz/",
+        "tipTr": "Stands out iki kelime olarak vurgulanır; out sonundaki /t/ çoğu zaman yumuşar.",
+        "words": [
+          "context",
+          "pattern",
+          "quarters",
+          "limitation"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir sunuma nasıl başlarsın?",
+          "sampleAnswerEn": "Let me start with the context.",
+          "sampleAnswerTr": "Bağlamla başlayayım."
+        },
+        {
+          "promptTr": "Öne çıkan bulguyu nasıl işaret edersin?",
+          "sampleAnswerEn": "What stands out is the final rise.",
+          "sampleAnswerTr": "Dikkat çeken şey sonraki artış."
+        }
+      ],
+      "learningObjectiveTr": "Bir veri sunumunu yönlendirme ifadeleriyle akıcı kurabilir.",
+      "learningObjectiveEn": "Signpost a data story with clear sequencing.",
+      "communicativeFunctionTr": "Veriyi bağlam, bulgu ve sınırlılık sırasıyla anlatmak.",
+      "communicativeFunctionEn": "Guide listeners through context, finding and limitation."
     }
   ]
 }

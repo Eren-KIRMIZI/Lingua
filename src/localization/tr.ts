@@ -255,6 +255,28 @@ export const tr = {
     noLookup: 'Bu kelime sözlükte bulunamadı.', saved: 'Kelime tekrar listesine eklendi',
     close: 'Kartı kapat', progress: '{{n}} / {{total}} soru',
   },
+  writing: {
+    title: 'Yazma Stüdyosu', subtitle: 'A1–C2 yazma görevleri',
+    intro: 'Her görevde plan, örnek cevap ve kendin için kontrol listesi var. Otomatik puanlama yok; çalışmanı kendin değerlendirirsin.',
+    cardDesc: 'Plan, örnek cevap, öz değerlendirme', levelFilter: 'Seviye', empty: 'Bu seviyede henüz görev yok.', words: 'kelime',
+    prompt: 'Yazma görevi', target: 'Hedef: yaklaşık {{n}} kelime', plan: 'Planlama adımları', selfCheck: 'Kendini kontrol et',
+    checkAllFirst: 'Tamamlamak için tüm maddeleri işaretle.', finish: 'Görevi tamamla', focusWords: 'Kullanılacak kelimeler',
+    modelAnswer: 'Örnek cevap', showModel: 'Örnek cevabı göster', modelNote: 'Örnek cevap bir rehberdir; aynısını kopyalamak yerine kendi cümlelerini yaz.',
+    objective: 'Bu görevin amacı', noAutoScore: 'Bu bölüm otomatik puan vermez; kontrol listesi kendin değerlendirmen içindir.',
+  },
+  listening: {
+    title: 'Dinleme Laboratuvarı', subtitle: 'A1–C2 dinleme metinleri',
+    intro: 'Metni cihazının seslendirmesiyle dinle, soruları cevapla ve transkripti kontrol et. Telaffuz puanı verilmez.',
+    cardDesc: 'Diyalog, sorular, transkript', levelFilter: 'Seviye', empty: 'Bu seviyede henüz dinleme yok.', questionsShort: 'soru',
+    questions: 'Dinleme soruları', play: 'Metni dinle', transcript: 'Transkript', showTranscript: 'Transkripti göster',
+    focusWords: 'Metindeki odak kelimeler', noAutoScore: 'Sorular metni anlama içindir; otomatik telaffuz puanı hesaplanmaz.',
+  },
+  topics: {
+    title: 'Konu Haritası', subtitle: 'A1–C2 konu ve beceri haritası',
+    intro: 'Müfredattaki konuları seviyeye göre tek ekranda gör. Etiketler Lingua’nın editörsel sınıflandırmasıdır; resmî CEFR konu listesi değildir.',
+    cardDesc: 'Seviyeye göre tüm temalar', levelFilter: 'Seviye', empty: 'Bu seviyede konu kaydı yok.', count: 'konu',
+    grammar: 'Dilbilgisi', speaking: 'Konuşma', reading: 'Okuma', writing: 'Yazma', listening: 'Dinleme',
+  },
   placement: {
     title: 'Seviye Belirleme Testi', subtitle: 'Kısa ve uyarlanır test',
     intro: 'Kelime ve gramer sorularını cevapla; seviyeni birlikte belirleyelim.',

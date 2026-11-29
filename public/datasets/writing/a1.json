@@ -1,0 +1,83 @@
+{
+  "level": "A1",
+  "tasks": [
+    {
+      "id": "write-a1-01",
+      "level": "A1",
+      "category": "personal",
+      "title": "Introducing myself",
+      "titleTr": "Kendimi tanıtıyorum",
+      "topic": "introductions",
+      "promptTr": "Yeni bir sınıfta kendini tanıt. Adını, yaşını, nereden geldiğini ve bir hobini yaz. Kısa cümleler kullan.",
+      "structureTr": [
+        "Adını ve yaşını yaz.",
+        "Nereden geldiğini belirt.",
+        "Bir hobi veya sevdiğin şey ekle.",
+        "Son cümlede sınıfa bir soru sor."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "Hello. My name is Deniz and I am twelve. I come from Izmir, but I live in Ankara now. I like books and football. On Saturday I visit my grandmother. What is your name?",
+      "modelAnswerTr": "Merhaba. Adım Deniz ve on iki yaşındayım. İzmir’den geliyorum ama şu anda Ankara’da yaşıyorum. Kitapları ve futbolu seviyorum. Cumartesi günü büyükannemi ziyaret ediyorum. Senin adın ne?",
+      "checklistTr": [
+        "Adım ve yaşı var mı?",
+        "Memleketimi belirttim mi?",
+        "En az bir hobi yazdım mı?",
+        "Cümleler kısa ve anlaşılır mı?"
+      ],
+      "focusWords": [
+        "name",
+        "book",
+        "visit",
+        "grandmother",
+        "Saturday"
+      ],
+      "focusGrammar": [
+        "gram-tobe-a1",
+        "gram-tenses-a1-present"
+      ],
+      "learningObjectiveTr": "Öğrenci, kendisi hakkında dört kısa bilgiyi İngilizce yazabilir.",
+      "learningObjectiveEn": "Learners can write four simple facts about themselves in English.",
+      "communicativeFunctionTr": "Kendini tanıtmak ve sınıftaki arkadaşlarına soru sormak.",
+      "communicativeFunctionEn": "Introducing yourself and inviting a classmate to respond."
+    },
+    {
+      "id": "write-a1-02",
+      "level": "A1",
+      "category": "everyday",
+      "title": "My morning",
+      "titleTr": "Sabah rutinim",
+      "topic": "daily routine",
+      "promptTr": "Sabah rutinini İngilizce yaz. Saat kaçta kalktığını, ne yediğini ve okula nasıl gittiğini anlat.",
+      "structureTr": [
+        "Uyanma saatinle başla.",
+        "Kahvaltıda ne yediğini yaz.",
+        "Evden nasıl çıktığını anlat.",
+        "Son cümlede o gün nasıl hissettiğini söyle."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "I get up at seven. I wash my face and drink water. Then I eat bread with cheese and drink tea. I take the bus to school with my friend. I am happy when the day starts well.",
+      "modelAnswerTr": "Saat yedide kalkıyorum. Yüzümü yıkayıp su içiyorum. Sonra ekmek ve peynir yiyorum, çay içiyorum. Arkadaşımla otobüsle okula gidiyorum. Gün iyi başladığında mutlu oluyorum.",
+      "checklistTr": [
+        "Bir uyanma saati yazdım mı?",
+        "En az bir yiyecek ve bir içecek var mı?",
+        "Ulaşımı belirttim mi?",
+        "Son cümle bir duygu mu anlatıyor?"
+      ],
+      "focusWords": [
+        "morning",
+        "water",
+        "bread",
+        "bus",
+        "friend"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a1-present",
+        "gram-prep-a1-time-place"
+      ],
+      "learningObjectiveTr": "Öğrenci, günlük bir rutini zaman ve mekân ifadeleriyle yazabilir.",
+      "learningObjectiveEn": "Learners can write a daily routine with simple time and place expressions.",
+      "communicativeFunctionTr": "Günlük alışkanlıkları anlatmak.",
+      "communicativeFunctionEn": "Describing everyday habits in order."
+    }
+  ]
+}

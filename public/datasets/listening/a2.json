@@ -1,0 +1,95 @@
+{
+  "level": "A2",
+  "items": [
+    {
+      "id": "listen-a2-01",
+      "level": "A2",
+      "category": "travel",
+      "title": "The train to Ankara",
+      "titleTr": "Ankara treni",
+      "topic": "station",
+      "transcript": "Excuse me, is this the train to Ankara? No, this one goes to Izmir. The Ankara train leaves from platform three at ten fifteen. Thank you. I have a ticket for seat twelve, but I am worried about the time. Do not worry. The next announcement will come in five minutes. My name is Tom and I am travelling with my sister. We have two bags and a small dog. Is the dog allowed on the train? Yes, small dogs are fine if they stay in a bag. Oh, good. Then we can board together. Have a nice journey!",
+      "transcriptTr": "Affedersiniz, bu Ankara treni mi? Hayır, bu İzmir’e gidiyor. Ankara treni saat on on beşte üç numaralı perondan kalkıyor. Teşekkür ederim. On iki numaralı koltuk için biletim var ama zaman konusunda endişeliyim. Endişelenmeyin. Bir sonraki anons beş dakika içinde gelecek. Adım Tom ve kız kardeşimle seyahat ediyorum. İki çantamız ve küçük bir köpeğimiz var. Köpek trende kabul ediliyor mu? Evet, küçük köpekler çantanın içinde kalırsa sorun yok. Oh, güzel. O zaman birlikte binebiliriz. İyi yolculuklar!",
+      "focusWords": [
+        "ticket",
+        "train",
+        "platform",
+        "bag",
+        "journey"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ankara treni hangi perondan kalkıyor?",
+          "optionsTr": [
+            "Bir numaralı perondan.",
+            "Üç numaralı perondan.",
+            "İki numaralı perondan."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"leaves from platform three at ten fifteen\" ifadesi peronu verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Küçük köpeklerle ilgili kural nedir?",
+          "optionsTr": [
+            "Çantada kalırlarsa kabul edilirler.",
+            "Hiçbir şekilde kabul edilmezler.",
+            "Sadece bilet alınırsa kabul edilirler."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"small dogs are fine if they stay in a bag\" cümlesi koşulu açıklar."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, istasyonda geçen bir konuşmadan peron, saat ve kural bilgilerini bulabilir.",
+      "learningObjectiveEn": "Learners can find platform, time and rule details in a station conversation.",
+      "communicativeFunctionTr": "Yolculuk bilgisi sormak ve verilen kuralı anlamak.",
+      "communicativeFunctionEn": "Asking for travel information and understanding a stated rule."
+    },
+    {
+      "id": "listen-a2-02",
+      "level": "A2",
+      "category": "service",
+      "title": "At the pharmacy",
+      "titleTr": "Eczanede",
+      "topic": "pharmacy",
+      "transcript": "Good afternoon. What can I do for you? I have a headache and I need something for my stomach. Did you eat anything unusual yesterday? Yes, I tried a new recipe with cheese and mushrooms. I see. This medicine is fine for one day, but if the pain continues, please see a doctor. How often do I take it? One tablet after breakfast and one after dinner, with water. Thank you. How much is it? It is six euros. Can I pay with cash? Yes, cash or card is fine. Keep the receipt. I will. Thank you for your help.",
+      "transcriptTr": "İyi günler. Size nasıl yardımcı olabilirim? Başım ağrıyor ve mide için bir şey gerekiyor. Dün alışılmadık bir şey yediniz mi? Evet, peynir ve mantarla yeni bir tarif denedim. Anladım. Bu ilaç bir gün için uygundur, ama ağrı devam ederse lütfen doktora gidin. Bunu ne sıklıkla almalıyım? Kahvaltıdan sonra bir tablet, akşam yemeğinden sonra bir tablet, suyla. Teşekkür ederim. Ne kadar? Altı euro. Nakit ödeyebilir miyim? Evet, nakit veya kart geçerli. Fişi saklayın. Saklayacağım. Yardımınız için teşekkür ederim.",
+      "focusWords": [
+        "recipe",
+        "medicine",
+        "tablet",
+        "cash",
+        "receipt"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Eczacı ne zaman doktora gitmesini söylüyor?",
+          "optionsTr": [
+            "Ağrı devam ederse.",
+            "Hemen.",
+            "Sadece kahvaltıdan sonra."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"if the pain continues, please see a doctor\" ifadesi koşulu verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "İlaç nasıl alınmalı?",
+          "optionsTr": [
+            "Kahvaltıdan ve akşam yemeğinden sonra, suyla.",
+            "Sadece yatmadan önce, çayla.",
+            "Günde üç kez, aç karnına."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"One tablet after breakfast and one after dinner, with water\" talimatı açıktır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir eczane konuşmasından kullanım talimatını ve ödeme bilgisini çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract dosage instructions and payment details from a pharmacy dialogue.",
+      "communicativeFunctionTr": "Bir şikâyeti anlatmak ve talimatları takip etmek.",
+      "communicativeFunctionEn": "Describing a complaint and following given instructions."
+    }
+  ]
+}

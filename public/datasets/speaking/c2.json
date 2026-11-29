@@ -968,6 +968,196 @@
       "learningObjectiveEn": "Close a high-stakes decision with rationale and review.",
       "communicativeFunctionTr": "Zor bir toplantıda kararı net ve izlenebilir biçimde sonuçlandırmak.",
       "communicativeFunctionEn": "End a decision meeting with accountability and a review date."
+    },
+    {
+      "id": "spk4-diplomatic-decline-c2",
+      "category": "interactionStrategies",
+      "level": "C2",
+      "title": "Declining an Invitation Diplomatically",
+      "titleTr": "Bir Daveti Nazik ve Net Biçimde Reddetme",
+      "contextTr": "Bir daveti veya teklifi kabul etmeden önce takdir gösterip gerekçe sunmak ve alternatif önermek.",
+      "keyPhrases": [
+        {
+          "en": "Thank you for thinking of me.",
+          "tr": "Beni düşündüğünüz için teşekkürler.",
+          "phonetic": "/ˈθæŋk juː fɔː ˈθɪŋkɪŋ ɒv miː/",
+          "register": "formal",
+          "tipTr": "Reddi yumuşatan takdir ifadesi."
+        },
+        {
+          "en": "I am afraid I cannot join this time.",
+          "tr": "Korkarım bu kez katılamayacağım.",
+          "phonetic": "/aɪ æm əˈfreɪd aɪ ˈkænɒt dʒɔɪn ðɪs taɪm/",
+          "register": "formal",
+          "tipTr": "Net ama nazik bir ret."
+        },
+        {
+          "en": "I have a conflicting commitment that evening.",
+          "tr": "O akşam çakışan bir taahhüdüm var.",
+          "phonetic": "/aɪ hæv ə kənˈflɪktɪŋ kəˈmɪtmənt ðæt ˈiːvnɪŋ/",
+          "register": "formal",
+          "tipTr": "Gerekçeyi kişisel ayrıntıya girmeden verir."
+        },
+        {
+          "en": "I would be happy to help in another way.",
+          "tr": "Başka bir şekilde yardımcı olmaktan memnun olurum.",
+          "phonetic": "/aɪ wʊd biː ˈhæpi tə help ɪn əˈnʌðə weɪ/",
+          "register": "formal",
+          "tipTr": "Reddi iş birliğine çevirir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Thank you for thinking of me. I am afraid I cannot join this time.",
+          "tr": "Beni düşündüğünüz için teşekkürler. Korkarım bu kez katılamayacağım.",
+          "noteTr": "Önce takdir, hemen ardından net ret."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I understand. Is there a particular reason?",
+          "tr": "Anlıyorum. Özel bir nedeni var mı?",
+          "noteTr": "Karşı taraf gerekçeyi sorabilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I have a conflicting commitment that evening. I would be happy to help in another way.",
+          "tr": "O akşam çakışan bir taahhüdüm var. Başka bir şekilde yardımcı olmaktan memnun olurum.",
+          "noteTr": "Kısa gerekçe ve alternatif sunun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is kind of you. Let us find another date.",
+          "tr": "Bu çok naziksiniz. Başka bir tarih bulalım.",
+          "noteTr": "Konuşma alternatifle nazik biter."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "I am afraid ... — Korkarım ...",
+        "ipa": "/aɪ æm əˈfreɪd/",
+        "tipTr": "I am afraid yumuşak ve alçak tonla söylenir; vurgu cannot join üzerindedir.",
+        "words": [
+          "thinking",
+          "join",
+          "commitment",
+          "another"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir daveti nasıl nazikçe reddedersin?",
+          "sampleAnswerEn": "Thank you for thinking of me. I am afraid I cannot join this time.",
+          "sampleAnswerTr": "Beni düşündüğünüz için teşekkürler. Korkarım bu kez katılamayacağım."
+        },
+        {
+          "promptTr": "Reddi nasıl iş birliğine çevirirsin?",
+          "sampleAnswerEn": "I would be happy to help in another way.",
+          "sampleAnswerTr": "Başka bir şekilde yardımcı olmaktan memnun olurum."
+        }
+      ],
+      "learningObjectiveTr": "Bir daveti takdirle, netlikle ve alternatifle reddedebilir.",
+      "learningObjectiveEn": "Decline an invitation with tact and a constructive alternative.",
+      "communicativeFunctionTr": "Sosyal veya mesleki bir davete nazikçe cevap vermek.",
+      "communicativeFunctionEn": "Refuse politely while keeping the relationship intact."
+    },
+    {
+      "id": "spk4-hostile-question-c2",
+      "category": "mediation",
+      "level": "C2",
+      "title": "Handling a Hostile Question in a Panel",
+      "titleTr": "Panelde Düşmanca Bir Soruyu Yönetme",
+      "contextTr": "Bir panel tartışmasında suçlayıcı bir soruyu sakinleştirip gerekçeli ve yönlendirilmiş bir cevap verme.",
+      "keyPhrases": [
+        {
+          "en": "I appreciate the direct question.",
+          "tr": "Doğrudun sorum için teşekkür ederim.",
+          "phonetic": "/aɪ əˈpriːʃieɪt ðə daɪˈrekt ˈkwestʃən/",
+          "register": "formal",
+          "tipTr": "Soruyu kabul edip tonu düşürür."
+        },
+        {
+          "en": "Let me separate the claim from the evidence.",
+          "tr": "İddiayı kanıttan ayırayım.",
+          "phonetic": "/let miː ˈsepəreɪt ðə kleɪm frɒm ðə ˈevɪdəns/",
+          "register": "academic",
+          "tipTr": "Suçlamayı analiz edilebilir parçalara böler."
+        },
+        {
+          "en": "That inference is not supported by the data.",
+          "tr": "Bu çıkarım verilerle desteklenmiyor.",
+          "phonetic": "/ðæt ˈɪnfərəns ɪz nɒt səˈpɔːtɪd baɪ ðə ˈdeɪtə/",
+          "register": "academic",
+          "tipTr": "Kişiye değil yargıya yönelik net itiraz."
+        },
+        {
+          "en": "I can address the concern after the answer.",
+          "tr": "Endişeyi cevaptan sonra ele alabilirim.",
+          "phonetic": "/aɪ kæn əˈdres ðə kənˈsɜːn ˈɑːftə ðə ˈɑːnsə/",
+          "register": "formal",
+          "tipTr": "Sırayı koruyarak konuşmayı yönetir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I appreciate the direct question. Let me separate the claim from the evidence.",
+          "tr": "Doğrudun sorum için teşekkür ederim. İddiayı kanıttan ayırayım.",
+          "noteTr": "Önce soruyu kabul edin, sonra çerçeveleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "So you are saying the figures were simply wrong?",
+          "tr": "Yani rakamların tamamen yanlış olduğunu mu söylüyorsunuz?",
+          "noteTr": "Karşı taraf iddiayı sertleştirebilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "No. That inference is not supported by the data. I can address the concern after the answer.",
+          "tr": "Hayır. Bu çıkarım verilerle desteklenmiyor. Endişeyi cevaptan sonra ele alabilirim.",
+          "noteTr": "Kişiye değil çıkarıma odaklanın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Understood. Please explain the provisional figures then.",
+          "tr": "Anlaşıldı. O zaman geçici rakamları açıklayın lütfen.",
+          "noteTr": "Tartışma yapıcı bir soruya döndü."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "let me separate ... from ... — ... ile ... ayırayım",
+        "ipa": "/let miː ˈsepəreɪt .../",
+        "tipTr": "Separate vurgusu ilk hecede; from bağlantıda yumuşak okunur, evidence net vurgulanır.",
+        "words": [
+          "question",
+          "claim",
+          "evidence",
+          "inference"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Düşmanca bir soruya nasıl sakin başlarsın?",
+          "sampleAnswerEn": "I appreciate the direct question. Let me separate the claim from the evidence.",
+          "sampleAnswerTr": "Doğrudun sorum için teşekkür ederim. İddiayı kanıttan ayırayım."
+        },
+        {
+          "promptTr": "Bir çıkarımı nasıl nazikçe reddedersin?",
+          "sampleAnswerEn": "That inference is not supported by the data.",
+          "sampleAnswerTr": "Bu çıkarım verilerle desteklenmiyor."
+        }
+      ],
+      "learningObjectiveTr": "Düşmanca bir soruyu sakin ve yapıcı biçimde yönetebilir.",
+      "learningObjectiveEn": "Handle a hostile question calmly and constructively.",
+      "communicativeFunctionTr": "Bir panelde suçlayıcı bir yoruma gerekçeli cevap vermek.",
+      "communicativeFunctionEn": "Turn a challenge into a focused, evidence-based exchange."
     }
   ]
 }

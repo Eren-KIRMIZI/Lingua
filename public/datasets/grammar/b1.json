@@ -1493,6 +1493,176 @@
       "learningObjectiveEn": "Express degree and result with so ... that and such ... that.",
       "communicativeFunctionTr": "Bir durumun sonucunu vurgulayarak anlatmak.",
       "communicativeFunctionEn": "Explain consequences using result constructions."
+    },
+    {
+      "id": "gram4-present-perfect-b1",
+      "category": "tenses",
+      "level": "B1",
+      "title": "Present Perfect for Experience and Results",
+      "titleTr": "Deneyim ve Sonuç için Present Perfect",
+      "summaryTr": "Geçmişte başlayıp şimdiyle bağlantısı olan durumlar have/has + past participle ile anlatılır.",
+      "formula": "have/has + past participle | ever/never/before | for/since + time",
+      "rulesTr": [
+        "Use have or has with the past participle: I have finished, she has left.",
+        "Ever and before ask about experience; never says there was no experience.",
+        "For measures a period; since gives the starting point.",
+        "Do not use a finished time word such as yesterday with the present perfect."
+      ],
+      "examples": [
+        {
+          "en": "I have visited Rome twice.",
+          "tr": "Roma’yı iki kez ziyaret ettim.",
+          "highlight": "have visited",
+          "explanationTr": "Deneyim bildirmek için present perfect kullanıldı."
+        },
+        {
+          "en": "She has worked here since June.",
+          "tr": "Haziran’dan beri burada çalışıyor.",
+          "highlight": "has worked since",
+          "explanationTr": "Since başlangıç noktasını verir."
+        },
+        {
+          "en": "Have you ever tried skiing?",
+          "tr": "Hiç kayak yapmayı denedin mi?",
+          "highlight": "Have you ever tried",
+          "explanationTr": "Ever deneyim sorusu sorar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have visited Rome yesterday.",
+          "right": "I visited Rome yesterday.",
+          "whyTr": "Yesterday gibi bitmiş zaman ifadesi simple past ister."
+        },
+        {
+          "wrong": "She have worked here for years.",
+          "right": "She has worked here for years.",
+          "whyTr": "She ile has kullanılır."
+        },
+        {
+          "wrong": "Have you ever try skiing?",
+          "right": "Have you ever tried skiing?",
+          "whyTr": "Have sonrası past participle gerekir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase gives a starting point?",
+          "options": [
+            "for two days",
+            "since Monday",
+            "ever",
+            "before"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Since başlangıç noktasını belirtir."
+        },
+        {
+          "prompt": "Choose the correct present perfect.",
+          "options": [
+            "He have finished.",
+            "He has finished.",
+            "He is finish.",
+            "He has finish."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "He ile has ve past participle kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Deneyim ve şimdiyle bağlantılı sonuçları present perfect ile ifade edebilir.",
+      "learningObjectiveEn": "Express experience and present results with the present perfect.",
+      "communicativeFunctionTr": "Bir deneyimi veya devam eden durumu özetlemek.",
+      "communicativeFunctionEn": "Link past experience to the present in conversation."
+    },
+    {
+      "id": "gram4-first-conditional-b1",
+      "category": "conditionals",
+      "level": "B1",
+      "title": "First Conditional: Real Future Results",
+      "titleTr": "Birinci Koşul Cümlesi: Gerçekçi Gelecek Sonuçları",
+      "summaryTr": "Gerçekleşmesi mümkün bir koşulu ve sonucunu if + present, will + base kalıbıyla anlatırız.",
+      "formula": "If + present simple, will + base verb | will + base unless + present",
+      "rulesTr": [
+        "The if-clause uses a present tense even though it refers to the future.",
+        "The result clause uses will + base verb.",
+        "The if-clause can come first or second; use a comma when it comes first.",
+        "Unless means if not: Unless it rains, we will go."
+      ],
+      "examples": [
+        {
+          "en": "If it rains, we will stay home.",
+          "tr": "Yağmur yağarsa evde kalacağız.",
+          "highlight": "If it rains, we will",
+          "explanationTr": "If cümlesi present, sonuç will ile kuruldu."
+        },
+        {
+          "en": "You will pass if you study regularly.",
+          "tr": "Düzenli çalışırsan geçeceksin.",
+          "highlight": "will pass if you study",
+          "explanationTr": "If cümle ikinci geldiğinde virgül gerekmez."
+        },
+        {
+          "en": "Unless we leave now, we will miss the train.",
+          "tr": "Şimdi çıkmazsak treni kaçıracağız.",
+          "highlight": "Unless we leave",
+          "explanationTr": "Unless, if not anlamı verir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If it will rain, we will stay home.",
+          "right": "If it rains, we will stay home.",
+          "whyTr": "If cümlesinde will kullanılmaz."
+        },
+        {
+          "wrong": "If you studied, you will pass.",
+          "right": "If you study, you will pass.",
+          "whyTr": "Birinci koşulda if sonrası present tense gerekir."
+        },
+        {
+          "wrong": "Unless it will rain, we will go.",
+          "right": "Unless it rains, we will go.",
+          "whyTr": "Unless sonrası da present tense kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "problem",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Complete: “If you ___ early, you will catch the bus.”",
+          "options": [
+            "leave",
+            "will leave",
+            "left",
+            "are leaving"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "If cümlesinde present simple kullanılır."
+        },
+        {
+          "prompt": "What does “unless” mean?",
+          "options": [
+            "if",
+            "if not",
+            "because",
+            "after"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Unless, if not ile aynı anlamı taşır."
+        }
+      ],
+      "learningObjectiveTr": "Gerçekçi gelecek koşullarını ve sonuçlarını kurabilir.",
+      "learningObjectiveEn": "Form real future conditions and results.",
+      "communicativeFunctionTr": "Bir planın şartlara bağlı sonucunu anlatmak.",
+      "communicativeFunctionEn": "Discuss likely outcomes in everyday plans."
     }
   ]
 }

@@ -1,0 +1,95 @@
+{
+  "level": "B2",
+  "items": [
+    {
+      "id": "listen-b2-01",
+      "level": "B2",
+      "category": "academic",
+      "title": "Urban heat",
+      "titleTr": "Kentsel ısı",
+      "topic": "environment",
+      "transcript": "Today we will look at urban heat. Many people assume that a city is hot simply because traffic is heavy. That is only part of the story. Buildings, roads and roofs store heat during the day and release it slowly at night. Trees and green spaces cool the air, but their effect depends on where they are planted. A single park cannot cool a whole district if the streets around it are dark and crowded. Researchers measure this with sensors placed at different heights, because a shaded pavement and a sunny roof can differ by many degrees. The practical question is not whether cities should plant trees; they should. The question is how to combine shade, reflective materials and public transport so that the hottest neighbourhoods receive help first. If we ignore that pattern, we will make pleasant areas more pleasant while leaving vulnerable residents behind.",
+      "transcriptTr": "Bugün kentsel ısıyı inceleyeceğiz. Birçok insan şehrin sadece trafik yoğun olduğu için sıcak olduğunu varsayar. Bu hikâyenin yalnızca bir parçası. Binalar, yollar ve çatılar gündüz ısıyı depolar ve gece yavaşça salıverir. Ağaçlar ve yeşil alanlar havayı soğutur, ancak etkileri nereye dikildiklerine bağlıdır. Etrafındaki sokaklar koyu ve kalabalıksa tek bir park tüm bir mahalleyi soğutamaz. Araştırmacılar bunu farklı yüksekliklere yerleştirilen sensörlerle ölçer, çünkü gölgedeki bir kaldırım ile güneşteki bir çatı birçok derece fark edebilir. Pratik soru şehirlerin ağaç dikip dikmemesi değil; dikmeliler. Asıl soru, en sıcak mahallelerin önce yardım alması için gölgeyi, yansıtıcı malzemeleri ve toplu taşımayı nasıl birleştireceğimiz. Bu örüntüyü görmezden gelirsek hoş alanları daha hoş hale getirir, savunmasız sakinleri geride bırakırız.",
+      "focusWords": [
+        "traffic",
+        "research",
+        "measure",
+        "resident",
+        "street"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Trafik dışında şehirlerin ısınmasına ne katkıda bulunuyor?",
+          "optionsTr": [
+            "Binaların ve yolların ısı depolaması.",
+            "Sadece araç sayısı.",
+            "Yağış miktarı."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"Buildings, roads and roofs store heat during the day\" ifadesi nedeni verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Konuşmacının asıl sorusu ne?",
+          "optionsTr": [
+            "Ağaç dikilip dikilmemesi.",
+            "Gölge, yansıtıcı malzeme ve ulaşımın birlikte nasıl kullanılacağı.",
+            "Sensörlerin fiyatı."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"The question is how to combine shade, reflective materials and public transport\" cümlesi cevabı verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir konuşmadaki ana nedenselliği ve yeniden çerçevelenen soruyu ayırt edebilir.",
+      "learningObjectiveEn": "Learners can identify a causal explanation and a reframed question in a talk.",
+      "communicativeFunctionTr": "Bir sorunun basit açıklamasını daha kapsamlı bir açıklamayla karşılaştırmak.",
+      "communicativeFunctionEn": "Contrasting a simple explanation with a more complete account of a problem."
+    },
+    {
+      "id": "listen-b2-02",
+      "level": "B2",
+      "category": "workplace",
+      "title": "Customer project update",
+      "titleTr": "Müşteri projesi güncellemesi",
+      "topic": "project update",
+      "transcript": "Quick update on the customer project. We have finished the survey questions and the Turkish translation, and forty customers have now given feedback. The early response is encouraging: most people want shorter forms and clearer prices. Two problems remain. First, the dashboard is late because the old system sent data in a different format. Second, three colleagues are waiting for approval before they can test the new page. I suggest we use a simple spreadsheet this week and move the dashboard launch to Monday. If the developer confirms the delay today, I will inform the team tomorrow. The decision is not perfect, but it keeps the project visible. Please send me your questions before Friday so that the meeting stays short.",
+      "transcriptTr": "Müşteri projesi hakkında kısa bir güncelleme. Anket sorularını ve Türkçe çeviriyi bitirdik ve kırk müşteri geri bildirim verdi. İlk yanıtlar umut verici: çoğu insan daha kısa formlar ve daha net fiyatlar istiyor. İki sorun kalıyor. Birincisi, eski sistem verileri farklı bir biçimde gönderdiği için gösterge paneli gecikiyor. İkincisi, üç meslektaş yeni sayfayı test etmeden önce onay bekliyor. Bu hafta basit bir tablo kullanmamızı ve panelin çıkışını Pazartesi’ye almamızı öneriyorum. Geliştirici gecikmeyi bugün doğrularsa ekibi yarın bilgilendireceğim. Karar mükemmel değil, ama projenin görünür kalmasını sağlıyor. Toplantının kısa sürmesi için lütfen sorularınızı Cuma’dan önce gönderin.",
+      "focusWords": [
+        "project",
+        "survey",
+        "customer",
+        "data",
+        "decision"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Gösterge paneli neden gecikiyor?",
+          "optionsTr": [
+            "Eski sistem veriyi farklı biçimde gönderdiği için.",
+            "Müşteriler anketi reddettiği için.",
+            "Ekip onay vermediği için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"the old system sent data in a different format\" ifadesi nedeni açıklar."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Konuşmacı bu hafta ne yapılmasını öneriyor?",
+          "optionsTr": [
+            "Basit bir tablo kullanmak.",
+            "Anketi iptal etmek.",
+            "Toplantıyı Pazartesi’ye almak."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"I suggest we use a simple spreadsheet this week\" öneridir; Pazartesi panelin çıkışı içindir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir iş güncellemesinde tamamlanan işleri, gecikme nedenini ve öneriyi ayırabilir.",
+      "learningObjectiveEn": "Learners can separate completed work, a delay cause and a proposal in a work update.",
+      "communicativeFunctionTr": "Proje durumunu özetlemek ve geçici bir çözüm önermek.",
+      "communicativeFunctionEn": "Summarising project status and proposing a temporary workaround."
+    }
+  ]
+}

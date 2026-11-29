@@ -1,0 +1,52 @@
+{
+  "id": "lingua-listening",
+  "version": 1,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "categories": [
+    {
+      "id": "daily",
+      "name": "Günlük / Daily",
+      "nameTr": "Günlük",
+      "icon": "sun"
+    },
+    {
+      "id": "travel",
+      "name": "Seyahat / Travel",
+      "nameTr": "Seyahat",
+      "icon": "plane"
+    },
+    {
+      "id": "workplace",
+      "name": "İş / Workplace",
+      "nameTr": "İş",
+      "icon": "briefcase"
+    },
+    {
+      "id": "academic",
+      "name": "Akademik / Academic",
+      "nameTr": "Akademik",
+      "icon": "graduation"
+    },
+    {
+      "id": "media",
+      "name": "Medya / Media",
+      "nameTr": "Medya",
+      "icon": "play"
+    },
+    {
+      "id": "service",
+      "name": "Hizmet / Service",
+      "nameTr": "Hizmet",
+      "icon": "help"
+    }
+  ],
+  "totalTasks": 12,
+  "note": "Listening Lab metinleri; ses cihaz TTS ile üretilir, sorular metindeki bilgiye dayanır."
+}

@@ -1,6 +1,6 @@
 # Lingua — Dataset JSON Şema Standardı (v1.0)
 
-> Bu belge Lingua uygulamasındaki **5 öğrenme yolu** (Kelime, Dil Bilgisi, Konuşma, Okuma Atölyesi, Hata Defteri) için bağlayıcı veri standardıdır.  
+> Bu belge Lingua uygulamasındaki **7 öğrenme yolu** (Kelime, Dil Bilgisi, Konuşma, Okuma Atölyesi, Hata Defteri, Writing Studio, Listening Lab) için bağlayıcı veri standardıdır. Topic Map, bu yolların mevcut grammar/speaking/reading/writing/listening konularını seviye bazında toplayan bir toplu görünümdür; ayrı bir veri seti değildir.  
 > Tüm veri setleri **A1'den C2'ye seviye bazlı modüler dosyalara** ayrılmıştır.  
 > `src/core/linguaTypes.ts` TypeScript tipleri ve `scripts/build_and_validate_dataset.mjs` doğrulayıcısı ile **1-e-1 uyumludur**.
 
@@ -14,7 +14,9 @@ public/datasets/
 ├── grammar/    (index.json + a1.json .. c2.json)
 ├── speaking/   (index.json + a1.json .. c2.json)
 ├── reading/    (index.json + a1.json .. c2.json)
-└── mistakes/   (index.json + a1.json .. c2.json)
+├── mistakes/   (index.json + a1.json .. c2.json)
+├── writing/    (index.json + a1.json .. c2.json; seviye dosyasında "tasks")
+└── listening/  (index.json + a1.json .. c2.json; seviye dosyasında "items")
 ```
 
 - Her klasördeki `index.json` meta veriyi (koleksiyonlar / kategoriler / seviye listesi) tutar.
@@ -164,7 +166,7 @@ Her `MistakeEntry`:
   "id": "lingua-reading",
   "version": 1,
   "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
-  "totalTexts": 12,
+  "totalTexts": 27,
   "note": "Reading Studio metinleri; tap-to-translate kelime anlamlarını vocab datasetinden çözer."
 }
 ```
@@ -178,7 +180,7 @@ Her `MistakeEntry`:
 }
 ```
 
-### `ReadingText` Standart Alanları (12 metnin tamamında ZORUNLU)
+### `ReadingText` Standart Alanları (27 metnin tamamında ZORUNLU)
 
 | Alan | Tip | Açıklama / Kural |
 |---|---|---|
@@ -218,12 +220,104 @@ Her `MistakeEntry`:
 
 ---
 
+## 6. Writing Studio (`public/datasets/writing/{index,a1..c2}.json`)
+
+### `index.json` Üst Yapısı
+
+```jsonc
+{
+  "id": "lingua-writing",
+  "version": 1,
+  "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+  "categories": [ /* personal | everyday | workplace | academic | creative | digital */ ],
+  "totalTasks": 12,
+  "note": "Writing Studio görevleri; hedef kelimeler vocab, dilbilgisi referansları grammar veri setinden çözülür."
+}
+```
+
+### Seviye Dosyaları
+
+```jsonc
+{
+  "level": "A1",
+  "tasks": [ /* WritingTask[] */ ]
+}
+```
+
+Seviye başına **2 görev**, toplam **12 görev**. Seviye dosyasındaki dizi anahtarı `tasks`'tır.
+
+### `WritingTask` Standart Alanları
+
+| Alan | Tip | Açıklama / Kural |
+|---|---|---|
+| `id` | `string` | Benzersiz ID (`write-{seviye}-{nn}`, örn. `write-a1-01`) |
+| `level` | `CEFRLevel` | Dosya seviyesiyle aynı olmalı |
+| `category` | `string` | `personal \| everyday \| workplace \| academic \| creative \| digital` |
+| `title`, `titleTr` | `string` | İngilizce ve Türkçe başlık |
+| `topic` | `string` | Konu etiketi (örn. `introductions`) |
+| `promptTr` | `string` | Türkçe yazma görevi |
+| `structureTr` | `string[]` | En az 3 adımlı plan |
+| `targetWords` | `number` | Pozitif tam sayı hedef kelime sayısı |
+| `modelAnswerEn`, `modelAnswerTr` | `string` | Model cevap ve Türkçe karşılığı |
+| `checklistTr` | `string[]` | En az 3 maddelik öz kontrol listesi |
+| `focusWords` | `string[]` | En az 3 kelime; anlamlar vocab veri setinden çözülür |
+| `focusGrammar` | `string[]` | En az 1 grammar dersi ID'si; grammar veri setinde var olmalı |
+| `learningObjectiveTr`, `learningObjectiveEn`, `communicativeFunctionTr`, `communicativeFunctionEn` | `string` | Zorunlu 4 hedef alanı; boş olamaz |
+
+> Writing akışı plan + öz kontrol + model cevap sunar; **otomatik yazma puanı** yoktur.
+
+---
+
+## 7. Listening Lab (`public/datasets/listening/{index,a1..c2}.json`)
+
+### `index.json` Üst Yapısı
+
+```jsonc
+{
+  "id": "lingua-listening",
+  "version": 1,
+  "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+  "categories": [ /* daily | travel | workplace | academic | media | service */ ],
+  "totalTasks": 12,
+  "note": "Listening Lab metinleri; ses cihaz TTS ile üretilir, sorular metindeki bilgiye dayanır."
+}
+```
+
+### Seviye Dosyaları
+
+```jsonc
+{
+  "level": "A1",
+  "items": [ /* ListeningItem[] */ ]
+}
+```
+
+Seviye başına **2 öğe**, toplam **12 öğe**. Seviye dosyasındaki dizi anahtarı `items`'tır; `index.json` alanı `totalTasks` olarak kalır.
+
+### `ListeningItem` Standart Alanları
+
+| Alan | Tip | Açıklama / Kural |
+|---|---|---|
+| `id` | `string` | Benzersiz ID (`listen-{seviye}-{nn}`, örn. `listen-a1-01`) |
+| `level` | `CEFRLevel` | Dosya seviyesiyle aynı olmalı |
+| `category` | `string` | `daily \| travel \| workplace \| academic \| media \| service` |
+| `title`, `titleTr` | `string` | İngilizce ve Türkçe başlık |
+| `topic` | `string` | Konu etiketi (örn. `morning routine`) |
+| `transcript`, `transcriptTr` | `string` | İngilizce metin ve Türkçe çevirisi |
+| `focusWords` | `string[]` | En az 3 kelime; anlamlar vocab veri setinden çözülür |
+| `questions` | `ReadingQuestion[]` | Tam 2 soru (`id`, `promptTr`, `optionsTr` [3 adet], `answerIndex` [0–2], `explanationTr`) |
+| `learningObjectiveTr`, `learningObjectiveEn`, `communicativeFunctionTr`, `communicativeFunctionEn` | `string` | Zorunlu 4 hedef alanı; boş olamaz |
+
+> Ses dosyası dağıtılmaz: ses, `transcript`'ten cihaz TTS ile üretilir. **Otomatik telaffuz puanı** iddiası yoktur.
+
+---
+
 ## Doğrulama Komutu
 
 ```bash
 node scripts/build_and_validate_dataset.mjs
 ```
-Tüm 5 modülü (`vocab`, `grammar`, `speaking`, `reading`, `mistakes`) A1–C2 bazında tek komutta doğrular ve `data/validation-report.json` çıktısını üretir. Reading için ayrıca `focusWords` değerlerinin vocab üzerinden çözülebilirliğini, `focusGrammar` kimliklerinin grammar veri setinde varlığını ve bir sonraki seviye metninin (`read-<level>-01`) mevcudiyetini denetler.
+Tüm 7 modülü (`vocab`, `grammar`, `speaking`, `reading`, `mistakes`, `writing`, `listening`) A1–C2 bazında tek komutta doğrular ve `data/validation-report.json` çıktısını üretir. Reading için ayrıca `focusWords` değerlerinin vocab üzerinden çözülebilirliğini, `focusGrammar` kimliklerinin grammar veri setinde varlığını ve bir sonraki seviye metninin (`read-<level>-01`) mevcudiyetini denetler; writing/listening kayıtlarında da hedef alanlar ve referanslar aynı kapıda kontrol edilir.
 
 ---
 

@@ -951,6 +951,196 @@
       "learningObjectiveEn": "Introduce family members and pets with simple sentences.",
       "communicativeFunctionTr": "Kendini tanıtırken aile bilgisi paylaşmak.",
       "communicativeFunctionEn": "Share basic family and pet information in an introduction."
+    },
+    {
+      "id": "spk4-greetings-a1",
+      "category": "introductions",
+      "level": "A1",
+      "title": "Greeting Someone and Giving Your Name",
+      "titleTr": "Selamlaşma ve Adını Söyleme",
+      "contextTr": "Yeni bir sınıfta veya etkinlikte ilk karşılaşmada adını söyleme ve karşı soru sorma.",
+      "keyPhrases": [
+        {
+          "en": "Hello, I am Deniz.",
+          "tr": "Merhaba, ben Deniz.",
+          "phonetic": "/həˈləʊ, aɪ æm ˈdenɪz/",
+          "register": "daily",
+          "tipTr": "Kısa ve doğal bir tanıtım."
+        },
+        {
+          "en": "What is your name?",
+          "tr": "Adın ne?",
+          "phonetic": "/wɒt ɪz jɔː neɪm/",
+          "register": "daily",
+          "tipTr": "Karşı tarafın adını sorar."
+        },
+        {
+          "en": "Nice to meet you.",
+          "tr": "Tanıştığıma memnun oldum.",
+          "phonetic": "/naɪs tə miːt juː/",
+          "register": "daily",
+          "tipTr": "İlk tanışmada kullanılır."
+        },
+        {
+          "en": "See you later.",
+          "tr": "Görüşürüz.",
+          "phonetic": "/siː juː ˈleɪtə/",
+          "register": "daily",
+          "tipTr": "Sohbeti nazikçe kapatır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello, I am Deniz. What is your name?",
+          "tr": "Merhaba, ben Deniz. Adın ne?",
+          "noteTr": "Önce selam, sonra kısa tanıtım ve soru."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Hi, I am Emre. Nice to meet you.",
+          "tr": "Merhaba, ben Emre. Tanıştığıma memnun oldum.",
+          "noteTr": "Karşı taraf aynı nazik kalıpla cevap verir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Nice to meet you too. Where are you from?",
+          "tr": "Ben de tanıştığıma memnun oldum. Nerelisin?",
+          "noteTr": "Too ile aynı duyguyu geri verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I am from Izmir. See you later.",
+          "tr": "İzmirliyim. Görüşürüz.",
+          "noteTr": "Kısa bilgi ve kapanış birlikte gelir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Hello, I am ... — Merhaba, ben ...",
+        "ipa": "/həˈləʊ, aɪ æm/",
+        "tipTr": "Hello sonundaki /əʊ/ yuvarlak bitirilir; I am birlikte akıcı söylenir.",
+        "words": [
+          "Hello",
+          "name",
+          "meet",
+          "later"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Yeni biriyle nasıl tanışırsın?",
+          "sampleAnswerEn": "Hello, I am Deniz. Nice to meet you.",
+          "sampleAnswerTr": "Merhaba, ben Deniz. Tanıştığıma memnun oldum."
+        },
+        {
+          "promptTr": "Karşı tarafın adını nasıl sorarsın?",
+          "sampleAnswerEn": "What is your name?",
+          "sampleAnswerTr": "Adın ne?"
+        }
+      ],
+      "learningObjectiveTr": "Basit selamlama ve tanıtım cümleleri kullanabilir.",
+      "learningObjectiveEn": "Greet someone and give your name simply.",
+      "communicativeFunctionTr": "İlk karşılaşmada ad ve köken bilgisi paylaşmak.",
+      "communicativeFunctionEn": "Open and close a short first meeting."
+    },
+    {
+      "id": "spk4-cafe-a1",
+      "category": "dailySituations",
+      "level": "A1",
+      "title": "Ordering a Snack at a Café",
+      "titleTr": "Kafede Atıştırmalık Siparişi",
+      "contextTr": "Küçük bir kafede menüden bir şey seçme, fiyat sorma ve siparişi alma.",
+      "keyPhrases": [
+        {
+          "en": "I would like a sandwich, please.",
+          "tr": "Bir sandviç istiyorum, lütfen.",
+          "phonetic": "/aɪ wʊd laɪk ə ˈsændwɪtʃ, pliːz/",
+          "register": "daily",
+          "tipTr": "I would like nazik bir sipariş verir."
+        },
+        {
+          "en": "How much is it?",
+          "tr": "Ne kadar?",
+          "phonetic": "/haʊ mʌtʃ ɪz ɪt/",
+          "register": "daily",
+          "tipTr": "Fiyat sormanın kısa yolu."
+        },
+        {
+          "en": "Here you are.",
+          "tr": "Buyurun.",
+          "phonetic": "/hɪə juː ɑː/",
+          "register": "daily",
+          "tipTr": "Bir şey verirken söylenir."
+        },
+        {
+          "en": "Thank you. Enjoy your meal.",
+          "tr": "Teşekkürler. Afiyet olsun.",
+          "phonetic": "/ˈθæŋk juː. ɪnˈdʒɔɪ jɔː miːl/",
+          "register": "daily",
+          "tipTr": "Siparişte teşekkür ve kapanış."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello. I would like a cheese sandwich, please.",
+          "tr": "Merhaba. Bir peynirli sandviç istiyorum, lütfen.",
+          "noteTr": "Siparişi please ile yumuşatın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Of course. Would you like a drink too?",
+          "tr": "Tabii. İçecek de ister misiniz?",
+          "noteTr": "Satıcı kısa bir ek soru sorar."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes, a small tea. How much is it?",
+          "tr": "Evet, küçük bir çay. Ne kadar?",
+          "noteTr": "Fiyatı kısa soruyla öğrenin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Six euros. Here you are. Enjoy your meal.",
+          "tr": "Altı euro. Buyurun. Afiyet olsun.",
+          "noteTr": "Tutarı söyleyip teslim edin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "I would like ... — ... istiyorum",
+        "ipa": "/aɪ wʊd laɪk/",
+        "tipTr": "Would like iki kelime olarak akıcı söylenir; vurgu ürün adındadır.",
+        "words": [
+          "sandwich",
+          "please",
+          "much",
+          "tea"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir sandviç siparişi nasıl verirsin?",
+          "sampleAnswerEn": "I would like a sandwich, please.",
+          "sampleAnswerTr": "Bir sandviç istiyorum, lütfen."
+        },
+        {
+          "promptTr": "Çayın fiyatını nasıl sorarsın?",
+          "sampleAnswerEn": "How much is the tea?",
+          "sampleAnswerTr": "Çay ne kadar?"
+        }
+      ],
+      "learningObjectiveTr": "Basit bir siparişi nazikçe verebilir ve fiyat sorabilir.",
+      "learningObjectiveEn": "Place a simple order and ask about price.",
+      "communicativeFunctionTr": "Bir kafede veya küçük dükkânda sipariş vermek.",
+      "communicativeFunctionEn": "Handle a short food order in a service setting."
     }
   ]
 }

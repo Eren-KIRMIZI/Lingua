@@ -1,0 +1,95 @@
+{
+  "level": "B1",
+  "items": [
+    {
+      "id": "listen-b1-01",
+      "level": "B1",
+      "category": "workplace",
+      "title": "Moving the team meeting",
+      "titleTr": "Ekip toplantısını ertelemek",
+      "topic": "meeting",
+      "transcript": "Thanks everyone for joining. Before we start, I want to confirm the plan for Monday’s team meeting. We moved it from Friday because the new equipment arrived late. The meeting will now begin at ten, not nine, in the small room near the kitchen. Please bring the short report you prepared and one question for the group. I have attached the figures to the email, so you can read them before we meet. If you cannot attend, send me a message today and we will share the notes. After the meeting, Emma will explain the delivery process and I will answer questions about the budget. Does anyone have a problem with the new time? No? Good, let’s continue.",
+      "transcriptTr": "Katıldığınız için teşekkürler. Başlamadan önce Pazartesi ekip toplantısının planını netleştirmek istiyorum. Toplantıyı yeni ekipman geç geldiği için Cuma’dan aldık. Toplantı artık dokuzda değil, onda başlayacak ve mutfağın yakınındaki küçük odada yapılacak. Lütfen hazırladığınız kısa raporu ve gruba sormak istediğiniz bir soruyu getirin. Rakamları e-postaya ekledim, böylece buluşmadan önce okuyabilirsiniz. Katılamazsanız bugün bana mesaj gönderin, notları paylaşacağız. Toplantıdan sonra Emma teslimat sürecini anlatacak, ben de bütçeyle ilgili soruları yanıtlayacağım. Yeni saatten rahatsız olan var mı? Yok mu? İyi, devam edelim.",
+      "focusWords": [
+        "meeting",
+        "report",
+        "email",
+        "delivery",
+        "message"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Toplantı neden Cuma’dan Pazartesi’ye alındı?",
+          "optionsTr": [
+            "Yeni ekipman geç geldiği için.",
+            "Emma izinli olduğu için.",
+            "Bütçe azaldığı için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"the new equipment arrived late\" ifadesi sebep olarak verilmiştir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Toplantıya katılamayanlar ne yapmalı?",
+          "optionsTr": [
+            "Bugün mesaj göndermeli.",
+            "Yarın yeni rapor yazmalı.",
+            "Odayı değiştirmeli."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"send me a message today and we will share the notes\" talimatı açıktır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir iş toplantısı duyurusunda sebep, saat ve eylem talebini ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish the reason, time and requested action in a work meeting announcement.",
+      "communicativeFunctionTr": "Değişikliği gerekçesiyle duyurmak ve katılımcılara talimat vermek.",
+      "communicativeFunctionEn": "Announcing a change with its reason and giving participants instructions."
+    },
+    {
+      "id": "listen-b1-02",
+      "level": "B1",
+      "category": "academic",
+      "title": "Library orientation",
+      "titleTr": "Kütüphane tanıtımı",
+      "topic": "library",
+      "transcript": "Welcome to the library orientation. My name is Ms Demir. Today I will show you how to borrow books and use the study rooms. The library opens at eight and closes at nine in the evening. You need your student card to borrow a book, and you can keep it for fourteen days. If you return it late, you will pay a small fee. There are six quiet rooms on the second floor. You can book one online for two hours, but please cancel if you do not come. Our digital catalogue includes journals, newspapers and your course reading list. If you cannot find an article, ask at this desk and we will help you. Remember, the library is a shared space, so please keep noise low and leave tables clean.",
+      "transcriptTr": "Kütüphane tanıtımına hoş geldiniz. Adım Bayan Demir. Bugün size kitap ödünç almayı ve çalışma odalarını kullanmayı göstereceğim. Kütüphane sabah sekizde açılır, akşam dokuzda kapanır. Kitap ödünç almak için öğrenci kartınız gerekir ve kitabı on dört gün tutabilirsiniz. Geç iade ederseniz küçük bir ücret ödersiniz. İkinci katta altı sessiz oda var. Bir odayı çevrimiçi olarak iki saatliğine rezerve edebilirsiniz, ama gelmeyecekseniz lütfen iptal edin. Dijital kataloğumuz dergileri, gazeteleri ve ders okuma listelerinizi içeriyor. Bir makaleyi bulamazsanız bu masada sorun, size yardımcı olalım. Unutmayın, kütüphane ortak bir alandır; lütfen gürültüyü az tutun ve masaları temiz bırakın.",
+      "focusWords": [
+        "library",
+        "borrow",
+        "student",
+        "article",
+        "catalogue"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kitap ödünç almak için ne gerekiyor?",
+          "optionsTr": [
+            "Öğrenci kartı.",
+            "E-posta adresi.",
+            "Oda anahtarı."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"You need your student card to borrow a book\" cümlesi koşulu verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Sessiz bir oda için nasıl rezervasyon yapılır?",
+          "optionsTr": [
+            "Çevrimiçi rezerve edilir; gelinmezse iptal edilir.",
+            "Sadece sabah sekizde gidilerek.",
+            "Kitap ücreti ödenerek."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"book one online for two hours, but please cancel if you do not come\" ifadesi açıktır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir kütüphane tanıtımından ödünç alma koşullarını ve oda kurallarını çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract borrowing conditions and room rules from a library orientation.",
+      "communicativeFunctionTr": "Kuralları dinlemek ve kendi davranışını buna göre planlamak.",
+      "communicativeFunctionEn": "Listening to rules and planning one’s own use of a shared space."
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 Bu belge **tekrarlanabilir ölçüm** ve **eşik** tanımlar. Kaynak veriye, CEFR etiketlerine ve çiftlik ekonomi kurallarına dokunmaz. Gerçek cihaz sonuçları kullanıcı tarafından girilene kadar “bekliyor” olarak kalır; tahmini sonuç yazılmaz.
 
 > Not: aşağıdaki 28.573 kelime / 55,67 MiB değerleri ölçüm tarihindeki veri
-> kümesine aittir. İki dengeli turdan sonra ham kelime sayısı **29.073**'tür;
+> kümesine aittir. Üç dengeli turdan sonra ham kelime sayısı **29.323**'tür;
 > benchmark yeniden çalıştırılmadığı için eski ölçüm sonuçları olduğu gibi
 > korunmuştur.
 

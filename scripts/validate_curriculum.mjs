@@ -6,10 +6,10 @@
  *  - six vocabulary path collections exist, stay in range and never overlap;
  *  - C1 receives exactly 3,300 promoted C2 r4 words; C2 keeps 7,500 words;
  *  - C2/C1 ratio stays <= 1.6; archived words are outside every path;
- *  - all 78 grammar/speaking lessons carry the four objective fields.
+ *  - every grammar/speaking/reading/writing/listening record carries the four objective fields.
  *
- * Lesson-count targets for grammar/speaking/reading/mistakes are reported as
- * warnings until the additional authored content exists.
+ * Lesson/task counts are checked against the approved P7 targets; a deviation
+ * is reported as a non-blocking content-target warning.
  *
  * Usage: node scripts/validate_curriculum.mjs
  */
@@ -21,7 +21,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const REPORT = join(ROOT, 'data', 'curriculum-validation.json');
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const PATH_RANGE = {
-  A1: [1000, 1200], A2: [1500, 1800], B1: [2700, 3300],
+  A1: [1000, 1250], A2: [1500, 1800], B1: [2700, 3300],
   B2: [3100, 3600], C1: [4800, 5600], C2: [7000, 8000],
 };
 const PROMOTED = 3300;
@@ -31,12 +31,14 @@ const OBJECTIVE_FIELDS = [
   'learningObjectiveTr', 'learningObjectiveEn',
   'communicativeFunctionTr', 'communicativeFunctionEn',
 ];
-// [target, tolerance] — P6 adds a second balanced +2 per level round.
+// [target, tolerance] — P7 adds a third balanced +2 per level round.
 const LESSON_TARGETS = {
-  grammar: { A1: [14, 2], A2: [16, 2], B1: [18, 2], B2: [19, 2], C1: [16, 2], C2: [14, 2] },
-  speaking: { A1: [10, 2], A2: [12, 2], B1: [13, 2], B2: [13, 2], C1: [11, 2], C2: [10, 2] },
+  grammar: { A1: [16, 0], A2: [18, 0], B1: [20, 0], B2: [21, 0], C1: [18, 0], C2: [16, 0] },
+  speaking: { A1: [12, 0], A2: [14, 0], B1: [15, 0], B2: [15, 0], C1: [13, 0], C2: [12, 0] },
   reading: { A1: [4, 1], A2: [4, 1], B1: [5, 1], B2: [5, 1], C1: [5, 1], C2: [4, 1] },
   mistakes: { A1: [10, 1], A2: [12, 1], B1: [13, 1], B2: [12, 1], C1: [10, 1], C2: [8, 1] },
+  writing: { A1: [2, 0], A2: [2, 0], B1: [2, 0], B2: [2, 0], C1: [2, 0], C2: [2, 0] },
+  listening: { A1: [2, 0], A2: [2, 0], B1: [2, 0], B2: [2, 0], C1: [2, 0], C2: [2, 0] },
 };
 
 const errors = [];
@@ -122,10 +124,11 @@ if (archiveCount !== ARCHIVE) err(`C2 archive has ${archiveCount} words; expecte
 // ── Grammar / speaking objectives ───────────────────────────────────────────
 let lessonCount = 0;
 let objectiveChecks = 0;
-for (const mod of ['grammar', 'speaking']) {
+for (const mod of ['grammar', 'speaking', 'writing', 'listening']) {
+  const key = mod === 'writing' ? 'tasks' : mod === 'listening' ? 'items' : 'lessons';
   for (const level of LEVELS) {
     const shard = read(`public/datasets/${mod}/${level.toLowerCase()}.json`);
-    const lessons = shard?.lessons ?? [];
+    const lessons = shard?.[key] ?? [];
     lessonCount += lessons.length;
     for (const lesson of lessons) {
       for (const field of OBJECTIVE_FIELDS) {

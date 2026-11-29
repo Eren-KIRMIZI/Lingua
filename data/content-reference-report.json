@@ -1,14 +1,16 @@
 {
-  "timestamp": "2026-11-29T21:06:28.923Z",
+  "timestamp": "2026-11-29T21:30:35.375Z",
   "passed": true,
   "errorCount": 0,
   "warningCount": 0,
   "stats": {
-    "vocabWords": 29073,
-    "vocabSurfaceForms": 66569,
-    "grammarLessons": 97,
-    "speakingLessons": 69,
+    "vocabWords": 29323,
+    "vocabSurfaceForms": 66815,
+    "grammarLessons": 109,
+    "speakingLessons": 81,
     "readingTexts": 27,
+    "writingTasks": 12,
+    "listeningItems": 12,
     "mistakes": 65
   },
   "errors": [],
@@ -18,6 +20,8 @@
     "grammar: category + wordConnections resolve to vocabulary surface forms",
     "speaking: category + TTS/shadowing text fields",
     "reading: focusWords/focusGrammar references, paragraph/translation alignment",
+    "writing: category + plan/checklist + focus references + objective fields",
+    "listening: category + transcript/questions + focus references + objective fields",
     "mistakes: category + correction fields"
   ]
 }

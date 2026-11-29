@@ -1,5 +1,5 @@
 {
-  "totalEntries": 29073,
+  "totalEntries": 29323,
   "sourceSummary": {
     "en-r4": 13379,
     "en-r1": 3354,
@@ -19,19 +19,24 @@
     "en-core": 180,
     "en-r6-a1": 50,
     "en-r7-a1": 50,
+    "en-r8-a1": 50,
     "en-r6-a2": 50,
     "en-r7-a2": 50,
+    "en-r8-a2": 50,
     "en-r6-b1": 50,
     "en-r7-b1": 50,
+    "en-r8-b1": 50,
     "en-r6-b2": 50,
     "en-r7-b2": 50,
+    "en-r8-b2": 50,
     "en-r6-c1": 50,
     "en-r7-c1": 50,
+    "en-r8-c1": 50,
     "en-a2-ex": 17
   },
   "summary": {
-    "duplicate_word": 1091,
-    "duplicate_word_pos": 1091,
+    "duplicate_word": 1095,
+    "duplicate_word_pos": 1095,
     "collocation_junk": 3,
     "meaning_bad_turkish": 3,
     "definition_related": 1
@@ -4185,6 +4190,25 @@
       [
         "A1",
         "B2"
+      ]
+    ],
+    [
+      "living room",
+      [
+        [
+          "en-bb-041",
+          "A1",
+          "noun"
+        ],
+        [
+          "en-r8-a2-042",
+          "A2",
+          "phrase"
+        ]
+      ],
+      [
+        "A1",
+        "A2"
       ]
     ],
     [
@@ -11112,6 +11136,25 @@
       ]
     ],
     [
+      "text message",
+      [
+        [
+          "en-r1-0205",
+          "A2",
+          "noun"
+        ],
+        [
+          "en-r8-b1-001",
+          "B1",
+          "phrase"
+        ]
+      ],
+      [
+        "A2",
+        "B1"
+      ]
+    ],
+    [
       "tie",
       [
         [
@@ -12314,6 +12357,25 @@
       [
         "A2",
         "B2"
+      ]
+    ],
+    [
+      "pocket money",
+      [
+        [
+          "en-r8-a2-006",
+          "A2",
+          "phrase"
+        ],
+        [
+          "en-r1-0669",
+          "B1",
+          "noun"
+        ]
+      ],
+      [
+        "A2",
+        "B1"
       ]
     ],
     [
@@ -17632,6 +17694,24 @@
           "en-r5-01148",
           "B2",
           "noun"
+        ]
+      ],
+      [
+        "B2"
+      ]
+    ],
+    [
+      "follow up",
+      [
+        [
+          "en-core-102",
+          "B2",
+          "phrasal"
+        ],
+        [
+          "en-r8-b2-022",
+          "B2",
+          "phrase"
         ]
       ],
       [

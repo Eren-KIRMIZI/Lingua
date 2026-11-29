@@ -15,6 +15,11 @@ export type Route =
   | { name: 'mistakes' }
   | { name: 'reading' }
   | { name: 'readingDetail'; id: string }
+  | { name: 'writing' }
+  | { name: 'writingDetail'; id: string }
+  | { name: 'listening' }
+  | { name: 'listeningDetail'; id: string }
+  | { name: 'topics' }
   | { name: 'placement' }
   | { name: 'stats' }
   | { name: 'friends' }

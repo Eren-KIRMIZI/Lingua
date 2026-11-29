@@ -1173,6 +1173,176 @@
       "learningObjectiveEn": "Use focus particles to control emphasis and presupposition.",
       "communicativeFunctionTr": "Bir bilginin beklenmedik veya sınırlı olduğunu göstermek.",
       "communicativeFunctionEn": "Manage emphasis and scope in sophisticated argument."
+    },
+    {
+      "id": "gram4-causative-have-get-c2",
+      "category": "passiveCausative",
+      "level": "C2",
+      "title": "Causative have and get: Service and Agency",
+      "titleTr": "Ettirgen have ve get: Hizmet ve Faillik",
+      "summaryTr": "Bir işi kendimizin yapmadığını, başkasına yaptırdığımızı have/get + object + participle veya infinitive ile anlatırız.",
+      "formula": "have/get + object + past participle | have + person + base | get + person + to + base",
+      "rulesTr": [
+        "Have + object + participle focuses on the service done to the object: have the car repaired.",
+        "Have + person + base verb focuses on who performs the action: have the mechanic check it.",
+        "Get + person + to + base is common in informal instruction: get the team to review it.",
+        "The object or performer comes between have/get and the participle or infinitive."
+      ],
+      "examples": [
+        {
+          "en": "We had the office repainted last week.",
+          "tr": "Geçen hafta ofisi yeniden boyattık.",
+          "highlight": "had the office repainted",
+          "explanationTr": "İş başkasına yaptırıldı; participle kullanıldı."
+        },
+        {
+          "en": "I will have the technician check the printer.",
+          "tr": "Teknisyene yazıcıyı kontrol ettireceğim.",
+          "highlight": "have the technician check",
+          "explanationTr": "Have + kişi + yalın fiil."
+        },
+        {
+          "en": "She got the editor to shorten the introduction.",
+          "tr": "Editörden girişi kısaltmasını istedi.",
+          "highlight": "got the editor to shorten",
+          "explanationTr": "Get + kişi + to + yalın fiil."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "We had the office repaint last week.",
+          "right": "We had the office repainted last week.",
+          "whyTr": "Nesneye yapılan iş için past participle gerekir."
+        },
+        {
+          "wrong": "I will have the technician to check the printer.",
+          "right": "I will have the technician check the printer.",
+          "whyTr": "Have + kişi + yalın fiil kullanılır."
+        },
+        {
+          "wrong": "She got the editor shorten the introduction.",
+          "right": "She got the editor to shorten the introduction.",
+          "whyTr": "Get ile kişi sonrası to + fiil gelir."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "people",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which form means “someone repaired the car for us”?",
+          "options": [
+            "We repaired the car.",
+            "We had the car repaired.",
+            "We have repaired the car.",
+            "We are repairing the car."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Have + object + participle hizmeti bildirir."
+        },
+        {
+          "prompt": "Choose the correct get-pattern.",
+          "options": [
+            "I got him check it.",
+            "I got him to check it.",
+            "I got him checking it.",
+            "I got to him check it."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Get + kişi + to + yalın fiil doğrudur."
+        }
+      ],
+      "learningObjectiveTr": "Ettirgen yapılarla hizmeti ve işi yapan kişiyi ayırt edebilir.",
+      "learningObjectiveEn": "Distinguish service and agency with causative have and get.",
+      "communicativeFunctionTr": "Bir işi başkasına yaptırdığını net biçimde anlatmak.",
+      "communicativeFunctionEn": "Express delegated work and arranged services precisely."
+    },
+    {
+      "id": "gram4-nominalisation-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Nominalisation in Dense Academic Prose",
+      "titleTr": "Akademik Yazıda İsimleştirme",
+      "summaryTr": "Fiil ve sıfatları isim öbeklerine çevirerek bilgiyi daha yoğun ve resmî biçimde paketleyebiliriz.",
+      "formula": "verb → noun | adjective → noun | noun + of + noun | assessment of the results",
+      "rulesTr": [
+        "Nominalisation turns processes into nouns: decide → decision, analyse → analysis.",
+        "Use of-phrases to pack in the participant: assessment of the results.",
+        "Dense noun phrases can hide the actor; add by-phrases only when the actor matters.",
+        "Balance density with clarity: split a sentence when the chain of nouns grows too long."
+      ],
+      "examples": [
+        {
+          "en": "The committee evaluated the proposal carefully.",
+          "tr": "Komite öneriyi dikkatle değerlendirdi.",
+          "highlight": "evaluated the proposal",
+          "explanationTr": "Fiil yapı açık ve failli bir cümle."
+        },
+        {
+          "en": "The committee’s careful evaluation of the proposal followed.",
+          "tr": "Komitenin önerinin dikkatli değerlendirmesi izledi.",
+          "highlight": "evaluation of the proposal",
+          "explanationTr": "Fiil isim öbeğine dönüştü; yapı daha yoğun."
+        },
+        {
+          "en": "The introduction of new rules reduced delays.",
+          "tr": "Yeni kuralların getirilmesi gecikmeleri azalttı.",
+          "highlight": "introduction of new rules",
+          "explanationTr": "Nominalisation süreci isim olarak sundu."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The committee made an evaluate of the proposal.",
+          "right": "The committee evaluated the proposal.",
+          "whyTr": "Evaluate fiildir; isim biçimi evaluation olur."
+        },
+        {
+          "wrong": "The introduce of new rules reduced delays.",
+          "right": "The introduction of new rules reduced delays.",
+          "whyTr": "Doğru isim biçimi introduction’dır."
+        },
+        {
+          "wrong": "The evaluation of the proposal by the committee of it followed.",
+          "right": "The committee’s evaluation of the proposal followed.",
+          "whyTr": "Nesne ve fail tekrarı yoğunluğu bozar."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "question",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase is a nominalisation of “introduce”?",
+          "options": [
+            "introducing quickly",
+            "the introduction of",
+            "introduced by",
+            "to introduce"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Introduction fiilden türeyen isimdir."
+        },
+        {
+          "prompt": "What is a risk of heavy nominalisation?",
+          "options": [
+            "Clearer actors",
+            "Hidden agency",
+            "Shorter nouns",
+            "More verbs"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Failli gizlemek yoğun isimleştirmenin yaygın riskidir."
+        }
+      ],
+      "learningObjectiveTr": "Akademik yazıda isimleştirmeyi bilinçli ve anlaşılır kullanabilir.",
+      "learningObjectiveEn": "Use nominalisation for concise academic style.",
+      "communicativeFunctionTr": "Yoğun bilgiyi isim öbekleriyle düzenlemek.",
+      "communicativeFunctionEn": "Package processes and results in dense noun phrases."
     }
   ]
 }

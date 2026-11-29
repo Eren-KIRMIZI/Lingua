@@ -1239,6 +1239,196 @@
       "learningObjectiveEn": "Manage questions and agenda in a busy video call.",
       "communicativeFunctionTr": "Teknik aksama sırasında konuşmayı sürdürmek.",
       "communicativeFunctionEn": "Keep a virtual meeting orderly and inclusive."
+    },
+    {
+      "id": "spk4-priorities-b2",
+      "category": "meetingsDebate",
+      "level": "B2",
+      "title": "Prioritising Tasks in a Planning Meeting",
+      "titleTr": "Planlama Toplantısında Görevleri Önceliklendirme",
+      "contextTr": "Kısıtlı zamanla birden fazla göreve karar verirken ölçüt önermek ve uzlaşma sağlamak.",
+      "keyPhrases": [
+        {
+          "en": "Which task has the biggest impact?",
+          "tr": "Hangi görevin etkisi en büyük?",
+          "phonetic": "/wɪtʃ tɑːsk hæz ðə ˈbɪɡɪst ˈɪmpækt/",
+          "register": "formal",
+          "tipTr": "Öncelik ölçütünü sorar."
+        },
+        {
+          "en": "I would start with the release blocker.",
+          "tr": "Önce yayımlamayı engelleyen işle başlardım.",
+          "phonetic": "/aɪ wʊd stɑːt wɪð ðə rɪˈliːs ˈblɒkə/",
+          "register": "formal",
+          "tipTr": "Gerekçeli bir öneri verir."
+        },
+        {
+          "en": "If we delay this, the rest will slip.",
+          "tr": "Bunu geciktirirsek geri kalanı kayar.",
+          "phonetic": "/ɪf wiː dɪˈleɪ ðɪs, ðə rest wɪl slɪp/",
+          "register": "formal",
+          "tipTr": "Sonucu kısa if cümlesiyle gösterir."
+        },
+        {
+          "en": "Can we agree on two priorities for today?",
+          "tr": "Bugün için iki öncelikte uzlaşabilir miyiz?",
+          "phonetic": "/kæn wiː əˈɡriː ɒn tuː praɪˈɒrɪtiz fɔː ˈtədeɪ/",
+          "register": "formal",
+          "tipTr": "Toplantıyı somut karara taşır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "We have four tasks and one afternoon. Which task has the biggest impact?",
+          "tr": "Dört görevimiz ve bir öğleden sonramız var. Hangi görevin etkisi en büyük?",
+          "noteTr": "Kısıtı ve ölçütü ilk cümlede verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "The documentation update is easy, but I would start with the release blocker.",
+          "tr": "Belge güncellemesi kolay, ama ben yayımlamayı engelleyen işle başlardım.",
+          "noteTr": "Kısa karşılaştırma ve öneri."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Agreed. If we delay this, the rest will slip.",
+          "tr": "Kabul edildi. Bunu geciktirirsek geri kalanı kayar.",
+          "noteTr": "Sonucu net biçimde ekleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Can we agree on two priorities for today?",
+          "tr": "Bugün için iki öncelikte uzlaşabilir miyiz?",
+          "noteTr": "Uzlaşma soruyla kapanır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "I would start with ... — ... ile başlardım",
+        "ipa": "/aɪ wʊd stɑːt wɪð/",
+        "tipTr": "Would kısa söylenir; vurgu start ve önerilen iştedir.",
+        "words": [
+          "task",
+          "impact",
+          "release",
+          "priorities"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Öncelik ölçütünü nasıl sorarsın?",
+          "sampleAnswerEn": "Which task has the biggest impact?",
+          "sampleAnswerTr": "Hangi görevin etkisi en büyük?"
+        },
+        {
+          "promptTr": "Toplantıyı nasıl somut karara bağlarsın?",
+          "sampleAnswerEn": "Can we agree on two priorities for today?",
+          "sampleAnswerTr": "Bugün için iki öncelikte uzlaşabilir miyiz?"
+        }
+      ],
+      "learningObjectiveTr": "Görevleri ölçütle karşılaştırıp önceliklendirebilir.",
+      "learningObjectiveEn": "Prioritise tasks using explicit criteria.",
+      "communicativeFunctionTr": "Kısıtlı bir toplantıda sıralama kararı almak.",
+      "communicativeFunctionEn": "Reach a clear agreement on what to do first."
+    },
+    {
+      "id": "spk4-login-trouble-b2",
+      "category": "techEngineering",
+      "level": "B2",
+      "title": "Troubleshooting a Login Problem",
+      "titleTr": "Giriş Sorununu Adım Adım Çözme",
+      "contextTr": "Bir kullanıcı hesabına girilemediğinde sorunu tarif etme ve teknik adımları paylaşma.",
+      "keyPhrases": [
+        {
+          "en": "I cannot log in to my account.",
+          "tr": "Hesabıma giriş yapamıyorum.",
+          "phonetic": "/aɪ ˈkænɒt lɒɡ ɪn tə maɪ əˈkaʊnt/",
+          "register": "technical",
+          "tipTr": "Sorunu kısa ve net bildirir."
+        },
+        {
+          "en": "Are you using the correct browser?",
+          "tr": "Doğru tarayıcıyı mı kullanıyorsunuz?",
+          "phonetic": "/ɑː juː ˈjuːzɪŋ ðə kəˈrekt ˈbraʊzə/",
+          "register": "technical",
+          "tipTr": "İlk kontrol sorusu."
+        },
+        {
+          "en": "Could you clear the cache and try again?",
+          "tr": "Önbelleği temizleyip tekrar deneyebilir misiniz?",
+          "phonetic": "/kʊd juː klɪə ðə kæʃ ænd traɪ əˈɡen/",
+          "register": "technical",
+          "tipTr": "Uygulanabilir bir çözüm adımı."
+        },
+        {
+          "en": "Let me know if the error appears again.",
+          "tr": "Hata tekrar görünirse bana bildirin.",
+          "phonetic": "/let miː nəʊ ɪf ðə ˈerə əˈpɪəz əˈɡen/",
+          "register": "formal",
+          "tipTr": "Takip için açık davet."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I cannot log in to my account. The page shows an error.",
+          "tr": "Hesabıma giriş yapamıyorum. Sayfa bir hata gösteriyor.",
+          "noteTr": "Sorunu ve ekrandaki durumu birlikte söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Are you using the correct browser? Could you clear the cache and try again?",
+          "tr": "Doğru tarayıcıyı mı kullanıyorsunuz? Önbelleği temizleyip tekrar deneyebilir misiniz?",
+          "noteTr": "Kontroller sırayla önerilir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I tried that, but the error is still there.",
+          "tr": "Bunu denedim, ama hata hâlâ orada.",
+          "noteTr": "Denendiğini ve sonucu net bildirin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Understood. Let me know if the error appears again after the reset.",
+          "tr": "Anlaşıldı. Sıfırlamadan sonra hata tekrar görünirse bana bildirin.",
+          "noteTr": "Son adım ve takip isteğiyle kapanın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "log in — giriş yapmak",
+        "ipa": "/lɒɡ ɪn/",
+        "tipTr": "Log ve in iki kelime; fiilde vurgu LOG, hesap adında vurgu ACCOUNT.",
+        "words": [
+          "account",
+          "browser",
+          "cache",
+          "error"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Giriş sorununu nasıl bildirirsin?",
+          "sampleAnswerEn": "I cannot log in to my account.",
+          "sampleAnswerTr": "Hesabıma giriş yapamıyorum."
+        },
+        {
+          "promptTr": "Bir çözüm adımı nasıl önerilir?",
+          "sampleAnswerEn": "Could you clear the cache and try again?",
+          "sampleAnswerTr": "Önbelleği temizleyip tekrar deneyebilir misiniz?"
+        }
+      ],
+      "learningObjectiveTr": "Bir giriş sorununu tarif edebilir ve temel adımları önerebilir.",
+      "learningObjectiveEn": "Describe a login issue and suggest basic troubleshooting steps.",
+      "communicativeFunctionTr": "Teknik destek konuşmasında sorunu ve denenen adımları aktarmak.",
+      "communicativeFunctionEn": "Exchange clear diagnostic steps in a support exchange."
     }
   ]
 }

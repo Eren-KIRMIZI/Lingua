@@ -1336,6 +1336,176 @@
       "learningObjectiveEn": "Use catenative verb patterns with meaning distinctions.",
       "communicativeFunctionTr": "Bir eylemin amacını veya kesilmesini net biçimde anlatmak.",
       "communicativeFunctionEn": "Distinguish purpose and interruption in verb chains."
+    },
+    {
+      "id": "gram4-modal-perfect-deduction-c1",
+      "category": "modals",
+      "level": "C1",
+      "title": "Modal Deduction About the Past",
+      "titleTr": "Geçmiş Hakkında Modal Çıkarım",
+      "summaryTr": "Geçmişte ne olduğunu kesinlik veya olasılık derecesine göre must/might/can’t have + past participle ile yorumlarız.",
+      "formula": "must/may/might/couldn’t + have + past participle",
+      "rulesTr": [
+        "Must have + participle shows near-certain inference from present evidence.",
+        "May, might and could have show a possible past explanation.",
+        "Can’t or couldn’t have shows that something was impossible.",
+        "Use the participle after have: have left, not have leave."
+      ],
+      "examples": [
+        {
+          "en": "The lights are on; someone must have forgotten them.",
+          "tr": "Işıklar yanıyor; biri onları açık unutmuş olmalı.",
+          "highlight": "must have forgotten",
+          "explanationTr": "Güçlü bir geçmiş çıkarımı must have ile verildi."
+        },
+        {
+          "en": "She might have missed the train.",
+          "tr": "Treni kaçırmış olabilir.",
+          "highlight": "might have missed",
+          "explanationTr": "Olası bir açıklama might have ile ifade edildi."
+        },
+        {
+          "en": "He can’t have finished it so quickly.",
+          "tr": "Bunu bu kadar hızlı bitirmiş olamaz.",
+          "highlight": "can’t have finished",
+          "explanationTr": "İmkânsızlık çıkarımı can’t have ile bildirilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He must have finish early.",
+          "right": "He must have finished early.",
+          "whyTr": "Have sonrası past participle gelir."
+        },
+        {
+          "wrong": "She might has missed the train.",
+          "right": "She might have missed the train.",
+          "whyTr": "Modal sonrası have yalın kalır."
+        },
+        {
+          "wrong": "The lights are on; someone must forgot them.",
+          "right": "The lights are on; someone must have forgotten them.",
+          "whyTr": "Geçmiş çıkarımda must have + participle gerekir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "evidence",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which form shows impossibility in the past?",
+          "options": [
+            "must have left",
+            "might have left",
+            "can’t have left",
+            "should have left"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Can’t have + participle geçmişte imkânsızlık bildirir."
+        },
+        {
+          "prompt": "Choose the correct deduction.",
+          "options": [
+            "She might has left.",
+            "She might have left.",
+            "She might have leave.",
+            "She might left."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Might sonrası have ve past participle kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Geçmiş olaylar için kesinlik ve olasılık çıkarımları yapabilir.",
+      "learningObjectiveEn": "Make certainty and possibility inferences about the past.",
+      "communicativeFunctionTr": "Bir bulgunun olası nedenini derecelendirerek yorumlamak.",
+      "communicativeFunctionEn": "Qualify explanations of past events with modal precision."
+    },
+    {
+      "id": "gram4-mixed-conditionals-c1",
+      "category": "conditionals",
+      "level": "C1",
+      "title": "Mixed Conditionals: Past Cause, Present Result",
+      "titleTr": "Karma Koşul Cümleleri: Geçmiş Neden, Şimdiki Sonuç",
+      "summaryTr": "Geçmişteki bir eylemin şimdiki sonucunu veya şimdiki bir durumun geçmişteki sonucunu karma koşullarla anlatırız.",
+      "formula": "If + past perfect, would + base (now) | If + past simple, would have + participle",
+      "rulesTr": [
+        "Past condition + present result: If I had accepted, I would be there now.",
+        "Present condition + past result: If I were more careful, I would not have lost it.",
+        "Would have + participle refers to an unreal past result.",
+        "Choose the result form by checking whether the sentence points to now or then."
+      ],
+      "examples": [
+        {
+          "en": "If she had taken the job, she would live in Berlin now.",
+          "tr": "İşi kabul etmiş olsaydı şimdi Berlin’de yaşardı.",
+          "highlight": "had taken, would live",
+          "explanationTr": "Geçmiş koşul, şimdiki sonuç."
+        },
+        {
+          "en": "If I knew the answer then, I would have told you.",
+          "tr": "O zaman cevabı bilseydim sana söylerdim.",
+          "highlight": "knew, would have told",
+          "explanationTr": "Şimdiki bir durum geçmiş sonuç doğuruyor."
+        },
+        {
+          "en": "If we had left earlier, we would not be stuck now.",
+          "tr": "Daha erken çıksaydık şimdi burada kalmazdık.",
+          "highlight": "had left, would not be",
+          "explanationTr": "Past perfect + would be now yapısı."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If she took the job, she would live in Berlin now.",
+          "right": "If she had taken the job, she would live in Berlin now.",
+          "whyTr": "Geçmiş koşul için past perfect gerekir."
+        },
+        {
+          "wrong": "If I knew the answer then, I would tell you.",
+          "right": "If I knew the answer then, I would have told you.",
+          "whyTr": "Geçmiş sonuç would have + participle ister."
+        },
+        {
+          "wrong": "If we had left earlier, we would not have been stuck now.",
+          "right": "If we had left earlier, we would not be stuck now.",
+          "whyTr": "Now ifadesi şimdiki sonuç için would be ister."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "time",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which clause gives a present result?",
+          "options": [
+            "I would have called.",
+            "I would be ready now.",
+            "I had called.",
+            "I was ready."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Would be ready now şimdiki sonucu gösterir."
+        },
+        {
+          "prompt": "Complete: “If he ___ the warning, he would not be here now.”",
+          "options": [
+            "heeds",
+            "heeded",
+            "had heeded",
+            "will heed"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Geçmiş koşul past perfect ile kurulur."
+        }
+      ],
+      "learningObjectiveTr": "Geçmiş neden ve şimdiki sonuç ilişkisini karma koşulla kurabilir.",
+      "learningObjectiveEn": "Connect past causes to present results with mixed conditionals.",
+      "communicativeFunctionTr": "Bir kararın bugünkü etkisini varsayımsal olarak değerlendirmek.",
+      "communicativeFunctionEn": "Explain how alternative past actions shape the present."
     }
   ]
 }

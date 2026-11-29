@@ -86819,10 +86819,3310 @@
         "phrase",
         "general"
       ]
+    },
+    {
+      "id": "en-r8-a1-001",
+      "word": "rain cloud",
+      "phonetic": "/reɪn klaʊd/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-rain-cloud",
+        "root": "rain cloud",
+        "role": "phrase",
+        "members": [
+          "rain cloud"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yağmur bulutu",
+          "en": "rain cloud — an English phrase in the general vocabulary; Turkish: yağmur bulutu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A grey rain cloud covered the sky.",
+          "tr": "Gri bir yağmur bulutu gökyüzünü kapladı.",
+          "register": "daily",
+          "highlight": "rain cloud"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"rain cloud\" when you talk about yagmur bulutu.",
+          "tr": "Bu derste \"rain cloud\" ifadesi \"yağmur bulutu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "rain cloud"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a dark rain cloud",
+        "under a rain cloud"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yağmur bulutu\" anlamında kullanılır; yaygın kalıp: \"a dark rain cloud\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-002",
+      "word": "rain drop",
+      "phonetic": "/reɪn drɔp/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-rain-drop",
+        "root": "rain drop",
+        "role": "phrase",
+        "members": [
+          "rain drop"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yağmur damlası",
+          "en": "rain drop — an English phrase in the general vocabulary; Turkish: yağmur damlası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A rain drop fell on my hand.",
+          "tr": "Bir yağmur damlası elime düştü.",
+          "register": "daily",
+          "highlight": "rain drop"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"rain drop\" when you talk about yagmur damlası.",
+          "tr": "Bu derste \"rain drop\" ifadesi \"yağmur damlası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "rain drop"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a single rain drop",
+        "under a rain drop"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yağmur damlası\" anlamında kullanılır; yaygın kalıp: \"a single rain drop\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-003",
+      "word": "windy day",
+      "phonetic": "/ˈwɪndi deɪ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-windy-day",
+        "root": "windy day",
+        "role": "phrase",
+        "members": [
+          "windy day"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "rüzgârlı gün",
+          "en": "windy day — an English phrase in the general vocabulary; Turkish: rüzgârlı gün.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "It was a windy day, so we wore hats.",
+          "tr": "Rüzgârlı bir gündü, bu yüzden şapka taktık.",
+          "register": "daily",
+          "highlight": "windy day"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"windy day\" when you talk about ruzgarlı gun.",
+          "tr": "Bu derste \"windy day\" ifadesi \"rüzgârlı gün\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "windy day"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a windy day in March",
+        "enjoy a windy day"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"rüzgârlı gün\" anlamında kullanılır; yaygın kalıp: \"a windy day in March\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-004",
+      "word": "sunny day",
+      "phonetic": "/ˈsəni deɪ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-sunny-day",
+        "root": "sunny day",
+        "role": "phrase",
+        "members": [
+          "sunny day"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güneşli gün",
+          "en": "sunny day — an English phrase in the general vocabulary; Turkish: güneşli gün.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We had a sunny day by the river.",
+          "tr": "Nehir kenarında güneşli bir gün geçirdik.",
+          "register": "daily",
+          "highlight": "sunny day"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sunny day\" when you talk about gunesli gun.",
+          "tr": "Bu derste \"sunny day\" ifadesi \"güneşli gün\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "sunny day"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a bright sunny day",
+        "spend a sunny day"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"güneşli gün\" anlamında kullanılır; yaygın kalıp: \"a bright sunny day\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-005",
+      "word": "snowy day",
+      "phonetic": "/snoʊi deɪ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-snowy-day",
+        "root": "snowy day",
+        "role": "phrase",
+        "members": [
+          "snowy day"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "karlı gün",
+          "en": "snowy day — an English phrase in the general vocabulary; Turkish: karlı gün.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The children stayed home on a snowy day.",
+          "tr": "Çocuklar karlı bir günde evde kaldı.",
+          "register": "daily",
+          "highlight": "snowy day"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"snowy day\" when you talk about karlı gun.",
+          "tr": "Bu derste \"snowy day\" ifadesi \"karlı gün\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "snowy day"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a cold snowy day",
+        "after a snowy day"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"karlı gün\" anlamında kullanılır; yaygın kalıp: \"a cold snowy day\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-006",
+      "word": "cloudy sky",
+      "phonetic": "/ˈklaʊdi skaɪ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-cloudy-sky",
+        "root": "cloudy sky",
+        "role": "phrase",
+        "members": [
+          "cloudy sky"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bulutlu gökyüzü",
+          "en": "cloudy sky — an English phrase in the general vocabulary; Turkish: bulutlu gökyüzü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The cloudy sky turned dark quickly.",
+          "tr": "Bulutlu gökyüzü hızla karardı.",
+          "register": "daily",
+          "highlight": "cloudy sky"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cloudy sky\" when you talk about bulutlu gokyuzu.",
+          "tr": "Bu derste \"cloudy sky\" ifadesi \"bulutlu gökyüzü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cloudy sky"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a cloudy sky in autumn",
+        "look at the cloudy sky"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bulutlu gökyüzü\" anlamında kullanılır; yaygın kalıp: \"a cloudy sky in autumn\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-007",
+      "word": "cold wind",
+      "phonetic": "/kəʊld wɪnd/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-cold-wind",
+        "root": "cold wind",
+        "role": "phrase",
+        "members": [
+          "cold wind"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "soğuk rüzgâr",
+          "en": "cold wind — an English phrase in the general vocabulary; Turkish: soğuk rüzgâr.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A cold wind came from the north.",
+          "tr": "Kuzeyden soğuk bir rüzgâr geldi.",
+          "register": "daily",
+          "highlight": "cold wind"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cold wind\" when you talk about soguk ruzgar.",
+          "tr": "Bu derste \"cold wind\" ifadesi \"soğuk rüzgâr\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cold wind"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a cold wind at night",
+        "feel the cold wind"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"soğuk rüzgâr\" anlamında kullanılır; yaygın kalıp: \"a cold wind at night\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-008",
+      "word": "warm sun",
+      "phonetic": "/wɔːm sʌn/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-warm-sun",
+        "root": "warm sun",
+        "role": "phrase",
+        "members": [
+          "warm sun"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sıcak güneş",
+          "en": "warm sun — an English phrase in the general vocabulary; Turkish: sıcak güneş.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We sat in the warm sun after lunch.",
+          "tr": "Öğle yemeğinden sonra sıcak güneşte oturduk.",
+          "register": "daily",
+          "highlight": "warm sun"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"warm sun\" when you talk about sıcak gunes.",
+          "tr": "Bu derste \"warm sun\" ifadesi \"sıcak güneş\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "warm sun"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "in the warm sun",
+        "enjoy the warm sun"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sıcak güneş\" anlamında kullanılır; yaygın kalıp: \"in the warm sun\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-009",
+      "word": "heavy rain",
+      "phonetic": "/ˈhev.i reɪn/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-heavy-rain",
+        "root": "heavy rain",
+        "role": "phrase",
+        "members": [
+          "heavy rain"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "şiddetli yağmur",
+          "en": "heavy rain — an English phrase in the general vocabulary; Turkish: şiddetli yağmur.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Heavy rain stopped the match.",
+          "tr": "Şiddetli yağmur maçı durdurdu.",
+          "register": "daily",
+          "highlight": "heavy rain"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"heavy rain\" when you talk about siddetli yagmur.",
+          "tr": "Bu derste \"heavy rain\" ifadesi \"şiddetli yağmur\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "heavy rain"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a period of heavy rain",
+        "during heavy rain"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"şiddetli yağmur\" anlamında kullanılır; yaygın kalıp: \"a period of heavy rain\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-010",
+      "word": "light snow",
+      "phonetic": "/laɪt snəʊ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-light-snow",
+        "root": "light snow",
+        "role": "phrase",
+        "members": [
+          "light snow"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hafif kar",
+          "en": "light snow — an English phrase in the general vocabulary; Turkish: hafif kar.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "There was light snow on the grass.",
+          "tr": "Çimenlerde hafif kar vardı.",
+          "register": "daily",
+          "highlight": "light snow"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"light snow\" when you talk about hafif kar.",
+          "tr": "Bu derste \"light snow\" ifadesi \"hafif kar\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "light snow"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a little light snow",
+        "fall as light snow"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hafif kar\" anlamında kullanılır; yaygın kalıp: \"a little light snow\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-011",
+      "word": "strong wind",
+      "phonetic": "/strɒŋ wɪnd/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-strong-wind",
+        "root": "strong wind",
+        "role": "phrase",
+        "members": [
+          "strong wind"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kuvvetli rüzgâr",
+          "en": "strong wind — an English phrase in the general vocabulary; Turkish: kuvvetli rüzgâr.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A strong wind blew the leaves away.",
+          "tr": "Kuvvetli bir rüzgâr yaprakları savurdu.",
+          "register": "daily",
+          "highlight": "strong wind"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"strong wind\" when you talk about kuvvetli ruzgar.",
+          "tr": "Bu derste \"strong wind\" ifadesi \"kuvvetli rüzgâr\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "strong wind"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a strong wind from the sea",
+        "in a strong wind"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kuvvetli rüzgâr\" anlamında kullanılır; yaygın kalıp: \"a strong wind from the sea\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-012",
+      "word": "wet ground",
+      "phonetic": "/wɛt graʊnd/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-wet-ground",
+        "root": "wet ground",
+        "role": "phrase",
+        "members": [
+          "wet ground"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ıslak zemin",
+          "en": "wet ground — an English phrase in the general vocabulary; Turkish: ıslak zemin.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The wet ground was slippery.",
+          "tr": "Islak zemin kaygandı.",
+          "register": "daily",
+          "highlight": "wet ground"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"wet ground\" when you talk about ıslak zemin.",
+          "tr": "Bu derste \"wet ground\" ifadesi \"ıslak zemin\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "wet ground"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "on the wet ground",
+        "a wet ground after rain"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ıslak zemin\" anlamında kullanılır; yaygın kalıp: \"on the wet ground\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-013",
+      "word": "dry weather",
+      "phonetic": "/draɪ ˈweð.ər/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-dry-weather",
+        "root": "dry weather",
+        "role": "phrase",
+        "members": [
+          "dry weather"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kuru hava",
+          "en": "dry weather — an English phrase in the general vocabulary; Turkish: kuru hava.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We need dry weather for the picnic.",
+          "tr": "Piknik için kuru havaya ihtiyacımız var.",
+          "register": "daily",
+          "highlight": "dry weather"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"dry weather\" when you talk about kuru hava.",
+          "tr": "Bu derste \"dry weather\" ifadesi \"kuru hava\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "dry weather"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a week of dry weather",
+        "in dry weather"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kuru hava\" anlamında kullanılır; yaygın kalıp: \"a week of dry weather\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-014",
+      "word": "cool breeze",
+      "phonetic": "/kuːl briːz/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-cool-breeze",
+        "root": "cool breeze",
+        "role": "phrase",
+        "members": [
+          "cool breeze"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "serin esinti",
+          "en": "cool breeze — an English phrase in the general vocabulary; Turkish: serin esinti.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A cool breeze came through the window.",
+          "tr": "Pencereden serin bir esinti geldi.",
+          "register": "daily",
+          "highlight": "cool breeze"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cool breeze\" when you talk about serin esinti.",
+          "tr": "Bu derste \"cool breeze\" ifadesi \"serin esinti\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cool breeze"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a cool breeze at dusk",
+        "feel a cool breeze"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"serin esinti\" anlamında kullanılır; yaygın kalıp: \"a cool breeze at dusk\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-015",
+      "word": "grey sky",
+      "phonetic": "/greɪ skaɪ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-grey-sky",
+        "root": "grey sky",
+        "role": "phrase",
+        "members": [
+          "grey sky"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "gri gökyüzü",
+          "en": "grey sky — an English phrase in the general vocabulary; Turkish: gri gökyüzü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The grey sky made the street look quiet.",
+          "tr": "Gri gökyüzü sokağı sessiz gösteriyordu.",
+          "register": "daily",
+          "highlight": "grey sky"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"grey sky\" when you talk about gri gokyuzu.",
+          "tr": "Bu derste \"grey sky\" ifadesi \"gri gökyüzü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "grey sky"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a grey sky above the town",
+        "under a grey sky"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"gri gökyüzü\" anlamında kullanılır; yaygın kalıp: \"a grey sky above the town\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-016",
+      "word": "bright sunshine",
+      "phonetic": "/braɪt ˈsənˌʃaɪn/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-bright-sunshine",
+        "root": "bright sunshine",
+        "role": "phrase",
+        "members": [
+          "bright sunshine"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "parlak güneş ışığı",
+          "en": "bright sunshine — an English phrase in the general vocabulary; Turkish: parlak güneş ışığı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Bright sunshine filled the room.",
+          "tr": "Parlak güneş ışığı odayı doldurdu.",
+          "register": "daily",
+          "highlight": "bright sunshine"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"bright sunshine\" when you talk about parlak gunes ısıgı.",
+          "tr": "Bu derste \"bright sunshine\" ifadesi \"parlak güneş ışığı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "bright sunshine"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "in bright sunshine",
+        "a morning of bright sunshine"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"parlak güneş ışığı\" anlamında kullanılır; yaygın kalıp: \"in bright sunshine\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-017",
+      "word": "storm cloud",
+      "phonetic": "/stɔːm klaʊd/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-storm-cloud",
+        "root": "storm cloud",
+        "role": "phrase",
+        "members": [
+          "storm cloud"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "fırtına bulutu",
+          "en": "storm cloud — an English phrase in the general vocabulary; Turkish: fırtına bulutu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A dark storm cloud moved closer.",
+          "tr": "Koyu bir fırtına bulutu yaklaştı.",
+          "register": "daily",
+          "highlight": "storm cloud"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"storm cloud\" when you talk about fırtına bulutu.",
+          "tr": "Bu derste \"storm cloud\" ifadesi \"fırtına bulutu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "storm cloud"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a low storm cloud",
+        "below a storm cloud"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"fırtına bulutu\" anlamında kullanılır; yaygın kalıp: \"a low storm cloud\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-018",
+      "word": "weather report",
+      "phonetic": "/ˈweð.ər rɪˈpɔrt/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-weather-report",
+        "root": "weather report",
+        "role": "phrase",
+        "members": [
+          "weather report"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hava durumu raporu",
+          "en": "weather report — an English phrase in the general vocabulary; Turkish: hava durumu raporu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The weather report says it will rain.",
+          "tr": "Hava durumu raporu yağmur yağacağını söylüyor.",
+          "register": "daily",
+          "highlight": "weather report"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"weather report\" when you talk about hava durumu raporu.",
+          "tr": "Bu derste \"weather report\" ifadesi \"hava durumu raporu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "weather report"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "read the weather report",
+        "a short weather report"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hava durumu raporu\" anlamında kullanılır; yaygın kalıp: \"read the weather report\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-019",
+      "word": "weather app",
+      "phonetic": "/ˈweð.ər æp/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-weather-app",
+        "root": "weather app",
+        "role": "phrase",
+        "members": [
+          "weather app"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hava durumu uygulaması",
+          "en": "weather app — an English phrase in the tech vocabulary; Turkish: hava durumu uygulaması.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My weather app shows the hours ahead.",
+          "tr": "Hava durumu uygulamam ilerleyen saatleri gösteriyor.",
+          "register": "technical",
+          "highlight": "weather app"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"weather app\" when you talk about hava durumu uygulaması.",
+          "tr": "Bu derste \"weather app\" ifadesi \"hava durumu uygulaması\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "weather app"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "open a weather app",
+        "a weather app on a phone"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hava durumu uygulaması\" anlamında kullanılır; yaygın kalıp: \"open a weather app\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-a1-020",
+      "word": "temperature drop",
+      "phonetic": "/ˈtɛmpərəʧər drɔp/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-temperature-drop",
+        "root": "temperature drop",
+        "role": "phrase",
+        "members": [
+          "temperature drop"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sıcaklık düşüşü",
+          "en": "temperature drop — an English phrase in the general vocabulary; Turkish: sıcaklık düşüşü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A temperature drop came after sunset.",
+          "tr": "Gün batımından sonra sıcaklık düşüşü oldu.",
+          "register": "daily",
+          "highlight": "temperature drop"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"temperature drop\" when you talk about sıcaklık dususu.",
+          "tr": "Bu derste \"temperature drop\" ifadesi \"sıcaklık düşüşü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "temperature drop"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a sudden temperature drop",
+        "after the temperature drop"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sıcaklık düşüşü\" anlamında kullanılır; yaygın kalıp: \"a sudden temperature drop\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-021",
+      "word": "clear sky",
+      "phonetic": "/klɪər skaɪ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-clear-sky",
+        "root": "clear sky",
+        "role": "phrase",
+        "members": [
+          "clear sky"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "açık gökyüzü",
+          "en": "clear sky — an English phrase in the general vocabulary; Turkish: açık gökyüzü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We saw the stars in a clear sky.",
+          "tr": "Açık gökyüzünde yıldızları gördük.",
+          "register": "daily",
+          "highlight": "clear sky"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"clear sky\" when you talk about acık gokyuzu.",
+          "tr": "Bu derste \"clear sky\" ifadesi \"açık gökyüzü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "clear sky"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a clear sky at night",
+        "under a clear sky"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"açık gökyüzü\" anlamında kullanılır; yaygın kalıp: \"a clear sky at night\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-022",
+      "word": "sun hat",
+      "phonetic": "/sʌn hæt/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-sun-hat",
+        "root": "sun hat",
+        "role": "phrase",
+        "members": [
+          "sun hat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güneş şapkası",
+          "en": "sun hat — an English phrase in the general vocabulary; Turkish: güneş şapkası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Put on a sun hat before the walk.",
+          "tr": "Yürüyüşten önce güneş şapkasını tak.",
+          "register": "daily",
+          "highlight": "sun hat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sun hat\" when you talk about gunes sapkası.",
+          "tr": "Bu derste \"sun hat\" ifadesi \"güneş şapkası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "sun hat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "wear a sun hat",
+        "a wide sun hat"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"güneş şapkası\" anlamında kullanılır; yaygın kalıp: \"wear a sun hat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-023",
+      "word": "warm jacket",
+      "phonetic": "/wɔːm ˈdʒæk.ɪt/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-warm-jacket",
+        "root": "warm jacket",
+        "role": "phrase",
+        "members": [
+          "warm jacket"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sıcak ceket",
+          "en": "warm jacket — an English phrase in the general vocabulary; Turkish: sıcak ceket.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "This warm jacket is perfect for autumn.",
+          "tr": "Bu sıcak ceket sonbahar için ideal.",
+          "register": "daily",
+          "highlight": "warm jacket"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"warm jacket\" when you talk about sıcak ceket.",
+          "tr": "Bu derste \"warm jacket\" ifadesi \"sıcak ceket\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "warm jacket"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a warm jacket for school",
+        "put on a warm jacket"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sıcak ceket\" anlamında kullanılır; yaygın kalıp: \"a warm jacket for school\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-024",
+      "word": "wool scarf",
+      "phonetic": "/wʊl skɑrf/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-wool-scarf",
+        "root": "wool scarf",
+        "role": "phrase",
+        "members": [
+          "wool scarf"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yün atkı",
+          "en": "wool scarf — an English phrase in the general vocabulary; Turkish: yün atkı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She wrapped a wool scarf around her neck.",
+          "tr": "Boynuna bir yün atkı sardı.",
+          "register": "daily",
+          "highlight": "wool scarf"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"wool scarf\" when you talk about yun atkı.",
+          "tr": "Bu derste \"wool scarf\" ifadesi \"yün atkı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "wool scarf"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a soft wool scarf",
+        "wear a wool scarf"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yün atkı\" anlamında kullanılır; yaygın kalıp: \"a soft wool scarf\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-025",
+      "word": "cotton shirt",
+      "phonetic": "/ˈkɔtən ʃɜːt/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-cotton-shirt",
+        "root": "cotton shirt",
+        "role": "phrase",
+        "members": [
+          "cotton shirt"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "pamuklu gömlek",
+          "en": "cotton shirt — an English phrase in the general vocabulary; Turkish: pamuklu gömlek.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A cotton shirt is comfortable in summer.",
+          "tr": "Pamuklu gömlek yazın rahattır.",
+          "register": "daily",
+          "highlight": "cotton shirt"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cotton shirt\" when you talk about pamuklu gomlek.",
+          "tr": "Bu derste \"cotton shirt\" ifadesi \"pamuklu gömlek\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cotton shirt"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a white cotton shirt",
+        "wash the cotton shirt"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"pamuklu gömlek\" anlamında kullanılır; yaygın kalıp: \"a white cotton shirt\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-026",
+      "word": "summer dress",
+      "phonetic": "/ˈsʌm.ər dres/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-summer-dress",
+        "root": "summer dress",
+        "role": "phrase",
+        "members": [
+          "summer dress"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yazlık elbise",
+          "en": "summer dress — an English phrase in the general vocabulary; Turkish: yazlık elbise.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She bought a light summer dress.",
+          "tr": "Hafif bir yazlık elbise aldı.",
+          "register": "daily",
+          "highlight": "summer dress"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"summer dress\" when you talk about yazlık elbise.",
+          "tr": "Bu derste \"summer dress\" ifadesi \"yazlık elbise\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "summer dress"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a flowered summer dress",
+        "wear a summer dress"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yazlık elbise\" anlamında kullanılır; yaygın kalıp: \"a flowered summer dress\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-027",
+      "word": "winter jacket",
+      "phonetic": "/ˈwɪn.tər ˈdʒæk.ɪt/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-winter-jacket",
+        "root": "winter jacket",
+        "role": "phrase",
+        "members": [
+          "winter jacket"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kışlık ceket",
+          "en": "winter jacket — an English phrase in the general vocabulary; Turkish: kışlık ceket.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My winter jacket keeps me warm.",
+          "tr": "Kışlık ceketim beni sıcak tutuyor.",
+          "register": "daily",
+          "highlight": "winter jacket"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"winter jacket\" when you talk about kıslık ceket.",
+          "tr": "Bu derste \"winter jacket\" ifadesi \"kışlık ceket\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "winter jacket"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a thick winter jacket",
+        "take your winter jacket"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kışlık ceket\" anlamında kullanılır; yaygın kalıp: \"a thick winter jacket\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-028",
+      "word": "long sleeves",
+      "phonetic": "/lɒŋ sliːvz/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-long-sleeves",
+        "root": "long sleeves",
+        "role": "phrase",
+        "members": [
+          "long sleeves"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "uzun kollar",
+          "en": "long sleeves — an English phrase in the general vocabulary; Turkish: uzun kollar.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "This shirt has long sleeves.",
+          "tr": "Bu gömleğin uzun kolları var.",
+          "register": "daily",
+          "highlight": "long sleeves"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"long sleeves\" when you talk about uzun kollar.",
+          "tr": "Bu derste \"long sleeves\" ifadesi \"uzun kollar\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "long sleeves"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "with long sleeves",
+        "long sleeves for cool days"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"uzun kollar\" anlamında kullanılır; yaygın kalıp: \"with long sleeves\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-029",
+      "word": "blue jeans",
+      "phonetic": "/bluː dʒiːnz/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-blue-jeans",
+        "root": "blue jeans",
+        "role": "phrase",
+        "members": [
+          "blue jeans"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "mavi kot pantolon",
+          "en": "blue jeans — an English phrase in the general vocabulary; Turkish: mavi kot pantolon.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He wore blue jeans and a white shirt.",
+          "tr": "Mavi kot pantolon ve beyaz gömlek giydi.",
+          "register": "daily",
+          "highlight": "blue jeans"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"blue jeans\" when you talk about mavi kot pantolon.",
+          "tr": "Bu derste \"blue jeans\" ifadesi \"mavi kot pantolon\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "blue jeans"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a pair of blue jeans",
+        "wash the blue jeans"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"mavi kot pantolon\" anlamında kullanılır; yaygın kalıp: \"a pair of blue jeans\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-030",
+      "word": "clean socks",
+      "phonetic": "/kliːn sɒks/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-clean-socks",
+        "root": "clean socks",
+        "role": "phrase",
+        "members": [
+          "clean socks"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "temiz çoraplar",
+          "en": "clean socks — an English phrase in the general vocabulary; Turkish: temiz çoraplar.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I packed clean socks for the trip.",
+          "tr": "Yolculuk için temiz çoraplar hazırladım.",
+          "register": "daily",
+          "highlight": "clean socks"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"clean socks\" when you talk about temiz coraplar.",
+          "tr": "Bu derste \"clean socks\" ifadesi \"temiz çoraplar\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "clean socks"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a pair of clean socks",
+        "change into clean socks"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"temiz çoraplar\" anlamında kullanılır; yaygın kalıp: \"a pair of clean socks\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-031",
+      "word": "new boots",
+      "phonetic": "/njuː buːts/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-new-boots",
+        "root": "new boots",
+        "role": "phrase",
+        "members": [
+          "new boots"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yeni botlar",
+          "en": "new boots — an English phrase in the general vocabulary; Turkish: yeni botlar.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Her new boots were too tight.",
+          "tr": "Yeni botları çok dardı.",
+          "register": "daily",
+          "highlight": "new boots"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"new boots\" when you talk about yeni botlar.",
+          "tr": "Bu derste \"new boots\" ifadesi \"yeni botlar\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "new boots"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a pair of new boots",
+        "break in new boots"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yeni botlar\" anlamında kullanılır; yaygın kalıp: \"a pair of new boots\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-032",
+      "word": "rain boots",
+      "phonetic": "/reɪn buːts/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-rain-boots",
+        "root": "rain boots",
+        "role": "phrase",
+        "members": [
+          "rain boots"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yağmur botları",
+          "en": "rain boots — an English phrase in the general vocabulary; Turkish: yağmur botları.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We need rain boots for the garden.",
+          "tr": "Bahçe için yağmur botlarına ihtiyacımız var.",
+          "register": "daily",
+          "highlight": "rain boots"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"rain boots\" when you talk about yagmur botları.",
+          "tr": "Bu derste \"rain boots\" ifadesi \"yağmur botları\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "rain boots"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "wear rain boots",
+        "a pair of rain boots"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yağmur botları\" anlamında kullanılır; yaygın kalıp: \"wear rain boots\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-033",
+      "word": "left hand",
+      "phonetic": "/lɛft hænd/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-left-hand",
+        "root": "left hand",
+        "role": "phrase",
+        "members": [
+          "left hand"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sol el",
+          "en": "left hand — an English phrase in the general vocabulary; Turkish: sol el.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She held the cup in her left hand.",
+          "tr": "Fincanı sol elinde tutuyordu.",
+          "register": "daily",
+          "highlight": "left hand"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"left hand\" when you talk about sol el.",
+          "tr": "Bu derste \"left hand\" ifadesi \"sol el\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "left hand"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "in your left hand",
+        "raise your left hand"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sol el\" anlamında kullanılır; yaygın kalıp: \"in your left hand\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-034",
+      "word": "right foot",
+      "phonetic": "/raɪt fʊt/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-right-foot",
+        "root": "right foot",
+        "role": "phrase",
+        "members": [
+          "right foot"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sağ ayak",
+          "en": "right foot — an English phrase in the general vocabulary; Turkish: sağ ayak.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He stepped forward with his right foot.",
+          "tr": "Sağ ayağıyla öne adım attı.",
+          "register": "daily",
+          "highlight": "right foot"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"right foot\" when you talk about sag ayak.",
+          "tr": "Bu derste \"right foot\" ifadesi \"sağ ayak\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "right foot"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "on your right foot",
+        "move the right foot"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sağ ayak\" anlamında kullanılır; yaygın kalıp: \"on your right foot\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-035",
+      "word": "finger tip",
+      "phonetic": "/ˈfɪŋgər tɪp/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-finger-tip",
+        "root": "finger tip",
+        "role": "phrase",
+        "members": [
+          "finger tip"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "parmak ucu",
+          "en": "finger tip — an English phrase in the general vocabulary; Turkish: parmak ucu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She touched the page with a finger tip.",
+          "tr": "Sayfaya parmak ucuyla dokundu.",
+          "register": "daily",
+          "highlight": "finger tip"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"finger tip\" when you talk about parmak ucu.",
+          "tr": "Bu derste \"finger tip\" ifadesi \"parmak ucu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "finger tip"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "at the finger tip",
+        "a finger tip on the glass"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"parmak ucu\" anlamında kullanılır; yaygın kalıp: \"at the finger tip\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-036",
+      "word": "knee cap",
+      "phonetic": "/niː kæp/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-knee-cap",
+        "root": "knee cap",
+        "role": "phrase",
+        "members": [
+          "knee cap"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "diz kapağı",
+          "en": "knee cap — an English phrase in the general vocabulary; Turkish: diz kapağı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He hurt his knee cap in the game.",
+          "tr": "Oyunda diz kapağını incitti.",
+          "register": "daily",
+          "highlight": "knee cap"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"knee cap\" when you talk about diz kapagı.",
+          "tr": "Bu derste \"knee cap\" ifadesi \"diz kapağı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "knee cap"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a sore knee cap",
+        "protect the knee cap"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"diz kapağı\" anlamında kullanılır; yaygın kalıp: \"a sore knee cap\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-037",
+      "word": "heart beat",
+      "phonetic": "/hɑːt biːt/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-heart-beat",
+        "root": "heart beat",
+        "role": "phrase",
+        "members": [
+          "heart beat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kalp atışı",
+          "en": "heart beat — an English phrase in the general vocabulary; Turkish: kalp atışı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The heart beat was fast after the race.",
+          "tr": "Yarıştan sonra kalp atışı hızlıydı.",
+          "register": "daily",
+          "highlight": "heart beat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"heart beat\" when you talk about kalp atısı.",
+          "tr": "Bu derste \"heart beat\" ifadesi \"kalp atışı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "heart beat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a steady heart beat",
+        "feel a heart beat"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kalp atışı\" anlamında kullanılır; yaygın kalıp: \"a steady heart beat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-038",
+      "word": "neck pain",
+      "phonetic": "/nɛk peɪn/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-neck-pain",
+        "root": "neck pain",
+        "role": "phrase",
+        "members": [
+          "neck pain"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "boyun ağrısı",
+          "en": "neck pain — an English phrase in the general vocabulary; Turkish: boyun ağrısı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I have neck pain after the long drive.",
+          "tr": "Uzun yolculuktan sonra boyun ağrım var.",
+          "register": "daily",
+          "highlight": "neck pain"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"neck pain\" when you talk about boyun agrısı.",
+          "tr": "Bu derste \"neck pain\" ifadesi \"boyun ağrısı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "neck pain"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a dull neck pain",
+        "ease neck pain"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"boyun ağrısı\" anlamında kullanılır; yaygın kalıp: \"a dull neck pain\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-039",
+      "word": "stomach ache",
+      "phonetic": "/ˈstʌm.ək eɪk/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-stomach-ache",
+        "root": "stomach ache",
+        "role": "phrase",
+        "members": [
+          "stomach ache"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "mide ağrısı",
+          "en": "stomach ache — an English phrase in the general vocabulary; Turkish: mide ağrısı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The child had a stomach ache at school.",
+          "tr": "Çocuğun okulda mide ağrısı vardı.",
+          "register": "daily",
+          "highlight": "stomach ache"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"stomach ache\" when you talk about mide agrısı.",
+          "tr": "Bu derste \"stomach ache\" ifadesi \"mide ağrısı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "stomach ache"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a mild stomach ache",
+        "complain of a stomach ache"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"mide ağrısı\" anlamında kullanılır; yaygın kalıp: \"a mild stomach ache\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-040",
+      "word": "face wash",
+      "phonetic": "/feɪs wɒʃ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-face-wash",
+        "root": "face wash",
+        "role": "phrase",
+        "members": [
+          "face wash"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yüz yıkama",
+          "en": "face wash — an English phrase in the general vocabulary; Turkish: yüz yıkama.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A quick face wash woke me up.",
+          "tr": "Kısa bir yüz yıkama beni uyandırdı.",
+          "register": "daily",
+          "highlight": "face wash"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"face wash\" when you talk about yuz yıkama.",
+          "tr": "Bu derste \"face wash\" ifadesi \"yüz yıkama\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "face wash"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a morning face wash",
+        "after a face wash"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yüz yıkama\" anlamında kullanılır; yaygın kalıp: \"a morning face wash\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-041",
+      "word": "hand wash",
+      "phonetic": "/hænd wɒʃ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-hand-wash",
+        "root": "hand wash",
+        "role": "phrase",
+        "members": [
+          "hand wash"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "el yıkama",
+          "en": "hand wash — an English phrase in the general vocabulary; Turkish: el yıkama.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Hand wash before meals is important.",
+          "tr": "Yemeklerden önce el yıkama önemlidir.",
+          "register": "daily",
+          "highlight": "hand wash"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"hand wash\" when you talk about el yıkama.",
+          "tr": "Bu derste \"hand wash\" ifadesi \"el yıkama\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "hand wash"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a quick hand wash",
+        "after hand wash"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"el yıkama\" anlamında kullanılır; yaygın kalıp: \"a quick hand wash\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-042",
+      "word": "school bag",
+      "phonetic": "/skuːl bæɡ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-school-bag",
+        "root": "school bag",
+        "role": "phrase",
+        "members": [
+          "school bag"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "okul çantası",
+          "en": "school bag — an English phrase in the general vocabulary; Turkish: okul çantası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My school bag is under the desk.",
+          "tr": "Okul çantam masanın altında.",
+          "register": "daily",
+          "highlight": "school bag"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"school bag\" when you talk about okul cantası.",
+          "tr": "Bu derste \"school bag\" ifadesi \"okul çantası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "school bag"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a heavy school bag",
+        "pack the school bag"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"okul çantası\" anlamında kullanılır; yaygın kalıp: \"a heavy school bag\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-043",
+      "word": "glue stick",
+      "phonetic": "/ɡluː stɪk/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-glue-stick",
+        "root": "glue stick",
+        "role": "phrase",
+        "members": [
+          "glue stick"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yapıştırıcı çubuğu",
+          "en": "glue stick — an English phrase in the general vocabulary; Turkish: yapıştırıcı çubuğu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Pass me the glue stick, please.",
+          "tr": "Lütfen yapıştırıcı çubuğunu uzat.",
+          "register": "daily",
+          "highlight": "glue stick"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"glue stick\" when you talk about yapıstırıcı cubugu.",
+          "tr": "Bu derste \"glue stick\" ifadesi \"yapıştırıcı çubuğu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "glue stick"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a small glue stick",
+        "use a glue stick"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yapıştırıcı çubuğu\" anlamında kullanılır; yaygın kalıp: \"a small glue stick\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-044",
+      "word": "paper clip",
+      "phonetic": "/ˈpeɪpər klɪp/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-paper-clip",
+        "root": "paper clip",
+        "role": "phrase",
+        "members": [
+          "paper clip"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kağıt klipsi",
+          "en": "paper clip — an English phrase in the general vocabulary; Turkish: kağıt klipsi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A paper clip holds the notes together.",
+          "tr": "Bir kağıt klipsi notları bir arada tutuyor.",
+          "register": "daily",
+          "highlight": "paper clip"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"paper clip\" when you talk about kagıt klipsi.",
+          "tr": "Bu derste \"paper clip\" ifadesi \"kağıt klipsi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "paper clip"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a metal paper clip",
+        "fasten with a paper clip"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kağıt klipsi\" anlamında kullanılır; yaygın kalıp: \"a metal paper clip\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-045",
+      "word": "wall map",
+      "phonetic": "/wɔːl mæp/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-wall-map",
+        "root": "wall map",
+        "role": "phrase",
+        "members": [
+          "wall map"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "duvar haritası",
+          "en": "wall map — an English phrase in the general vocabulary; Turkish: duvar haritası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The wall map shows every country.",
+          "tr": "Duvar haritası her ülkeyi gösteriyor.",
+          "register": "daily",
+          "highlight": "wall map"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"wall map\" when you talk about duvar haritası.",
+          "tr": "Bu derste \"wall map\" ifadesi \"duvar haritası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "wall map"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a large wall map",
+        "look at the wall map"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"duvar haritası\" anlamında kullanılır; yaygın kalıp: \"a large wall map\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-046",
+      "word": "word card",
+      "phonetic": "/wɜːd kɑrd/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-word-card",
+        "root": "word card",
+        "role": "phrase",
+        "members": [
+          "word card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kelime kartı",
+          "en": "word card — an English phrase in the academic vocabulary; Turkish: kelime kartı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Each word card has one picture.",
+          "tr": "Her kelime kartında bir resim var.",
+          "register": "academic",
+          "highlight": "word card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"word card\" when you talk about kelime kartı.",
+          "tr": "Bu derste \"word card\" ifadesi \"kelime kartı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "word card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a new word card",
+        "turn over a word card"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kelime kartı\" anlamında kullanılır; yaygın kalıp: \"a new word card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-a1-047",
+      "word": "name list",
+      "phonetic": "/neɪm lɪst/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-name-list",
+        "root": "name list",
+        "role": "phrase",
+        "members": [
+          "name list"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "isim listesi",
+          "en": "name list — an English phrase in the general vocabulary; Turkish: isim listesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The teacher checked the name list.",
+          "tr": "Öğretmen isim listesini kontrol etti.",
+          "register": "daily",
+          "highlight": "name list"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"name list\" when you talk about isim listesi.",
+          "tr": "Bu derste \"name list\" ifadesi \"isim listesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "name list"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a class name list",
+        "add a name to the name list"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"isim listesi\" anlamında kullanılır; yaygın kalıp: \"a class name list\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-048",
+      "word": "school bell",
+      "phonetic": "/skuːl bɛl/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-school-bell",
+        "root": "school bell",
+        "role": "phrase",
+        "members": [
+          "school bell"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "okul zili",
+          "en": "school bell — an English phrase in the general vocabulary; Turkish: okul zili.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The school bell rang at eight.",
+          "tr": "Okul zili sekizde çaldı.",
+          "register": "daily",
+          "highlight": "school bell"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"school bell\" when you talk about okul zili.",
+          "tr": "Bu derste \"school bell\" ifadesi \"okul zili\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "school bell"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "hear the school bell",
+        "after the school bell"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"okul zili\" anlamında kullanılır; yaygın kalıp: \"hear the school bell\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-a1-049",
+      "word": "reading corner",
+      "phonetic": "/ˈrɛdɪŋ ˈkɔː.nər/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-reading-corner",
+        "root": "reading corner",
+        "role": "phrase",
+        "members": [
+          "reading corner"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "okuma köşesi",
+          "en": "reading corner — an English phrase in the academic vocabulary; Turkish: okuma köşesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Our classroom has a reading corner.",
+          "tr": "Sınıfımızda bir okuma köşesi var.",
+          "register": "academic",
+          "highlight": "reading corner"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"reading corner\" when you talk about okuma kosesi.",
+          "tr": "Bu derste \"reading corner\" ifadesi \"okuma köşesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "reading corner"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a quiet reading corner",
+        "sit in the reading corner"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"okuma köşesi\" anlamında kullanılır; yaygın kalıp: \"a quiet reading corner\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-a1-050",
+      "word": "lunch tray",
+      "phonetic": "/lʌntʃ treɪ/",
+      "level": "A1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top2k",
+      "wordFamily": {
+        "id": "fam-r8-lunch-tray",
+        "root": "lunch tray",
+        "role": "phrase",
+        "members": [
+          "lunch tray"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "öğle yemeği tepsisi",
+          "en": "lunch tray — an English phrase in the general vocabulary; Turkish: öğle yemeği tepsisi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She carried her lunch tray to the table.",
+          "tr": "Öğle yemeği tepsisini masaya taşıdı.",
+          "register": "daily",
+          "highlight": "lunch tray"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"lunch tray\" when you talk about ogle yemegi tepsisi.",
+          "tr": "Bu derste \"lunch tray\" ifadesi \"öğle yemeği tepsisi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "lunch tray"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a plastic lunch tray",
+        "pick up the lunch tray"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"öğle yemeği tepsisi\" anlamında kullanılır; yaygın kalıp: \"a plastic lunch tray\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "a1",
+        "phrase",
+        "general"
+      ]
     }
   ],
   "meta": {
-    "totalCount": 1197,
-    "generatedAt": "2026-11-29T20:57:48.799Z"
+    "totalCount": 1247,
+    "generatedAt": "2026-11-29T21:21:27.463Z"
   }
 }

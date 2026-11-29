@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:06:26.315Z",
+  "generatedAt": "2026-11-29T21:30:30.571Z",
   "method": {
     "key": "lowercase(trim(headword)) + normalized POS",
     "posAliases": {
@@ -47,64 +47,96 @@
     "source": "docs/CURRICULUM_ATTRIBUTION.md",
     "qaReferenceScope": "dahili QA referansı (uygulamaya paketlenmez)",
     "lines": [
-      "- Ham veri: A1 1.197 · A2 1.738 · B1 2.971 · B2 3.389 · C1 2.000 · C2 17.778",
-      "- **Müfredat yolu:** A1 1.197 · A2 1.738 · B1 2.971 · B2 3.389 · C1 5.300 · C2 7.500",
-      "- Toplam müfredat yolu: **22.095** kelime; C2/C1 = **1,415**",
-      "- 23 koleksiyon (6'sı müfredat yolu), **97 grammar dersi**, **69 speaking modülü**, **65 hata kaydı**, **27 okuma metni**",
-      "- 166 grammar/speaking dersinde 4'er hedef alan dolu (**664/664**); diğer modüller de onaylı hedeflerinde",
-      "- Yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla 25 + 12 + 12 yeni grammar dersi, 15 + 12 + 12 yeni speaking modülü, 15 yeni okuma metni, 7 yeni hata kaydı ve A1–C1 için iki turda 500 iki kelimeli özgün phrase üretildi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)"
+      "- Ham veri: A1 1.247 · A2 1.788 · B1 3.021 · B2 3.439 · C1 2.050 · C2 17.778",
+      "- **Müfredat yolu:** A1 1.247 · A2 1.788 · B1 3.021 · B2 3.439 · C1 5.350 · C2 7.500",
+      "- Toplam müfredat yolu: **22.345** kelime; C2/C1 = **1,402**",
+      "- 23 koleksiyon (6'sı müfredat yolu), **109 grammar dersi**, **81 speaking modülü**, **65 hata kaydı**, **27 okuma metni**, **12 writing görevi**, **12 listening öğesi**; Topic Map bu modüllerin mevcut konularını seviye bazında toplayan bir toplu görünümdür, yeni veri seti değildir",
+      "- 214 kayıtta 4'er hedef alan dolu (**856/856**, 0 eksik); diğer modüller de onaylı hedeflerinde",
+      "- Yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla 25 + 12 + 12 + 12 yeni grammar dersi, 15 + 12 + 12 + 12 yeni speaking modülü, 15 yeni okuma metni, 7 yeni hata kaydı, 12 writing görevi, 12 listening öğesi ve A1–C1 için üç turda 750 iki kelimeli özgün phrase üretildi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)"
     ],
     "qaReferenceNote": "Level comparison uses an internal QA reference only; it is not shipped with the app and carries no attribution duty."
   },
   "coverage": {
     "grammarLessonsByLevel": {
-      "A1": 14,
-      "A2": 16,
-      "B1": 18,
-      "B2": 19,
-      "C1": 16,
-      "C2": 14
+      "A1": 16,
+      "A2": 18,
+      "B1": 20,
+      "B2": 21,
+      "C1": 18,
+      "C2": 16
     },
     "speakingLessonsByLevel": {
-      "A1": 10,
-      "A2": 12,
-      "B1": 13,
-      "B2": 13,
-      "C1": 11,
-      "C2": 10
+      "A1": 12,
+      "A2": 14,
+      "B1": 15,
+      "B2": 15,
+      "C1": 13,
+      "C2": 12
+    },
+    "writingTasksByLevel": {
+      "A1": 2,
+      "A2": 2,
+      "B1": 2,
+      "B2": 2,
+      "C1": 2,
+      "C2": 2
+    },
+    "listeningItemsByLevel": {
+      "A1": 2,
+      "A2": 2,
+      "B1": 2,
+      "B2": 2,
+      "C1": 2,
+      "C2": 2
     },
     "grammarStatuses": {
-      "(yok)": 97
+      "(yok)": 109
     },
     "speakingStatuses": {
-      "(yok)": 69
+      "(yok)": 81
     }
   },
   "counts": {
     "currentVocabByLevel": {
-      "A1": 1197,
-      "A2": 1738,
-      "B1": 2971,
-      "B2": 3389,
-      "C1": 2000,
+      "A1": 1247,
+      "A2": 1788,
+      "B1": 3021,
+      "B2": 3439,
+      "C1": 2050,
       "C2": 17778
     },
-    "currentVocabTotal": 29073,
+    "currentVocabTotal": 29323,
     "grammarLessonsByLevel": {
-      "A1": 14,
-      "A2": 16,
-      "B1": 18,
-      "B2": 19,
-      "C1": 16,
-      "C2": 14
+      "A1": 16,
+      "A2": 18,
+      "B1": 20,
+      "B2": 21,
+      "C1": 18,
+      "C2": 16
     },
     "speakingLessonsByLevel": {
-      "A1": 10,
-      "A2": 12,
-      "B1": 13,
-      "B2": 13,
-      "C1": 11,
-      "C2": 10
+      "A1": 12,
+      "A2": 14,
+      "B1": 15,
+      "B2": 15,
+      "C1": 13,
+      "C2": 12
+    },
+    "writingTasksByLevel": {
+      "A1": 2,
+      "A2": 2,
+      "B1": 2,
+      "B2": 2,
+      "C1": 2,
+      "C2": 2
+    },
+    "listeningItemsByLevel": {
+      "A1": 2,
+      "A2": 2,
+      "B1": 2,
+      "B2": 2,
+      "C1": 2,
+      "C2": 2
     },
     "backboneByLevel": {
       "A1": 1164,
@@ -125,8 +157,8 @@
       "backboneRows": 9824
     },
     "currentVocabNotInBackbone": {
-      "entries": 19405,
-      "uniqueHeadwordPosPairs": 19405
+      "entries": 19655,
+      "uniqueHeadwordPosPairs": 19655
     },
     "backboneNotInCurrent": {
       "rows": 109,
@@ -2334,6 +2366,456 @@
         ]
       },
       {
+        "headword": "rain cloud",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "rain drop",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "windy day",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "sunny day",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "snowy day",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "cloudy sky",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "cold wind",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "warm sun",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "heavy rain",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "light snow",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "strong wind",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "wet ground",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "dry weather",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "cool breeze",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "grey sky",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "bright sunshine",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "storm cloud",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "weather report",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "weather app",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "temperature drop",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "clear sky",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "sun hat",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "warm jacket",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "wool scarf",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "cotton shirt",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "summer dress",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "winter jacket",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "long sleeves",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "blue jeans",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "clean socks",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "new boots",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "rain boots",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "left hand",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "right foot",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "finger tip",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "knee cap",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "heart beat",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "neck pain",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "stomach ache",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "face wash",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "hand wash",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "school bag",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "glue stick",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "paper clip",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "wall map",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "word card",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "name list",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "school bell",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "reading corner",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "lunch tray",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
         "headword": "get along with",
         "pos": "phrasal",
         "level": "A2",
@@ -4225,456 +4707,6 @@
       },
       {
         "headword": "team leader",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "team player",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "project manager",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "product manager",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "sales manager",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "customer service",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "help desk",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "tech support",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "user manual",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "user guide",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "instruction manual",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "repair shop",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "gas station",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "car wash",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "laundry service",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "dry cleaner",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "hair salon",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "barber shop",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "beauty salon",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "nail salon",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "spa treatment",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "massage therapy",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "physical therapy",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "speech therapy",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "language therapy",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "learning disability",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "part time",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "full time",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "shift work",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "night shift",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "morning shift",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "office hour",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "opening hour",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "closing time",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "appointment book",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "booking form",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "membership card",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "library card",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "photo card",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "cash desk",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "bank card",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "cash machine",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "platform ticket",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "window seat",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "aisle seat",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "front seat",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "back seat",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "seat number",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "gate number",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "flight number",
-        "pos": "phrase",
-        "level": "A2",
-        "entries": 1,
-        "levels": [
-          "A2"
-        ]
-      },
-      {
-        "headword": "luggage tag",
         "pos": "phrase",
         "level": "A2",
         "entries": 1,

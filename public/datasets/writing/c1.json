@@ -1,0 +1,83 @@
+{
+  "level": "C1",
+  "tasks": [
+    {
+      "id": "write-c1-01",
+      "level": "C1",
+      "category": "academic",
+      "title": "Summarising a research article",
+      "titleTr": "Bir araştırma makalesini özetlemek",
+      "topic": "summary",
+      "promptTr": "Kısa bir araştırma makalesini 110 kelime civarında özetle. Ana iddiayı, yöntemi, bulguyu ve sınırı açıkça ayır.",
+      "structureTr": [
+        "Makalenin ana sorusunu yaz.",
+        "Kullanılan yöntemi bir cümleyle anlat.",
+        "En önemli bulguyu ver.",
+        "Araştırmanın sınırını veya uyarısını ekle."
+      ],
+      "targetWords": 110,
+      "modelAnswerEn": "The article asks whether short daily writing practice improves accuracy in a second language. Researchers followed two groups of adult learners for eight weeks. One group wrote a short text every day, while the other group only read model texts. Both groups improved, but the writing group made fewer repeated grammar errors and reported greater confidence. The authors conclude that regular production helps learners notice gaps in their own knowledge. The study is useful because it separates the effect of writing from simple exposure. However, it involved a small sample and depended on learners recording their practice honestly, so the findings should be treated as promising rather than final. Overall, the article supports frequent, low-stakes writing as a practical classroom habit.",
+      "modelAnswerTr": "Makale, kısa günlük yazma çalışmasının ikinci bir dilde doğruluğu artırıp artırmadığını soruyor. Araştırmacılar iki grup yetişkin öğrenciyi sekiz hafta boyunca izledi. Bir grup her gün kısa bir metin yazdı, diğer grup yalnızca örnek metinler okudu. İki grup da gelişti, ancak yazan grup daha az tekrarlanan dilbilgisi hatası yaptı ve daha fazla güven bildirdi. Yazarlar, düzenli üretimin öğrencilerin kendi bilgilerindeki boşlukları fark etmesine yardımcı olduğu sonucuna varıyor. Çalışma, yazmanın etkisini basit maruziyetten ayırdığı için faydalı. Ancak küçük bir örneklem kullanıyor ve öğrencilerin çalışmalarını dürüstçe kaydetmesine bağlı; bu nedenle bulgular kesin değil, umut verici olarak değerlendirilmeli. Genel olarak makale, sık ve düşük riskli yazmayı sınıfta uygulanabilir bir alışkanlık olarak destekliyor.",
+      "checklistTr": [
+        "Ana soru ayrı bir cümlede mi?",
+        "Yöntem ve bulgu birbirinden ayrıldı mı?",
+        "Bir sınır veya uyarı yazdım mı?",
+        "Özet kendi yorumumdan arındı mı?"
+      ],
+      "focusWords": [
+        "research",
+        "method",
+        "evidence",
+        "conclusion",
+        "accuracy"
+      ],
+      "focusGrammar": [
+        "gram-discourse-c1",
+        "gram-stance-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, akademik bir makaleyi iddia, yöntem, bulgu ve sınır olacak şekilde özetleyebilir.",
+      "learningObjectiveEn": "Learners can summarise an academic article by separating claim, method, finding and limitation.",
+      "communicativeFunctionTr": "Bir araştırmayı tarafsız ve düzenli biçimde aktarmak.",
+      "communicativeFunctionEn": "Conveying research impartially in a clear structure."
+    },
+    {
+      "id": "write-c1-02",
+      "level": "C1",
+      "category": "workplace",
+      "title": "A position paper on flexible work",
+      "titleTr": "Esnek çalışma hakkında tutum belgesi",
+      "topic": "position paper",
+      "promptTr": "İş yerinde esnek çalışma hakkında kısa bir tutum belgesi yaz. Konumu, gerekçeleri, olası riskleri ve bir öneri sun.",
+      "structureTr": [
+        "Kurumun konumunu ilk paragrafta belirt.",
+        "İki gerekçe ve bir risk sırala.",
+        "Riski azaltacak bir öneri getir.",
+        "Net bir sonuç cümlesiyle bitir."
+      ],
+      "targetWords": 110,
+      "modelAnswerEn": "Our team supports a limited flexible-work policy, provided that it remains fair and measurable. The main reason is practical: people produce better work when they can protect a quiet period for concentration. A second reason is retention, because experienced staff often leave when rigid hours ignore caring responsibilities. The risk is uneven visibility; if some colleagues are always online and others are not, promotions may depend on presence rather than results. We therefore propose two fixed collaboration days each week, shared availability windows and written goals for every project. Managers would review outcomes every quarter, not daily activity. This position does not reject the office; it gives the office a clearer purpose. Adopted carefully, flexibility becomes a structure for trust, not an excuse for isolation.",
+      "modelAnswerTr": "Ekibimiz, adil ve ölçülebilir kaldığı sürece sınırlı bir esnek çalışma politikasını destekliyor. Ana gerekçe pratik: insanlar odaklanmak için sessiz bir dönemi koruyabildiklerinde daha iyi iş çıkarıyor. İkinci gerekçe ise çalışanları elde tutmak, çünkü katı saatler bakım sorumluluklarını göz ardı ettiğinde deneyimli personel sık sık ayrılıyor. Risk, görünürlüğün eşitsiz olması; bazı meslektaşlar her zaman çevrimiçiyken diğerleri değilse terfiler sonuç yerine hazır bulunmaya bağlı olabilir. Bu nedenle haftada iki sabit işbirliği günü, ortak müsaitlik saatleri ve her proje için yazılı hedefler öneriyoruz. Yöneticiler günlük hareketi değil, üç aylık sonuçları değerlendirmeli. Bu tutum ofisi reddetmiyor; ofise daha net bir amaç veriyor. Dikkatli uygulandığında esneklik, yalnızlaşma mazereti değil güven yapısı haline gelir.",
+      "checklistTr": [
+        "Konum açıkça belirtildi mi?",
+        "İki gerekçe ve bir risk var mı?",
+        "Öneri riskle eşleşiyor mu?",
+        "Sonuç abartılı bir iddia içermiyor mu?"
+      ],
+      "focusWords": [
+        "policy",
+        "staff",
+        "project",
+        "result",
+        "change"
+      ],
+      "focusGrammar": [
+        "gram-concession-c1",
+        "gram-nominal-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir iş politikasını gerekçe, risk ve öneriyle tutarlı biçimde savunabilir.",
+      "learningObjectiveEn": "Learners can defend a workplace policy with reasons, a risk and a concrete proposal.",
+      "communicativeFunctionTr": "Kurumsal bir konumu gerekçelendirmek ve riski yönetmek.",
+      "communicativeFunctionEn": "Justifying an organisational position and managing its risk."
+    }
+  ]
+}

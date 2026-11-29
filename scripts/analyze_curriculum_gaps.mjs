@@ -114,6 +114,8 @@ function listItems(lines, items, limit, formatter) {
 const vocabShards = [];
 const grammarShards = [];
 const speakingShards = [];
+const writingShards = [];
+const listeningShards = [];
 let backboneRaw;
 let missingRaw;
 let attributionText;
@@ -124,6 +126,8 @@ try {
     vocabShards.push({ level, data: readRequiredJson(`public/datasets/vocab/${key}.json`) });
     grammarShards.push({ level, data: readRequiredJson(`public/datasets/grammar/${key}.json`) });
     speakingShards.push({ level, data: readRequiredJson(`public/datasets/speaking/${key}.json`) });
+    writingShards.push({ level, data: readRequiredJson(`public/datasets/writing/${key}.json`) });
+    listeningShards.push({ level, data: readRequiredJson(`public/datasets/listening/${key}.json`) });
   }
   backboneRaw = readRequiredJson('data/reference/cefr-backbone-v1.json');
   missingRaw = readRequiredJson('data/reference/missing-by-level.json');
@@ -187,6 +191,8 @@ for (const shard of vocabShards) {
 
 const grammarLessonsByLevel = emptyLevelCounts();
 const speakingLessonsByLevel = emptyLevelCounts();
+const writingTasksByLevel = emptyLevelCounts();
+const listeningItemsByLevel = emptyLevelCounts();
 const grammarStatuses = {};
 const speakingStatuses = {};
 
@@ -205,6 +211,12 @@ for (const shard of speakingShards) {
     const status = String(lesson?.status ?? '(yok)');
     speakingStatuses[status] = (speakingStatuses[status] ?? 0) + 1;
   }
+}
+for (const shard of writingShards) {
+  writingTasksByLevel[shard.level] += Array.isArray(shard.data?.tasks) ? shard.data.tasks.length : 0;
+}
+for (const shard of listeningShards) {
+  listeningItemsByLevel[shard.level] += Array.isArray(shard.data?.items) ? shard.data.items.length : 0;
 }
 
 // ── Omurga: geçerli kayıtlar, yinelenen çiftler, bozuk POS ──────────────────
@@ -440,6 +452,8 @@ const counts = {
   currentVocabTotal,
   grammarLessonsByLevel,
   speakingLessonsByLevel,
+  writingTasksByLevel,
+  listeningItemsByLevel,
   backboneByLevel,
   backboneBySource,
   backboneTotal,
@@ -508,12 +522,12 @@ line();
 
 line('## 2. Mevcut kapsam');
 line();
-line('| Seviye | Vocab kelime | Grammar ders | Speaking ders | Omurga satır | Eksik listesi (referans) | Referanstan hâlâ eksik |');
-line('|---|---:|---:|---:|---:|---:|---:|');
+line('| Seviye | Vocab kelime | Grammar ders | Speaking ders | Writing görev | Listening metin | Omurga satır | Eksik listesi (referans) | Referanstan hâlâ eksik |');
+line('|---|---:|---:|---:|---:|---:|---:|---:|---:|');
 for (const level of LEVELS) {
-  line(`| ${level} | ${currentVocabByLevel[level]} | ${grammarLessonsByLevel[level]} | ${speakingLessonsByLevel[level]} | ${backboneByLevel[level]} | ${missingByLevelCounts[level]} | ${stillMissingByLevel[level]} |`);
+  line(`| ${level} | ${currentVocabByLevel[level]} | ${grammarLessonsByLevel[level]} | ${speakingLessonsByLevel[level]} | ${writingTasksByLevel[level]} | ${listeningItemsByLevel[level]} | ${backboneByLevel[level]} | ${missingByLevelCounts[level]} | ${stillMissingByLevel[level]} |`);
 }
-line(`| **Toplam** | **${currentVocabTotal}** | **${Object.values(grammarLessonsByLevel).reduce((a, b) => a + b, 0)}** | **${Object.values(speakingLessonsByLevel).reduce((a, b) => a + b, 0)}** | **${backboneTotal}** | **${missingReferenceTotal}** | **${stillMissingTotal}** |`);
+line(`| **Toplam** | **${currentVocabTotal}** | **${Object.values(grammarLessonsByLevel).reduce((a, b) => a + b, 0)}** | **${Object.values(speakingLessonsByLevel).reduce((a, b) => a + b, 0)}** | **${Object.values(writingTasksByLevel).reduce((a, b) => a + b, 0)}** | **${Object.values(listeningItemsByLevel).reduce((a, b) => a + b, 0)}** | **${backboneTotal}** | **${missingReferenceTotal}** | **${stillMissingTotal}** |`);
 line();
 line(`Grammar \`status\` dağılımı: ${JSON.stringify(grammarStatuses)}; speaking \`status\` dağılımı: ${JSON.stringify(speakingStatuses)}.`);
 line('Kaynak pakette tüm dersler `status: \"todo\"` iskeleti olarak gelir; yukarıdaki sayımlar `public/datasets` içinde yayınlanmış dersleri esas alır.');
@@ -655,6 +669,8 @@ const payload = {
   coverage: {
     grammarLessonsByLevel,
     speakingLessonsByLevel,
+    writingTasksByLevel,
+    listeningItemsByLevel,
     grammarStatuses,
     speakingStatuses,
   },

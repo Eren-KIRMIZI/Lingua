@@ -1,0 +1,95 @@
+{
+  "level": "A1",
+  "items": [
+    {
+      "id": "listen-a1-01",
+      "level": "A1",
+      "category": "daily",
+      "title": "A busy morning",
+      "titleTr": "Yoğun bir sabah",
+      "topic": "morning routine",
+      "transcript": "Good morning! I am Ella. I get up at six thirty every day. First I wash my face and brush my teeth. Then I drink a glass of water and eat bread with cheese. My brother is still in bed, so I wake him at seven. We take the bus to school together. Today I have my English book and my football shoes in my bag. I am a little tired, but I am happy.",
+      "transcriptTr": "Günaydın! Ben Ella. Her gün saat altı buçukta kalkıyorum. Önce yüzümü yıkayıp dişlerimi fırçalıyorum. Sonra bir bardak su içiyor, ekmek ve peynir yiyorum. Kardeşim hâlâ yatakta, bu yüzden onu saat yedide uyandırıyorum. Okula birlikte otobüsle gidiyoruz. Bugün çantamda İngilizce kitabım ve futbol ayakkabılarım var. Biraz yorgunum ama mutluyum.",
+      "focusWords": [
+        "morning",
+        "water",
+        "bread",
+        "bus",
+        "bag"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ella kardeşini saat kaçta uyandırır?",
+          "optionsTr": [
+            "Saat altı buçukta.",
+            "Saat yedide.",
+            "Saat sekizde."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"I wake him at seven\" ifadesi saati açıkça verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ella’nın çantasında ne var?",
+          "optionsTr": [
+            "İngilizce kitabı ve futbol ayakkabıları.",
+            "Sadece bir bardak su.",
+            "Bir kamera ve anahtarlar."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"my English book and my football shoes in my bag\" cümlesi cevabı verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir sabah rutininde zaman ve eşya bilgilerini dinleyip ayırt edebilir.",
+      "learningObjectiveEn": "Learners can listen to a short morning routine and identify times and objects.",
+      "communicativeFunctionTr": "Günlük bir rutini sırasıyla anlamak.",
+      "communicativeFunctionEn": "Following a simple daily routine in sequence."
+    },
+    {
+      "id": "listen-a1-02",
+      "level": "A1",
+      "category": "service",
+      "title": "At the café",
+      "titleTr": "Kafede",
+      "topic": "café order",
+      "transcript": "Hello. Can I help you? Yes, please. I would like a cup of tea and a piece of bread with cheese. Sorry, we have no cheese today. We have apple cake. Okay, I will take the cake and a small coffee. Is that all? Yes, thank you. That is four euros. Here you are. Your table is near the window. Enjoy your food! Thank you. I will sit there and read my book.",
+      "transcriptTr": "Merhaba. Size yardımcı olabilir miyim? Evet, lütfen. Bir fincan çay ve peynirli ekmek istiyorum. Kusura bakmayın, bugün peynirimiz yok. Elma kekimiz var. Tamam, kek ve küçük bir kahve alacağım. Başka bir şey var mı? Hayır, teşekkür ederim. Dört euro. Buyurun. Masanız pencerenin yakınında. Afiyet olsun! Teşekkür ederim. Orada oturup kitabımı okuyacağım.",
+      "focusWords": [
+        "tea",
+        "bread",
+        "cake",
+        "coffee",
+        "book"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Konuşan kişi neden elma keki sipariş ediyor?",
+          "optionsTr": [
+            "Peynir kalmadığı için.",
+            "Çay çok sıcak olduğu için.",
+            "Pazar günü olduğu için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"we have no cheese today\" cümlesinden sonra kek seçiliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Masa nerede?",
+          "optionsTr": [
+            "Kapının yanında.",
+            "Pencerenin yakınında.",
+            "Mutfağın içinde."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"Your table is near the window\" ifadesi yeri belirtir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir kafede geçen kısa sipariş konuşmasından seçim ve yer bilgisini çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract a choice and a location from a short café order dialogue.",
+      "communicativeFunctionTr": "Basit bir sipariş vermek ve yer bilgisini anlamak.",
+      "communicativeFunctionEn": "Placing a simple order and understanding where to sit."
+    }
+  ]
+}

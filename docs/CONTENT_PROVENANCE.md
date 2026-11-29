@@ -8,7 +8,7 @@ Lingua'nın dağıtılan kelime verisinde **üçüncü taraf kaynak metni yoktur
   tarafından özgün olarak yazılmıştır. Hiçbir sözlük, korpus, PDF veya listeden
   metin kopyalanmamıştır.
 - **Manifest:** `data/provenance/vocab-v23.json` içinde tek kural vardır
-  (`lingua-original-v24`); tüm 29.073 kayıt `internal` olarak sınıflanır.
+  (`lingua-original-v24`); tüm 29.323 kayıt `internal` olarak sınıflanır.
 
 Bu nedenle dağıtımda `attributed` veya `unverified` içerik bulunmaz; atıf,
 share-alike veya yayın izni yükümlülüğü doğmaz.
@@ -43,5 +43,6 @@ kökeni yalnızca yukarıdaki manifest ve bu belgeyle belirlenir.
 - `data/reference/cefr-backbone-v1.json` yalnızca geliştirme zamanında
   müfredat boşluğu analizi için kullanılan bir QA referansıdır; uygulamaya
   paketlenmez ve dağıtılan veri setinin parçası değildir.
-- Grammar, Speaking, Reading ve Mistakes içerikleri zaten Lingua tarafından
-  yazılmıştır; manifest'te `internal` olarak kayıtlıdır.
+- Grammar, Speaking, Reading, Mistakes, Writing ve Listening içerikleri Lingua
+  tarafından yazılmıştır; manifest'te `internal` olarak kayıtlıdır. Listening
+  sesi cihaz TTS ile üretilir; dağıtımda ses dosyası yoktur.

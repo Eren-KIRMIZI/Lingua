@@ -1315,6 +1315,176 @@
       "learningObjectiveEn": "Describe movement and routes with prepositions of motion.",
       "communicativeFunctionTr": "Bir yere nasıl gidildiğini edatlarla anlatmak.",
       "communicativeFunctionEn": "Give clear route descriptions using movement prepositions."
+    },
+    {
+      "id": "gram4-simple-past-a2",
+      "category": "tenses",
+      "level": "A2",
+      "title": "Simple Past: Regular and Irregular Verbs",
+      "titleTr": "Simple Past: Düzenli ve Düzensiz Fiiller",
+      "summaryTr": "Geçmişte tamamlanan eylemler simple past ile anlatılır; düzenli fiiller -ed, düzensiz fiiller özel biçim alır.",
+      "formula": "subject + verb-ed / irregular form | did not + base | Did + subject + base?",
+      "rulesTr": [
+        "Regular verbs add -ed: worked, started, visited.",
+        "Irregular verbs have their own past forms: go → went, see → saw, have → had.",
+        "Negatives use did not + base verb: I did not go.",
+        "Questions use Did + subject + base verb: Did you see it?"
+      ],
+      "examples": [
+        {
+          "en": "We visited the museum yesterday.",
+          "tr": "Dün müzeyi ziyaret ettik.",
+          "highlight": "visited the museum",
+          "explanationTr": "Düzenli fiil -ed aldı."
+        },
+        {
+          "en": "She went home early last night.",
+          "tr": "Dün akşam erken eve gitti.",
+          "highlight": "went home",
+          "explanationTr": "Go fiilinin geçmiş biçimi went’tir."
+        },
+        {
+          "en": "Did you finish the report?",
+          "tr": "Raporu bitirdin mi?",
+          "highlight": "Did you finish",
+          "explanationTr": "Did sonrası ana fiil yalın kalır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He go to school yesterday.",
+          "right": "He went to school yesterday.",
+          "whyTr": "Geçmiş zaman için go → went gerekir."
+        },
+        {
+          "wrong": "I did not went there.",
+          "right": "I did not go there.",
+          "whyTr": "Did not sonrası yalın fiil kullanılır."
+        },
+        {
+          "wrong": "Did you watched the film?",
+          "right": "Did you watch the film?",
+          "whyTr": "Did sorusunda ana fiil yalın olur."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "question"
+      ],
+      "quiz": [
+        {
+          "prompt": "What is the past form of “go”?",
+          "options": [
+            "goed",
+            "went",
+            "gone",
+            "going"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Go fiilinin simple past biçimi went’tir."
+        },
+        {
+          "prompt": "Choose the correct negative.",
+          "options": [
+            "I did not went.",
+            "I did not go.",
+            "I did not going.",
+            "I not go."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Did not sonrası yalın fiil gelir."
+        }
+      ],
+      "learningObjectiveTr": "Geçmişteki tamamlanmış eylemleri simple past ile anlatabilir.",
+      "learningObjectiveEn": "Describe completed past actions with the simple past.",
+      "communicativeFunctionTr": "Dün veya geçen hafta olanları sıralamak.",
+      "communicativeFunctionEn": "Narrate finished events with clear time references."
+    },
+    {
+      "id": "gram4-place-prepositions-a2",
+      "category": "prepositions",
+      "level": "A2",
+      "title": "Prepositions of Place: in, on, under, next to",
+      "titleTr": "Yer Edatları: in, on, under, next to",
+      "summaryTr": "Bir şeyin nerede olduğunu in, on, under ve next to ile net biçimde söyleyebiliriz.",
+      "formula": "in + enclosed space | on + surface | under + below | next to + beside",
+      "rulesTr": [
+        "In is used for an enclosed space: in the room, in a box.",
+        "On is used for a surface: on the table, on the wall.",
+        "Under means below something: under the chair.",
+        "Next to means beside: next to the door."
+      ],
+      "examples": [
+        {
+          "en": "The keys are on the table.",
+          "tr": "Anahtarlar masanın üstünde.",
+          "highlight": "on the table",
+          "explanationTr": "On bir yüzey üzerindeki konumu bildirir."
+        },
+        {
+          "en": "My bag is under the desk.",
+          "tr": "Çantam masanın altında.",
+          "highlight": "under the desk",
+          "explanationTr": "Under altında anlamına gelir."
+        },
+        {
+          "en": "She sits next to the window.",
+          "tr": "Pencerenin yanında oturuyor.",
+          "highlight": "next to the window",
+          "explanationTr": "Next to yanında anlamına gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The book is in the table.",
+          "right": "The book is on the table.",
+          "whyTr": "Masa yüzeyi için on kullanılır."
+        },
+        {
+          "wrong": "The cat is under of the bed.",
+          "right": "The cat is under the bed.",
+          "whyTr": "Under sonrasında of gelmez."
+        },
+        {
+          "wrong": "He stands next the door.",
+          "right": "He stands next to the door.",
+          "whyTr": "Doğru öbek next to’dur."
+        }
+      ],
+      "wordConnections": [
+        "home",
+        "table",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which preposition means “below”?",
+          "options": [
+            "on",
+            "under",
+            "next to",
+            "in"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Under altında anlamına gelir."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The lamp is on the desk.",
+            "The lamp is in the desk.",
+            "The lamp is next desk.",
+            "The lamp is under to the desk."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Bir yüzey üzerindeki nesne için on kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Nesnelerin konumunu yer edatlarıyla doğru tarif edebilir.",
+      "learningObjectiveEn": "Describe locations with common prepositions of place.",
+      "communicativeFunctionTr": "Bir odadaki eşyaların yerini tarif etmek.",
+      "communicativeFunctionEn": "Give simple location descriptions in everyday settings."
     }
   ]
 }

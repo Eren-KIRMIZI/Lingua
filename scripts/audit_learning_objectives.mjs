@@ -2,9 +2,9 @@
 /**
  * Lingua — öğrenme hedefi / iletişim işlevi açığı raporu (Sprint 1.3).
  *
- * Grammar ve Speaking veri setlerini SALT OKUNUR inceler; ders sayısı yerine
- * hedef + işlev bazında eksikleri raporlar. Mevcut ders içeriğine yazmaz,
- * alan eklemez, seviye etiketlerini değiştirmez.
+ * Grammar, Speaking, Writing ve Listening veri setlerini SALT OKUNUR inceler;
+ * kayıt sayısı yerine hedef + işlev bazında eksikleri raporlar. Mevcut içeriğe
+ * yazmaz, alan eklemez, seviye etiketlerini değiştirmez.
  *
  * Usage: node scripts/audit_learning_objectives.mjs
  */
@@ -19,6 +19,8 @@ const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const MODULES = [
   { id: 'grammar', dir: 'grammar', key: 'lessons', label: 'Grammar' },
   { id: 'speaking', dir: 'speaking', key: 'lessons', label: 'Speaking' },
+  { id: 'writing', dir: 'writing', key: 'tasks', label: 'Writing' },
+  { id: 'listening', dir: 'listening', key: 'items', label: 'Listening' },
 ];
 const FIELDS = [
   { key: 'learningObjectiveTr', label: 'Öğrenme hedefi (TR)' },
@@ -104,7 +106,7 @@ const line = (text = '') => lines.push(text);
 line('# Lingua — Öğrenme hedefi / iletişim işlevi açığı');
 line();
 line(`> Oluşturulma: ${new Date().toISOString()}`);
-line('> Kaynak veriye **yazılmaz**. Grammar/Speaking dersleri korunur; bu rapor yazarlık kuyruğudur.');
+line('> Kaynak veriye **yazılmaz**. Grammar/Speaking/Writing/Listening kayıtları korunur; bu rapor yazarlık kuyruğudur.');
 line('> Üretim: `node scripts/audit_learning_objectives.mjs` → `data/learning-objectives-report.md` + `data/learning-objectives-report.json`');
 line();
 line('## 1. Özet');
@@ -152,6 +154,8 @@ line();
 line('- Bu rapor bir eksiklik raporudur; mevcut içerik silinmez veya otomatik doldurulmaz.');
 line('- Grammar veri setine dokunulmaz. Alanlar ileride elle yazıldığında rapor yenilenir ve sayılar düşer.');
 line('- Speaking zaten TTS + gölgeleme + manuel tamamlama akışına sahiptir; otomatik telaffuz puanı iddiası yoktur.');
+line('- Writing öz kontrol listesi ve model cevap sunar; otomatik yazma puanı verilmez.');
+line('- Listening metni cihaz TTS ile seslendirilir; otomatik telaffuz puanı hesaplanmaz.');
 
 const payload = {
   schemaVersion: 1,

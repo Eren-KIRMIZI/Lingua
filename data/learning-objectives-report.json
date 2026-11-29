@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:06:26.382Z",
+  "generatedAt": "2026-11-29T21:30:30.733Z",
   "method": {
     "readOnly": true,
     "fields": [
@@ -12,30 +12,30 @@
     "note": "No dataset entry or level label is modified. Groups are keyed by level + category, not lesson count alone."
   },
   "totals": {
-    "lessons": 166,
+    "lessons": 214,
     "lessonsWithMissingFields": 0,
-    "fieldChecks": 664,
+    "fieldChecks": 856,
     "missingFieldChecks": 0
   },
   "modules": [
     {
       "id": "grammar",
-      "totalLessons": 97,
+      "totalLessons": 109,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 97,
+          "present": 109,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 97,
+          "present": 109,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 97,
+          "present": 109,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 97,
+          "present": 109,
           "missing": 0
         }
       },
@@ -65,7 +65,7 @@
         {
           "level": "A1",
           "category": "nounsArticles",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -87,7 +87,7 @@
         {
           "level": "A1",
           "category": "pronounsDeterminers",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -175,7 +175,7 @@
         {
           "level": "A2",
           "category": "prepositions",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -208,7 +208,7 @@
         {
           "level": "A2",
           "category": "tenses",
-          "lessons": 5,
+          "lessons": 6,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -241,7 +241,7 @@
         {
           "level": "B1",
           "category": "conditionals",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -318,7 +318,7 @@
         {
           "level": "B1",
           "category": "tenses",
-          "lessons": 5,
+          "lessons": 6,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -362,7 +362,7 @@
         {
           "level": "B2",
           "category": "conditionals",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -384,7 +384,7 @@
         {
           "level": "B2",
           "category": "passiveCausative",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -472,7 +472,7 @@
         {
           "level": "C1",
           "category": "conditionals",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -483,7 +483,7 @@
         {
           "level": "C1",
           "category": "modals",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -527,7 +527,7 @@
         {
           "level": "C2",
           "category": "complexStructures",
-          "lessons": 9,
+          "lessons": 10,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -549,7 +549,7 @@
         {
           "level": "C2",
           "category": "passiveCausative",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -573,22 +573,22 @@
     },
     {
       "id": "speaking",
-      "totalLessons": 69,
+      "totalLessons": 81,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 69,
+          "present": 81,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 69,
+          "present": 81,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 69,
+          "present": 81,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 69,
+          "present": 81,
           "missing": 0
         }
       },
@@ -596,7 +596,7 @@
         {
           "level": "A1",
           "category": "dailySituations",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -607,7 +607,7 @@
         {
           "level": "A1",
           "category": "introductions",
-          "lessons": 5,
+          "lessons": 6,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -629,7 +629,7 @@
         {
           "level": "A2",
           "category": "dailySituations",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -662,7 +662,7 @@
         {
           "level": "A2",
           "category": "travelHousing",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -706,7 +706,7 @@
         {
           "level": "B1",
           "category": "healthOfficial",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -718,6 +718,17 @@
           "level": "B1",
           "category": "interactionStrategies",
           "lessons": 3,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "introductions",
+          "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -794,7 +805,7 @@
         {
           "level": "B2",
           "category": "meetingsDebate",
-          "lessons": 4,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -805,7 +816,7 @@
         {
           "level": "B2",
           "category": "techEngineering",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -827,7 +838,7 @@
         {
           "level": "C1",
           "category": "fluencyPronunciation",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -849,7 +860,7 @@
         {
           "level": "C1",
           "category": "mediation",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -903,8 +914,19 @@
         },
         {
           "level": "C2",
+          "category": "interactionStrategies",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
           "category": "mediation",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -926,6 +948,320 @@
         {
           "level": "C2",
           "category": "workInterviews",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        }
+      ],
+      "missingLessonIds": []
+    },
+    {
+      "id": "writing",
+      "totalLessons": 12,
+      "fieldCounts": {
+        "learningObjectiveTr": {
+          "present": 12,
+          "missing": 0
+        },
+        "learningObjectiveEn": {
+          "present": 12,
+          "missing": 0
+        },
+        "communicativeFunctionTr": {
+          "present": 12,
+          "missing": 0
+        },
+        "communicativeFunctionEn": {
+          "present": 12,
+          "missing": 0
+        }
+      },
+      "groups": [
+        {
+          "level": "A1",
+          "category": "everyday",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A1",
+          "category": "personal",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "digital",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "everyday",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "workplace",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "workplace",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "workplace",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "creative",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        }
+      ],
+      "missingLessonIds": []
+    },
+    {
+      "id": "listening",
+      "totalLessons": 12,
+      "fieldCounts": {
+        "learningObjectiveTr": {
+          "present": 12,
+          "missing": 0
+        },
+        "learningObjectiveEn": {
+          "present": 12,
+          "missing": 0
+        },
+        "communicativeFunctionTr": {
+          "present": 12,
+          "missing": 0
+        },
+        "communicativeFunctionEn": {
+          "present": 12,
+          "missing": 0
+        }
+      },
+      "groups": [
+        {
+          "level": "A1",
+          "category": "daily",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A1",
+          "category": "service",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "service",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "travel",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "workplace",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "workplace",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "media",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "academic",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "media",
           "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,

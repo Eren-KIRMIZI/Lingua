@@ -252096,10 +252096,3310 @@
         "phrase",
         "work"
       ]
+    },
+    {
+      "id": "en-r8-b2-001",
+      "word": "project brief",
+      "phonetic": "/ˈprɑʤɛkt briːf/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-project-brief",
+        "root": "project brief",
+        "role": "phrase",
+        "members": [
+          "project brief"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "proje özeti",
+          "en": "project brief — an English phrase in the work vocabulary; Turkish: proje özeti.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The project brief lists three goals.",
+          "tr": "Proje özeti üç hedefi listeler.",
+          "register": "formal",
+          "highlight": "project brief"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"project brief\" when you talk about proje ozeti.",
+          "tr": "Bu derste \"project brief\" ifadesi \"proje özeti\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "project brief"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a clear project brief",
+        "write a project brief"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"proje özeti\" anlamında kullanılır; yaygın kalıp: \"a clear project brief\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-002",
+      "word": "project update",
+      "phonetic": "/ˈprɑʤɛkt ˈʌp.deɪt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-project-update",
+        "root": "project update",
+        "role": "phrase",
+        "members": [
+          "project update"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "proje güncellemesi",
+          "en": "project update — an English phrase in the work vocabulary; Turkish: proje güncellemesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She sent a project update on Monday.",
+          "tr": "Pazartesi bir proje güncellemesi gönderdi.",
+          "register": "formal",
+          "highlight": "project update"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"project update\" when you talk about proje guncellemesi.",
+          "tr": "Bu derste \"project update\" ifadesi \"proje güncellemesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "project update"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a weekly project update",
+        "share a project update"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"proje güncellemesi\" anlamında kullanılır; yaygın kalıp: \"a weekly project update\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-003",
+      "word": "project milestone",
+      "phonetic": "/ˈprɑʤɛkt ˈmaɪl.stəʊn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-project-milestone",
+        "root": "project milestone",
+        "role": "phrase",
+        "members": [
+          "project milestone"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "proje dönüm noktası",
+          "en": "project milestone — an English phrase in the work vocabulary; Turkish: proje dönüm noktası.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The first project milestone is in May.",
+          "tr": "İlk proje dönüm noktası mayısta.",
+          "register": "formal",
+          "highlight": "project milestone"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"project milestone\" when you talk about proje donum noktası.",
+          "tr": "Bu derste \"project milestone\" ifadesi \"proje dönüm noktası\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "project milestone"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "reach a project milestone",
+        "a key project milestone"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"proje dönüm noktası\" anlamında kullanılır; yaygın kalıp: \"reach a project milestone\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-004",
+      "word": "task list",
+      "phonetic": "/tæsk lɪst/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-task-list",
+        "root": "task list",
+        "role": "phrase",
+        "members": [
+          "task list"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "görev listesi",
+          "en": "task list — an English phrase in the work vocabulary; Turkish: görev listesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The task list is longer than expected.",
+          "tr": "Görev listesi beklenenden uzun.",
+          "register": "formal",
+          "highlight": "task list"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"task list\" when you talk about gorev listesi.",
+          "tr": "Bu derste \"task list\" ifadesi \"görev listesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "task list"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a detailed task list",
+        "work through a task list"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"görev listesi\" anlamında kullanılır; yaygın kalıp: \"a detailed task list\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-005",
+      "word": "task force",
+      "phonetic": "/tæsk fɔːs/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-task-force",
+        "root": "task force",
+        "role": "phrase",
+        "members": [
+          "task force"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "görev gücü",
+          "en": "task force — an English phrase in the work vocabulary; Turkish: görev gücü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A task force reviewed the complaint.",
+          "tr": "Bir görev gücü şikâyeti inceledi.",
+          "register": "formal",
+          "highlight": "task force"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"task force\" when you talk about gorev gucu.",
+          "tr": "Bu derste \"task force\" ifadesi \"görev gücü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "task force"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a small task force",
+        "set up a task force"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"görev gücü\" anlamında kullanılır; yaygın kalıp: \"a small task force\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-006",
+      "word": "work plan",
+      "phonetic": "/wɜːk plæn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-work-plan",
+        "root": "work plan",
+        "role": "phrase",
+        "members": [
+          "work plan"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çalışma planı",
+          "en": "work plan — an English phrase in the work vocabulary; Turkish: çalışma planı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The work plan covers six months.",
+          "tr": "Çalışma planı altı ayı kapsıyor.",
+          "register": "formal",
+          "highlight": "work plan"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"work plan\" when you talk about calısma planı.",
+          "tr": "Bu derste \"work plan\" ifadesi \"çalışma planı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "work plan"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a detailed work plan",
+        "follow a work plan"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"çalışma planı\" anlamında kullanılır; yaygın kalıp: \"a detailed work plan\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-007",
+      "word": "team schedule",
+      "phonetic": "/tiːm ˈʃed.juːl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-team-schedule",
+        "root": "team schedule",
+        "role": "phrase",
+        "members": [
+          "team schedule"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ekip programı",
+          "en": "team schedule — an English phrase in the work vocabulary; Turkish: ekip programı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The team schedule changed this week.",
+          "tr": "Ekip programı bu hafta değişti.",
+          "register": "formal",
+          "highlight": "team schedule"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"team schedule\" when you talk about ekip programı.",
+          "tr": "Bu derste \"team schedule\" ifadesi \"ekip programı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "team schedule"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a shared team schedule",
+        "check the team schedule"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ekip programı\" anlamında kullanılır; yaygın kalıp: \"a shared team schedule\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-008",
+      "word": "team role",
+      "phonetic": "/tiːm rəʊl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-team-role",
+        "root": "team role",
+        "role": "phrase",
+        "members": [
+          "team role"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ekip rolü",
+          "en": "team role — an English phrase in the work vocabulary; Turkish: ekip rolü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Each team role has a clear purpose.",
+          "tr": "Her ekip rolünün açık bir amacı var.",
+          "register": "formal",
+          "highlight": "team role"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"team role\" when you talk about ekip rolu.",
+          "tr": "Bu derste \"team role\" ifadesi \"ekip rolü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "team role"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a defined team role",
+        "assign a team role"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ekip rolü\" anlamında kullanılır; yaygın kalıp: \"a defined team role\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-009",
+      "word": "status update",
+      "phonetic": "/ˈstætəs ˈʌp.deɪt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-status-update",
+        "root": "status update",
+        "role": "phrase",
+        "members": [
+          "status update"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "durum güncellemesi",
+          "en": "status update — an English phrase in the work vocabulary; Turkish: durum güncellemesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He gave a short status update.",
+          "tr": "Kısa bir durum güncellemesi verdi.",
+          "register": "formal",
+          "highlight": "status update"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"status update\" when you talk about durum guncellemesi.",
+          "tr": "Bu derste \"status update\" ifadesi \"durum güncellemesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "status update"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a brief status update",
+        "provide a status update"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"durum güncellemesi\" anlamında kullanılır; yaygın kalıp: \"a brief status update\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-010",
+      "word": "progress report",
+      "phonetic": "/ˈprəʊ.ɡres rɪˈpɔrt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-progress-report",
+        "root": "progress report",
+        "role": "phrase",
+        "members": [
+          "progress report"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ilerleme raporu",
+          "en": "progress report — an English phrase in the work vocabulary; Turkish: ilerleme raporu.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The progress report shows steady work.",
+          "tr": "İlerleme raporu düzenli çalışmayı gösteriyor.",
+          "register": "formal",
+          "highlight": "progress report"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"progress report\" when you talk about ilerleme raporu.",
+          "tr": "Bu derste \"progress report\" ifadesi \"ilerleme raporu\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "progress report"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a monthly progress report",
+        "submit a progress report"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ilerleme raporu\" anlamında kullanılır; yaygın kalıp: \"a monthly progress report\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-011",
+      "word": "resource request",
+      "phonetic": "/rɪˈzɔːs rɪkˈwɛst/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-resource-request",
+        "root": "resource request",
+        "role": "phrase",
+        "members": [
+          "resource request"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kaynak talebi",
+          "en": "resource request — an English phrase in the work vocabulary; Turkish: kaynak talebi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The resource request needs approval.",
+          "tr": "Kaynak talebinin onayı gerekiyor.",
+          "register": "formal",
+          "highlight": "resource request"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"resource request\" when you talk about kaynak talebi.",
+          "tr": "Bu derste \"resource request\" ifadesi \"kaynak talebi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "resource request"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a formal resource request",
+        "file a resource request"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kaynak talebi\" anlamında kullanılır; yaygın kalıp: \"a formal resource request\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-012",
+      "word": "budget request",
+      "phonetic": "/ˈbʌdʒ.ɪt rɪkˈwɛst/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-budget-request",
+        "root": "budget request",
+        "role": "phrase",
+        "members": [
+          "budget request"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bütçe talebi",
+          "en": "budget request — an English phrase in the work vocabulary; Turkish: bütçe talebi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Her budget request was too high.",
+          "tr": "Bütçe talebi çok yüksekti.",
+          "register": "formal",
+          "highlight": "budget request"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"budget request\" when you talk about butce talebi.",
+          "tr": "Bu derste \"budget request\" ifadesi \"bütçe talebi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "budget request"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a revised budget request",
+        "approve a budget request"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bütçe talebi\" anlamında kullanılır; yaygın kalıp: \"a revised budget request\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-013",
+      "word": "budget forecast",
+      "phonetic": "/ˈbʌdʒ.ɪt ˈfɔː.kɑːst/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-budget-forecast",
+        "root": "budget forecast",
+        "role": "phrase",
+        "members": [
+          "budget forecast"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bütçe tahmini",
+          "en": "budget forecast — an English phrase in the work vocabulary; Turkish: bütçe tahmini.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The budget forecast assumed higher sales.",
+          "tr": "Bütçe tahmini daha yüksek satışlar varsayıyordu.",
+          "register": "formal",
+          "highlight": "budget forecast"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"budget forecast\" when you talk about butce tahmini.",
+          "tr": "Bu derste \"budget forecast\" ifadesi \"bütçe tahmini\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "budget forecast"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a cautious budget forecast",
+        "update a budget forecast"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bütçe tahmini\" anlamında kullanılır; yaygın kalıp: \"a cautious budget forecast\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-014",
+      "word": "delivery date",
+      "phonetic": "/dɪˈlɪv.ər.i deɪt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-delivery-date",
+        "root": "delivery date",
+        "role": "phrase",
+        "members": [
+          "delivery date"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "teslim tarihi",
+          "en": "delivery date — an English phrase in the work vocabulary; Turkish: teslim tarihi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The delivery date moved to June.",
+          "tr": "Teslim tarihi hazirana kaydı.",
+          "register": "formal",
+          "highlight": "delivery date"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"delivery date\" when you talk about teslim tarihi.",
+          "tr": "Bu derste \"delivery date\" ifadesi \"teslim tarihi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "delivery date"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "an agreed delivery date",
+        "confirm the delivery date"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"teslim tarihi\" anlamında kullanılır; yaygın kalıp: \"an agreed delivery date\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-015",
+      "word": "launch date",
+      "phonetic": "/lɔːntʃ deɪt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-launch-date",
+        "root": "launch date",
+        "role": "phrase",
+        "members": [
+          "launch date"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "lansman tarihi",
+          "en": "launch date — an English phrase in the work vocabulary; Turkish: lansman tarihi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The launch date is still secret.",
+          "tr": "Lansman tarihi hâlâ gizli.",
+          "register": "formal",
+          "highlight": "launch date"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"launch date\" when you talk about lansman tarihi.",
+          "tr": "Bu derste \"launch date\" ifadesi \"lansman tarihi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "launch date"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a planned launch date",
+        "set a launch date"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"lansman tarihi\" anlamında kullanılır; yaygın kalıp: \"a planned launch date\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-016",
+      "word": "kickoff meeting",
+      "phonetic": "/ˈkɪˌkɔf ˈmiː.tɪŋ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-kickoff-meeting",
+        "root": "kickoff meeting",
+        "role": "phrase",
+        "members": [
+          "kickoff meeting"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "başlangıç toplantısı",
+          "en": "kickoff meeting — an English phrase in the work vocabulary; Turkish: başlangıç toplantısı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The kickoff meeting lasted an hour.",
+          "tr": "Başlangıç toplantısı bir saat sürdü.",
+          "register": "formal",
+          "highlight": "kickoff meeting"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"kickoff meeting\" when you talk about baslangıc toplantısı.",
+          "tr": "Bu derste \"kickoff meeting\" ifadesi \"başlangıç toplantısı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "kickoff meeting"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a short kickoff meeting",
+        "attend a kickoff meeting"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"başlangıç toplantısı\" anlamında kullanılır; yaygın kalıp: \"a short kickoff meeting\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-017",
+      "word": "client meeting",
+      "phonetic": "/ˈklaɪ.ənt ˈmiː.tɪŋ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-client-meeting",
+        "root": "client meeting",
+        "role": "phrase",
+        "members": [
+          "client meeting"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "müşteri toplantısı",
+          "en": "client meeting — an English phrase in the work vocabulary; Turkish: müşteri toplantısı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We prepared for the client meeting.",
+          "tr": "Müşteri toplantısına hazırlandık.",
+          "register": "formal",
+          "highlight": "client meeting"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"client meeting\" when you talk about musteri toplantısı.",
+          "tr": "Bu derste \"client meeting\" ifadesi \"müşteri toplantısı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "client meeting"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a weekly client meeting",
+        "reschedule a client meeting"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"müşteri toplantısı\" anlamında kullanılır; yaygın kalıp: \"a weekly client meeting\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-018",
+      "word": "client brief",
+      "phonetic": "/ˈklaɪ.ənt briːf/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-client-brief",
+        "root": "client brief",
+        "role": "phrase",
+        "members": [
+          "client brief"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "müşteri özeti",
+          "en": "client brief — an English phrase in the work vocabulary; Turkish: müşteri özeti.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The client brief was very specific.",
+          "tr": "Müşteri özeti çok ayrıntılıydı.",
+          "register": "formal",
+          "highlight": "client brief"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"client brief\" when you talk about musteri ozeti.",
+          "tr": "Bu derste \"client brief\" ifadesi \"müşteri özeti\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "client brief"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a detailed client brief",
+        "follow a client brief"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"müşteri özeti\" anlamında kullanılır; yaygın kalıp: \"a detailed client brief\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-019",
+      "word": "meeting agenda",
+      "phonetic": "/ˈmiː.tɪŋ əˈdʒen.də/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-meeting-agenda",
+        "root": "meeting agenda",
+        "role": "phrase",
+        "members": [
+          "meeting agenda"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "toplantı gündemi",
+          "en": "meeting agenda — an English phrase in the work vocabulary; Turkish: toplantı gündemi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The meeting agenda has four items.",
+          "tr": "Toplantı gündeminde dört madde var.",
+          "register": "formal",
+          "highlight": "meeting agenda"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"meeting agenda\" when you talk about toplantı gundemi.",
+          "tr": "Bu derste \"meeting agenda\" ifadesi \"toplantı gündemi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "meeting agenda"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a short meeting agenda",
+        "send the meeting agenda"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"toplantı gündemi\" anlamında kullanılır; yaygın kalıp: \"a short meeting agenda\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-020",
+      "word": "meeting notes",
+      "phonetic": "/ˈmiː.tɪŋ nəʊts/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-meeting-notes",
+        "root": "meeting notes",
+        "role": "phrase",
+        "members": [
+          "meeting notes"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "toplantı notları",
+          "en": "meeting notes — an English phrase in the work vocabulary; Turkish: toplantı notları.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The meeting notes were shared by email.",
+          "tr": "Toplantı notları e-postayla paylaşıldı.",
+          "register": "formal",
+          "highlight": "meeting notes"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"meeting notes\" when you talk about toplantı notları.",
+          "tr": "Bu derste \"meeting notes\" ifadesi \"toplantı notları\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "meeting notes"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "clear meeting notes",
+        "take the meeting notes"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"toplantı notları\" anlamında kullanılır; yaygın kalıp: \"clear meeting notes\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-021",
+      "word": "action item",
+      "phonetic": "/ˈækʃən ˈaɪ.təm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-action-item",
+        "root": "action item",
+        "role": "phrase",
+        "members": [
+          "action item"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "eylem maddesi",
+          "en": "action item — an English phrase in the work vocabulary; Turkish: eylem maddesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Each action item has an owner.",
+          "tr": "Her eylem maddesinin bir sahibi var.",
+          "register": "formal",
+          "highlight": "action item"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"action item\" when you talk about eylem maddesi.",
+          "tr": "Bu derste \"action item\" ifadesi \"eylem maddesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "action item"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a specific action item",
+        "close an action item"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"eylem maddesi\" anlamında kullanılır; yaygın kalıp: \"a specific action item\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-022",
+      "word": "follow up",
+      "phonetic": "/ˈfɒl.əʊ əp/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-follow-up",
+        "root": "follow up",
+        "role": "phrase",
+        "members": [
+          "follow up"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "takip etmek",
+          "en": "follow up — an English phrase in the work vocabulary; Turkish: takip etmek.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I will follow up after the call.",
+          "tr": "Görüşmeden sonra takip edeceğim.",
+          "register": "formal",
+          "highlight": "follow up"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"follow up\" when you talk about takip etmek.",
+          "tr": "Bu derste \"follow up\" ifadesi \"takip etmek\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "follow up"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a quick follow up",
+        "send a follow up"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"takip etmek\" anlamında kullanılır; yaygın kalıp: \"a quick follow up\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-023",
+      "word": "sign off",
+      "phonetic": "/saɪn ɔf/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-sign-off",
+        "root": "sign off",
+        "role": "phrase",
+        "members": [
+          "sign off"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "onay vermek",
+          "en": "sign off — an English phrase in the work vocabulary; Turkish: onay vermek.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The manager gave the final sign off.",
+          "tr": "Müdür son onayı verdi.",
+          "register": "formal",
+          "highlight": "sign off"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sign off\" when you talk about onay vermek.",
+          "tr": "Bu derste \"sign off\" ifadesi \"onay vermek\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "sign off"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a final sign off",
+        "wait for sign off"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"onay vermek\" anlamında kullanılır; yaygın kalıp: \"a final sign off\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-024",
+      "word": "hand over",
+      "phonetic": "/hænd ˈoʊvər/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-hand-over",
+        "root": "hand over",
+        "role": "phrase",
+        "members": [
+          "hand over"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "devretmek",
+          "en": "hand over — an English phrase in the work vocabulary; Turkish: devretmek.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We hand over the files on Friday.",
+          "tr": "Dosyaları cuma günü devrediyoruz.",
+          "register": "formal",
+          "highlight": "hand over"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"hand over\" when you talk about devretmek.",
+          "tr": "Bu derste \"hand over\" ifadesi \"devretmek\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "hand over"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a careful hand over",
+        "hand over a project"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"devretmek\" anlamında kullanılır; yaygın kalıp: \"a careful hand over\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-025",
+      "word": "deadline extension",
+      "phonetic": "/ˈded.laɪn ɪkˈsten.ʃən/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-deadline-extension",
+        "root": "deadline extension",
+        "role": "phrase",
+        "members": [
+          "deadline extension"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "süre uzatımı",
+          "en": "deadline extension — an English phrase in the work vocabulary; Turkish: süre uzatımı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "They asked for a deadline extension.",
+          "tr": "Süre uzatımı istediler.",
+          "register": "formal",
+          "highlight": "deadline extension"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"deadline extension\" when you talk about sure uzatımı.",
+          "tr": "Bu derste \"deadline extension\" ifadesi \"süre uzatımı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "deadline extension"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a short deadline extension",
+        "grant a deadline extension"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"süre uzatımı\" anlamında kullanılır; yaygın kalıp: \"a short deadline extension\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-026",
+      "word": "counter argument",
+      "phonetic": "/ˈkaʊntər ˈɑːɡ.jə.mənt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-counter-argument",
+        "root": "counter argument",
+        "role": "phrase",
+        "members": [
+          "counter argument"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "karşı argüman",
+          "en": "counter argument — an English phrase in the academic vocabulary; Turkish: karşı argüman.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She raised a fair counter argument.",
+          "tr": "Makul bir karşı argüman öne sürdü.",
+          "register": "academic",
+          "highlight": "counter argument"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"counter argument\" when you talk about karsı arguman.",
+          "tr": "Bu derste \"counter argument\" ifadesi \"karşı argüman\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "counter argument"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a strong counter argument",
+        "answer a counter argument"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"karşı argüman\" anlamında kullanılır; yaygın kalıp: \"a strong counter argument\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-027",
+      "word": "supporting point",
+      "phonetic": "/səˈpɔːtɪŋ pɔɪnt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-supporting-point",
+        "root": "supporting point",
+        "role": "phrase",
+        "members": [
+          "supporting point"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "destekleyici nokta",
+          "en": "supporting point — an English phrase in the academic vocabulary; Turkish: destekleyici nokta.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Add one supporting point to each paragraph.",
+          "tr": "Her paragrafa bir destekleyici nokta ekleyin.",
+          "register": "academic",
+          "highlight": "supporting point"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"supporting point\" when you talk about destekleyici nokta.",
+          "tr": "Bu derste \"supporting point\" ifadesi \"destekleyici nokta\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "supporting point"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a clear supporting point",
+        "find a supporting point"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"destekleyici nokta\" anlamında kullanılır; yaygın kalıp: \"a clear supporting point\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-028",
+      "word": "evidence link",
+      "phonetic": "/ˈev.ɪ.dəns lɪŋk/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-evidence-link",
+        "root": "evidence link",
+        "role": "phrase",
+        "members": [
+          "evidence link"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kanıt bağlantısı",
+          "en": "evidence link — an English phrase in the academic vocabulary; Turkish: kanıt bağlantısı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The evidence link was missing.",
+          "tr": "Kanıt bağlantısı eksikti.",
+          "register": "academic",
+          "highlight": "evidence link"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"evidence link\" when you talk about kanıt baglantısı.",
+          "tr": "Bu derste \"evidence link\" ifadesi \"kanıt bağlantısı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "evidence link"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a direct evidence link",
+        "provide an evidence link"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kanıt bağlantısı\" anlamında kullanılır; yaygın kalıp: \"a direct evidence link\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-029",
+      "word": "reasoning chain",
+      "phonetic": "/ˈriːzənɪŋ ʧeɪn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-reasoning-chain",
+        "root": "reasoning chain",
+        "role": "phrase",
+        "members": [
+          "reasoning chain"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "akıl yürütme zinciri",
+          "en": "reasoning chain — an English phrase in the academic vocabulary; Turkish: akıl yürütme zinciri.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The reasoning chain was easy to follow.",
+          "tr": "Akıl yürütme zincirini takip etmek kolaydı.",
+          "register": "academic",
+          "highlight": "reasoning chain"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"reasoning chain\" when you talk about akıl yurutme zinciri.",
+          "tr": "Bu derste \"reasoning chain\" ifadesi \"akıl yürütme zinciri\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "reasoning chain"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a clear reasoning chain",
+        "build a reasoning chain"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"akıl yürütme zinciri\" anlamında kullanılır; yaygın kalıp: \"a clear reasoning chain\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-030",
+      "word": "opposite view",
+      "phonetic": "/ˈɑpəzɪt vjuː/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-opposite-view",
+        "root": "opposite view",
+        "role": "phrase",
+        "members": [
+          "opposite view"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "karşı görüş",
+          "en": "opposite view — an English phrase in the academic vocabulary; Turkish: karşı görüş.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The essay considers an opposite view.",
+          "tr": "Makale karşı bir görüşü de ele alıyor.",
+          "register": "academic",
+          "highlight": "opposite view"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"opposite view\" when you talk about karsı gorus.",
+          "tr": "Bu derste \"opposite view\" ifadesi \"karşı görüş\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "opposite view"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a fair opposite view",
+        "present an opposite view"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"karşı görüş\" anlamında kullanılır; yaygın kalıp: \"a fair opposite view\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-031",
+      "word": "strong claim",
+      "phonetic": "/strɒŋ kleɪm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-strong-claim",
+        "root": "strong claim",
+        "role": "phrase",
+        "members": [
+          "strong claim"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güçlü iddia",
+          "en": "strong claim — an English phrase in the academic vocabulary; Turkish: güçlü iddia.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A strong claim needs clear evidence.",
+          "tr": "Güçlü bir iddia açık kanıt gerektirir.",
+          "register": "academic",
+          "highlight": "strong claim"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"strong claim\" when you talk about guclu iddia.",
+          "tr": "Bu derste \"strong claim\" ifadesi \"güçlü iddia\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "strong claim"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a strong claim in a report",
+        "avoid a strong claim"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"güçlü iddia\" anlamında kullanılır; yaygın kalıp: \"a strong claim in a report\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-032",
+      "word": "weak claim",
+      "phonetic": "/wiːk kleɪm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-weak-claim",
+        "root": "weak claim",
+        "role": "phrase",
+        "members": [
+          "weak claim"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "zayıf iddia",
+          "en": "weak claim — an English phrase in the academic vocabulary; Turkish: zayıf iddia.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The weak claim confused the reader.",
+          "tr": "Zayıf iddia okuru şaşırttı.",
+          "register": "academic",
+          "highlight": "weak claim"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"weak claim\" when you talk about zayıf iddia.",
+          "tr": "Bu derste \"weak claim\" ifadesi \"zayıf iddia\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "weak claim"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a weak claim in an essay",
+        "strengthen a weak claim"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"zayıf iddia\" anlamında kullanılır; yaygın kalıp: \"a weak claim in an essay\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-033",
+      "word": "logical step",
+      "phonetic": "/ˈlɒdʒ.ɪ.kəl stɛp/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-logical-step",
+        "root": "logical step",
+        "role": "phrase",
+        "members": [
+          "logical step"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "mantıksal adım",
+          "en": "logical step — an English phrase in the academic vocabulary; Turkish: mantıksal adım.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Each logical step was explained.",
+          "tr": "Her mantıksal adım açıklanmıştı.",
+          "register": "academic",
+          "highlight": "logical step"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"logical step\" when you talk about mantıksal adım.",
+          "tr": "Bu derste \"logical step\" ifadesi \"mantıksal adım\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "logical step"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a missing logical step",
+        "follow a logical step"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"mantıksal adım\" anlamında kullanılır; yaygın kalıp: \"a missing logical step\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-034",
+      "word": "common ground",
+      "phonetic": "/ˈkɒm.ən graʊnd/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-common-ground",
+        "root": "common ground",
+        "role": "phrase",
+        "members": [
+          "common ground"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ortak zemin",
+          "en": "common ground — an English phrase in the general vocabulary; Turkish: ortak zemin.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "They found common ground quickly.",
+          "tr": "Hızlıca ortak bir zemin buldular.",
+          "register": "daily",
+          "highlight": "common ground"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"common ground\" when you talk about ortak zemin.",
+          "tr": "Bu derste \"common ground\" ifadesi \"ortak zemin\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "common ground"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a point of common ground",
+        "seek common ground"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ortak zemin\" anlamında kullanılır; yaygın kalıp: \"a point of common ground\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r8-b2-035",
+      "word": "trade off",
+      "phonetic": "/treɪd ɔf/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-trade-off",
+        "root": "trade off",
+        "role": "phrase",
+        "members": [
+          "trade off"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ödünleşme",
+          "en": "trade off — an English phrase in the work vocabulary; Turkish: ödünleşme.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Speed was a trade off for quality.",
+          "tr": "Hız, kaliteye karşı bir ödünleşmeydi.",
+          "register": "formal",
+          "highlight": "trade off"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"trade off\" when you talk about odunlesme.",
+          "tr": "Bu derste \"trade off\" ifadesi \"ödünleşme\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "trade off"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a clear trade off",
+        "accept a trade off"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ödünleşme\" anlamında kullanılır; yaygın kalıp: \"a clear trade off\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r8-b2-036",
+      "word": "balanced view",
+      "phonetic": "/ˈbælənst vjuː/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-balanced-view",
+        "root": "balanced view",
+        "role": "phrase",
+        "members": [
+          "balanced view"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dengeli görüş",
+          "en": "balanced view — an English phrase in the academic vocabulary; Turkish: dengeli görüş.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The article offers a balanced view.",
+          "tr": "Makale dengeli bir görüş sunuyor.",
+          "register": "academic",
+          "highlight": "balanced view"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"balanced view\" when you talk about dengeli gorus.",
+          "tr": "Bu derste \"balanced view\" ifadesi \"dengeli görüş\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "balanced view"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a balanced view of the issue",
+        "present a balanced view"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"dengeli görüş\" anlamında kullanılır; yaygın kalıp: \"a balanced view of the issue\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-037",
+      "word": "device setting",
+      "phonetic": "/dɪˈvaɪs ˈsɛtɪŋ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-device-setting",
+        "root": "device setting",
+        "role": "phrase",
+        "members": [
+          "device setting"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "cihaz ayarı",
+          "en": "device setting — an English phrase in the tech vocabulary; Turkish: cihaz ayarı.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The device setting controls brightness.",
+          "tr": "Cihaz ayarı parlaklığı kontrol eder.",
+          "register": "technical",
+          "highlight": "device setting"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"device setting\" when you talk about cihaz ayarı.",
+          "tr": "Bu derste \"device setting\" ifadesi \"cihaz ayarı\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "device setting"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a default device setting",
+        "change a device setting"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"cihaz ayarı\" anlamında kullanılır; yaygın kalıp: \"a default device setting\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-038",
+      "word": "software update",
+      "phonetic": "/ˈsɒft.weər ˈʌp.deɪt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-software-update",
+        "root": "software update",
+        "role": "phrase",
+        "members": [
+          "software update"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yazılım güncellemesi",
+          "en": "software update — an English phrase in the tech vocabulary; Turkish: yazılım güncellemesi.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A software update fixed the error.",
+          "tr": "Bir yazılım güncellemesi hatayı düzeltti.",
+          "register": "technical",
+          "highlight": "software update"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"software update\" when you talk about yazılım guncellemesi.",
+          "tr": "Bu derste \"software update\" ifadesi \"yazılım güncellemesi\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "software update"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a recent software update",
+        "install a software update"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yazılım güncellemesi\" anlamında kullanılır; yaygın kalıp: \"a recent software update\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-039",
+      "word": "password reset",
+      "phonetic": "/ˈpɑːs.wɜːd ˈrisɛt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-password-reset",
+        "root": "password reset",
+        "role": "phrase",
+        "members": [
+          "password reset"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "şifre sıfırlama",
+          "en": "password reset — an English phrase in the tech vocabulary; Turkish: şifre sıfırlama.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The password reset took two minutes.",
+          "tr": "Şifre sıfırlama iki dakika sürdü.",
+          "register": "technical",
+          "highlight": "password reset"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"password reset\" when you talk about sifre sıfırlama.",
+          "tr": "Bu derste \"password reset\" ifadesi \"şifre sıfırlama\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "password reset"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a password reset email",
+        "request a password reset"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"şifre sıfırlama\" anlamında kullanılır; yaygın kalıp: \"a password reset email\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-040",
+      "word": "user account",
+      "phonetic": "/ˈjuː.zər əˈkaʊnt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-user-account",
+        "root": "user account",
+        "role": "phrase",
+        "members": [
+          "user account"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kullanıcı hesabı",
+          "en": "user account — an English phrase in the tech vocabulary; Turkish: kullanıcı hesabı.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Your user account is ready now.",
+          "tr": "Kullanıcı hesabınız hazır.",
+          "register": "technical",
+          "highlight": "user account"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"user account\" when you talk about kullanıcı hesabı.",
+          "tr": "Bu derste \"user account\" ifadesi \"kullanıcı hesabı\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "user account"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a secure user account",
+        "create a user account"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kullanıcı hesabı\" anlamında kullanılır; yaygın kalıp: \"a secure user account\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-041",
+      "word": "data backup",
+      "phonetic": "/ˈdeɪ.tə ˈbæk.ʌp/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-data-backup",
+        "root": "data backup",
+        "role": "phrase",
+        "members": [
+          "data backup"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "veri yedeği",
+          "en": "data backup — an English phrase in the tech vocabulary; Turkish: veri yedeği.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A data backup saved the old files.",
+          "tr": "Veri yedeği eski dosyaları kurtardı.",
+          "register": "technical",
+          "highlight": "data backup"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"data backup\" when you talk about veri yedegi.",
+          "tr": "Bu derste \"data backup\" ifadesi \"veri yedeği\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "data backup"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a regular data backup",
+        "make a data backup"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"veri yedeği\" anlamında kullanılır; yaygın kalıp: \"a regular data backup\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-042",
+      "word": "cloud storage",
+      "phonetic": "/klaʊd ˈstɔrɪʤ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-cloud-storage",
+        "root": "cloud storage",
+        "role": "phrase",
+        "members": [
+          "cloud storage"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bulut depolama",
+          "en": "cloud storage — an English phrase in the tech vocabulary; Turkish: bulut depolama.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Cloud storage keeps the documents safe.",
+          "tr": "Bulut depolama belgeleri güvende tutar.",
+          "register": "technical",
+          "highlight": "cloud storage"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cloud storage\" when you talk about bulut depolama.",
+          "tr": "Bu derste \"cloud storage\" ifadesi \"bulut depolama\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "cloud storage"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a cloud storage plan",
+        "use cloud storage"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bulut depolama\" anlamında kullanılır; yaygın kalıp: \"a cloud storage plan\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-043",
+      "word": "shared drive",
+      "phonetic": "/ʃeəd draɪv/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-shared-drive",
+        "root": "shared drive",
+        "role": "phrase",
+        "members": [
+          "shared drive"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "paylaşımlı sürücü",
+          "en": "shared drive — an English phrase in the tech vocabulary; Turkish: paylaşımlı sürücü.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The reports are on the shared drive.",
+          "tr": "Raporlar paylaşımlı sürücüde.",
+          "register": "technical",
+          "highlight": "shared drive"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"shared drive\" when you talk about paylasımlı surucu.",
+          "tr": "Bu derste \"shared drive\" ifadesi \"paylaşımlı sürücü\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "shared drive"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a team shared drive",
+        "upload to a shared drive"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"paylaşımlı sürücü\" anlamında kullanılır; yaygın kalıp: \"a team shared drive\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-044",
+      "word": "file access",
+      "phonetic": "/faɪl ˈæk.ses/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-file-access",
+        "root": "file access",
+        "role": "phrase",
+        "members": [
+          "file access"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dosya erişimi",
+          "en": "file access — an English phrase in the tech vocabulary; Turkish: dosya erişimi.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "File access is limited to the team.",
+          "tr": "Dosya erişimi ekiple sınırlı.",
+          "register": "technical",
+          "highlight": "file access"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"file access\" when you talk about dosya erisimi.",
+          "tr": "Bu derste \"file access\" ifadesi \"dosya erişimi\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "file access"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "request file access",
+        "check file access"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"dosya erişimi\" anlamında kullanılır; yaygın kalıp: \"request file access\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-045",
+      "word": "login page",
+      "phonetic": "/ˈlɒɡɪn peɪdʒ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-login-page",
+        "root": "login page",
+        "role": "phrase",
+        "members": [
+          "login page"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "giriş sayfası",
+          "en": "login page — an English phrase in the tech vocabulary; Turkish: giriş sayfası.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The login page loads slowly.",
+          "tr": "Giriş sayfası yavaş açılıyor.",
+          "register": "technical",
+          "highlight": "login page"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"login page\" when you talk about giris sayfası.",
+          "tr": "Bu derste \"login page\" ifadesi \"giriş sayfası\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "login page"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a secure login page",
+        "open the login page"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"giriş sayfası\" anlamında kullanılır; yaygın kalıp: \"a secure login page\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-046",
+      "word": "search filter",
+      "phonetic": "/sɜːtʃ ˈfɪltər/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-search-filter",
+        "root": "search filter",
+        "role": "phrase",
+        "members": [
+          "search filter"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "arama filtresi",
+          "en": "search filter — an English phrase in the tech vocabulary; Turkish: arama filtresi.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A search filter narrowed the results.",
+          "tr": "Arama filtresi sonuçları daralttı.",
+          "register": "technical",
+          "highlight": "search filter"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"search filter\" when you talk about arama filtresi.",
+          "tr": "Bu derste \"search filter\" ifadesi \"arama filtresi\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "search filter"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a useful search filter",
+        "apply a search filter"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"arama filtresi\" anlamında kullanılır; yaygın kalıp: \"a useful search filter\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-047",
+      "word": "automatic update",
+      "phonetic": "/ˌɔː.təˈmæt.ɪk ˈʌp.deɪt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-automatic-update",
+        "root": "automatic update",
+        "role": "phrase",
+        "members": [
+          "automatic update"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "otomatik güncelleme",
+          "en": "automatic update — an English phrase in the tech vocabulary; Turkish: otomatik güncelleme.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "An automatic update ran overnight.",
+          "tr": "Otomatik güncelleme gece çalıştı.",
+          "register": "technical",
+          "highlight": "automatic update"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"automatic update\" when you talk about otomatik guncelleme.",
+          "tr": "Bu derste \"automatic update\" ifadesi \"otomatik güncelleme\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "automatic update"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a scheduled automatic update",
+        "enable automatic update"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"otomatik güncelleme\" anlamında kullanılır; yaygın kalıp: \"a scheduled automatic update\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-048",
+      "word": "privacy setting",
+      "phonetic": "/ˈprɪv.ə.si ˈsɛtɪŋ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-privacy-setting",
+        "root": "privacy setting",
+        "role": "phrase",
+        "members": [
+          "privacy setting"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "gizlilik ayarı",
+          "en": "privacy setting — an English phrase in the tech vocabulary; Turkish: gizlilik ayarı.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Check the privacy setting before posting.",
+          "tr": "Paylaşmadan önce gizlilik ayarını kontrol edin.",
+          "register": "technical",
+          "highlight": "privacy setting"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"privacy setting\" when you talk about gizlilik ayarı.",
+          "tr": "Bu derste \"privacy setting\" ifadesi \"gizlilik ayarı\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "privacy setting"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a strict privacy setting",
+        "change a privacy setting"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"gizlilik ayarı\" anlamında kullanılır; yaygın kalıp: \"a strict privacy setting\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r8-b2-049",
+      "word": "course outline",
+      "phonetic": "/kɔːs ˈaʊt.laɪn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-course-outline",
+        "root": "course outline",
+        "role": "phrase",
+        "members": [
+          "course outline"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ders içerik özeti",
+          "en": "course outline — an English phrase in the academic vocabulary; Turkish: ders içerik özeti.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The course outline lists eight topics.",
+          "tr": "Ders içerik özeti sekiz konu listeler.",
+          "register": "academic",
+          "highlight": "course outline"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"course outline\" when you talk about ders icerik ozeti.",
+          "tr": "Bu derste \"course outline\" ifadesi \"ders içerik özeti\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "course outline"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a detailed course outline",
+        "read the course outline"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ders içerik özeti\" anlamında kullanılır; yaygın kalıp: \"a detailed course outline\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r8-b2-050",
+      "word": "open day",
+      "phonetic": "/ˈəʊ.pən deɪ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r8-open-day",
+        "root": "open day",
+        "role": "phrase",
+        "members": [
+          "open day"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "açık gün",
+          "en": "open day — an English phrase in the academic vocabulary; Turkish: açık gün.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The college open day is in October.",
+          "tr": "Kolej açık günü ekimde.",
+          "register": "academic",
+          "highlight": "open day"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"open day\" when you talk about acık gun.",
+          "tr": "Bu derste \"open day\" ifadesi \"açık gün\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "open day"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a school open day",
+        "visit an open day"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"açık gün\" anlamında kullanılır; yaygın kalıp: \"a school open day\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "academic"
+      ]
     }
   ],
   "meta": {
-    "totalCount": 3389,
-    "generatedAt": "2026-11-29T20:57:48.981Z"
+    "totalCount": 3439,
+    "generatedAt": "2026-11-29T21:21:27.666Z"
   }
 }

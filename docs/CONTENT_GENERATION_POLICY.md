@@ -1,7 +1,8 @@
 # İçerik üretim politikası (YZ destekli özgün yazarlık)
 
-> Durum: Uygulandı. Grammar, speaking, reading ve mistakes modüllerindeki
-> **yeni** içerikler bu politika ile üretildi. Kaynak metin kopyalanmadı.
+> Durum: Uygulandı. Grammar, speaking, reading, mistakes, vocab phrase turları,
+> writing ve listening modüllerindeki **yeni** içerikler bu politika ile üretildi.
+> Kaynak metin kopyalanmadı.
 
 ## 1. Yöntem
 
@@ -34,6 +35,16 @@ doğrulayıcılardan geçer:
 | Speaking | aynı betik + `scripts/research_speaking_*.mjs` | 15 modül |
 | Reading | `scripts/expand_curriculum_content.mjs` + `scripts/content_reading.mjs` | 15 metin |
 | Mistakes | aynı betik + `scripts/content_mistakes.mjs` | 7 kayıt |
+| Vocab (P7 phrase turu) | `scripts/content_vocab_p7.mjs` + `scripts/expand_curriculum_vocab_p7.mjs` | 250 phrase |
+| Grammar (P7) | `scripts/content_grammar_p7.mjs` + `scripts/expand_curriculum_p7.mjs` | 12 ders |
+| Speaking (P7) | `scripts/content_speaking_p7.mjs` + `scripts/expand_curriculum_p7.mjs` | 12 modül |
+| Writing | `scripts/content_writing.mjs` + `scripts/build_writing_listening_datasets.mjs` | 12 görev |
+| Listening | `scripts/content_listening.mjs` + `scripts/build_writing_listening_datasets.mjs` | 12 öğe |
+
+Üç dengeli turda toplam 750 iki kelimeli özgün phrase (`en-r6-*`, `en-r7-*`,
+`en-r8-*`); P7'de üçüncü taraf tanım/örnek kopyalanmadı. Mevcut grammar/speaking
+derslerinin kural, örnek ve quiz metinleri değiştirilmedi; yalnızca yeni dersler
+eklendi.
 
 ## 2. Yasal sınır
 
@@ -66,7 +77,9 @@ barındırabilir. Bu yüzden:
 3. Dilbilgisel doğruluk için öğretmen incelemesi önerilir; bu çalışma resmî
    onay veya gerçek öğrenci verisiyle kalibrasyon içermez.
 4. Telaffuz alanları dinleme farkındalığı içindir; **otomatik telaffuz puanı**
-   iddiası yoktur.
+   iddiası yoktur. Listening ses dosyası içermez; transcript'ten cihaz TTS ile
+   ses üretilir. Writing'de plan + öz kontrol + model cevap vardır; otomatik
+   yazma puanı yoktur.
 
 ## 4. Provenans kaydı
 
@@ -77,6 +90,16 @@ gerçek üretim yöntemini yazıyor:
 - speaking → “YZ destekli özgün diyalog yazarlığı + editör doğrulama”
 - reading → “YZ destekli özgün dereceli metin ve çeviri yazarlığı + editör doğrulama”
 - mistakes → “YZ destekli özgün hata/corrective feedback kayıtları + editör doğrulama”
+- vocab (phrase turları) → “YZ destekli özgün iki kelimeli phrase yazarlığı + editör ve şema doğrulaması”
+- writing → “YZ destekli özgün yazma görevi ve model cevap yazarlığı + editör ve şema doğrulaması”
+- listening → “YZ destekli özgün dinleme metni yazarlığı + editör ve şema doğrulaması; ses cihaz TTS ile üretilir”
+
+P7 kayıtları `scripts/content_vocab_p7.mjs`, `scripts/expand_curriculum_vocab_p7.mjs`,
+`scripts/content_grammar_p7.mjs`, `scripts/content_speaking_p7.mjs`,
+`scripts/expand_curriculum_p7.mjs`, `scripts/content_writing.mjs`,
+`scripts/content_listening.mjs` ve
+`scripts/build_writing_listening_datasets.mjs` ile üretildi.
 
 `verification: "internal"` ve `license: "Lingua internal original content"`
-değişmedi; son `check_all` çalıştırmasında `unverified: 0`.
+değişmedi; son `check_all` çalıştırmasında `unverified: 0` (75 regresyon testi,
+secret taramasında 0 bulgu).

@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 /**
  * Lingua Multi-Dataset Validator v4
- * Enforces Lingua Dataset Standard v1.0 across ALL 5 split A1–C2 paths:
+ * Enforces Lingua Dataset Standard v1.0 across ALL 7 split A1–C2 paths:
  *   1. public/datasets/vocab/{index,a1..c2}.json
  *   2. public/datasets/grammar/{index,a1..c2}.json
  *   3. public/datasets/speaking/{index,a1..c2}.json
  *   4. public/datasets/mistakes/{index,a1..c2}.json
  *   5. public/datasets/reading/{index,a1..c2}.json (+ cross-reference checks)
+ *   6. public/datasets/writing/{index,a1..c2}.json
+ *   7. public/datasets/listening/{index,a1..c2}.json
  *
  * Usage:
  *   node scripts/build_and_validate_dataset.mjs
@@ -50,6 +52,13 @@ const VALID_SPEAKING_CATS = [
 
 const VALID_MISTAKE_CATS = [
   'grammar', 'vocabulary', 'collocation', 'spelling', 'preposition', 'tense',
+];
+
+const VALID_WRITING_CATS = ['personal', 'everyday', 'workplace', 'academic', 'creative', 'digital'];
+const VALID_LISTENING_CATS = ['daily', 'travel', 'workplace', 'academic', 'media', 'service'];
+const VALID_OBJECTIVE_FIELDS = [
+  'learningObjectiveTr', 'learningObjectiveEn',
+  'communicativeFunctionTr', 'communicativeFunctionEn',
 ];
 
 const LEVEL_MIN = { A1: 50, A2: 80, B1: 100, B2: 120, C1: 60, C2: 20 };
@@ -480,26 +489,128 @@ for (const { loc, nextId } of pendingNextReads) {
   if (!seenReadingIds.has(nextId)) err(`${loc}: next-level text "${nextId}" does not exist`);
 }
 
+// ── 6. Validate Writing (writing/index.json + writing/a1..c2.json) ───────────
+readJson('writing/index.json');
+const seenWritingIds = new Set();
+const writingLevelCounts = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
+
+for (const lk of LEVEL_KEYS) {
+  const expectedLevel = lk.toUpperCase();
+  const shard = readJson(`writing/${lk}.json`);
+  if (!shard) continue;
+  if (shard.level !== expectedLevel) err(`writing/${lk}.json: top-level "level" must be "${expectedLevel}"`);
+  if (!Array.isArray(shard.tasks)) {
+    err(`writing/${lk}.json: "tasks" must be an array`);
+    continue;
+  }
+  shard.tasks.forEach((task, i) => {
+    const loc = `writing/${lk}.json[${i}] "${task.id ?? '?'}"`;
+    if (!task.id) err(`${loc}: missing "id"`);
+    else if (seenWritingIds.has(task.id)) err(`${loc}: duplicate id`);
+    else seenWritingIds.add(task.id);
+    if (task.level !== expectedLevel) err(`${loc}: level "${task.level}" does not match ${expectedLevel}`);
+    else writingLevelCounts[expectedLevel]++;
+    if (!VALID_WRITING_CATS.includes(task.category)) err(`${loc}: invalid category "${task.category}"`);
+    for (const field of ['title', 'titleTr', 'topic', 'promptTr', 'modelAnswerEn', 'modelAnswerTr']) {
+      if (typeof task[field] !== 'string' || !task[field].trim()) err(`${loc}: missing or empty "${field}"`);
+    }
+    for (const field of ['structureTr', 'checklistTr', 'focusWords']) {
+      if (!Array.isArray(task[field]) || task[field].length < 3) err(`${loc}: "${field}" must have >= 3 items`);
+      else task[field].forEach((value, vi) => {
+        if (typeof value !== 'string' || !value.trim()) err(`${loc}.${field}[${vi}]: must be non-empty text`);
+      });
+    }
+    if (!Number.isInteger(task.targetWords) || task.targetWords <= 0) err(`${loc}: targetWords must be a positive integer`);
+    for (const fw of task.focusWords ?? []) {
+      if (typeof fw === 'string' && fw.trim() && !resolveFocusWord(fw)) err(`${loc}: focusWord "${fw}" cannot be resolved`);
+    }
+    if (!Array.isArray(task.focusGrammar) || task.focusGrammar.length < 1) {
+      err(`${loc}: focusGrammar must reference at least one grammar lesson`);
+    }
+    for (const gid of task.focusGrammar ?? []) {
+      if (!seenGrammarIds.has(gid)) err(`${loc}: focusGrammar "${gid}" does not exist in grammar dataset`);
+    }
+    for (const field of VALID_OBJECTIVE_FIELDS) {
+      if (typeof task[field] !== 'string' || !task[field].trim()) err(`${loc}: missing or empty "${field}"`);
+    }
+  });
+}
+
+// ── 7. Validate Listening (listening/index.json + listening/a1..c2.json) ─────
+readJson('listening/index.json');
+const seenListeningIds = new Set();
+const listeningLevelCounts = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0, C2: 0 };
+
+for (const lk of LEVEL_KEYS) {
+  const expectedLevel = lk.toUpperCase();
+  const shard = readJson(`listening/${lk}.json`);
+  if (!shard) continue;
+  if (shard.level !== expectedLevel) err(`listening/${lk}.json: top-level "level" must be "${expectedLevel}"`);
+  if (!Array.isArray(shard.items)) {
+    err(`listening/${lk}.json: "items" must be an array`);
+    continue;
+  }
+  shard.items.forEach((item, i) => {
+    const loc = `listening/${lk}.json[${i}] "${item.id ?? '?'}"`;
+    if (!item.id) err(`${loc}: missing "id"`);
+    else if (seenListeningIds.has(item.id)) err(`${loc}: duplicate id`);
+    else seenListeningIds.add(item.id);
+    if (item.level !== expectedLevel) err(`${loc}: level "${item.level}" does not match ${expectedLevel}`);
+    else listeningLevelCounts[expectedLevel]++;
+    if (!VALID_LISTENING_CATS.includes(item.category)) err(`${loc}: invalid category "${item.category}"`);
+    for (const field of ['title', 'titleTr', 'topic', 'transcript', 'transcriptTr']) {
+      if (typeof item[field] !== 'string' || !item[field].trim()) err(`${loc}: missing or empty "${field}"`);
+    }
+    if (!Array.isArray(item.focusWords) || item.focusWords.length < 3) err(`${loc}: focusWords must have >= 3 items`);
+    for (const fw of item.focusWords ?? []) {
+      if (typeof fw === 'string' && fw.trim() && !resolveFocusWord(fw)) err(`${loc}: focusWord "${fw}" cannot be resolved`);
+    }
+    if (!Array.isArray(item.questions) || item.questions.length !== 2) {
+      err(`${loc}: questions must have exactly 2 items`);
+    } else {
+      item.questions.forEach((q, qi) => {
+        const qloc = `${loc}.questions[${qi}]`;
+        if (!q.id || typeof q.promptTr !== 'string' || !q.promptTr.trim() || typeof q.explanationTr !== 'string' || !q.explanationTr.trim()) {
+          err(`${qloc}: missing id/promptTr/explanationTr`);
+        }
+        if (!Array.isArray(q.optionsTr) || q.optionsTr.length !== 3 || q.optionsTr.some((o) => typeof o !== 'string' || !o.trim())) {
+          err(`${qloc}: optionsTr must have 3 non-empty items`);
+        }
+        if (!Number.isInteger(q.answerIndex) || q.answerIndex < 0 || q.answerIndex >= (q.optionsTr?.length ?? 0)) {
+          err(`${qloc}: answerIndex out of range`);
+        }
+      });
+    }
+    for (const field of VALID_OBJECTIVE_FIELDS) {
+      if (typeof item[field] !== 'string' || !item[field].trim()) err(`${loc}: missing or empty "${field}"`);
+    }
+  });
+}
+
 // ── Summary & Volume Warnings ────────────────────────────────────────────────
 const totalVocab = Object.values(vocabLevelCounts).reduce((a, b) => a + b, 0);
 const totalGrammar = Object.values(grammarLevelCounts).reduce((a, b) => a + b, 0);
 const totalSpeaking = Object.values(speakingLevelCounts).reduce((a, b) => a + b, 0);
 const totalMistakes = Object.values(mistakeLevelCounts).reduce((a, b) => a + b, 0);
 const totalReading = Object.values(readingLevelCounts).reduce((a, b) => a + b, 0);
+const totalWriting = Object.values(writingLevelCounts).reduce((a, b) => a + b, 0);
+const totalListening = Object.values(listeningLevelCounts).reduce((a, b) => a + b, 0);
 
 info.push(`Vocabulary : ${totalVocab} words across A1–C2 (${vocabIndex?.collections?.length ?? 0} collections)`);
 info.push(`Grammar    : ${totalGrammar} lessons across A1–C2`);
 info.push(`Speaking   : ${totalSpeaking} modules across A1–C2`);
 info.push(`Mistakes   : ${totalMistakes} entries across A1–C2`);
-info.push(`Reading    : ${totalReading} graded texts across A1–C2\n`);
-info.push(`Level Breakdown (Vocab / Grammar / Speaking / Mistakes / Reading):`);
+info.push(`Reading    : ${totalReading} graded texts across A1–C2`);
+info.push(`Writing    : ${totalWriting} tasks across A1–C2`);
+info.push(`Listening  : ${totalListening} items across A1–C2 (device TTS, no audio files)\n`);
+info.push(`Level Breakdown (Vocab / Grammar / Speaking / Mistakes / Reading / Writing / Listening):`);
 
 LEVELS.forEach((lvl) => {
   const vc = vocabLevelCounts[lvl];
   const min = LEVEL_MIN[lvl];
   const status = vc >= min ? '✓' : `target ${min} (need ${min - vc})`;
   info.push(
-    `  ${lvl}: vocab=${String(vc).padStart(3)}  grammar=${String(grammarLevelCounts[lvl]).padStart(2)}  speaking=${String(speakingLevelCounts[lvl]).padStart(2)}  mistakes=${String(mistakeLevelCounts[lvl]).padStart(2)}  reading=${String(readingLevelCounts[lvl]).padStart(2)}  | ${status}`,
+    `  ${lvl}: vocab=${String(vc).padStart(3)}  grammar=${String(grammarLevelCounts[lvl]).padStart(2)}  speaking=${String(speakingLevelCounts[lvl]).padStart(2)}  mistakes=${String(mistakeLevelCounts[lvl]).padStart(2)}  reading=${String(readingLevelCounts[lvl]).padStart(2)}  writing=${String(writingLevelCounts[lvl]).padStart(2)}  listening=${String(listeningLevelCounts[lvl]).padStart(2)}  | ${status}`,
   );
   if (vc < min) warn(`Vocab ${lvl}: ${vc} words (content target minimum: ${min})`);
 });
@@ -516,6 +627,8 @@ const report = {
     speaking: { total: totalSpeaking, byLevel: speakingLevelCounts },
     mistakes: { total: totalMistakes, byLevel: mistakeLevelCounts },
     reading: { total: totalReading, byLevel: readingLevelCounts },
+    writing: { total: totalWriting, byLevel: writingLevelCounts },
+    listening: { total: totalListening, byLevel: listeningLevelCounts },
   },
   errorCount: errors.length,
   warningCount: warnings.length,
@@ -532,7 +645,7 @@ if (errors.length > 0) {
   errors.slice(0, 30).forEach((e) => console.log(`   • ${e}`));
   if (errors.length > 30) console.log(`   ... and ${errors.length - 30} more (see report)`);
 } else {
-  console.log('✅ 0 schema errors across ALL 5 A1–C2 paths (Vocab, Grammar, Speaking, Mistakes, Reading)!');
+  console.log('✅ 0 schema errors across ALL 7 A1–C2 paths (Vocab, Grammar, Speaking, Mistakes, Reading, Writing, Listening)!');
 }
 
 if (warnings.length > 0) {

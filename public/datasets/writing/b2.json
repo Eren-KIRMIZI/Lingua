@@ -1,0 +1,83 @@
+{
+  "level": "B2",
+  "tasks": [
+    {
+      "id": "write-b2-01",
+      "level": "B2",
+      "category": "workplace",
+      "title": "A short progress report",
+      "titleTr": "Kısa bir ilerleme raporu",
+      "topic": "report",
+      "promptTr": "Bir projenin ilerlemesini yöneticine rapor olarak yaz. Tamamlanan işleri, bir sorunu ve çözüm önerini açıkça belirt.",
+      "structureTr": [
+        "Raporun amacını ilk cümlede yaz.",
+        "Tamamlanan üç işi sırala.",
+        "Gecikmenin nedenini açıkla.",
+        "Bir çözüm ve tarih öner."
+      ],
+      "targetWords": 90,
+      "modelAnswerEn": "This report summarises the progress of the customer feedback project during the last two weeks. We have finished the survey questions, translated the form into Turkish and contacted forty customers. The first responses were positive, and the team has already identified three common requests. One problem remains: the new dashboard is not ready because the data from the old system arrived late. I suggest that we prepare a simple spreadsheet for this week and move the dashboard launch to the following Monday. If the developer confirms the delay today, I will inform all staff tomorrow. This keeps the project visible and gives everyone a clear next step.",
+      "modelAnswerTr": "Bu rapor, müşteri geri bildirim projesinin son iki haftadaki ilerlemesini özetliyor. Anket sorularını tamamladık, formu Türkçeye çevirdik ve kırk müşteriyle iletişime geçtik. İlk yanıtlar olumluydu ve ekip üç yaygın talebi çoktan belirledi. Bir sorun kalıyor: eski sistemden gelen veriler geç ulaştığı için yeni gösterge paneli hazır değil. Bu hafta basit bir tablo hazırlamamızı ve panelin çıkışını gelecek Pazartesiye almamızı öneriyorum. Geliştirici gecikmeyi bugün doğrularsa yarın tüm personeli bilgilendireceğim. Bu, projenin görünür kalmasını ve herkese net bir sonraki adım verilmesini sağlar.",
+      "checklistTr": [
+        "Tamamlanan işler sıralandı mı?",
+        "Sorunun nedeni açık mı?",
+        "Bir çözüm önerisi var mı?",
+        "Bir tarih veya zaman bilgisi yazıldı mı?"
+      ],
+      "focusWords": [
+        "report",
+        "project",
+        "survey",
+        "customer",
+        "decision"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b1-perfect",
+        "gram-cond-a2-first"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir projenin durumunu tamamlanan işler, sorun ve öneriyle raporlayabilir.",
+      "learningObjectiveEn": "Learners can report project status with completed work, a problem and a proposal.",
+      "communicativeFunctionTr": "İş ilerlemesini özetlemek ve bir çözüm önermek.",
+      "communicativeFunctionEn": "Summarising progress and proposing a practical next step."
+    },
+    {
+      "id": "write-b2-02",
+      "level": "B2",
+      "category": "academic",
+      "title": "Should cities reduce car traffic?",
+      "titleTr": "Şehirler araba trafiğini azaltmalı mı?",
+      "topic": "argument",
+      "promptTr": "Şehir merkezinde araba trafiğini azaltma fikrini savunan veya karşı çıkan bir argüman yaz. İki sebep ve bir karşı görüş ekle.",
+      "structureTr": [
+        "Tezini net bir cümleyle yaz.",
+        "İki güçlü sebep ver.",
+        "Karşı görüşü kibarca sun.",
+        "Kendi argümanını güçlendirerek bitir."
+      ],
+      "targetWords": 90,
+      "modelAnswerEn": "City centres should make it harder to drive, not easier. First, fewer cars mean cleaner air and safer streets for children. Second, good buses and wide pavements give people a real choice instead of forcing them into traffic. Critics say that shops will lose customers when drivers stay away. That fear is understandable, but experience in several neighbourhoods shows the opposite: people who walk or cycle spend more time nearby and often buy more. Of course, any change must include reliable public transport and careful planning. Without those, restrictions only punish people who live far away. With them, a calmer centre benefits residents and businesses alike. Therefore, reducing car traffic is a practical goal, not an abstract one.",
+      "modelAnswerTr": "Şehir merkezleri arabayla dolaşmayı kolaylaştırmamalı, zorlaştırmalı. Birincisi, daha az araba daha temiz hava ve çocuklar için daha güvenli sokaklar demektir. İkincisi, iyi otobüsler ve geniş kaldırımlar insanları trafiğe zorlamak yerine gerçek bir seçenek sunar. Eleştirmenler, sürücüler uzaklaşınca dükkanların müşteri kaybedeceğini söylüyor. Bu endişe anlaşılabilir, ancak birkaç mahalledeki deneyim tam tersini gösteriyor: yürüyen veya bisiklete binen insanlar yakında daha fazla zaman geçiriyor ve çoğu zaman daha fazla alışveriş yapıyor. Elbette her değişiklik güvenilir toplu taşıma ve dikkatli planlama içermeli. Bunlar olmadan kısıtlamalar sadece uzakta yaşayanları cezalandırır. Bunlarla sakin bir merkez hem sakinlere hem işletmelere fayda sağlar. Bu nedenle araba trafiğini azaltmak soyut değil, uygulanabilir bir hedeftir.",
+      "checklistTr": [
+        "Tezim açık mı?",
+        "İki ayrı sebep verdim mi?",
+        "Karşı görüşe saygılı yaklaştım mı?",
+        "Sonuç ilk fikri güçlendiriyor mu?"
+      ],
+      "focusWords": [
+        "traffic",
+        "street",
+        "resident",
+        "policy",
+        "reliable"
+      ],
+      "focusGrammar": [
+        "gram2-reason-contrast-b2",
+        "gram-conditionals-b1-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, karşı görüşü de gözeten yapılandırılmış bir argüman yazabilir.",
+      "learningObjectiveEn": "Learners can write a structured argument that acknowledges an opposing view.",
+      "communicativeFunctionTr": "Bir politika önerisini savunmak ve itirazı değerlendirmek.",
+      "communicativeFunctionEn": "Defending a policy proposal and weighing an objection."
+    }
+  ]
+}

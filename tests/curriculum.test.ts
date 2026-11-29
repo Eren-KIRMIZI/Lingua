@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const root = process.cwd();
 const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;
 const EXPECTED_PATHS: Record<string, number> = {
-  a1: 1197, a2: 1738, b1: 2971, b2: 3389, c1: 5300, c2: 7500,
+  a1: 1247, a2: 1788, b1: 3021, b2: 3439, c1: 5350, c2: 7500,
 };
 
 function readJson<T>(relativePath: string): T {
@@ -91,12 +91,12 @@ test('all grammar and speaking lessons carry the four objective fields', () => {
       }
     }
   }
-  assert.equal(lessons, 166);
-  assert.equal(lessons * fields.length, 664);
+  assert.equal(lessons, 190);
+  assert.equal(lessons * fields.length, 760);
 });
 
 test('balanced rounds add phrases and two lessons per level without touching C2', () => {
-  for (const prefix of ['en-r6-', 'en-r7-']) {
+  for (const prefix of ['en-r6-', 'en-r7-', 'en-r8-']) {
     const phrases = words.filter((w) => w.id.startsWith(prefix));
     assert.equal(phrases.length, 250, `${prefix} phrases`);
     assert.equal(phrases.filter((w) => w.level === 'C2').length, 0);
@@ -106,8 +106,8 @@ test('balanced rounds add phrases and two lessons per level without touching C2'
   }
 
   const rounds = {
-    grammar: ['gram2-', 'gram3-'],
-    speaking: ['spk2-', 'spk3-'],
+    grammar: ['gram2-', 'gram3-', 'gram4-'],
+    speaking: ['spk2-', 'spk3-', 'spk4-'],
   } as const;
   for (const module of ['grammar', 'speaking'] as const) {
     for (const prefix of rounds[module]) {
@@ -120,5 +120,37 @@ test('balanced rounds add phrases and two lessons per level without touching C2'
         assert.equal(additions.filter((l) => l.level === level.toUpperCase()).length, 2, `${module} ${prefix} ${level}`);
       }
     }
+  }
+});
+
+test('writing and listening cover every level with complete objective fields', () => {
+  const fields = [
+    'learningObjectiveTr', 'learningObjectiveEn',
+    'communicativeFunctionTr', 'communicativeFunctionEn',
+  ];
+  const modules = [
+    { dir: 'writing', key: 'tasks' },
+    { dir: 'listening', key: 'items' },
+  ] as const;
+  const ids = new Set<string>();
+  for (const { dir, key } of modules) {
+    let count = 0;
+    for (const level of LEVELS) {
+      const shard = readJson<Record<string, unknown>>(`public/datasets/${dir}/${level}.json`);
+      const records = shard[key] as Lesson[];
+      assert.ok(Array.isArray(records), `${dir}/${level}.${key} must be an array`);
+      assert.equal(records.length, 2, `${dir}/${level} item count`);
+      for (const record of records) {
+        count += 1;
+        assert.ok(!ids.has(record.id), `duplicate lesson id ${record.id}`);
+        ids.add(record.id);
+        assert.equal(record.level, level.toUpperCase());
+        for (const field of fields) {
+          assert.equal(typeof record[field], 'string', `${record.id}.${field} must be a string`);
+          assert.ok((record[field] as string).trim().length > 0, `${record.id}.${field} must be non-empty`);
+        }
+      }
+    }
+    assert.equal(count, 12, `${dir} total`);
   }
 });

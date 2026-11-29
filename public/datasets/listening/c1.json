@@ -1,0 +1,95 @@
+{
+  "level": "C1",
+  "items": [
+    {
+      "id": "listen-c1-01",
+      "level": "C1",
+      "category": "media",
+      "title": "Statistics in public debate",
+      "titleTr": "Kamu tartışmasında istatistikler",
+      "topic": "interview",
+      "transcript": "Interviewer: Many people say that public debate is dominated by striking statistics. Do you agree? Guest: Partly. A number can open a discussion, but it rarely closes one. When a figure is repeated without context, listeners remember the surprise rather than the method behind it. Interviewer: What should journalists do differently? Guest: They should ask three simple questions: who collected the data, what exactly was measured, and which group was left out. Those questions are not technical obstacles; they are habits of attention. Interviewer: But audiences want clear answers. Is careful evidence too slow for modern media? Guest: Careful evidence is slower, yes, but speed is not the same as clarity. A quick claim may travel far, and still mislead. Interviewer: You write that uncertainty should be described, not hidden. Why? Guest: Because uncertainty tells the reader where the boundary of knowledge lies. If we remove every hedge, we create an illusion of certainty that collapses as soon as new evidence appears. Interviewer: So trust comes from honesty about limits? Guest: Exactly. Trust grows when people can see how a conclusion was reached and what would change it. That is more demanding than a slogan, but it is also more durable.",
+      "transcriptTr": "Sunucu: Birçok insan kamu tartışmasının çarpıcı istatistiklerle yönetildiğini söylüyor. Katılıyor musunuz? Konuk: Kısmen. Bir rakam tartışmayı başlatabilir ama nadiren bitirir. Bir sayı bağlam olmadan tekrar edildiğinde dinleyiciler arkasındaki yöntemi değil şaşkınlığı hatırlar. Sunucu: Gazeteciler neyi farklı yapmalı? Konuk: Üç basit sormalı: veriyi kim topladı, tam olarak ne ölçüldü ve hangi grup dışarıda bırakıldı? Bu sorular teknik engeller değil, dikkat alışkanlıklarıdır. Sunucu: Ama izleyici net cevap istiyor. Özenli kanıt modern medya için çok mu yavaş? Konuk: Evet, özenli kanıt daha yavaş, ama hız ile netlik aynı şey değil. Hızlı bir iddia uzaklara yayılabilir ve yine de yanıltabilir. Sunucu: Belirsizliğin gizlenmekle değil anlatılması gerektiğini yazıyorsunuz. Neden? Konuk: Çünkü belirsizlik okura bilginin sınırının nerede olduğunu söyler. Her çekinceyi kaldırırsak, yeni kanıt ortaya çıkar çıkmaz çöken bir kesinlik yanılsaması yaratırız. Sunucu: Yani güven, sınırlar hakkındaki dürüstlükten mi geliyor? Konuk: Tam olarak. İnsanlar bir sonuca nasıl varıldığını ve onu neyin değiştireceğini gördüğünde güven artar. Bu bir slogandan daha zorludur, ama daha kalıcıdır.",
+      "focusWords": [
+        "statistic",
+        "evidence",
+        "method",
+        "claim",
+        "conclusion"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Konuk istatistikler hakkında ne diyor?",
+          "optionsTr": [
+            "Bir tartışmayı başlatabilir ama tek başına bitirmez.",
+            "Her zaman güvenilmezdir.",
+            "Sadece gazeteciler için önemlidir."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"A number can open a discussion, but it rarely closes one\" ifadesi doğrudur."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Güvenin artması için ne gerekir?",
+          "optionsTr": [
+            "Kesinlik yanılsaması yaratmak.",
+            "Sonucun nasıl varıldığı ve neyin değiştireceği görünür olmak.",
+            "Hızlı sloganlar kullanmak."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"see how a conclusion was reached and what would change it\" cümlesi cevabı verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir röportajda kanıt, belirsizlik ve güven arasındaki ilişkiyi takip edebilir.",
+      "learningObjectiveEn": "Learners can follow the relationship between evidence, uncertainty and trust in an interview.",
+      "communicativeFunctionTr": "Bir iddianın sınırlarını sormak ve ölçülü bir yanıt değerlendirmek.",
+      "communicativeFunctionEn": "Questioning the limits of a claim and evaluating a cautious response."
+    },
+    {
+      "id": "listen-c1-02",
+      "level": "C1",
+      "category": "academic",
+      "title": "Confidence is not proof",
+      "titleTr": "Kesinlik kanıt değildir",
+      "topic": "seminar",
+      "transcript": "Today I want to distinguish two ideas that are often mixed: consistency and accuracy. In a seminar last week, we discussed how witnesses remember a public event. Two people described the same afternoon with equal confidence, but their details did not match. One remembered a red banner; the other remembered blue signs. At first, this looks like simple error. However, later interviews suggested something more interesting. Each witness had read a different newspaper during the following week, and each account gradually absorbed the words of that newspaper. The memory was not invented from nothing; it was reshaped by a coherent story. This matters because we often treat confidence as proof. It is not. Confidence tells us about the speaker’s relation to a narrative, not about the reliability of every detail. Our method combined short interviews with a check of archive material, and we found that coherence increased while exact accuracy did not. The practical advice is modest: when you hear a firm account, ask what sources supported it and what details were never tested. That question is not scepticism for its own sake; it is a way of respecting both memory and evidence.",
+      "transcriptTr": "Bugün sıkça karıştırılan iki fikri ayırmak istiyorum: tutarlılık ve doğruluk. Geçen haftaki bir seminerde tanıkların kamuya açık bir olayı nasıl hatırladığını tartıştık. İki kişi aynı öğleden sonrayı aynı kesinlikle anlattı, ama ayrıntıları uyuşmadı. Biri kırmızı bir pankart hatırladı, diğeri mavi tabelalar. İlk bakışta bu basit bir hata gibi görünüyor. Ancak sonraki görüşmeler daha ilginç bir şey önerdi. Her tanık izleyen hafta farklı bir gazete okumuştu ve her anlatım o gazetenin kelimelerini yavaşça emmişti. Hafıza hiçbir şeyden icat edilmedi; tutarlı bir öykü tarafından yeniden şekillendi. Bu önemli, çünkü kesinliği sıklıkla kanıt olarak ele alıyoruz. Oysa değil. Kesinlik, konuşanın bir anlatıyla ilişkisini anlatır, her ayrıntının güvenilirliğini değil. Yöntemimiz kısa görüşmeleri arşiv malzemesi kontrolüyle birleştirdi ve tutarlılığın arttığını, kesin doğruluğun ise artmadığını bulduk. Pratik öğüt ölçülü: kesin bir anlatım duyduğunuzda, hangi kaynakların onu desteklediğini ve hangi ayrıntıların hiç test edilmediğini sorun. Bu soru kendi başına şüphecilik değil; hem hafızaya hem kanıta saygı göstermenin bir yoludur.",
+      "focusWords": [
+        "witness",
+        "accuracy",
+        "coherence",
+        "memory",
+        "evidence"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "İki tanığın anlatımı için ne söyleniyor?",
+          "optionsTr": [
+            "Aynı ayrıntılara sahipler.",
+            "Eşit kesinlikle ama farklı ayrıntılarla.",
+            "Tamamen uydurma."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"with equal confidence, but their details did not match\" ifadesi cevabı verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Yöntemin bulgusu neydi?",
+          "optionsTr": [
+            "Tutarlılık arttı, kesin doğruluk artmadı.",
+            "Doğruluk arttı, tutarlılık azaldı.",
+            "İkisi de azaldı."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"coherence increased while exact accuracy did not\" cümlesi açıktır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir seminer konuşmasında güven ile doğruluk arasındaki ayrımı ve yöntem bulgusunu kavrayabilir.",
+      "learningObjectiveEn": "Learners can grasp the distinction between confidence and accuracy and a reported method finding.",
+      "communicativeFunctionTr": "Bir iddianın dayanağını sorgulamak ve bulguyu ölçülü biçimde aktarmak.",
+      "communicativeFunctionEn": "Questioning the basis of a claim and reporting a finding with caution."
+    }
+  ]
+}

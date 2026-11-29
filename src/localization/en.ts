@@ -257,6 +257,28 @@ export const en: Dict = {
     noLookup: 'This word is not in the dictionary.', saved: 'Word added to your review queue',
     close: 'Close card', progress: '{{n}} / {{total}} questions',
   },
+  writing: {
+    title: 'Writing Studio', subtitle: 'A1–C2 writing tasks',
+    intro: 'Every task includes a plan, a model answer and a self-check list. There is no automatic scoring; you assess your own work.',
+    cardDesc: 'Plan, model answer, self-check', levelFilter: 'Level', empty: 'No writing tasks for this level yet.', words: 'words',
+    prompt: 'Writing prompt', target: 'Target: about {{n}} words', plan: 'Planning steps', selfCheck: 'Self-check',
+    checkAllFirst: 'Mark every item before finishing.', finish: 'Finish task', focusWords: 'Words to use',
+    modelAnswer: 'Model answer', showModel: 'Show model answer', modelNote: 'The model is a guide; write your own sentences instead of copying it.',
+    objective: 'Goal of this task', noAutoScore: 'This section does not score your writing; the checklist is for self-assessment only.',
+  },
+  listening: {
+    title: 'Listening Lab', subtitle: 'A1–C2 listening texts',
+    intro: 'Listen with your device speech engine, answer the questions and check the transcript. No pronunciation score is given.',
+    cardDesc: 'Dialogue, questions, transcript', levelFilter: 'Level', empty: 'No listening items for this level yet.', questionsShort: 'questions',
+    questions: 'Listening questions', play: 'Play the text', transcript: 'Transcript', showTranscript: 'Show transcript',
+    focusWords: 'Focus words', noAutoScore: 'Questions check comprehension; no automatic pronunciation score is calculated.',
+  },
+  topics: {
+    title: 'Topic Map', subtitle: 'A1–C2 topics and skills',
+    intro: 'See the curriculum themes by level in one place. Labels are Lingua editorial categories, not an official CEFR topic list.',
+    cardDesc: 'All themes by level', levelFilter: 'Level', empty: 'No topic records for this level.', count: 'topics',
+    grammar: 'Grammar', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', listening: 'Listening',
+  },
   placement: {
     title: 'Placement Test', subtitle: 'Short adaptive test',
     intro: 'Answer vocabulary and grammar questions and let us find your level.',

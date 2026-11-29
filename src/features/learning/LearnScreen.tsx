@@ -1,7 +1,7 @@
 import {
   BookOpen, ArrowLeft, Flame, Play, ArrowRight, ChevronRight, SlidersHorizontal,
   Copy, Repeat, ClipboardList, PenLine, Headphones, CircleDot, AlignLeft, Zap, Check,
-  BookMarked, MessageCircle, AlertCircle, BookOpenText, GraduationCap,
+  BookMarked, MessageCircle, AlertCircle, BookOpenText, GraduationCap, Compass,
 } from 'lucide-react';
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
@@ -166,6 +166,30 @@ export default function LearnScreen() {
             <span className="practice-card-body">
               <span className="practice-card-title">{t('reading.title')}</span>
               <div className="practice-card-desc">{t('reading.subtitle')} · Tap-to-translate</div>
+            </span>
+            <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
+          </button>
+          <button className="practice-card" onClick={() => push({ name: 'writing' })}>
+            <span className="mode-icon blue"><PenLine size={19} /></span>
+            <span className="practice-card-body">
+              <span className="practice-card-title">{t('writing.title')}</span>
+              <div className="practice-card-desc">{t('writing.subtitle')} · {t('writing.cardDesc')}</div>
+            </span>
+            <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
+          </button>
+          <button className="practice-card" onClick={() => push({ name: 'listening' })}>
+            <span className="mode-icon magenta"><Headphones size={19} /></span>
+            <span className="practice-card-body">
+              <span className="practice-card-title">{t('listening.title')}</span>
+              <div className="practice-card-desc">{t('listening.subtitle')} · {t('listening.cardDesc')}</div>
+            </span>
+            <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
+          </button>
+          <button className="practice-card" onClick={() => push({ name: 'topics' })}>
+            <span className="mode-icon amber"><Compass size={19} /></span>
+            <span className="practice-card-body">
+              <span className="practice-card-title">{t('topics.title')}</span>
+              <div className="practice-card-desc">{t('topics.subtitle')} · {t('topics.cardDesc')}</div>
             </span>
             <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
           </button>

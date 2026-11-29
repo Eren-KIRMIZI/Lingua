@@ -1,0 +1,83 @@
+{
+  "level": "A2",
+  "tasks": [
+    {
+      "id": "write-a2-01",
+      "level": "A2",
+      "category": "everyday",
+      "title": "A shopping trip",
+      "titleTr": "Alışveriş yolculuğu",
+      "topic": "shopping",
+      "promptTr": "Bir pazarda alışveriş yaptığını yaz. Neyi neden aldığını, fiyatı ve ödeme şeklini anlat. 50 kelime civarında olsun.",
+      "structureTr": [
+        "Nereye gittiğini yaz.",
+        "Üç ürün ve fiyatlarını sırala.",
+        "Satıcıyla kısa bir konuşma ekle.",
+        "Neden mutlu olduğunu söyle."
+      ],
+      "targetWords": 50,
+      "modelAnswerEn": "Yesterday I went to the market with my sister. We needed food for dinner, so we bought bread, cheese and apples. The bread was two euros and the cheese was four. I paid with cash because the card machine did not work. The seller was friendly and gave us a small bag. We walked home happily.",
+      "modelAnswerTr": "Dün kız kardeşimle pazara gittim. Akşam yemeği için malzemeye ihtiyacımız vardı, bu yüzden ekmek, peynir ve elma aldık. Ekmek iki euro, peynir dört euroydu. Kart makinesi çalışmadığı için nakit ödedim. Satıcı arkadaş canlısıydı ve bize küçük bir çanta verdi. Mutlu bir şekilde eve yürüdük.",
+      "checklistTr": [
+        "Ürünleri ve fiyatları yazdım mı?",
+        "Geçmiş zaman kullandım mı?",
+        "Ödeme şeklini belirttim mi?",
+        "Bir sebep cümlesi var mı?"
+      ],
+      "focusWords": [
+        "market",
+        "bread",
+        "cheese",
+        "cash",
+        "dinner"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-adj-adv-a2"
+      ],
+      "learningObjectiveTr": "Öğrenci, geçmiş bir alışveriş deneyimini fiyat ve sebep bilgisiyle yazabilir.",
+      "learningObjectiveEn": "Learners can write about a past shopping trip with prices and reasons.",
+      "communicativeFunctionTr": "Bir alışveriş deneyimini sırayla anlatmak.",
+      "communicativeFunctionEn": "Narrating a shopping experience in sequence."
+    },
+    {
+      "id": "write-a2-02",
+      "level": "A2",
+      "category": "digital",
+      "title": "A message to a friend",
+      "titleTr": "Bir arkadaşa mesaj",
+      "topic": "message",
+      "promptTr": "Bir arkadaşına yarın buluşmak için kısa bir mesaj yaz. Yeri, saati ve ne yapacağınızı belirt. Samimi bir ton kullan.",
+      "structureTr": [
+        "Arkadaşına selam ver.",
+        "Buluşma yerini ve saatini yaz.",
+        "Birlikte yapacağınız şeyi söyle.",
+        "Cevap beklediğini belirt."
+      ],
+      "targetWords": 50,
+      "modelAnswerEn": "Hi Emma, are you free tomorrow afternoon? I want to meet at the small café near the library at three. We can study for twenty minutes and then walk in the park. Please bring your notes and the new book. If three is difficult, send me a message and we can choose another time. See you soon!",
+      "modelAnswerTr": "Merhaba Emma, yarın öğleden sonra müsait misin? Saat üçte kütüphanenin yakınındaki küçük kafede buluşmak istiyorum. Yirmi dakika çalışıp sonra parkta yürüyebiliriz. Lütfen notlarını ve yeni kitabını getir. Saat üç senin için zorsa bana mesaj gönder, başka bir zaman seçebiliriz. Yakında görüşürüz!",
+      "checklistTr": [
+        "Selam ve kapanış var mı?",
+        "Yer ve saat açık mı?",
+        "Birlikte yapılacak şey yazıldı mı?",
+        "Cevap isteği nazik mi?"
+      ],
+      "focusWords": [
+        "message",
+        "library",
+        "book",
+        "send",
+        "park"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-future",
+        "gram-modals-a2-obligation"
+      ],
+      "learningObjectiveTr": "Öğrenci, samimi bir dijital mesajda buluşma düzenleyebilir.",
+      "learningObjectiveEn": "Learners can arrange a meeting in a friendly digital message.",
+      "communicativeFunctionTr": "Bir davet göndermek ve alternatif saat önermek.",
+      "communicativeFunctionEn": "Making an invitation and offering an alternative time."
+    }
+  ]
+}

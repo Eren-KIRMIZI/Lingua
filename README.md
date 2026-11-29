@@ -1,6 +1,6 @@
 # Lingua
 
-A1–C2 seviyelerini kapsayan Türkçe arayüzlü İngilizce öğrenme uygulaması. Kelime, dilbilgisi, konuşma, okuma stüdyosu, seviye belirleme testi, istatistikler ve 3D çiftlik modüllerini içerir.
+A1–C2 seviyelerini kapsayan Türkçe arayüzlü İngilizce öğrenme uygulaması. Kelime, dilbilgisi, konuşma, okuma stüdyosu, yazma stüdyosu, dinleme laboratuvarı, konu haritası, seviye belirleme testi, istatistikler ve 3D çiftlik modüllerini içerir.
 
 ## Geliştirme
 
@@ -33,7 +33,7 @@ node node_modules/vite/bin/vite.js build
 
 ## Veri setleri
 
-Beş bağımsız A1–C2 veri yolu bulunur: `vocab`, `grammar`, `speaking`, `mistakes`, `reading`. Şemayı doğrulamak için:
+Yedi bağımsız A1–C2 veri yolu bulunur: `vocab`, `grammar`, `speaking`, `reading`, `mistakes`, `writing`, `listening`. Topic Map, grammar/speaking/reading/writing/listening konularını seviye bazında toplayan bir toplu görünümdür; ayrı bir veri seti değildir. Yazma parçalarında `tasks`, dinleme parçalarında `items` dizisi kullanılır; indeks kimlikleri `lingua-writing` ve `lingua-listening`'tir. Yeni modüller mevcut **Öğren** sekmesinde yer alır; alt navigasyon değişmez (Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar). Şemayı doğrulamak için:
 
 ```bash
 node scripts/build_and_validate_dataset.mjs
@@ -99,4 +99,4 @@ Sosyal veriler `supabase/schema.sql` içindeki RLS’li tabloları kullanır. İ
 
 ## İçerik durumu
 
-`data/curriculum-alignment-report.md`, `data/learning-objectives-report.md` ve `data/provenance-report.json` güncel otomatik raporlardır. 22.194 kelime `unverified` olarak ayrı raporlanır; bu bir hata değildir, mevcut CEFR etiketleri otomatik değiştirilmez. Grammar/Speaking hedef ve iletişim işlevi alanları yazılmadığı için 78 ders için açık raporlanır; grammar veri setine dokunulmaz.
+`data/curriculum-alignment-report.md`, `data/learning-objectives-report.md` ve `data/provenance-report.json` güncel otomatik raporlardır. Birleşik kapı `node scripts/check_all.mjs` geçti: provenance `unverified: 0`, secret taramasında 0 bulgu, 75 regresyon testi. 214 kayıtta (109 grammar + 81 speaking + 12 writing + 12 listening) 856/856 hedef alanı dolu, 0 eksik. Mevcut grammar/speaking kural, örnek ve quiz metinleri değiştirilmedi; yalnızca yeni dersler eklendi. CEFR etiketleri otomatik değiştirilmez; isteğe bağlı P4 C2→C1 etiket güncellemesi ayrı onay bekler. APK yeniden derlenmedi.

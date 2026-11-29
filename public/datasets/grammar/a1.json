@@ -1172,6 +1172,176 @@
       "learningObjectiveEn": "Make and respond to suggestions using Let’s and Shall we.",
       "communicativeFunctionTr": "Birlikte yapılacak bir iş için öneri sunmak.",
       "communicativeFunctionEn": "Propose a shared activity politely."
+    },
+    {
+      "id": "gram4-plural-nouns-a1",
+      "category": "nounsArticles",
+      "level": "A1",
+      "title": "Plural Nouns: -s, -es and Irregular Forms",
+      "titleTr": "Çoğul İsimler: -s, -es ve Düzensiz Biçimler",
+      "summaryTr": "Tekil isimleri çoğul yapmak için genellikle -s, bazı kelimelerde -es eklenir; birkaç yaygın istisna ezberlenir.",
+      "formula": "singular + -s | -s/-x/-ch/-sh + -es | child → children, person → people",
+      "rulesTr": [
+        "Most nouns add -s: book → books, pen → pens.",
+        "Nouns ending in -s, -x, -ch or -sh add -es: bus → buses, watch → watches.",
+        "Some common nouns are irregular: child → children, person → people, foot → feet.",
+        "Use plural nouns with are and plural determiners: The books are new."
+      ],
+      "examples": [
+        {
+          "en": "I have two notebooks.",
+          "tr": "İki defterim var.",
+          "highlight": "two notebooks",
+          "explanationTr": "İki öğe olduğu için notebook çoğul oldu."
+        },
+        {
+          "en": "There are three buses at the stop.",
+          "tr": "Durakta üç otobüs var.",
+          "highlight": "three buses",
+          "explanationTr": "Bus, -s ile bittiği için -es alır."
+        },
+        {
+          "en": "The children are in the garden.",
+          "tr": "Çocuklar bahçede.",
+          "highlight": "children are",
+          "explanationTr": "Child düzensiz çoğulu children olur; are kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have two notebook.",
+          "right": "I have two notebooks.",
+          "whyTr": "İki öğe varsa isim çoğul olur."
+        },
+        {
+          "wrong": "There are three bus.",
+          "right": "There are three buses.",
+          "whyTr": "-s ile biten isimlerde -es eklenir."
+        },
+        {
+          "wrong": "The childs are playing.",
+          "right": "The children are playing.",
+          "whyTr": "Child kelimesinin çoğulu children’dır."
+        }
+      ],
+      "wordConnections": [
+        "school",
+        "time",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the plural of “watch”.",
+          "options": [
+            "watchs",
+            "watches",
+            "watcheses",
+            "watch"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "-ch ile biten isimler -es alır."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "There are two childs.",
+            "There are two childrens.",
+            "There are two children.",
+            "There are two child."
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Child kelimesinin çoğulu children’dır."
+        }
+      ],
+      "learningObjectiveTr": "Tekil ve çoğul isimleri doğru biçimde kullanabilir.",
+      "learningObjectiveEn": "Use singular and plural nouns accurately.",
+      "communicativeFunctionTr": "Sayı ve miktar bildirirken isimleri doğru çekimlemek.",
+      "communicativeFunctionEn": "Refer to single and multiple items clearly."
+    },
+    {
+      "id": "gram4-personal-possessive-a1",
+      "category": "pronounsDeterminers",
+      "level": "A1",
+      "title": "Personal Pronouns and Possessive Adjectives",
+      "titleTr": "Kişi Zamirleri ve İyelik Sıfatları",
+      "summaryTr": "Özne olarak kişi zamirleri, sahiplik bildirmek için my/your/his/her/its/our/their kullanılır.",
+      "formula": "I/you/he/she/it/we/they | my/your/his/her/its/our/their + noun",
+      "rulesTr": [
+        "Use I, you, he, she, it, we and they as the subject of a verb.",
+        "Put a possessive adjective before a noun: my bag, her phone.",
+        "His and her show the owner, not the gender of the object.",
+        "Its has no apostrophe; it’s means it is."
+      ],
+      "examples": [
+        {
+          "en": "She is my neighbour.",
+          "tr": "O benim komşum.",
+          "highlight": "She is my",
+          "explanationTr": "She özne, my ise isimden önce sahiplik bildirir."
+        },
+        {
+          "en": "Their dog is small.",
+          "tr": "Onların köpeği küçük.",
+          "highlight": "Their dog",
+          "explanationTr": "Their sahiplik sıfatıdır ve isimden önce gelir."
+        },
+        {
+          "en": "It is a new laptop.",
+          "tr": "Bu yeni bir dizüstü bilgisayar.",
+          "highlight": "It is",
+          "explanationTr": "It özne zamiridir; sahiplik için its kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Me am from Istanbul.",
+          "right": "I am from Istanbul.",
+          "whyTr": "Özne olarak I kullanılır."
+        },
+        {
+          "wrong": "This is she book.",
+          "right": "This is her book.",
+          "whyTr": "Sahiplik için her, özne için she kullanılır."
+        },
+        {
+          "wrong": "The cat licked it’s paw.",
+          "right": "The cat licked its paw.",
+          "whyTr": "Sahiplik its ile yazılır; it’s = it is."
+        }
+      ],
+      "wordConnections": [
+        "family",
+        "name",
+        "people"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which word is a possessive adjective?",
+          "options": [
+            "I",
+            "her",
+            "they",
+            "we"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Her isimden önce sahiplik bildirir."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Me live here.",
+            "I live here.",
+            "My live here.",
+            "Mine live here."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Fiilin öznesi I olmalıdır."
+        }
+      ],
+      "learningObjectiveTr": "Kişi zamirlerini ve iyelik sıfatlarını doğru seçebilir.",
+      "learningObjectiveEn": "Choose personal pronouns and possessive adjectives correctly.",
+      "communicativeFunctionTr": "Kendini ve başkalarını basit cümlelerle tanıtmak.",
+      "communicativeFunctionEn": "Identify people and owners in simple descriptions."
     }
   ]
 }

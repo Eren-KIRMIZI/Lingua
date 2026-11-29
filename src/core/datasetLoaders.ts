@@ -52,6 +52,68 @@ export interface ReadingDataset {
   texts: ReadingText[];
 }
 
+export interface WritingTask {
+  id: string;
+  level: CEFRLevel;
+  category: string;
+  title: string;
+  titleTr: string;
+  topic: string;
+  promptTr: string;
+  structureTr: string[];
+  targetWords: number;
+  modelAnswerEn: string;
+  modelAnswerTr: string;
+  checklistTr: string[];
+  focusWords: string[];
+  focusGrammar: string[];
+  learningObjectiveTr: string;
+  learningObjectiveEn: string;
+  communicativeFunctionTr: string;
+  communicativeFunctionEn: string;
+}
+
+export interface WritingDataset {
+  id: string;
+  version: number;
+  levels: string[];
+  categories: { id: string; name: string; nameTr: string; icon: string }[];
+  tasks: WritingTask[];
+}
+
+export interface ListeningQuestion {
+  id: string;
+  promptTr: string;
+  optionsTr: string[];
+  answerIndex: number;
+  explanationTr: string;
+}
+
+export interface ListeningItem {
+  id: string;
+  level: CEFRLevel;
+  category: string;
+  title: string;
+  titleTr: string;
+  topic: string;
+  transcript: string;
+  transcriptTr: string;
+  focusWords: string[];
+  questions: ListeningQuestion[];
+  learningObjectiveTr: string;
+  learningObjectiveEn: string;
+  communicativeFunctionTr: string;
+  communicativeFunctionEn: string;
+}
+
+export interface ListeningDataset {
+  id: string;
+  version: number;
+  levels: string[];
+  categories: { id: string; name: string; nameTr: string; icon: string }[];
+  items: ListeningItem[];
+}
+
 interface GrammarIndex {
   id: string;
   version: number;
@@ -77,6 +139,8 @@ let grammarCache: GrammarDataset | null = null;
 let speakingCache: SpeakingDataset | null = null;
 let mistakesCache: MistakesDataset | null = null;
 let readingCache: ReadingDataset | null = null;
+let writingCache: WritingDataset | null = null;
+let listeningCache: ListeningDataset | null = null;
 
 async function fetchShards<T>(basePath: string, levels: string[], extract: (data: Record<string, unknown>) => T[]): Promise<T[]> {
   const results = await Promise.all(
@@ -185,6 +249,42 @@ export async function loadMistakesDataset(): Promise<MistakesDataset | null> {
     }));
     mistakesCache = { id: index.id, version: index.version, categories: index.categories, mistakes };
     return mistakesCache;
+  } catch {
+    return null;
+  }
+}
+
+/** Loads and caches the A1-C2 Writing Studio tasks from split level files. */
+export async function loadWritingDataset(): Promise<WritingDataset | null> {
+  if (writingCache) return writingCache;
+  try {
+    const idxRes = await fetch('/datasets/writing/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as Omit<WritingDataset, 'tasks'>;
+    const levels = index.levels?.length ? index.levels : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const tasks = await fetchShards<WritingTask>('/datasets/writing', levels, (d) =>
+      Array.isArray(d.tasks) ? (d.tasks as WritingTask[]) : [],
+    );
+    writingCache = { id: index.id, version: index.version, levels, categories: index.categories, tasks };
+    return writingCache;
+  } catch {
+    return null;
+  }
+}
+
+/** Loads and caches the A1-C2 Listening Lab items from split level files. */
+export async function loadListeningDataset(): Promise<ListeningDataset | null> {
+  if (listeningCache) return listeningCache;
+  try {
+    const idxRes = await fetch('/datasets/listening/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as Omit<ListeningDataset, 'items'>;
+    const levels = index.levels?.length ? index.levels : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const items = await fetchShards<ListeningItem>('/datasets/listening', levels, (d) =>
+      Array.isArray(d.items) ? (d.items as ListeningItem[]) : [],
+    );
+    listeningCache = { id: index.id, version: index.version, levels, categories: index.categories, items };
+    return listeningCache;
   } catch {
     return null;
   }

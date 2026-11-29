@@ -1238,6 +1238,196 @@
       "learningObjectiveEn": "Give step-by-step instructions and check comprehension.",
       "communicativeFunctionTr": "Bir iş arkadaşına kısa bir işlem anlatmak.",
       "communicativeFunctionEn": "Guide someone through a simple procedure."
+    },
+    {
+      "id": "spk4-symptoms-b1",
+      "category": "healthOfficial",
+      "level": "B1",
+      "title": "Describing Symptoms at a Clinic",
+      "titleTr": "Klinikte Belirtileri Anlatma",
+      "contextTr": "Bir sağlık kuruluşunda belirtinin başlangıcı, süresi ve şiddeti hakkında kısa bilgi verme.",
+      "keyPhrases": [
+        {
+          "en": "I have had a headache since yesterday.",
+          "tr": "Dünden beri başım ağrıyor.",
+          "phonetic": "/aɪ hæv hæd ə ˈhedeɪk sɪns ˈjestədeɪ/",
+          "register": "daily",
+          "tipTr": "Since ile başlangıç zamanını bildirir."
+        },
+        {
+          "en": "It hurts when I swallow.",
+          "tr": "Yutkununca ağrıyor.",
+          "phonetic": "/ɪt hɜːts wen aɪ ˈswɒləʊ/",
+          "register": "daily",
+          "tipTr": "Ağrının tetikleyicisini anlatır."
+        },
+        {
+          "en": "I have a slight fever.",
+          "tr": "Hafif ateşim var.",
+          "phonetic": "/aɪ hæv ə slaɪt ˈfiːvə/",
+          "register": "daily",
+          "tipTr": "Şiddeti slight ile yumuşatır."
+        },
+        {
+          "en": "Should I take any medicine?",
+          "tr": "İlaç almalı mıyım?",
+          "phonetic": "/ʃʊd aɪ teɪk ˈeni ˈmedsən/",
+          "register": "formal",
+          "tipTr": "Öneri istemek için uygun soru."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Good morning. I have had a headache since yesterday.",
+          "tr": "Günaydın. Dünden beri başım ağrıyor.",
+          "noteTr": "Süreyi since ile net verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Does it hurt all day, or only sometimes?",
+          "tr": "Gün boyu mu ağrıyor, yoksa bazen mi?",
+          "noteTr": "Soru belirtileri netleştirir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "It hurts when I swallow, and I have a slight fever. Should I take any medicine?",
+          "tr": "Yutkununca ağrıyor ve hafif ateşim var. İlaç almalı mıyım?",
+          "noteTr": "Tetikleyici ve ek belirtiyi ekleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Let me check your temperature first, then we can decide.",
+          "tr": "Önce ateşinizi ölçeyim, sonra karar veririz.",
+          "noteTr": "Önce değerlendirme, sonra öneri."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "have had ... since ... — ...-den beri ... var",
+        "ipa": "/hæv hæd sɪns/",
+        "tipTr": "Have had birlikte vurgulanır; since sonrası zaman ifadesi net söylenir.",
+        "words": [
+          "headache",
+          "swallow",
+          "fever",
+          "medicine"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Baş ağrısını nasıl anlatırsın?",
+          "sampleAnswerEn": "I have had a headache since yesterday.",
+          "sampleAnswerTr": "Dünden beri başım ağrıyor."
+        },
+        {
+          "promptTr": "İlaç önerisi nasıl istenir?",
+          "sampleAnswerEn": "Should I take any medicine?",
+          "sampleAnswerTr": "İlaç almalı mıyım?"
+        }
+      ],
+      "learningObjectiveTr": "Belirtileri başlangıç ve şiddetiyle birlikte anlatabilir.",
+      "learningObjectiveEn": "Describe symptoms with timing and severity.",
+      "communicativeFunctionTr": "Bir klinikte sağlık durumunu kısa ve net aktarmak.",
+      "communicativeFunctionEn": "Give clear symptom information in a health setting."
+    },
+    {
+      "id": "spk4-networking-b1",
+      "category": "introductions",
+      "level": "B1",
+      "title": "Introducing Yourself at a Networking Event",
+      "titleTr": "Ağ Kurma Etkinliğinde Kendini Tanıtma",
+      "contextTr": "Bir etkinlikte kısa tanıtım yapma, iş alanını söyleme ve karşı soru sorma.",
+      "keyPhrases": [
+        {
+          "en": "I work in urban planning.",
+          "tr": "Şehir planlamacılığı yapıyorum.",
+          "phonetic": "/aɪ wɜːk ɪn ˈʌrbən ˈplænɪŋ/",
+          "register": "formal",
+          "tipTr": "Mesleği net biçimde bildirir."
+        },
+        {
+          "en": "I am currently looking at transport projects.",
+          "tr": "Şu anda ulaşım projelerine bakıyorum.",
+          "phonetic": "/aɪ æm ˈkʌrəntli ˈlʊkɪŋ æt ˈtrænspɔːt ˈprɒdʒekts/",
+          "register": "formal",
+          "tipTr": "Güncel odağı ölçülü söyler."
+        },
+        {
+          "en": "What do you work on?",
+          "tr": "Ne üzerine çalışıyorsunuz?",
+          "phonetic": "/wɒt duː juː wɜːk ɒn/",
+          "register": "formal",
+          "tipTr": "Konuşmayı sürdüren açık soru."
+        },
+        {
+          "en": "I would be glad to exchange contacts.",
+          "tr": "İletişim bilgilerini paylaşmaktan memnun olurum.",
+          "phonetic": "/aɪ wʊd biː ɡlæd tə ɪksˈtʃeɪndʒ ˈkɒntækts/",
+          "register": "formal",
+          "tipTr": "Kapanışta profesyonel bir öneri."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello, I am Deniz. I work in urban planning.",
+          "tr": "Merhaba, ben Deniz. Şehir planlamacılığı yapıyorum.",
+          "noteTr": "İsim ve mesleği birlikte verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Nice to meet you. What do you work on at the moment?",
+          "tr": "Tanıştığıma memnun oldum. Şu anda ne üzerine çalışıyorsunuz?",
+          "noteTr": "Açık soru konuşmayı genişletir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I am currently looking at transport projects. What do you work on?",
+          "tr": "Şu anda ulaşım projelerine bakıyorum. Siz ne yapıyorsunuz?",
+          "noteTr": "Kendi odağınızı paylaşıp soruyu geri verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I manage community programmes. I would be glad to exchange contacts.",
+          "tr": "Topluluk programlarını yönetiyorum. İletişim bilgilerini paylaşmaktan memnun olurum.",
+          "noteTr": "Kısa bilgi ve profesyonel kapanış."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "I work in ... — ... alanında çalışıyorum",
+        "ipa": "/aɪ wɜːk ɪn/",
+        "tipTr": "Work in ifadesinde vurgu alan adındadır; currently iki heceli net söylenir.",
+        "words": [
+          "planning",
+          "transport",
+          "projects",
+          "contacts"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Mesleğini nasıl tanıtırsın?",
+          "sampleAnswerEn": "Hello, I am Deniz. I work in urban planning.",
+          "sampleAnswerTr": "Merhaba, ben Deniz. Şehir planlamacılığı yapıyorum."
+        },
+        {
+          "promptTr": "Konuşmayı nasıl sürdürürsün?",
+          "sampleAnswerEn": "What do you work on?",
+          "sampleAnswerTr": "Ne üzerine çalışıyorsunuz?"
+        }
+      ],
+      "learningObjectiveTr": "Bir etkinlikte mesleki kısa tanıtım yapabilir.",
+      "learningObjectiveEn": "Give a concise professional introduction at an event.",
+      "communicativeFunctionTr": "Yeni bir mesleki bağlantıyla sohbet başlatmak.",
+      "communicativeFunctionEn": "Exchange roles and contact details in a networking setting."
     }
   ]
 }
