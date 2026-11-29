@@ -16,7 +16,11 @@ export type Route =
   | { name: 'reading' }
   | { name: 'readingDetail'; id: string }
   | { name: 'placement' }
-  | { name: 'stats' };
+  | { name: 'stats' }
+  | { name: 'friends' }
+  | { name: 'friendProfile'; id: string }
+  | { name: 'addFriend' }
+  | { name: 'friendFarm'; id: string };
 
 interface NavState {
   tab: Tab;

@@ -22,6 +22,10 @@ import MistakesScreen from '../features/learning/MistakesScreen';
 import ReadingLibraryScreen from '../features/learning/ReadingLibraryScreen';
 import ReadingTextScreen from '../features/learning/ReadingTextScreen';
 import PlacementScreen from '../features/learning/PlacementScreen';
+import FriendsScreen from '../features/social/FriendsScreen';
+import FriendProfileScreen from '../features/social/FriendProfileScreen';
+import AddFriendScreen from '../features/social/AddFriendScreen';
+import FriendFarmScreen from '../features/social/FriendFarmScreen';
 import Onboarding from '../features/onboarding/Onboarding';
 import { syncNotificationSchedule, notifyOnOpen } from '../features/notifications/service';
 import { syncWidgetSnapshot } from '../features/widgets/service';
@@ -44,6 +48,10 @@ function RouteView({ route }: { route: Route }) {
     case 'readingDetail': return <ReadingTextScreen id={route.id} />;
     case 'placement': return <PlacementScreen />;
     case 'stats': return <StatsScreen />;
+    case 'friends': return <FriendsScreen />;
+    case 'friendProfile': return <FriendProfileScreen id={route.id} />;
+    case 'addFriend': return <AddFriendScreen />;
+    case 'friendFarm': return <FriendFarmScreen id={route.id} />;
   }
 }
 

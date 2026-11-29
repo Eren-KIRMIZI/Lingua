@@ -1,0 +1,103 @@
+import { Flame, Sprout, Trophy, Users } from 'lucide-react';
+import { useNav } from '../../app/navigation';
+import { useI18n } from '../../localization';
+import { EmptyState, TopBar } from '../../shared/ui';
+import { toast } from '../../shared/toastStore';
+import { Avatar, MiniWeek, ProgressTrack } from './SocialBits';
+import { useSocialSnapshot } from './useSocialSnapshot';
+
+export default function FriendProfileScreen({ id }: { id: string }) {
+  const { t, lang } = useI18n();
+  const { back, push } = useNav();
+  const snapshot = useSocialSnapshot();
+  const friend = snapshot.friends.find((f) => f.id === id) ?? null;
+
+  return (
+    <div className="screen social-screen">
+      <TopBar
+        title={t('friends.profileTitle')}
+        icon={<Users size={19} />}
+        onBack={back}
+        right={
+          friend ? (
+            <button
+              className="topbar-btn solid"
+              onClick={() => push({ name: 'friendFarm', id: friend.id })}
+              aria-label={t('friends.visitFarm')}
+            >
+              <Sprout size={17} />
+            </button>
+          ) : undefined
+        }
+      />
+      <div className="screen-body no-nav social-body">
+        {!friend ? (
+          <EmptyState icon={<Users size={28} />} title={t('friends.noResults')} desc={t('friends.noResultsDesc')} />
+        ) : (
+          <>
+            <section className="card profile-card anim-in">
+              <Avatar initials={friend.initials} tone={friend.tone} size="lg" online={friend.online} />
+              <div className="profile-copy">
+                <div className="profile-name">{friend.name}</div>
+                <div className="profile-status muted">
+                  {friend.online ? t('friends.online') : lang === 'tr' ? friend.lastActiveTr : friend.lastActiveEn}
+                </div>
+              </div>
+              <span className="chip rose"><Flame size={13} /> {t('friends.streakDays', { n: friend.streak })}</span>
+            </section>
+
+            <div className="section-head"><span className="section-title">{t('friends.profileStats')}</span></div>
+            <div className="summary-grid social-stats">
+              <div className="card summary-card">
+                <div className="summary-num indigo">{friend.totalWords}</div>
+                <div className="summary-label">{t('friends.totalWords')}</div>
+              </div>
+              <div className="card summary-card">
+                <div className="summary-num green">{friend.learnedWords}</div>
+                <div className="summary-label">{t('friends.learnedWords')}</div>
+              </div>
+            </div>
+
+            <section className="card profile-week anim-in-1">
+              <div className="profile-week-head">
+                <span>{t('friends.buddyWeekly')}</span>
+                <strong>{t('friends.weeklyWords', { n: friend.weeklyWords, goal: friend.weeklyGoal })}</strong>
+              </div>
+              <MiniWeek values={friend.weeklyActivity} />
+              <ProgressTrack value={friend.weeklyWords} max={friend.weeklyGoal} />
+            </section>
+
+            <div className="section-head"><span className="section-title">{t('friends.completedChallenges')}</span></div>
+            {friend.completedChallenges.length === 0 ? (
+              <p className="muted social-empty-line">{t('friends.noCompletedChallenges')}</p>
+            ) : (
+              <div className="social-stack">
+                {friend.completedChallenges.map((cid) => {
+                  const challenge = snapshot.challenges.find((c) => c.id === cid);
+                  return (
+                    <div key={cid} className="card activity-row">
+                      <span className="challenge-icon"><Trophy size={16} /></span>
+                      <span className="activity-copy">
+                        {challenge ? (lang === 'tr' ? challenge.titleTr : challenge.titleEn) : cid}
+                      </span>
+                      <span className="chip green">{t('friends.joined')}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+
+            <div className="social-button-row">
+              <button className="btn primary social-action" onClick={() => push({ name: 'friendFarm', id: friend.id })}>
+                <Sprout size={16} /> {t('friends.visitFarm')}
+              </button>
+              <button className="btn outline social-action" onClick={() => toast(t('friends.mockNote'), 'info')}>
+                <Trophy size={16} /> {t('friends.challengeInvite')}
+              </button>
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}

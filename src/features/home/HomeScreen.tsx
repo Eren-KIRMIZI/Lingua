@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import {
   BookOpen, GraduationCap, Flame, Bell, Pencil, Sparkles, Volume2, Heart,
-  ChevronRight, Clock, PlusCircle, ClipboardList, Bookmark, ArrowDownRight, Coins,
+  ChevronRight, Clock, PlusCircle, ClipboardList, Bookmark, ArrowDownRight, Coins, Users,
 } from 'lucide-react';
 import { useStore } from '../../core/store';
 import { FARM_CATALOG_MAP, getEstateRank } from '../farm/farmCatalog';
@@ -14,6 +14,8 @@ import { LevelBadge, ProgressRing, TopBar, Modal, Stepper, PronunciationLine } f
 import { speakEnglish } from '../../core/audio';
 import { toast } from '../../shared/toastStore';
 import { startOfDay } from '../../core/types';
+import { useSocialSnapshot } from '../social/useSocialSnapshot';
+import { Avatar } from '../social/SocialBits';
 
 export default function HomeScreen() {
   const { t, lang } = useI18n();
@@ -25,6 +27,11 @@ export default function HomeScreen() {
   const updateSettings = useStore((s) => s.updateSettings);
   const toggleFavorite = useStore((s) => s.toggleFavorite);
   const { push, setTab } = useNav();
+  const social = useSocialSnapshot();
+  const buddyFriend = social.friends.find((f) => f.id === social.buddy?.friendId) ?? null;
+  const hasSocialSignal =
+    social.invitations.some((i) => i.status === 'received') ||
+    social.activities.some((a) => a.minutesAgo < 60);
   const [goalModal, setGoalModal] = useState(false);
   const [goalDraft, setGoalDraft] = useState(settings.dailyGoal);
 
@@ -73,6 +80,14 @@ export default function HomeScreen() {
           </div>
           <div className="greet-actions">
             <span className="streak-pill"><Flame size={14} /> {t('home.streakPill', { n: streak })}</span>
+            <button
+              className="social-btn"
+              onClick={() => push({ name: 'friends' })}
+              aria-label={t('friends.open')}
+            >
+              <Users size={17} />
+              {hasSocialSignal ? <span className="social-dot" /> : null}
+            </button>
             <button className="bell-btn" onClick={() => setTab('settings')} aria-label={t('settings.notifications')}>
               <Bell size={17} />
               {due.length > 0 ? <span className="bell-dot" /> : null}
@@ -99,6 +114,27 @@ export default function HomeScreen() {
           </div>
           <ProgressRing pct={goalPct} />
         </div>
+
+        {social.buddy ? (
+          <button className="card buddy-preview anim-in-2" onClick={() => push({ name: 'friends' })}>
+            <Avatar
+              initials={buddyFriend?.initials ?? '?'}
+              tone={buddyFriend?.tone ?? 'green'}
+              size="sm"
+              online={buddyFriend?.online}
+            />
+            <span className="buddy-preview-copy">
+              <span className="buddy-preview-title">{t('friends.buddyPreviewTitle')}</span>
+              <span className="buddy-preview-sub muted">
+                {buddyFriend?.name ?? '—'} · {t('friends.streakDays', { n: social.buddy.days })}
+              </span>
+            </span>
+            <span className="chip green">
+              {social.buddy.weeklyDone}/{social.buddy.weeklyTarget}
+            </span>
+            <ChevronRight size={16} className="buddy-preview-chevron" />
+          </button>
+        ) : null}
 
         {wod ? (
           <div className="card wod-card anim-in-2">
