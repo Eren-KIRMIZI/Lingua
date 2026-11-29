@@ -33,6 +33,7 @@ function reset() {
     sampleData: false, installedPacks: [], mistakes: [], completedLessonIds: [],
     farm: { ...defaultFarmState, items: [...defaultFarmState.items] },
     undoBuffer: null,
+    importSnapshot: null,
   });
 }
 
@@ -98,6 +99,26 @@ test('v2 replace restores every user-owned slice', () => {
   assert.deepEqual(s.installedPacks, ['pack-a']);
   assert.equal(s.settings.uiLang, 'en');
   assert.equal(s.settings.dailyGoal, 42);
+});
+
+test('a replace import can be undone from its pre-import snapshot', () => {
+  reset();
+  useStore.setState({ words: [makeWord('current-1')], completedLessonIds: ['lesson-current'] });
+  const incoming: BackupFile = {
+    ...useStore.getState().exportBackup(),
+    words: [makeWord('incoming-1')],
+    completedLessonIds: ['lesson-incoming'],
+  };
+
+  useStore.getState().importBackup(incoming, 'replace');
+  assert.equal(useStore.getState().words[0].id, 'incoming-1');
+  assert.deepEqual(useStore.getState().completedLessonIds, ['lesson-incoming']);
+
+  const restored = useStore.getState().undoImport();
+  assert.equal(restored, 1);
+  assert.equal(useStore.getState().words[0].id, 'current-1');
+  assert.deepEqual(useStore.getState().completedLessonIds, ['lesson-current']);
+  assert.equal(useStore.getState().importSnapshot, null, 'undo is single-use');
 });
 
 test('isBackupFile rejects malformed input before replace can wipe state', () => {

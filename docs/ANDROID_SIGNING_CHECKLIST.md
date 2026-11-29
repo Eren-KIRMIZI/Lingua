@@ -6,10 +6,12 @@ Bu dosya, imzalı APK/AAB üretimi için gerekenleri ve mevcut depodaki tam nokt
 
 - `applicationId` / `namespace`: `com.lingua.app` (`capacitor.config.ts`, `android/app/build.gradle`)
 - `versionCode 5`, `versionName "1.1.1"`
-- `minSdk 23`, `compileSdk 35`, `targetSdk 35` (`android/variables.gradle`)
+- `minSdk 23`, `compileSdk 36`, `targetSdk 36` (`android/variables.gradle`) — Play’in API 36 zorunluluğu için.
+- AGP `8.13.0` + Gradle `8.13` uyumlu çifti kullanılıyor (`android/build.gradle`, wrapper). AGP 8.7 yalnızca API 35’i destekler, Gradle 9 ile de uyumlu değildir.
+- `androidResources.ignoreAssetsPattern` modern AGP söz dizimi kullanılıyor (`aaptOptions` kaldırıldı).
 - Release artık `signingConfigs.release` kullanıyor (`android/app/build.gradle`); değerler yoksa release görevi açık hata veriyor, debug anahtarına düşülmüyor.
 - `.gitignore` `*.jks`, `*.keystore`, `android/local.properties` zaten hariç tutuyor.
-- `android/gradle.properties` içinde `org.gradle.java.home=C:/Program Files/Android/openjdk/jdk-21.0.8` makineye özel; CI’da kullanılmamalı, `actions/setup-java` tercih edilmeli.
+- `android/gradle.properties` içinde makineye özel `org.gradle.java.home` kaldırıldı; JDK 17 CI’da `actions/setup-java`, yerelde `~/.gradle/gradle.properties` veya `android/local.properties` ile seçilir.
 
 ## 1. Anahtar hazırlığı (kullanıcıdan gelecek)
 
@@ -88,7 +90,7 @@ Cihaz smoke testi (`adb install -r ...` sonrası): ana sayfa → çiftlik 3D can
 
 GitHub Secrets: `LINGUA_KEYSTORE_BASE64`, `LINGUA_KEYSTORE_PASSWORD`, `LINGUA_KEY_ALIAS`, `LINGUA_KEY_PASSWORD`.
 
-Workflow mantığı: `base64 -d` ile keystore’u runner’ın geçici dizinine yaz → Gradle’a env olarak geç → artifact olarak yalnızca imzalı APK/AAB yükle → keystore dosyasını job sonunda sil. Secret’ları loglamayın; `npm run scan:secrets` zaten tracked dosyaları tarar, yine de base64 içeriği depoya yazılmamalı.
+`.github/workflows/ci.yml` içindeki `android` job’ı her PR/push’ta web build + `cap sync` + imzasız `:app:assembleDebug` çalıştırır. Dört secret da (keystore için en az `LINGUA_KEYSTORE_BASE64`) tanımlıysa keystore `$RUNNER_TEMP` içine decode edilir, `:app:bundleRelease` imzalı AAB üretir, artifact yüklenir ve keystore job sonunda silinir. Secret yoksa release adımları atlanır; debug derlemesi etkilenmez. Secret’ları loglamayın; `npm run scan:secrets` zaten tracked dosyaları tarar, yine de base64 içeriği depoya yazılmamalı.
 
 ## 5. Yayın öncesi son kontroller
 

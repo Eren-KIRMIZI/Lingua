@@ -129,6 +129,8 @@ interface AppState {
   completedLessonIds: string[];
   farm: FarmState;
   undoBuffer: UndoBuffer | null;
+  /** Full pre-import state; ephemeral (not persisted) and used by Undo Import. */
+  importSnapshot: BackupFile | null;
 
   addWord: (w: Word) => void;
   updateWord: (w: Word) => void;
@@ -162,6 +164,7 @@ interface AppState {
   resetAll: () => void;
   exportBackup: () => BackupFile;
   importBackup: (b: BackupFile, mode: 'merge' | 'replace') => number;
+  undoImport: () => number;
 }
 
 export const useStore = create<AppState>()(
@@ -178,6 +181,7 @@ export const useStore = create<AppState>()(
       completedLessonIds: [],
       farm: defaultFarmState,
       undoBuffer: null,
+      importSnapshot: null,
 
       addWord: (w) => set((s) => ({ words: [w, ...s.words] })),
       updateWord: (w) => set((s) => ({ words: s.words.map((x) => (x.id === w.id ? w : x)) })),
@@ -497,7 +501,7 @@ export const useStore = create<AppState>()(
         const { uiLang } = get().settings;
         set({
           words: [], collections: [], reviewLogs: [], sessions: [],
-          sampleData: false, installedPacks: [], undoBuffer: null,
+          sampleData: false, installedPacks: [], undoBuffer: null, importSnapshot: null,
           mistakes: DEFAULT_TURKISH_MISTAKES,
           completedLessonIds: [],
           farm: { ...defaultFarmState, items: STARTER_MEADOW_ITEMS.map((it) => ({ ...it })) },
@@ -519,6 +523,7 @@ export const useStore = create<AppState>()(
         const s = get();
         const incoming = (b && typeof b === 'object' ? b : {}) as Partial<BackupFile>;
         if (incoming.app !== 'lingua' || !Array.isArray(incoming.words)) return 0;
+        const snapshot = get().exportBackup();
 
         const words = incoming.words;
         const collections = Array.isArray(incoming.collections) ? incoming.collections : [];
@@ -549,6 +554,7 @@ export const useStore = create<AppState>()(
             installedPacks: installedPacks ?? [],
             sampleData: false,
             undoBuffer: null,
+            importSnapshot: snapshot,
           });
           return words.length;
         }
@@ -585,8 +591,16 @@ export const useStore = create<AppState>()(
           installedPacks: installedPacks
             ? [...new Set([...s.installedPacks, ...installedPacks])]
             : s.installedPacks,
+          importSnapshot: snapshot,
         });
         return newWords.length;
+      },
+      undoImport: () => {
+        const snapshot = get().importSnapshot;
+        if (!snapshot) return 0;
+        const restored = get().importBackup(snapshot, 'replace');
+        set({ importSnapshot: null });
+        return restored;
       },
     }),
     {

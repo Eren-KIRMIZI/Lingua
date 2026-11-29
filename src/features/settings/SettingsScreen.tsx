@@ -57,6 +57,8 @@ export default function SettingsScreen() {
   const updateSettings = useStore((s) => s.updateSettings);
   const exportBackup = useStore((s) => s.exportBackup);
   const importBackup = useStore((s) => s.importBackup);
+  const undoImport = useStore((s) => s.undoImport);
+  const importSnapshot = useStore((s) => s.importSnapshot);
   const resetAll = useStore((s) => s.resetAll);
   const removeSample = useStore((s) => s.removeSample);
 
@@ -65,6 +67,7 @@ export default function SettingsScreen() {
   const [delAllOpen, setDelAllOpen] = useState(false);
   const [delSampleOpen, setDelSampleOpen] = useState(false);
   const [dbInfoOpen, setDbInfoOpen] = useState(false);
+  const [privacyOpen, setPrivacyOpen] = useState(false);
   const [designId, setDesignId] = useState<string>(settings.widgets[0]?.id ?? '');
   const [manualOpen, setManualOpen] = useState(false);
   const [delDesignOpen, setDelDesignOpen] = useState(false);
@@ -682,6 +685,16 @@ export default function SettingsScreen() {
               <span className="setting-label">{t('settings.importJson')}</span>
               <ChevronRight size={16} style={{ color: 'var(--text-3)' }} />
             </button>
+            {importSnapshot ? (
+              <button className="setting-row" onClick={() => {
+                const n = undoImport();
+                toast(t('settings.importUndoDone', { n }));
+              }}>
+                <span className="setting-icon" style={{ background: 'var(--amber-tint)', color: 'var(--amber)' }}><RefreshCw size={16} /></span>
+                <span className="setting-label">{t('settings.importUndo')}</span>
+                <ChevronRight size={16} style={{ color: 'var(--text-3)' }} />
+              </button>
+            ) : null}
             <button className="setting-row" onClick={() => { downloadCsv(words); toast(t('settings.backupDone')); }}>
               <span className="setting-icon" style={{ background: 'var(--amber-tint)', color: 'var(--amber)' }}><FileSpreadsheet size={16} /></span>
               <span className="setting-label">{t('settings.exportCsv')}</span>
@@ -690,6 +703,11 @@ export default function SettingsScreen() {
             <button className="setting-row" onClick={() => setDbInfoOpen(true)}>
               <span className="setting-icon" style={{ background: 'var(--violet-tint)', color: 'var(--violet)' }}><Database size={16} /></span>
               <span className="setting-label">{t('settings.dbInfo')}</span>
+              <ChevronRight size={16} style={{ color: 'var(--text-3)' }} />
+            </button>
+            <button className="setting-row" onClick={() => setPrivacyOpen(true)}>
+              <span className="setting-icon" style={{ background: 'var(--green-tint)', color: 'var(--green)' }}><Info size={16} /></span>
+              <span className="setting-label">{t('settings.privacyNotice')}</span>
               <ChevronRight size={16} style={{ color: 'var(--text-3)' }} />
             </button>
             {sampleData ? (
@@ -758,6 +776,14 @@ export default function SettingsScreen() {
               <tr><td>{t('settings.storageInfo')}</td><td>IndexedDB</td></tr>
             </tbody>
           </table>
+        </Modal>
+      ) : null}
+
+      {privacyOpen ? (
+        <Modal title={t('settings.privacyNotice')} onClose={() => setPrivacyOpen(false)}>
+          {(['privacyText1', 'privacyText2', 'privacyText3', 'privacyText4'] as const).map((key) => (
+            <p key={key} className="modal-desc" style={{ marginBottom: '0.7rem' }}>{t(`settings.${key}`)}</p>
+          ))}
         </Modal>
       ) : null}
 

@@ -59,7 +59,7 @@ Android kaynak dosyaları depoda tutulur; `dist`, `node_modules`, `local.propert
 npm run check
 ```
 
-Tek komut TypeScript derlemesi, production build, şema/referans/provenance denetimi, müfredat ve hedef-işlev raporları, kelime kalitesi denetimi, secret taraması ve regresyon testlerini çalıştırır. Aynı akış GitHub Actions’ta her push ve PR’da çalışır (`.github/workflows/ci.yml`). PowerShell’de npm engelleniyorsa:
+Tek komut TypeScript derlemesi, production build, şema/referans/provenance denetimi, müfredat ve hedef-işlev raporları, kelime kalitesi denetimi, secret taraması ve regresyon testlerini çalıştırır. Aynı akış GitHub Actions’ta her push ve PR’da çalışır (`.github/workflows/ci.yml`). Ayrı `android` job’ı her build’de API 36 için imzasız debug APK üretir; imzalama secret’ları tanımlıysa imzalı AAB de üretip artifact olarak yükler (bkz. `docs/ANDROID_SIGNING_CHECKLIST.md`). PowerShell’de npm engelleniyorsa:
 
 ```bash
 node scripts/check_all.mjs
@@ -78,7 +78,9 @@ node --expose-gc scripts/benchmark_vocab_load.mjs
 
 - Uygulama çevrimdışı çalışır; veriler cihazda tutulur. Supabase yalnızca `.env.local` içinde public anon anahtarlarla yapılandırıldığında bulut yedekleme açılır.
 - **Ayarlar → Veri** bölümünden JSON yedek dışa aktarılabilir, JSON yedek birleştirme/değiştirme ile içe aktarılabilir ve kelime listesi CSV olarak indirilebilir.
-- JSON yedek `version: 2` üretir; hata defteri, tamamlanan dersler ve yüklü paketleri de içerir. `version: 1` yedekler geriye uyumlu olarak okunur.
+- JSON yedek `version: 2` üretir; hata defteri, tamamlanan dersler ve yüklü paketleri de içerir. `version: 1` yedekler geriye uyumlu olarak okunur. İçe aktarmadan sonra **Son içe aktarmayı geri al** seçeneği önceki durumu geri yükler.
+- KVKK aydınlatma metni taslağı `docs/PRIVACY_KVKK.md` içindedir ve Ayarlar ekranında kısa özeti gösterilir; yayın öncesi hukuki onay ve iletişim bilgileri eklenmelidir.
+- `/api/backup` IP, kullanıcı ve silme işlemleri için ayrı sabit-pencere rate limit uygular (Redis, yoksa süreç içi fallback). Web dağıtımında `vercel.json` CSP ve güvenlik başlıklarını tanımlar.
 - **Tüm verileri sil** işlemi yerel verileri (kelime, koleksiyon, günlük, oturum, hata defteri, ders ilerlemesi, çiftlik, widget/settings) sıfırlar; bekleyen bulut kuyruğunu temizler ve hesap bağlıysa Supabase satırını, Storage dosyasını ve Redis aynasını siler. DELETE yanıtı doğrulanır; `405` dahil her başarısızlık kullanıcıya gösterilir. `supabase/schema.sql` içindeki delete politikası olmadan satır sessizce silinmez.
 - Depoda secret bulunup bulunmadığı `npm run scan:secrets` ile denetlenir; rapor `data/secret-scan-report.json` içindedir. `.env.example` yalnızca boş şablon değerleri içerir.
 

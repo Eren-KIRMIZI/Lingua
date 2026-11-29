@@ -90,11 +90,12 @@
 | 6.5 | API sertleştirmesi (ilk tur) | Yapıldı | 4 MB gövde limiti, JSON try/catch, backup şeması doğrulaması, service role yerine kullanıcı JWT’si |
 | 6.6 | Yerel gün anahtarı, persist `version`/`migrate`, görünür kayıt hatası, ErrorBoundary | Yapıldı | `localDateKey` TZ testleri; persist v1 migrasyonu; IDB/localStorage yazma hatası banner; lokal hata günlüğü + kurtarma exportu |
 | 6.7 | Bildirim noktası okundu state’i + 320–360px header | Yapıldı | `unreadCount`; Arkadaşlar açılınca `markSeen`; ikonlar 44px+, streak kompakt |
-| 6.8 | targetSdk 36, CI Android job, API rate limit, CSP/auth/CI/KVKK | Bekliyor | Gerçek cihaz/Play/keystore ve altyapı kararları gerekiyor |
+| 6.8 | targetSdk 36 + uyumlu AGP/Gradle, CI Android job | Yapıldı (yapılandırma) | AGP 8.13 + Gradle 8.13, compile/target 36, CI her build’de debug APK; imzalı AAB secret’lara bağlı. Gerçek cihaz/Play doğrulaması bekliyor |
+| 6.8b | API rate limit, CSP/güvenlik başlıkları, PKCE, KVKK metni, import undo | Yapıldı | Redis + fallback rate limit (429 + Retry-After), `vercel.json` CSP, Supabase PKCE, `docs/PRIVACY_KVKK.md` taslağı + uygulama içi özet, tek kullanımlık import snapshot/undo |
 | 6.9 | `words` alanını persist’ten çıkarma / debounce | Bekliyor | Düşük cihaz ölçümü sonrası; backup boyutunu da küçültecek |
 | 6.10 | Gerçek sosyal backend ve yazma işlemleri | Bekliyor | Ayrı sprint; mock yalnızca tasarım önizlemesi |
 
-**Doğrulama:** `node scripts/check_all.mjs` temiz; 38 test geçti. Yeni testler silme zincirini (405/401), yedek v1/v2 uyumluluğunu, yerel gece yarısı sınırını ve bildirim okundu durumunu kapsıyor.
+**Doğrulama:** `node scripts/check_all.mjs` temiz; 42 test geçti. Testler silme zincirini (405/401), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını ve bildirim okundu durumunu kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
 
 ## Notlar
 

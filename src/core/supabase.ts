@@ -18,6 +18,8 @@ export function getSupabaseClient(): SupabaseClient | null {
         persistSession: true,
         autoRefreshToken: true,
         detectSessionInUrl: true,
+        // PKCE keeps auth codes out of the URL fragment/history.
+        flowType: 'pkce',
       },
     });
   }

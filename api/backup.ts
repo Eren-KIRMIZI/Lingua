@@ -10,6 +10,7 @@
  */
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { getServerRedis } from './_lib/redis';
+import { checkRateLimit } from './_lib/rateLimit';
 
 interface ReqLike {
   method?: string;
@@ -31,11 +32,21 @@ interface AuthenticatedUser {
 const REDIS_BACKUP_TTL_SEC = 60 * 60 * 24 * 30; // 30 days
 const MAX_BACKUP_BODY_BYTES = 4 * 1024 * 1024;
 const SUPPORTED_BACKUP_VERSIONS = new Set([1, 2]);
+const RATE_WINDOW_MS = 15 * 60 * 1000;
+const IP_RATE_LIMIT = 60;
+const USER_RATE_LIMIT = 120;
+const DELETE_WINDOW_MS = 60 * 60 * 1000;
+const DELETE_RATE_LIMIT = 10;
 
 function readHeader(req: ReqLike, name: string): string {
   const raw = req.headers[name.toLowerCase()] ?? req.headers[name];
   if (Array.isArray(raw)) return raw[0] ?? '';
   return raw ?? '';
+}
+
+function clientIp(req: ReqLike): string {
+  const forwarded = readHeader(req, 'x-forwarded-for').split(',')[0]?.trim();
+  return forwarded || readHeader(req, 'x-real-ip').trim() || 'unknown';
 }
 
 function supabaseUrl(): string {
@@ -127,6 +138,14 @@ export default async function handler(req: ReqLike, res: ResLike) {
   if (method !== 'GET' && method !== 'POST' && method !== 'DELETE') {
     return res.status(405).json({ error: 'Method not allowed' });
   }
+
+  // Pre-auth bucket limits token-guessing attempts from a single source.
+  const ipLimit = await checkRateLimit(`ip:${clientIp(req)}`, IP_RATE_LIMIT, RATE_WINDOW_MS);
+  if (!ipLimit.allowed) {
+    res.setHeader('Retry-After', String(ipLimit.retryAfter));
+    return res.status(429).json({ error: 'Too many requests' });
+  }
+
   if (!supabaseUrl() || !anonKey()) {
     return res.status(503).json({ error: 'Supabase is not configured' });
   }
@@ -134,6 +153,12 @@ export default async function handler(req: ReqLike, res: ResLike) {
   const auth = await authenticateUser(req);
   if (!auth) {
     return res.status(401).json({ error: 'Unauthorized' });
+  }
+
+  const userLimit = await checkRateLimit(`user:${auth.id}`, USER_RATE_LIMIT, RATE_WINDOW_MS);
+  if (!userLimit.allowed) {
+    res.setHeader('Retry-After', String(userLimit.retryAfter));
+    return res.status(429).json({ error: 'Too many requests' });
   }
 
   const sb = getUserClient(auth.token);
@@ -244,6 +269,13 @@ export default async function handler(req: ReqLike, res: ResLike) {
   }
 
   // method === 'DELETE': remove every cloud-side copy before the local store is reset.
+  // Deletion is deliberately stricter: it is destructive and must not be spammed.
+  const deleteLimit = await checkRateLimit(`delete:${userId}`, DELETE_RATE_LIMIT, DELETE_WINDOW_MS);
+  if (!deleteLimit.allowed) {
+    res.setHeader('Retry-After', String(deleteLimit.retryAfter));
+    return res.status(429).json({ error: 'Too many delete requests' });
+  }
+
   let supabaseDeleted = false;
   let storageRemoved = false;
   try {
