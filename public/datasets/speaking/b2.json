@@ -859,6 +859,196 @@
       "learningObjectiveEn": "Summarise source material for another listener.",
       "communicativeFunctionTr": "Bilgiyi süzüp yeniden sunma.",
       "communicativeFunctionEn": "Mediate written or visual information into speech."
+    },
+    {
+      "id": "spk2-deadlines-b2",
+      "category": "workInterviews",
+      "level": "B2",
+      "title": "Negotiating Deadlines and Responsibilities",
+      "titleTr": "Teslim Tarihlerini ve Sorumlulukları Müzakere Etme",
+      "contextTr": "Bir teslim tarihini gerçekçi biçimde yeniden planlama ve sorumluluk sınırlarını netleştirme.",
+      "keyPhrases": [
+        {
+          "en": "Could we move the deadline to Friday?",
+          "tr": "Teslim tarihini cumaya alabilir miyiz?",
+          "phonetic": "/kʊd wiː muːv ðə ˈdedlaɪn tə ˈfraɪdeɪ/",
+          "register": "formal",
+          "tipTr": "Yumuşak bir değişiklik önerisi."
+        },
+        {
+          "en": "That would give us more time to review.",
+          "tr": "Bu bize gözden geçirmek için daha fazla zaman verir.",
+          "phonetic": "/ðæt wʊd ɡɪv ʌs mɔː taɪm tə rɪˈvjuː/",
+          "register": "formal",
+          "tipTr": "Gerekçeyi hemen ekleyin."
+        },
+        {
+          "en": "I can take the research part.",
+          "tr": "Araştırma kısmını üstlenebilirim.",
+          "phonetic": "/aɪ kæn teɪk ðə rɪˈsɜːtʃ pɑːt/",
+          "register": "formal",
+          "tipTr": "Sorumluluk üstlenme."
+        },
+        {
+          "en": "Let us agree on the final scope.",
+          "tr": "Son kapsamda uzlaşalım.",
+          "phonetic": "/let ʌs əˈɡriː ɒn ðə ˈfaɪnəl skəʊp/",
+          "register": "formal",
+          "tipTr": "Kararı netleştirme."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Could we move the deadline to Friday? The data is still arriving.",
+          "tr": "Teslim tarihini cumaya alabilir miyiz? Veriler hâlâ geliyor.",
+          "noteTr": "Öneri ve gerekçe birlikte."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is possible if the summary is ready on Thursday.",
+          "tr": "Özet perşembe hazırsa mümkün.",
+          "noteTr": "Koşullu kabul."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I can take the research part and share it on Wednesday.",
+          "tr": "Araştırma kısmını üstlenip çarşamba paylaşabilirim.",
+          "noteTr": "Somut taahhüt verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Good. Let us agree on the final scope today.",
+          "tr": "İyi. Bugün son kapsamda uzlaşalım.",
+          "noteTr": "Toplantıyı kararla kapatın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "deadline — teslim tarihi",
+        "ipa": "/ˈdedlaɪn/",
+        "tipTr": "İlk hece vurguludur: DEAD-line.",
+        "words": [
+          "deadline",
+          "research",
+          "scope",
+          "review"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you suggest a later deadline politely?",
+          "sampleAnswerEn": "Could we move the deadline to Friday?",
+          "sampleAnswerTr": "Could we move the deadline to Friday?"
+        },
+        {
+          "promptTr": "How do you offer to handle one part of the work?",
+          "sampleAnswerEn": "I can take the research part.",
+          "sampleAnswerTr": "I can take the research part."
+        }
+      ],
+      "learningObjectiveTr": "Bir teslim tarihini nazikçe müzakere edebilir ve görev paylaşabilir.",
+      "learningObjectiveEn": "Negotiate a realistic deadline and divide responsibilities.",
+      "communicativeFunctionTr": "İş planında tarih ve sorumlulukları netleştirmek.",
+      "communicativeFunctionEn": "Reach a practical agreement about timing and roles."
+    },
+    {
+      "id": "spk2-summary-b2",
+      "category": "mediation",
+      "level": "B2",
+      "title": "Summarising Someone Else’s Point",
+      "titleTr": "Başkasının Görüşünü Özetleme",
+      "contextTr": "Duyduğun bir görüşü sadık biçimde özetlemek ve doğrulama sorusu sormak.",
+      "keyPhrases": [
+        {
+          "en": "So, you are saying that cost matters most.",
+          "tr": "Yani maliyetin en önemli olduğunu söylüyorsun.",
+          "phonetic": "/səʊ, juː ɑː ˈseɪɪŋ ðæt kɒst ˈmætəz məʊst/",
+          "register": "daily",
+          "tipTr": "Özet cümlesi."
+        },
+        {
+          "en": "Let me check that I understood.",
+          "tr": "Doğru anladığımı kontrol edeyim.",
+          "phonetic": "/let mi tʃek ðæt aɪ ˌʌndəˈstʊd/",
+          "register": "formal",
+          "tipTr": "Doğrulama hazırlığı."
+        },
+        {
+          "en": "Your main concern is the deadline.",
+          "tr": "Asıl endişen teslim tarihi.",
+          "phonetic": "/jɔː meɪn kənˈsɜːn ɪz ðə ˈdedlaɪn/",
+          "register": "formal",
+          "tipTr": "Ana noktayı yeniden ifade etme."
+        },
+        {
+          "en": "Is that a fair summary?",
+          "tr": "Bu adil bir özet mi?",
+          "phonetic": "/ɪz ðæt ə feə ˈsʌməri/",
+          "register": "daily",
+          "tipTr": "Anlayışı doğrulama."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "So, you are saying that the deadline is the main risk.",
+          "tr": "Yani teslim tarihi ana risk diyorsun.",
+          "noteTr": "Duyduğunuzu kendi cümlelerinizle tekrar edin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Exactly. The team needs two more days.",
+          "tr": "Evet. Ekibin iki güne daha ihtiyacı var.",
+          "noteTr": "Özet doğruysa onaylayın."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Your main concern is quality, not speed.",
+          "tr": "Asıl kaygın hız değil, kalite.",
+          "noteTr": "Yanlış anlaşılma riskini azaltın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes. Is that a fair summary of my view?",
+          "tr": "Evet. Bu görüşümün adil bir özeti mi?",
+          "noteTr": "Doğrulama sorusu güven oluşturur."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "a fair summary — adil bir özet",
+        "ipa": "/ə feə ˈsʌməri/",
+        "tipTr": "summary kelimesinde vurgu ilk hecededir.",
+        "words": [
+          "summary",
+          "concern",
+          "deadline",
+          "quality"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you check you understood someone?",
+          "sampleAnswerEn": "Let me check that I understood.",
+          "sampleAnswerTr": "Let me check that I understood."
+        },
+        {
+          "promptTr": "How do you confirm your summary?",
+          "sampleAnswerEn": "Is that a fair summary?",
+          "sampleAnswerTr": "Is that a fair summary?"
+        }
+      ],
+      "learningObjectiveTr": "Duyduğu görüşü doğru ve tarafsız biçimde özetleyebilir.",
+      "learningObjectiveEn": "Summarise and check another speaker’s point accurately.",
+      "communicativeFunctionTr": "Bir tartışmada aracılık yapıp anlayışı doğrulamak.",
+      "communicativeFunctionEn": "Restate a viewpoint before responding to it."
     }
   ]
 }

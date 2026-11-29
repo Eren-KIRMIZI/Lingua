@@ -1,6 +1,6 @@
 # Lingua Müfredat Hizalaması Raporu
 
-> Oluşturulma: 2026-11-29T18:17:55.796Z
+> Oluşturulma: 2026-11-29T18:45:19.227Z
 > Kaynak dosyalar **değiştirilmedi**; bu rapor salt okunur karşılaştırmadır. Seviye etiketlerinde otomatik düzeltme yapılmaz.
 > Üretim: `node scripts/analyze_curriculum_gaps.mjs` → `data/curriculum-alignment-report.md` + `data/curriculum-alignment.json`
 
@@ -8,7 +8,7 @@
 
 - Omurga: `data/reference/cefr-backbone-v1.json` (9935 satır; `entries` dizisi).
 - Eksik listesi referansı: `data/reference/missing-by-level.json` (7217 kayıt; seviye anahtarlı sözlük).
-- Mevcut içerik: `public/datasets/vocab/{a1..c2}.json` (28573 kelime).
+- Mevcut içerik: `public/datasets/vocab/{a1..c2}.json` (28823 kelime).
 - Kapsam sayımları: `public/datasets/grammar/{a1..c2}.json` ve `public/datasets/speaking/{a1..c2}.json` (ders sayıları).
 - Eşleştirme anahtarı: **küçük harfe çevrilmiş ve trim edilmiş başlık + normalize edilmiş POS** (`headword|pos`).
 - POS normalizasyonu: küçük harf/trim, yaygın kısaltmalar (`n`, `v`, `adj`, `adv`, `prep`, `phrasal verb`, …) standart etikete çevrilir; bilinmeyen/boş değer eşleştirmeye sokulmaz, "bozuk POS" olarak raporlanır.
@@ -23,15 +23,15 @@ Dağıtılan tanım, örnek cümle ve collocation metinlerinin tamamı Lingua ö
 
 | Seviye | Vocab kelime | Grammar ders | Speaking ders | Omurga satır | Eksik listesi (referans) | Referanstan hâlâ eksik |
 |---|---:|---:|---:|---:|---:|---:|
-| A1 | 1097 | 10 | 6 | 1164 | 541 | 0 |
-| A2 | 1638 | 12 | 8 | 1411 | 877 | 0 |
-| B1 | 2871 | 14 | 9 | 2446 | 1717 | 0 |
-| B2 | 3289 | 15 | 9 | 2778 | 2273 | 0 |
-| C1 | 1900 | 12 | 7 | 1111 | 929 | 1 |
-| C2 | 17778 | 10 | 6 | 1025 | 880 | 97 |
-| **Toplam** | **28573** | **73** | **45** | **9935** | **7217** | **98** |
+| A1 | 1147 | 12 | 8 | 1164 | 541 | 0 |
+| A2 | 1688 | 14 | 10 | 1411 | 877 | 0 |
+| B1 | 2921 | 16 | 11 | 2446 | 1717 | 0 |
+| B2 | 3339 | 17 | 11 | 2778 | 2273 | 0 |
+| C1 | 1950 | 14 | 9 | 1111 | 929 | 1 |
+| C2 | 17778 | 12 | 8 | 1025 | 880 | 97 |
+| **Toplam** | **28823** | **85** | **57** | **9935** | **7217** | **98** |
 
-Grammar `status` dağılımı: {"(yok)":73}; speaking `status` dağılımı: {"(yok)":45}.
+Grammar `status` dağılımı: {"(yok)":85}; speaking `status` dağılımı: {"(yok)":57}.
 Kaynak pakette tüm dersler `status: "todo"` iskeleti olarak gelir; yukarıdaki sayımlar `public/datasets` içinde yayınlanmış dersleri esas alır.
 
 Omurga kaynak dağılımı:
@@ -44,13 +44,13 @@ Omurga kaynak dağılımı:
 ## 3. Tam eşleşme ve farklar
 
 - Tam eşleşen benzersiz `başlık|POS` çifti: **9668** (mevcut kelime 9668, omurga satır 9824).
-- Mevcut vocab içinde omurgada olmayan: **18905 kelime / 18905 benzersiz çift**.
+- Mevcut vocab içinde omurgada olmayan: **19155 kelime / 19155 benzersiz çift**.
 - Omurgada olup mevcut vocab’da olmayan: **109 satır / 106 benzersiz çift**.
 - Seviye uyuşmazlığı: **1193 kombinasyon / 1182 farklı imza / 1165 çift**. Hiçbiri için seviye değiştirilmedi.
 
 ### 3.1 Mevcut vocab’da olup omurgada bulunmayanlar
 
-Toplam 18905 benzersiz çift; ilk 40 öğe:
+Toplam 19155 benzersiz çift; ilk 40 öğe:
 
 - `between` (adverb, A1) — 1 kayıt
 - `shoes` (noun, A1) — 1 kayıt
@@ -92,7 +92,7 @@ Toplam 18905 benzersiz çift; ilk 40 öğe:
 - `china` (noun, A1) — 1 kayıt
 - `chinese` (adjective, A1) — 1 kayıt
 - `christmas` (noun, A1) — 1 kayıt
-- _(…) 18865 kayıt daha; liste 40 öğeyle sınırlı._
+- _(…) 19115 kayıt daha; liste 40 öğeyle sınırlı._
 
 ### 3.2 Omurgada olup mevcut vocab’da bulunmayanlar
 

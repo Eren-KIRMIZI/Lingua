@@ -1153,6 +1153,176 @@
       "learningObjectiveEn": "Make present deductions with different degrees of certainty.",
       "communicativeFunctionTr": "Belirsiz durumlar hakkında gerekçeli tahmin yürütme.",
       "communicativeFunctionEn": "Speculate about present situations using evidence."
+    },
+    {
+      "id": "gram2-quantifiers-of-b1",
+      "category": "pronounsDeterminers",
+      "level": "B1",
+      "title": "Quantifiers with of: most, both, either, neither",
+      "titleTr": "of ile Kullanılan Miktar Belirteçleri",
+      "summaryTr": "Gruptan bölüm anlatmak için \"most of the\", \"both of\", \"either of\" ve \"neither of\" yapıları kullanılır.",
+      "formula": "most of the + plural | both of + plural | either of + plural | neither of + plural",
+      "rulesTr": [
+        "Most of the students passed the test; it means more than half.",
+        "Both of means two people or things together: Both of my brothers work here.",
+        "Either of means one or the other; neither of means not one and not the other.",
+        "Use a plural noun after these structures and a singular verb after neither of."
+      ],
+      "examples": [
+        {
+          "en": "Most of the books are on the shelf.",
+          "tr": "Kitapların çoğu rafta.",
+          "highlight": "Most of the books",
+          "explanationTr": "Grubun büyük bölümünü anlatır."
+        },
+        {
+          "en": "Both of the answers are correct.",
+          "tr": "Cevapların ikisi de doğru.",
+          "highlight": "Both of the answers",
+          "explanationTr": "İki cevabın ikisini de kapsar."
+        },
+        {
+          "en": "Neither of the rooms is ready.",
+          "tr": "Odaların hiçbiri hazır değil.",
+          "highlight": "Neither of the rooms",
+          "explanationTr": "Ne biri ne diğeri anlamı verir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Most of student are here.",
+          "right": "Most of the students are here.",
+          "whyTr": "Most of the ile çoğul isim gerekir."
+        },
+        {
+          "wrong": "Neither of the answers are right.",
+          "right": "Neither of the answers is right.",
+          "whyTr": "Neither of tekil fiille kullanılır."
+        },
+        {
+          "wrong": "Both of them was late.",
+          "right": "Both of them were late.",
+          "whyTr": "Both of çoğul anlamında çoğul fiil ister."
+        }
+      ],
+      "wordConnections": [
+        "student",
+        "book",
+        "answer"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ of the two plans works well.",
+          "options": [
+            "Neither",
+            "None",
+            "Most",
+            "Much"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "İki seçeneğin hiçbiri için neither kullanılır."
+        },
+        {
+          "prompt": "Which structure means \"two together\"?",
+          "options": [
+            "either of",
+            "neither of",
+            "both of",
+            "most of"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "Both of iki öğenin ikisini de anlatır."
+        }
+      ],
+      "learningObjectiveTr": "Gruptan bölüm veya seçenek anlatmak of’li miktar belirteçleriyle yapılabilir.",
+      "learningObjectiveEn": "Use of-quantifiers to refer to parts of a group or alternatives.",
+      "communicativeFunctionTr": "Seçenekleri ve grup içindeki payı net biçimde ifade etme.",
+      "communicativeFunctionEn": "Refer to alternatives and proportions precisely in discussion."
+    },
+    {
+      "id": "gram2-time-clauses-b1",
+      "category": "tenses",
+      "level": "B1",
+      "title": "Future Time Clauses: when, before, as soon as",
+      "titleTr": "Gelecek Zaman Yan Cümleleri",
+      "summaryTr": "Geleceğe gönderme yapan zaman yan cümlelerinde \"will\" kullanılmaz; ana cümlede will, yan cümlede simple present kullanılır.",
+      "formula": "When / before / after / as soon as + present simple | will + base",
+      "rulesTr": [
+        "Use present simple after when for future meaning: I will call you when I arrive.",
+        "As soon as means immediately after: She will send it as soon as she finishes.",
+        "Before and after show order; the clause with before happens first.",
+        "Do not say \"when I will arrive\" in a future time clause."
+      ],
+      "examples": [
+        {
+          "en": "I will send the plan when it is ready.",
+          "tr": "Plan hazır olunca göndereceğim.",
+          "highlight": "when it is ready",
+          "explanationTr": "Gelecek anlamda present simple kullanılır."
+        },
+        {
+          "en": "Call me as soon as you arrive.",
+          "tr": "Vardığın gibi beni ara.",
+          "highlight": "as soon as you arrive",
+          "explanationTr": "İki olay arasında hemen bir sıra vardır."
+        },
+        {
+          "en": "We will start before the manager comes.",
+          "tr": "Müdür gelmeden başlayacağız.",
+          "highlight": "before the manager comes",
+          "explanationTr": "Before önceki eylemi gösterir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I will call you when I will arrive.",
+          "right": "I will call you when I arrive.",
+          "whyTr": "Zaman yan cümlesinde will kullanılmaz."
+        },
+        {
+          "wrong": "As soon as she will finish, we will leave.",
+          "right": "As soon as she finishes, we will leave.",
+          "whyTr": "As soon as sonrası present simple’dır."
+        },
+        {
+          "wrong": "We will start after the meeting will end.",
+          "right": "We will start after the meeting ends.",
+          "whyTr": "After sonrasında present simple gerekir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "plan"
+      ],
+      "quiz": [
+        {
+          "prompt": "I will email you as soon as I ___ the report.",
+          "options": [
+            "finish",
+            "will finish",
+            "finished",
+            "am finishing"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "As soon as sonrası present simple alır."
+        },
+        {
+          "prompt": "Choose the correct future time clause.",
+          "options": [
+            "when the train will arrive",
+            "when the train arrives",
+            "when arrives the train",
+            "when the train arrived"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "When + present simple gelecek anlamı verir."
+        }
+      ],
+      "learningObjectiveTr": "Gelecek planları zaman bağlaçlarıyla doğru kurabilir.",
+      "learningObjectiveEn": "Form accurate future time clauses with when, before and as soon as.",
+      "communicativeFunctionTr": "Bir işin ne zaman yapılacağını net biçimde planlama.",
+      "communicativeFunctionEn": "State when future actions will happen in plans and instructions."
     }
   ]
 }

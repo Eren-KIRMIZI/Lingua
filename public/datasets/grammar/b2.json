@@ -1238,6 +1238,176 @@
       "learningObjectiveEn": "Speculate about present, past and ongoing situations.",
       "communicativeFunctionTr": "Belirsizlik derecesini dilbilgisine yansıtma.",
       "communicativeFunctionEn": "Grade certainty while reconstructing past and present events."
+    },
+    {
+      "id": "gram2-purpose-b2",
+      "category": "verbsAuxiliaries",
+      "level": "B2",
+      "title": "Infinitive of Purpose: to, in order to, so as to",
+      "titleTr": "Amaç Infinitifi: to, in order to, so as to",
+      "summaryTr": "Bir eylemin neden yapıldığını anlatmak için \"to\", daha resmî biçimlerde \"in order to\" ve \"so as to\" kullanılır.",
+      "formula": "to + base | in order to + base | so as to + base | so as not to + base",
+      "rulesTr": [
+        "To + infinitive gives the simplest purpose: I study to pass the exam.",
+        "In order to is slightly more formal and common in written instructions.",
+        "So as not to expresses a negative purpose: She whispered so as not to wake the baby.",
+        "After in order to and so as to, use the base form without to again."
+      ],
+      "examples": [
+        {
+          "en": "I checked the file to avoid errors.",
+          "tr": "Dosyayı hataları önlemek için kontrol ettim.",
+          "highlight": "to avoid errors",
+          "explanationTr": "Basit amaç bildirimi."
+        },
+        {
+          "en": "We left early in order to catch the train.",
+          "tr": "Treni yakalamak için erken çıktık.",
+          "highlight": "in order to catch",
+          "explanationTr": "Daha resmî amaç yapısı."
+        },
+        {
+          "en": "He spoke quietly so as not to disturb them.",
+          "tr": "Onları rahatsız etmemek için sessiz konuştu.",
+          "highlight": "so as not to disturb",
+          "explanationTr": "Olumsuz amaç bildirir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She went there for study.",
+          "right": "She went there to study.",
+          "whyTr": "Amaç için to + fiil kullanılır."
+        },
+        {
+          "wrong": "We worked hard in order to passing.",
+          "right": "We worked hard in order to pass.",
+          "whyTr": "In order to sonrası yalın fiildir."
+        },
+        {
+          "wrong": "He left early so as not miss the bus.",
+          "right": "He left early so as not to miss the bus.",
+          "whyTr": "Olumsuz biçim so as not to’dur."
+        }
+      ],
+      "wordConnections": [
+        "work",
+        "plan",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "She saved money ___ a new laptop.",
+          "options": [
+            "for buy",
+            "to buy",
+            "for buying to",
+            "in order buying"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Amaç için to + yalın fiil gerekir."
+        },
+        {
+          "prompt": "Choose the negative purpose form.",
+          "options": [
+            "so as not wake",
+            "so as not to wake",
+            "so not to waking",
+            "not so as to wake"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Doğru biçim so as not to + fiildir."
+        }
+      ],
+      "learningObjectiveTr": "Eylem amacını basit ve resmî infinitif yapılarıyla ifade eder.",
+      "learningObjectiveEn": "Express purpose with to, in order to and so as to.",
+      "communicativeFunctionTr": "Bir kararın gerekçesini amaç cümlesiyle açıklama.",
+      "communicativeFunctionEn": "Explain why an action was done using purpose structures."
+    },
+    {
+      "id": "gram2-reason-contrast-b2",
+      "category": "prepositions",
+      "level": "B2",
+      "title": "Because of, Due to, Despite & Although",
+      "titleTr": "Sebep ve Zıtlık Bağlaçları",
+      "summaryTr": "Sebep ve zıtlık; isim öbeğiyle \"because of / due to / despite\", cümleyle \"because / although\" kullanılarak anlatılır.",
+      "formula": "because of + noun | due to + noun | despite + noun | although + clause",
+      "rulesTr": [
+        "Because of and due to are followed by a noun phrase, not a finite verb.",
+        "Despite shows contrast and is followed by a noun, gerund or the fact that ...",
+        "Although introduces a full clause with a subject and a verb.",
+        "Due to is more formal; because of is more common in everyday speech."
+      ],
+      "examples": [
+        {
+          "en": "The flight was delayed because of the storm.",
+          "tr": "Uçuş fırtına nedeniyle gecikti.",
+          "highlight": "because of the storm",
+          "explanationTr": "Sebep isim öbeğiyle verilmiş."
+        },
+        {
+          "en": "Despite the rain, the match continued.",
+          "tr": "Yağmura rağmen maç devam etti.",
+          "highlight": "Despite the rain",
+          "explanationTr": "Zıtlık isim öbeğiyle verilmiş."
+        },
+        {
+          "en": "Although the plan was risky, we approved it.",
+          "tr": "Plan riskli olsa da onayladık.",
+          "highlight": "Although the plan was risky",
+          "explanationTr": "Although tam cümle ile kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Because of it rained, we stayed home.",
+          "right": "Because it rained, we stayed home.",
+          "whyTr": "Because of sonrası isim öbeği alır."
+        },
+        {
+          "wrong": "Despite of the noise, she slept.",
+          "right": "Despite the noise, she slept.",
+          "whyTr": "Doğru biçim despite’tir; despite of denmez."
+        },
+        {
+          "wrong": "Although of the cost, we continued.",
+          "right": "Although the cost was high, we continued.",
+          "whyTr": "Although bir cümle getirir."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "result",
+        "change"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ the delay, the client was satisfied.",
+          "options": [
+            "Although",
+            "Despite",
+            "Because",
+            "Due"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Despite isim öbeğiyle zıtlık verir."
+        },
+        {
+          "prompt": "Choose the reason phrase with a noun.",
+          "options": [
+            "because of the error",
+            "because the error was",
+            "although the error",
+            "despite was"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Because of sonrası isim öbeği gelir."
+        }
+      ],
+      "learningObjectiveTr": "Sebep ve zıtlık ilişkilerini doğru yapılarla kurabilir.",
+      "learningObjectiveEn": "Express cause and contrast with noun- and clause-based connectors.",
+      "communicativeFunctionTr": "Bir sonucun nedenini veya istisnasını açıklama.",
+      "communicativeFunctionEn": "Explain causes and exceptions in written and spoken reasoning."
     }
   ]
 }

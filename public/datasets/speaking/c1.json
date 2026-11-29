@@ -676,6 +676,196 @@
       "learningObjectiveEn": "Manage turns and repair breakdowns in online interaction.",
       "communicativeFunctionTr": "Dijital ortamda etkili iletişim kurma.",
       "communicativeFunctionEn": "Handle overlap, latency and chat in remote meetings."
+    },
+    {
+      "id": "spk2-findings-c1",
+      "category": "meetingsDebate",
+      "level": "C1",
+      "title": "Presenting Research Findings Concisely",
+      "titleTr": "Araştırma Bulgularını Kısa ve Net Sunma",
+      "contextTr": "Bir bulguyu bağlam, sonuç ve sınırlılık olacak şekilde üç adımda sunma.",
+      "keyPhrases": [
+        {
+          "en": "The sample size was limited, so we treated the result as indicative.",
+          "tr": "Örneklem küçüktü, bu yüzden sonucu göstergesel kabul ettik.",
+          "phonetic": "/ðə ˈsɑːmpəl saɪz wəz ˈlɪmɪtɪd, səʊ wiː ˈtriːtɪd ðə rɪˈzʌlt æz ɪnˈdɪkətɪv/",
+          "register": "academic",
+          "tipTr": "Sınırlılığı açıkça belirtin."
+        },
+        {
+          "en": "The evidence points to a modest improvement.",
+          "tr": "Kanıtlar mütevazı bir iyileşmeye işaret ediyor.",
+          "phonetic": "/ðə ˈevɪdəns pɔɪnts tə ə ˈmɒdɪst ɪmˈpruːvmənt/",
+          "register": "academic",
+          "tipTr": "Abartısız sonuç bildirimi."
+        },
+        {
+          "en": "We should avoid generalising beyond this group.",
+          "tr": "Bu grubun ötesine genelleme yapmaktan kaçınmalıyız.",
+          "phonetic": "/wiː ʃʊd əˈvɔɪd ˌdʒenərəˈlaɪzɪŋ bɪˈjɒnd ðɪs ɡruːp/",
+          "register": "academic",
+          "tipTr": "Kapsam sınırı."
+        },
+        {
+          "en": "I will now outline the practical implication.",
+          "tr": "Şimdi pratik sonucu özetleyeceğim.",
+          "phonetic": "/aɪ wɪl naʊ ˈaʊtlaɪn ðə præˈtɪkəl ˌɪmplɪˈkeɪʃən/",
+          "register": "formal",
+          "tipTr": "Sunumda geçiş cümlesi."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The evidence points to a modest improvement in recall.",
+          "tr": "Kanıtlar hatırlamada mütevazı bir iyileşmeye işaret ediyor.",
+          "noteTr": "Sonucu abartmadan verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Can we generalise this to other groups?",
+          "tr": "Bunu diğer gruplara genelleyebilir miyiz?",
+          "noteTr": "Kapsam sorusu doğal gelir."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "We should avoid generalising; the sample size was limited.",
+          "tr": "Genelleme yapmamalıyız; örneklem sınırlıydı.",
+          "noteTr": "Sınırlılık gerekçeyi güçlendirir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Understood. Please outline the practical implication.",
+          "tr": "Anlaşıldı. Lütfen pratik sonucu özetleyin.",
+          "noteTr": "Sunumu sonraki adıma taşıyın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "to generalise — genellemek",
+        "ipa": "/tə ˈdʒenərəlaɪz/",
+        "tipTr": "generalise kelimesinde vurgu ilk hecededir.",
+        "words": [
+          "evidence",
+          "sample",
+          "result",
+          "group"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you present a cautious finding?",
+          "sampleAnswerEn": "The evidence points to a modest improvement.",
+          "sampleAnswerTr": "The evidence points to a modest improvement."
+        },
+        {
+          "promptTr": "How do you warn against overgeneralisation?",
+          "sampleAnswerEn": "We should avoid generalising beyond this group.",
+          "sampleAnswerTr": "We should avoid generalising beyond this group."
+        }
+      ],
+      "learningObjectiveTr": "Bir araştırma bulgusunu bağlamı ve sınırlılığıyla sunabilir.",
+      "learningObjectiveEn": "Present findings with appropriate caution and scope.",
+      "communicativeFunctionTr": "Bulguları akademik bir toplantıda ölçülü biçimde paylaşmak.",
+      "communicativeFunctionEn": "Report results without overstating their reach."
+    },
+    {
+      "id": "spk2-challenge-c1",
+      "category": "workInterviews",
+      "level": "C1",
+      "title": "Handling Challenging Questions in an Interview",
+      "titleTr": "Görüşmede Zorlayıcı Soruları Yanıtlama",
+      "contextTr": "Eksik bir deneyim veya eleştirel bir soru karşısında sakin, yapıcı ve örnekli yanıt verme.",
+      "keyPhrases": [
+        {
+          "en": "That is a fair question.",
+          "tr": "Bu haklı bir soru.",
+          "phonetic": "/ðæt ɪz ə feə ˈkwestʃən/",
+          "register": "formal",
+          "tipTr": "Soruyu kabul ederek sakin başlayın."
+        },
+        {
+          "en": "I have not led that exact process, but I have supported one closely.",
+          "tr": "Tam o süreci yönetmedim ama yakından destekledim.",
+          "phonetic": "/aɪ hæv nɒt led ðæt ɪɡˈzækt ˈprəʊses, bʌt aɪ hæv səˈpɔːtɪd wʌn ˈkləʊsli/",
+          "register": "formal",
+          "tipTr": "Dürüst ama güçlü yanıt."
+        },
+        {
+          "en": "Let me give you a specific example.",
+          "tr": "Size somut bir örnek vereyim.",
+          "phonetic": "/let mi ɡɪv juː ə spəˈsɪfɪk ɪɡˈzɑːmpəl/",
+          "register": "formal",
+          "tipTr": "Örneğe geçiş."
+        },
+        {
+          "en": "What I would do differently is start earlier.",
+          "tr": "Farklı yapacağım şey daha erken başlamak olur.",
+          "phonetic": "/wɒt aɪ wʊd duː ˈdɪfrəntli ɪz stɑːt ˈɜːli/",
+          "register": "formal",
+          "tipTr": "Öz eleştiri ve gelişim."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "That is a fair question. I have not managed a team of that size.",
+          "tr": "Bu haklı bir soru. O büyüklükte bir ekibi yönetmedim.",
+          "noteTr": "Önce soruyu kabul edin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "How would you handle it if you had to?",
+          "tr": "Gerekiyorsa nasıl yapardınız?",
+          "noteTr": "Hipotetik bir takip sorusu."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Let me give you a specific example from my last role.",
+          "tr": "Son işimden somut bir örnek vereyim.",
+          "noteTr": "Kanıtla yanıt verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "What would you do differently next time?",
+          "tr": "Bir dahaki sefere neyi farklı yapardınız?",
+          "noteTr": "Gelişim odaklı soru."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "a specific example — somut bir örnek",
+        "ipa": "/ə spəˈsɪfɪk ɪɡˈzɑːmpəl/",
+        "tipTr": "specific ve example kelimelerinin vurgusuna dikkat edin.",
+        "words": [
+          "question",
+          "example",
+          "process",
+          "team"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you answer a question about missing experience honestly?",
+          "sampleAnswerEn": "I have not led that process, but I supported it closely.",
+          "sampleAnswerTr": "I have not led that process, but I supported it closely."
+        },
+        {
+          "promptTr": "How do you show reflection?",
+          "sampleAnswerEn": "What I would do differently is start earlier.",
+          "sampleAnswerTr": "What I would do differently is start earlier."
+        }
+      ],
+      "learningObjectiveTr": "Zorlayıcı sorulara dürüst, örnekli ve yapıcı yanıt verebilir.",
+      "learningObjectiveEn": "Respond to challenging interview questions constructively.",
+      "communicativeFunctionTr": "Eksik yönleri kapatarak güçlü bir izlenim vermek.",
+      "communicativeFunctionEn": "Turn a difficult question into a demonstration of insight."
     }
   ]
 }

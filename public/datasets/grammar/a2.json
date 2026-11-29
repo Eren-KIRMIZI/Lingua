@@ -975,6 +975,176 @@
       "learningObjectiveEn": "Use common phrasal verbs with correct pronoun placement.",
       "communicativeFunctionTr": "Günlük eylemleri doğal phrasal verlerle anlatma.",
       "communicativeFunctionEn": "Handle everyday actions using separable and inseparable phrasal verbs."
+    },
+    {
+      "id": "gram2-reflexive-a2",
+      "category": "pronounsDeterminers",
+      "level": "A2",
+      "title": "Reflexive Pronouns & by Yourself",
+      "titleTr": "Dönüşlü Zamirler ve Kendi Kendine",
+      "summaryTr": "Özne ve nesne aynı kişiyse dönüşlü zamir kullanılır; \"by oneself\" ifadesi \"yalnız/kendi başına\" anlamı verir.",
+      "formula": "myself / yourself / himself / herself / ourselves / yourselves / themselves | by + reflexive",
+      "rulesTr": [
+        "Use a reflexive pronoun when the object is the same person as the subject: He hurt himself.",
+        "By + reflexive means alone or without help: I live by myself.",
+        "Do not use a reflexive pronoun after every verb: \"I wash myself\" is usual only for washing your body.",
+        "The plural of yourself is yourselves when speaking to more than one person."
+      ],
+      "examples": [
+        {
+          "en": "She introduced herself at the meeting.",
+          "tr": "Toplantıda kendisini tanıttı.",
+          "highlight": "herself",
+          "explanationTr": "Özne ve nesne aynı kişi."
+        },
+        {
+          "en": "I made this cake by myself.",
+          "tr": "Bu keki kendi başıma yaptım.",
+          "highlight": "by myself",
+          "explanationTr": "Yardım almadan yapıldığını gösterir."
+        },
+        {
+          "en": "The children dressed themselves quickly.",
+          "tr": "Çocuklar hızlıca giyindiler.",
+          "highlight": "themselves",
+          "explanationTr": "Çoğul özneye uygun dönüşlü zamir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "He introduced him to us.",
+          "right": "He introduced himself to us.",
+          "whyTr": "Aynı kişi nesne ise himself gerekir."
+        },
+        {
+          "wrong": "We finished the work by ourself.",
+          "right": "We finished the work by ourselves.",
+          "whyTr": "Çoğul biçim ourselves’tur."
+        },
+        {
+          "wrong": "Please help yourselfs to tea.",
+          "right": "Please help yourselves to tea.",
+          "whyTr": "Çoğul hitap için yourselves kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "child",
+        "friend",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "They built the shed ___.",
+          "options": [
+            "by themself",
+            "by themselves",
+            "by they",
+            "by their"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "They öznesi için themselves doğrudur."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "I taught me English.",
+            "I taught myself English.",
+            "I taught mine English.",
+            "I taught by me English."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Özne ve nesne aynı olduğu için myself gerekir."
+        }
+      ],
+      "learningObjectiveTr": "Dönüşlü zamirleri ve \"by oneself\" yapısını doğru kullanabilir.",
+      "learningObjectiveEn": "Use reflexive pronouns and by oneself accurately.",
+      "communicativeFunctionTr": "Kendi başına yapılan işleri anlatma.",
+      "communicativeFunctionEn": "Describe actions done alone or without help."
+    },
+    {
+      "id": "gram2-asas-a2",
+      "category": "adjectivesAdverbs",
+      "level": "A2",
+      "title": "as ... as, Enough & Too",
+      "titleTr": "as ... as, Enough ve Too Yapıları",
+      "summaryTr": "Eşitlik, yeterlilik ve aşırılık anlamlarını \"as ... as\", \"enough\" ve \"too\" ile verebiliriz.",
+      "formula": "as + adjective + as | not as + adjective + as | adjective + enough | too + adjective",
+      "rulesTr": [
+        "As ... as shows equality: This bag is as heavy as that one.",
+        "Not as ... as shows a smaller degree: The bus is not as fast as the train.",
+        "Enough comes after an adjective: The room is warm enough, not enough warm.",
+        "Too means more than needed and often has a negative result: It is too cold to swim."
+      ],
+      "examples": [
+        {
+          "en": "This train is as fast as the bus.",
+          "tr": "Bu tren otobüs kadar hızlı.",
+          "highlight": "as fast as",
+          "explanationTr": "Eşitlik karşılaştırması."
+        },
+        {
+          "en": "The box is not heavy enough for me.",
+          "tr": "Kutu benim için yeterince ağır değil.",
+          "highlight": "heavy enough",
+          "explanationTr": "Enough sıfattan sonra gelir."
+        },
+        {
+          "en": "It is too late to call the office.",
+          "tr": "Ofisi aramak için çok geç.",
+          "highlight": "too late",
+          "explanationTr": "Aşırı derece olumsuz sonuç verir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "This room is enough warm.",
+          "right": "This room is warm enough.",
+          "whyTr": "Enough sıfattan sonra gelir."
+        },
+        {
+          "wrong": "She is as taller as me.",
+          "right": "She is as tall as me.",
+          "whyTr": "As ... as arasında düz sıfat kullanılır."
+        },
+        {
+          "wrong": "It is too much cold outside.",
+          "right": "It is too cold outside.",
+          "whyTr": "Too doğrudan sıfatı niteler."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "work",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "The test was ___ easy for me.",
+          "options": [
+            "enough easy",
+            "easy enough",
+            "too much easy",
+            "as easy"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Enough sıfattan sonra gelir."
+        },
+        {
+          "prompt": "Choose the equal comparison.",
+          "options": [
+            "as quickly as",
+            "as quick as",
+            "so quick as",
+            "quick as"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Sıfat karşılaştırmasında as + adjective + as kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Eşitlik, yeterlilik ve aşırılık anlamlarını karşılaştırma yapılarıyla verir.",
+      "learningObjectiveEn": "Express equality, sufficiency and excess with comparative patterns.",
+      "communicativeFunctionTr": "Bir şeyin yeterli veya fazla olduğunu nazikçe anlatma.",
+      "communicativeFunctionEn": "Say whether something is enough or too much in daily contexts."
     }
   ]
 }

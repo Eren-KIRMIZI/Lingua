@@ -832,6 +832,176 @@
       "learningObjectiveEn": "Describe routines with frequency adverbs in correct position.",
       "communicativeFunctionTr": "Rutin ve alışkanlıkları doğal biçimde tarif etme.",
       "communicativeFunctionEn": "Talk about everyday habits and their frequency."
+    },
+    {
+      "id": "gram2-plurals-a1",
+      "category": "nounsArticles",
+      "level": "A1",
+      "title": "Regular & Irregular Plurals",
+      "titleTr": "Düzenli ve Düzensiz Çoğullar",
+      "summaryTr": "Tekil isimleri çoğul yapmak için genellikle -s eklenir; -s, -x, -ch, -sh ile bitenler -es alır. Bazı yaygın kelimelerin çoğulu düzensizdir.",
+      "formula": "singular + -s | -s/-x/-ch/-sh + -es | child → children | sheep → sheep",
+      "rulesTr": [
+        "Çoğu isimde tekil sonuna -s eklenir: book → books, pen → pens.",
+        "-s, -x, -ch veya -sh ile biten isimler -es alır: bus → buses, box → boxes.",
+        "Düzensiz çoğullar ezberlenir: child → children, man → men, woman → women.",
+        "Bazı isimler tekil ve çoğulda aynı görünür: sheep, fish; anlam cümleden anlaşılır."
+      ],
+      "examples": [
+        {
+          "en": "I have two books in my bag.",
+          "tr": "Çantamda iki kitap var.",
+          "highlight": "books",
+          "explanationTr": "İki kitap olduğu için çoğul kullanılır."
+        },
+        {
+          "en": "There are three buses at the station.",
+          "tr": "İstasyonda üç otobüs var.",
+          "highlight": "buses",
+          "explanationTr": "Bus, -s ile bittiği için -es alır."
+        },
+        {
+          "en": "The children are playing outside.",
+          "tr": "Çocuklar dışarıda oynuyor.",
+          "highlight": "children",
+          "explanationTr": "Child kelimesinin çoğulu düzensizdir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have two book in my bag.",
+          "right": "I have two books in my bag.",
+          "whyTr": "İki öğe varsa isim çoğul olur."
+        },
+        {
+          "wrong": "There are three busess at the stop.",
+          "right": "There are three buses at the stop.",
+          "whyTr": "Bus için sadece -es eklenir."
+        },
+        {
+          "wrong": "The childs are at home.",
+          "right": "The children are at home.",
+          "whyTr": "Child kelimesinin çoğulu children’dır."
+        }
+      ],
+      "wordConnections": [
+        "book",
+        "bus",
+        "child"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct plural: \"one ___ , two ___\".",
+          "options": [
+            "book / books",
+            "book / bookes",
+            "books / book",
+            "book / book"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Book düzenli bir isimdir; çoğulu books’tur."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "The childs are here.",
+            "The children are here.",
+            "The childrens are here.",
+            "The child are here."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Child → children düzensiz çoğuldur ve are ile uyumludur."
+        }
+      ],
+      "learningObjectiveTr": "Tekil ve çoğul isimleri doğru biçimde kullanabilir.",
+      "learningObjectiveEn": "Use regular and common irregular plural nouns accurately.",
+      "communicativeFunctionTr": "Sayı ve miktar hakkında doğru çoğul isimlerle konuşma.",
+      "communicativeFunctionEn": "Talk about quantities using correct plural forms."
+    },
+    {
+      "id": "gram2-possessive-pronouns-a1",
+      "category": "pronounsDeterminers",
+      "level": "A1",
+      "title": "Possessive Pronouns & Whose",
+      "titleTr": "İyelik Zamirleri ve Whose",
+      "summaryTr": "Bir şeyin kime ait olduğunu \"mine, yours, his\" gibi iyelik zamirleriyle veya \"Whose ...?\" sorusuyla anlatabiliriz.",
+      "formula": "mine / yours / his / hers / ours / theirs | Whose + noun? | It is + possessive pronoun",
+      "rulesTr": [
+        "Possessive pronouns replace a possessive adjective + noun: This is my pen → This pen is mine.",
+        "There is no apostrophe in possessive pronouns: hers, not her’s.",
+        "Whose asks about ownership: Whose bag is this? — It is mine.",
+        "His is the same for both possessive adjective and pronoun: his book / the book is his."
+      ],
+      "examples": [
+        {
+          "en": "This pen is mine, not yours.",
+          "tr": "Bu kalem benim, senin değil.",
+          "highlight": "mine",
+          "explanationTr": "Mine, my pen ifadesinin yerini alır."
+        },
+        {
+          "en": "Whose bag is on the chair?",
+          "tr": "Sandalyedeki çanta kimin?",
+          "highlight": "Whose",
+          "explanationTr": "Sahip soran soru kelimesidir."
+        },
+        {
+          "en": "The blue book is hers.",
+          "tr": "Mavi kitap onun.",
+          "highlight": "hers",
+          "explanationTr": "Her’s yazılmaz; doğru biçim hers’tır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "This book is my.",
+          "right": "This book is mine.",
+          "whyTr": "Iyelik zamiri my değil mine olur."
+        },
+        {
+          "wrong": "Whose is this bag? — It is her.",
+          "right": "Whose bag is this? — It is hers.",
+          "whyTr": "Soru ve cevap iyelik yapısında kurulur."
+        },
+        {
+          "wrong": "The pen is your’s.",
+          "right": "The pen is yours.",
+          "whyTr": "Possessive pronoun’da kesme işareti kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "book",
+        "bag",
+        "pen"
+      ],
+      "quiz": [
+        {
+          "prompt": "\"This is my phone.\" → Correct possessive pronoun:",
+          "options": [
+            "This phone is mine.",
+            "This phone is my.",
+            "This phone is me.",
+            "This is mines."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "My + noun yerine mine kullanılır."
+        },
+        {
+          "prompt": "Which question asks about ownership?",
+          "options": [
+            "Who is bag?",
+            "Whose bag is this?",
+            "Which bag who?",
+            "What bag whose?"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Whose, kime ait olduğunu sorar."
+        }
+      ],
+      "learningObjectiveTr": "Eşyaların kime ait olduğunu iyelik zamirleriyle ifade edebilir.",
+      "learningObjectiveEn": "Identify ownership using possessive pronouns and Whose questions.",
+      "communicativeFunctionTr": "Kimin olduğunu sorma ve cevaplama.",
+      "communicativeFunctionEn": "Ask and answer about ownership in simple exchanges."
     }
   ]
 }

@@ -1,7 +1,8 @@
 # Araştırma temelli A1–C2 müfredat denetimi
 
-> Durum: Uygulandı (grammar 48 → 73, speaking 30 → 45). Kelime hedefleri
-> değiştirilmedi; CEFR etiketleri ve mevcut ders içeriği korundu.
+> Durum: Uygulandı (grammar 48 → 85, speaking 30 → 57). Dengeli turda A1–C1
+> için 250 iki kelimeli phrase ve seviye başına 2 grammar + 2 speaking dersi
+> eklendi; CEFR etiketleri ve mevcut ders içeriği korundu.
 > Bu belge, `docs/CURRICULUM_SPEC.md` içindeki onaylı hedeflerin **neden**
 > makul olduğunu ve hangi boşlukların kapatıldığını açıklar.
 
@@ -37,11 +38,11 @@ eğriyi farklı birimlerde verir:
 
 | Seviye | Milton/X-Lex (tanıma) | Nation/EVP (kapsam) | Lingua müfredat yolu |
 |---|---:|---:|---:|
-| A1 | < 1.500 | ~1.000 aile / hayatta kalma kelimeleri | 1.097 |
-| A2 | 1.500–2.500 | ~1.000–2.000 aile | 1.638 |
-| B1 | 2.750–3.250 | ~2.000–3.000 aile | 2.871 |
-| B2 | 3.250–3.750 | ~4.000 aile / Oxford 3000 | 3.289 |
-| C1 | 3.750–4.500 (test tavanı) | ~5.000–6.000 aile | 5.200 |
+| A1 | < 1.500 | ~1.000 aile / hayatta kalma kelimeleri | 1.147 |
+| A2 | 1.500–2.500 | ~1.000–2.000 aile | 1.688 |
+| B1 | 2.750–3.250 | ~2.000–3.000 aile | 2.921 |
+| B2 | 3.250–3.750 | ~4.000 aile / Oxford 3000 | 3.339 |
+| C1 | 3.750–4.500 (test tavanı) | ~5.000–6.000 aile | 5.250 |
 | C2 | 4.500–5.000 (test tavanı) | ~7.000–9.000+ aile | 7.500 |
 
 X-Lex 5.000'de tavanlandığı için C1/C2 sayıları olduğundan küçük çıkar;
@@ -50,7 +51,9 @@ C2 hedefiyle uyumludur. Kritik bulgu: **C1/C2'de büyüme çoğunlukla yeni
 başlık değil, bildiğin kelimenin yeni anlamı, collocation'ı ve register'ıdır.**
 Lingua veri seti bunu zaten `meanings`, `examples` ve `collocations`
 alanlarıyla taşıyor; bu yüzden kelime silinmedi, etiket değiştirilmedi, yalnızca
-3.300 C2 `r4` girdisi C1 öğrenme yoluna alındı (arşiv 6.978).
+3.300 C2 `r4` girdisi C1 öğrenme yoluna alındı (arşiv 6.978). Dengeli turda
+Capel'in "yeni anlam/collocation/phrase" bulgusuyla uyumlu olarak A1–C1 için
+50'şer iki kelimeli özgün phrase eklendi; C2'ye yeni kelime eklenmedi.
 
 Yakın tarihli bir çalışma ([IJAL, 2026](https://onlinelibrary.wiley.com/doi/full/10.1111/ijal.70313))
 A1'de 5.300, C2'de 11.200 **alıcı** word-family bildirir; aynı örneklemde
@@ -103,17 +106,24 @@ eşiğine ulaşmasıdır.
 
 | Modül | Önce | Sonra | Hedef | Durum |
 |---|---:|---:|---:|---|
-| Kelime yolu | 21.595 | 21.595 | 21.595 | ✅ Değişmedi |
-| Grammar | 48 | 73 | 73 | ✅ Tamam |
-| Speaking | 30 | 45 | 45 | ✅ Tamam |
-| Hedef alanı | 312 | 472 | 472 | ✅ 118 ders × 4 |
+| Kelime yolu | 21.595 | 21.845 | 21.845 | ✅ +250 phrase |
+| Ham kelime | 28.573 | 28.823 | 28.823 | ✅ C2 sabit |
+| Grammar | 48 | 85 | 85 | ✅ Tamam |
+| Speaking | 30 | 57 | 57 | ✅ Tamam |
+| Hedef alanı | 312 | 568 | 568 | ✅ 142 ders × 4 |
 | Reading | 12 | 27 | 27 | ✅ Tamam |
 | Mistakes | 58 | 65 | 65 | ✅ Tamam |
 
+Dengeli tur (P5c): A1/A2/B1/B2/C1 için 50'şer iki kelimeli phrase, her
+seviyede 2 grammar dersi (`gram2-*`) ve 2 speaking modülü (`spk2-*`). Mevcut
+derslerin kural, örnek ve quiz metinleri değiştirilmedi; C2 etiketli yeni
+kelime eklenmedi.
+
 Doğrulama: `node scripts/check_all.mjs` (0 hata, 0 hedef uyarısı). Yeni içerik
-üretimi `scripts/expand_curriculum_research.mjs`, `scripts/research_*.mjs`,
-`scripts/expand_curriculum_content.mjs` ve `scripts/content_*.mjs` modülleriyle
-tekrarlanabilir; betikler idempotenttir. Üretim yöntemi ve yasal sınır:
+üretimi `scripts/expand_curriculum_research.mjs`, `scripts/expand_curriculum_content.mjs`,
+`scripts/expand_curriculum_vocab.mjs`, `scripts/expand_curriculum_balanced.mjs`
+ve ilgili `scripts/content_*.mjs` modülleriyle tekrarlanabilir; betikler
+idempotenttir. Üretim yöntemi ve yasal sınır:
 [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md).
 
 **Sınırlar:** Bu çalışma literatür taraması ve dahili editörlük ürünüdür;

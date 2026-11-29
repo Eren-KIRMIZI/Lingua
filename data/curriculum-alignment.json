@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T18:17:55.827Z",
+  "generatedAt": "2026-11-29T18:45:19.229Z",
   "method": {
     "key": "lowercase(trim(headword)) + normalized POS",
     "posAliases": {
@@ -47,63 +47,64 @@
     "source": "docs/CURRICULUM_ATTRIBUTION.md",
     "qaReferenceScope": "dahili QA referansı (uygulamaya paketlenmez)",
     "lines": [
-      "- Ham veri: A1 1.097 · A2 1.638 · B1 2.871 · B2 3.289 · C1 1.900 · C2 17.778",
-      "- **Müfredat yolu:** A1 1.097 · A2 1.638 · B1 2.871 · B2 3.289 · C1 5.200 · C2 7.500",
-      "- 23 koleksiyon (6'sı müfredat yolu), **73 grammar dersi**, **45 speaking modülü**, **65 hata kaydı**, **27 okuma metni**",
-      "- 118 grammar/speaking dersinde 4'er hedef alan dolu (**472/472**); diğer modüller de onaylı hedeflerinde",
-      "- 25 yeni grammar, 15 yeni speaking, 15 yeni okuma metni ve 7 yeni hata kaydı, yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla üretildi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)"
+      "- Ham veri: A1 1.147 · A2 1.688 · B1 2.921 · B2 3.339 · C1 1.950 · C2 17.778",
+      "- **Müfredat yolu:** A1 1.147 · A2 1.688 · B1 2.921 · B2 3.339 · C1 5.250 · C2 7.500",
+      "- Toplam müfredat yolu: **21.845** kelime; C2/C1 = **1,429**",
+      "- 23 koleksiyon (6'sı müfredat yolu), **85 grammar dersi**, **57 speaking modülü**, **65 hata kaydı**, **27 okuma metni**",
+      "- 142 grammar/speaking dersinde 4'er hedef alan dolu (**568/568**); diğer modüller de onaylı hedeflerinde",
+      "- Yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla 25 + 12 yeni grammar dersi, 15 + 12 yeni speaking modülü, 15 yeni okuma metni, 7 yeni hata kaydı ve A1–C1 için 250 iki kelimeli özgün phrase üretildi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)"
     ],
     "qaReferenceNote": "Level comparison uses an internal QA reference only; it is not shipped with the app and carries no attribution duty."
   },
   "coverage": {
     "grammarLessonsByLevel": {
-      "A1": 10,
-      "A2": 12,
-      "B1": 14,
-      "B2": 15,
-      "C1": 12,
-      "C2": 10
+      "A1": 12,
+      "A2": 14,
+      "B1": 16,
+      "B2": 17,
+      "C1": 14,
+      "C2": 12
     },
     "speakingLessonsByLevel": {
-      "A1": 6,
-      "A2": 8,
-      "B1": 9,
-      "B2": 9,
-      "C1": 7,
-      "C2": 6
+      "A1": 8,
+      "A2": 10,
+      "B1": 11,
+      "B2": 11,
+      "C1": 9,
+      "C2": 8
     },
     "grammarStatuses": {
-      "(yok)": 73
+      "(yok)": 85
     },
     "speakingStatuses": {
-      "(yok)": 45
+      "(yok)": 57
     }
   },
   "counts": {
     "currentVocabByLevel": {
-      "A1": 1097,
-      "A2": 1638,
-      "B1": 2871,
-      "B2": 3289,
-      "C1": 1900,
+      "A1": 1147,
+      "A2": 1688,
+      "B1": 2921,
+      "B2": 3339,
+      "C1": 1950,
       "C2": 17778
     },
-    "currentVocabTotal": 28573,
+    "currentVocabTotal": 28823,
     "grammarLessonsByLevel": {
-      "A1": 10,
-      "A2": 12,
-      "B1": 14,
-      "B2": 15,
-      "C1": 12,
-      "C2": 10
+      "A1": 12,
+      "A2": 14,
+      "B1": 16,
+      "B2": 17,
+      "C1": 14,
+      "C2": 12
     },
     "speakingLessonsByLevel": {
-      "A1": 6,
-      "A2": 8,
-      "B1": 9,
-      "B2": 9,
-      "C1": 7,
-      "C2": 6
+      "A1": 8,
+      "A2": 10,
+      "B1": 11,
+      "B2": 11,
+      "C1": 9,
+      "C2": 8
     },
     "backboneByLevel": {
       "A1": 1164,
@@ -124,8 +125,8 @@
       "backboneRows": 9824
     },
     "currentVocabNotInBackbone": {
-      "entries": 18905,
-      "uniqueHeadwordPosPairs": 18905
+      "entries": 19155,
+      "uniqueHeadwordPosPairs": 19155
     },
     "backboneNotInCurrent": {
       "rows": 109,
@@ -1426,6 +1427,456 @@
       {
         "headword": "yes",
         "pos": "noun",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "train station",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "coffee break",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "school bus",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "bus driver",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "train ticket",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "plane ticket",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "boarding pass",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "seat belt",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "safety belt",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "pedestrian crossing",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "crossing guard",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "bike ride",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "car ride",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "boat ride",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "bus ride",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "walking tour",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "guided tour",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "summer camp",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "winter camp",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "language course",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "driving lesson",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "smart watch",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "laptop charger",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "power cable",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "charging cable",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "social media",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "online shopping",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "online banking",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "video call",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "voice message",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "email address",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "home address",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "phone number",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "family dinner",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "birthday party",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "street food",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "home cooking",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "grocery shopping",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "airport bus",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "bus fare",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "train fare",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "ticket office",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "waiting room",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "return ticket",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "single ticket",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "season ticket",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "bus lane",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "cycle lane",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "zebra crossing",
+        "pos": "phrase",
+        "level": "A1",
+        "entries": 1,
+        "levels": [
+          "A1"
+        ]
+      },
+      {
+        "headword": "pedestrian bridge",
+        "pos": "phrase",
         "level": "A1",
         "entries": 1,
         "levels": [
@@ -3107,6 +3558,456 @@
         ]
       },
       {
+        "headword": "package tour",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "package holiday",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "rental car",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "taxi ride",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "food delivery",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "school trip",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "class trip",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "field trip",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "book club",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "reading club",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "study group",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "language exchange",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "pen pal",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "study abroad",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "exchange student",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "host family",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "dorm room",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "student visa",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "work permit",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "job interview",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "job application",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "cover letter",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "career path",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "career change",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "team leader",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "team player",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "project manager",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "product manager",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "sales manager",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "customer service",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "help desk",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "tech support",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "user manual",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "user guide",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "instruction manual",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "repair shop",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "gas station",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "car wash",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "laundry service",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "dry cleaner",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "hair salon",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "barber shop",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "beauty salon",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "nail salon",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "spa treatment",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "massage therapy",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "physical therapy",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "speech therapy",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "language therapy",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
+        "headword": "learning disability",
+        "pos": "phrase",
+        "level": "A2",
+        "entries": 1,
+        "levels": [
+          "A2"
+        ]
+      },
+      {
         "headword": "bring up",
         "pos": "phrasal",
         "level": "B1",
@@ -3775,906 +4676,6 @@
       {
         "headword": "call at",
         "pos": "other",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "cancellation",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "casino",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "caterpillar",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "cauliflower",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "chilli",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "cigar",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "civilian",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "clay",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "colony",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "communist",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "consistently",
-        "pos": "adverb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "coupon",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "cracker",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "crossword",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "curved",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "dairy",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "damaging",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "defence",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "defensive",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "dice",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "directory",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "disc",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "distinctive",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "disturbing",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "down payment",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "dragon",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "draughts",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "drawn",
-        "pos": "verb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "driving",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "economically",
-        "pos": "adverb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "efficiently",
-        "pos": "adverb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "erase",
-        "pos": "verb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "eve",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "ex",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "experimental",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "fist",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "footage",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "footprint",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "frustrating",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "gamble",
-        "pos": "verb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "gaming",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "gigantic",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "glacier",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "glue",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "godfather",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "goodness",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "graveyard",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "greengrocer",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "grocery",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "halfway",
-        "pos": "adverb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "hang on",
-        "pos": "other",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "harbour",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "hardworking",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "harsh",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "healthcare",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "historically",
-        "pos": "adverb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "hold on",
-        "pos": "other",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "homesick",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "honour",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "hormone",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "housing",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "humour",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "hydrogen",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "imaginative",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "inappropriate",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "including",
-        "pos": "verb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "individually",
-        "pos": "adverb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "infinite",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "info",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "insure",
-        "pos": "verb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "intended",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "irrelevant",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "jaguar",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "jigsaw",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "kidnap",
-        "pos": "verb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "kidney",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "kindergarten",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "knight",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "labour",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "lad",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "lampshade",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "large-scale",
-        "pos": "adjective",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "last",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "lens",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "lighthouse",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "lizard",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "lobster",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "locally",
-        "pos": "adverb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "machinery",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "magnet",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "maid",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "mammal",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "marker",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "mat",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "matching",
-        "pos": "verb",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "mattress",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "meadow",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "meantime",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "memo",
-        "pos": "noun",
-        "level": "B1",
-        "entries": 1,
-        "levels": [
-          "B1"
-        ]
-      },
-      {
-        "headword": "mermaid",
-        "pos": "noun",
         "level": "B1",
         "entries": 1,
         "levels": [

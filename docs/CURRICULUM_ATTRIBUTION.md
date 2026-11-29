@@ -1,14 +1,15 @@
 # Müfredat oluşturma notu
 
-Lingua'nın A1–C2 kelime müfredatı **28.573 girdiden** oluşur:
+Lingua'nın A1–C2 kelime müfredatı **28.823 girdiden** oluşur:
 
-- Ham veri: A1 1.097 · A2 1.638 · B1 2.871 · B2 3.289 · C1 1.900 · C2 17.778
-- **Müfredat yolu:** A1 1.097 · A2 1.638 · B1 2.871 · B2 3.289 · C1 5.200 · C2 7.500
+- Ham veri: A1 1.147 · A2 1.688 · B1 2.921 · B2 3.339 · C1 1.950 · C2 17.778
+- **Müfredat yolu:** A1 1.147 · A2 1.688 · B1 2.921 · B2 3.339 · C1 5.250 · C2 7.500
   (C1'e C2 `r4` havuzundan 3.300 kelime alınır; 6.978 C2 kelimesi arşivdedir.
   CEFR etiketleri değişmez, kelime silinmez. Ayrıntı: [`CURRICULUM_SPEC.md`](CURRICULUM_SPEC.md))
-- 23 koleksiyon (6'sı müfredat yolu), **73 grammar dersi**, **45 speaking modülü**, **65 hata kaydı**, **27 okuma metni**
-- 118 grammar/speaking dersinde 4'er hedef alan dolu (**472/472**); diğer modüller de onaylı hedeflerinde
-- 25 yeni grammar, 15 yeni speaking, 15 yeni okuma metni ve 7 yeni hata kaydı, yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla üretildi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)
+- Toplam müfredat yolu: **21.845** kelime; C2/C1 = **1,429**
+- 23 koleksiyon (6'sı müfredat yolu), **85 grammar dersi**, **57 speaking modülü**, **65 hata kaydı**, **27 okuma metni**
+- 142 grammar/speaking dersinde 4'er hedef alan dolu (**568/568**); diğer modüller de onaylı hedeflerinde
+- Yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla 25 + 12 yeni grammar dersi, 15 + 12 yeni speaking modülü, 15 yeni okuma metni, 7 yeni hata kaydı ve A1–C1 için 250 iki kelimeli özgün phrase üretildi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)
 
 Kelime başlıkları İngilizce dilinin kamuya açık kelime hazinesinden seçilmiştir;
 bir kelimenin kendisi hiçbir kişiye veya kuruma ait olamaz. Seviye, tür ve

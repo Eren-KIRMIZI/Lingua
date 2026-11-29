@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "pack": "lingua-en-core-v23",
-  "note": "Tüm tanım, örnek ve collocation metinleri Lingua tarafından yazılmıştır. İngilizce başlıklar ve seviye etiketleri dilbilgisel fakttır; üçüncü taraf kaynak metni veya atıf yükümlülüğü yoktur.",
+  "note": "Tüm tanım, örnek ve collocation metinleri Lingua tarafından yazılmıştır. İngilizce başlıklar ve seviye etiketleri dilbilgisel fakttır; üçüncü taraf kaynak metni veya atıf yükümlülüğü yoktur. 250 iki kelimeli phrase YZ destekli özgün yazarlıkla eklenmiştir.",
   "sources": [
     {
       "id": "lingua-original-v24",
@@ -9,7 +9,7 @@
       "match": { "idPrefix": "en-" },
       "license": "Lingua internal original content",
       "licenseStatus": "internal",
-      "method": "Başlıklar/seviyeler korundu; tanım, örnek cümle, collocation ve etiketler Lingua tarafından yeniden yazıldı",
+      "method": "Başlıklar/seviyeler korundu; tanım, örnek cümle, collocation ve etiketler Lingua tarafından yeniden yazıldı; 250 yeni phrase YZ destekli özgün yazarlık + editör ve şema doğrulamasıyla eklendi",
       "verification": "internal"
     }
   ],
@@ -18,14 +18,14 @@
       "id": "lingua-editorial-grammar",
       "label": "Lingua grammar editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün yazarlık + editör ve şema doğrulaması; kural, örnek ve quiz içeriği",
+      "method": "YZ destekli özgün yazarlık + editör ve şema doğrulaması; kural, örnek ve quiz içeriği (25 araştırma temelli + 12 dengeli tur dersi)",
       "verification": "internal"
     },
     "speaking": {
       "id": "lingua-editorial-speaking",
       "label": "Lingua speaking editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün diyalog yazarlığı + editör doğrulama; TTS, gölgeleme ve manuel tamamlama için",
+      "method": "YZ destekli özgün diyalog yazarlığı + editör doğrulama; TTS, gölgeleme ve manuel tamamlama için (15 araştırma temelli + 12 dengeli tur modülü)",
       "verification": "internal"
     },
     "reading": {

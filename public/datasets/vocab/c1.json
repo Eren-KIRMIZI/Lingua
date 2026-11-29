@@ -140091,6 +140091,3306 @@
         "adjective",
         "general"
       ]
+    },
+    {
+      "id": "en-r6-c1-001",
+      "word": "fire drill",
+      "phonetic": "/faɪər drɪl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-fire-drill",
+        "root": "fire drill",
+        "role": "phrase",
+        "members": [
+          "fire drill"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yangın tatbikatı",
+          "en": "fire drill — an English phrase in the work vocabulary; Turkish: yangın tatbikatı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The fire drill lasted ten minutes.",
+          "tr": "Yangın tatbikatı on dakika sürdü.",
+          "register": "formal",
+          "highlight": "fire drill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"fire drill\" when you talk about yangın tatbikatı.",
+          "tr": "Bu derste \"fire drill\" ifadesi \"yangın tatbikatı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "fire drill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "conduct a fire drill",
+        "a surprise fire drill"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yangın tatbikatı\" anlamında kullanılır; yaygın kalıp: \"conduct a fire drill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-002",
+      "word": "evacuation plan",
+      "phonetic": "/ɪˌvækjəˈweɪʃən plæn/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-evacuation-plan",
+        "root": "evacuation plan",
+        "role": "phrase",
+        "members": [
+          "evacuation plan"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tahliye planı",
+          "en": "evacuation plan — an English phrase in the work vocabulary; Turkish: tahliye planı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Everyone knows the evacuation plan.",
+          "tr": "Herkes tahliye planını biliyor.",
+          "register": "formal",
+          "highlight": "evacuation plan"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"evacuation plan\" when you talk about tahliye planı.",
+          "tr": "Bu derste \"evacuation plan\" ifadesi \"tahliye planı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "evacuation plan"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "review the evacuation plan",
+        "a clear evacuation plan"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"tahliye planı\" anlamında kullanılır; yaygın kalıp: \"review the evacuation plan\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-003",
+      "word": "safety procedure",
+      "phonetic": "/ˈseɪf.ti prəˈsiʤər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-safety-procedure",
+        "root": "safety procedure",
+        "role": "phrase",
+        "members": [
+          "safety procedure"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güvenlik prosedürü",
+          "en": "safety procedure — an English phrase in the work vocabulary; Turkish: güvenlik prosedürü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Follow the safety procedure at all times.",
+          "tr": "Güvenlik prosedürünü her zaman izle.",
+          "register": "formal",
+          "highlight": "safety procedure"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"safety procedure\" when you talk about guvenlik proseduru.",
+          "tr": "Bu derste \"safety procedure\" ifadesi \"güvenlik prosedürü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "safety procedure"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a strict safety procedure",
+        "update a safety procedure"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"güvenlik prosedürü\" anlamında kullanılır; yaygın kalıp: \"a strict safety procedure\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-004",
+      "word": "quality control",
+      "phonetic": "/ˈkwɒl.ə.ti kənˈtrəʊl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-quality-control",
+        "root": "quality control",
+        "role": "phrase",
+        "members": [
+          "quality control"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kalite kontrolü",
+          "en": "quality control — an English phrase in the work vocabulary; Turkish: kalite kontrolü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Quality control found a small defect.",
+          "tr": "Kalite kontrolü küçük bir kusur buldu.",
+          "register": "formal",
+          "highlight": "quality control"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"quality control\" when you talk about kalite kontrolu.",
+          "tr": "Bu derste \"quality control\" ifadesi \"kalite kontrolü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "quality control"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "perform quality control",
+        "a quality control check"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kalite kontrolü\" anlamında kullanılır; yaygın kalıp: \"perform quality control\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-005",
+      "word": "risk assessment",
+      "phonetic": "/rɪsk əˈses.mənt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-risk-assessment",
+        "root": "risk assessment",
+        "role": "phrase",
+        "members": [
+          "risk assessment"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "risk değerlendirmesi",
+          "en": "risk assessment — an English phrase in the work vocabulary; Turkish: risk değerlendirmesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We completed the risk assessment.",
+          "tr": "Risk değerlendirmesini tamamladık.",
+          "register": "formal",
+          "highlight": "risk assessment"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"risk assessment\" when you talk about risk degerlendirmesi.",
+          "tr": "Bu derste \"risk assessment\" ifadesi \"risk değerlendirmesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "risk assessment"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "carry out a risk assessment",
+        "a detailed risk assessment"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"risk değerlendirmesi\" anlamında kullanılır; yaygın kalıp: \"carry out a risk assessment\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-006",
+      "word": "cost benefit",
+      "phonetic": "/kɒst ˈben.ɪ.fɪt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-cost-benefit",
+        "root": "cost benefit",
+        "role": "phrase",
+        "members": [
+          "cost benefit"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "maliyet fayda",
+          "en": "cost benefit — an English phrase in the work vocabulary; Turkish: maliyet fayda.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The cost benefit case was persuasive.",
+          "tr": "Maliyet fayda gerekçesi ikna ediciydi.",
+          "register": "formal",
+          "highlight": "cost benefit"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cost benefit\" when you talk about maliyet fayda.",
+          "tr": "Bu derste \"cost benefit\" ifadesi \"maliyet fayda\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "cost benefit"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "cost benefit analysis",
+        "a cost benefit review"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"maliyet fayda\" anlamında kullanılır; yaygın kalıp: \"cost benefit analysis\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-007",
+      "word": "supply chain",
+      "phonetic": "/səˈplaɪ ʧeɪn/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-supply-chain",
+        "root": "supply chain",
+        "role": "phrase",
+        "members": [
+          "supply chain"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tedarik zinciri",
+          "en": "supply chain — an English phrase in the work vocabulary; Turkish: tedarik zinciri.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The supply chain was delayed.",
+          "tr": "Tedarik zinciri gecikti.",
+          "register": "formal",
+          "highlight": "supply chain"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"supply chain\" when you talk about tedarik zinciri.",
+          "tr": "Bu derste \"supply chain\" ifadesi \"tedarik zinciri\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "supply chain"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a global supply chain",
+        "manage the supply chain"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"tedarik zinciri\" anlamında kullanılır; yaygın kalıp: \"a global supply chain\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-008",
+      "word": "market share",
+      "phonetic": "/ˈmɑː.kɪt ʃeər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-market-share",
+        "root": "market share",
+        "role": "phrase",
+        "members": [
+          "market share"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "pazar payı",
+          "en": "market share — an English phrase in the work vocabulary; Turkish: pazar payı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Our market share grew by two percent.",
+          "tr": "Pazar payımız yüzde iki büyüdü.",
+          "register": "formal",
+          "highlight": "market share"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"market share\" when you talk about pazar payı.",
+          "tr": "Bu derste \"market share\" ifadesi \"pazar payı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "market share"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "increase market share",
+        "a market share report"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"pazar payı\" anlamında kullanılır; yaygın kalıp: \"increase market share\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-009",
+      "word": "market research",
+      "phonetic": "/ˈmɑː.kɪt rɪˈsɜːtʃ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-market-research",
+        "root": "market research",
+        "role": "phrase",
+        "members": [
+          "market research"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "pazar araştırması",
+          "en": "market research — an English phrase in the work vocabulary; Turkish: pazar araştırması.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Market research showed a clear pattern.",
+          "tr": "Pazar araştırması açık bir örüntü gösterdi.",
+          "register": "formal",
+          "highlight": "market research"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"market research\" when you talk about pazar arastırması.",
+          "tr": "Bu derste \"market research\" ifadesi \"pazar araştırması\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "market research"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "conduct market research",
+        "a market research survey"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"pazar araştırması\" anlamında kullanılır; yaygın kalıp: \"conduct market research\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-010",
+      "word": "consumer behavior",
+      "phonetic": "/kənˈsjuː.mər bɪˈheɪvjər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-consumer-behavior",
+        "root": "consumer behavior",
+        "role": "phrase",
+        "members": [
+          "consumer behavior"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tüketici davranışı",
+          "en": "consumer behavior — an English phrase in the work vocabulary; Turkish: tüketici davranışı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Consumer behavior changed after the crisis.",
+          "tr": "Tüketici davranışı krizden sonra değişti.",
+          "register": "formal",
+          "highlight": "consumer behavior"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"consumer behavior\" when you talk about tuketici davranısı.",
+          "tr": "Bu derste \"consumer behavior\" ifadesi \"tüketici davranışı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "consumer behavior"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "study consumer behavior",
+        "a consumer behavior trend"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"tüketici davranışı\" anlamında kullanılır; yaygın kalıp: \"study consumer behavior\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-011",
+      "word": "customer feedback",
+      "phonetic": "/ˈkʌs.tə.mər ˈfiːd.bæk/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-customer-feedback",
+        "root": "customer feedback",
+        "role": "phrase",
+        "members": [
+          "customer feedback"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "müşteri geri bildirimi",
+          "en": "customer feedback — an English phrase in the work vocabulary; Turkish: müşteri geri bildirimi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Customer feedback helped us improve.",
+          "tr": "Müşteri geri bildirimi gelişmemize yardım etti.",
+          "register": "formal",
+          "highlight": "customer feedback"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"customer feedback\" when you talk about musteri geri bildirimi.",
+          "tr": "Bu derste \"customer feedback\" ifadesi \"müşteri geri bildirimi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "customer feedback"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "collect customer feedback",
+        "positive customer feedback"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"müşteri geri bildirimi\" anlamında kullanılır; yaygın kalıp: \"collect customer feedback\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-012",
+      "word": "product launch",
+      "phonetic": "/ˈprɑdəkt lɔːntʃ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-product-launch",
+        "root": "product launch",
+        "role": "phrase",
+        "members": [
+          "product launch"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ürün lansmanı",
+          "en": "product launch — an English phrase in the work vocabulary; Turkish: ürün lansmanı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The product launch went smoothly.",
+          "tr": "Ürün lansmanı sorunsuz geçti.",
+          "register": "formal",
+          "highlight": "product launch"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"product launch\" when you talk about urun lansmanı.",
+          "tr": "Bu derste \"product launch\" ifadesi \"ürün lansmanı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "product launch"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "plan a product launch",
+        "a successful product launch"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ürün lansmanı\" anlamında kullanılır; yaygın kalıp: \"plan a product launch\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-013",
+      "word": "sales figure",
+      "phonetic": "/seɪlz ˈfɪgjər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-sales-figure",
+        "root": "sales figure",
+        "role": "phrase",
+        "members": [
+          "sales figure"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "satış rakamı",
+          "en": "sales figure — an English phrase in the work vocabulary; Turkish: satış rakamı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The sales figure surprised the team.",
+          "tr": "Satış rakamı ekibi şaşırttı.",
+          "register": "formal",
+          "highlight": "sales figure"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sales figure\" when you talk about satıs rakamı.",
+          "tr": "Bu derste \"sales figure\" ifadesi \"satış rakamı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "sales figure"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a quarterly sales figure",
+        "report a sales figure"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"satış rakamı\" anlamında kullanılır; yaygın kalıp: \"a quarterly sales figure\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-014",
+      "word": "profit margin",
+      "phonetic": "/ˈprɑfɪt ˈmɑː.dʒɪn/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-profit-margin",
+        "root": "profit margin",
+        "role": "phrase",
+        "members": [
+          "profit margin"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kâr marjı",
+          "en": "profit margin — an English phrase in the work vocabulary; Turkish: kâr marjı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The profit margin fell slightly.",
+          "tr": "Kâr marjı hafifçe düştü.",
+          "register": "formal",
+          "highlight": "profit margin"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"profit margin\" when you talk about kar marjı.",
+          "tr": "Bu derste \"profit margin\" ifadesi \"kâr marjı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "profit margin"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a narrow profit margin",
+        "protect the profit margin"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kâr marjı\" anlamında kullanılır; yaygın kalıp: \"a narrow profit margin\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-015",
+      "word": "annual report",
+      "phonetic": "/ˈæn.ju.əl rɪˈpɔrt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-annual-report",
+        "root": "annual report",
+        "role": "phrase",
+        "members": [
+          "annual report"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yıllık rapor",
+          "en": "annual report — an English phrase in the work vocabulary; Turkish: yıllık rapor.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The annual report is online.",
+          "tr": "Yıllık rapor çevrimiçi.",
+          "register": "formal",
+          "highlight": "annual report"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"annual report\" when you talk about yıllık rapor.",
+          "tr": "Bu derste \"annual report\" ifadesi \"yıllık rapor\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "annual report"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "publish an annual report",
+        "a detailed annual report"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yıllık rapor\" anlamında kullanılır; yaygın kalıp: \"publish an annual report\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-016",
+      "word": "budget cut",
+      "phonetic": "/ˈbʌdʒ.ɪt kət/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-budget-cut",
+        "root": "budget cut",
+        "role": "phrase",
+        "members": [
+          "budget cut"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bütçe kesintisi",
+          "en": "budget cut — an English phrase in the work vocabulary; Turkish: bütçe kesintisi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A budget cut affected the project.",
+          "tr": "Bir bütçe kesintisi projeyi etkiledi.",
+          "register": "formal",
+          "highlight": "budget cut"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"budget cut\" when you talk about butce kesintisi.",
+          "tr": "Bu derste \"budget cut\" ifadesi \"bütçe kesintisi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "budget cut"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "face a budget cut",
+        "a proposed budget cut"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bütçe kesintisi\" anlamında kullanılır; yaygın kalıp: \"face a budget cut\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-017",
+      "word": "staff meeting",
+      "phonetic": "/stɑːf ˈmiː.tɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-staff-meeting",
+        "root": "staff meeting",
+        "role": "phrase",
+        "members": [
+          "staff meeting"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "personel toplantısı",
+          "en": "staff meeting — an English phrase in the work vocabulary; Turkish: personel toplantısı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The staff meeting starts at nine.",
+          "tr": "Personel toplantısı dokuzda başlıyor.",
+          "register": "formal",
+          "highlight": "staff meeting"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"staff meeting\" when you talk about personel toplantısı.",
+          "tr": "Bu derste \"staff meeting\" ifadesi \"personel toplantısı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "staff meeting"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "hold a staff meeting",
+        "a weekly staff meeting"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"personel toplantısı\" anlamında kullanılır; yaygın kalıp: \"hold a staff meeting\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-018",
+      "word": "board meeting",
+      "phonetic": "/bɔrd ˈmiː.tɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-board-meeting",
+        "root": "board meeting",
+        "role": "phrase",
+        "members": [
+          "board meeting"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yönetim kurulu toplantısı",
+          "en": "board meeting — an English phrase in the work vocabulary; Turkish: yönetim kurulu toplantısı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The board meeting approved the plan.",
+          "tr": "Yönetim kurulu toplantısı planı onayladı.",
+          "register": "formal",
+          "highlight": "board meeting"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"board meeting\" when you talk about yonetim kurulu toplantısı.",
+          "tr": "Bu derste \"board meeting\" ifadesi \"yönetim kurulu toplantısı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "board meeting"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "attend a board meeting",
+        "a board meeting agenda"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yönetim kurulu toplantısı\" anlamında kullanılır; yaygın kalıp: \"attend a board meeting\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-019",
+      "word": "project deadline",
+      "phonetic": "/ˈprɑʤɛkt ˈded.laɪn/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-project-deadline",
+        "root": "project deadline",
+        "role": "phrase",
+        "members": [
+          "project deadline"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "proje teslim tarihi",
+          "en": "project deadline — an English phrase in the work vocabulary; Turkish: proje teslim tarihi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The project deadline moved to Friday.",
+          "tr": "Proje teslim tarihi cumaya kaydı.",
+          "register": "formal",
+          "highlight": "project deadline"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"project deadline\" when you talk about proje teslim tarihi.",
+          "tr": "Bu derste \"project deadline\" ifadesi \"proje teslim tarihi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "project deadline"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "meet a project deadline",
+        "a tight project deadline"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"proje teslim tarihi\" anlamında kullanılır; yaygın kalıp: \"meet a project deadline\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-020",
+      "word": "workload balance",
+      "phonetic": "/ˈwərˌkloʊd ˈbæl.əns/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-workload-balance",
+        "root": "workload balance",
+        "role": "phrase",
+        "members": [
+          "workload balance"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "iş yükü dengesi",
+          "en": "workload balance — an English phrase in the work vocabulary; Turkish: iş yükü dengesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Good workload balance prevents burnout.",
+          "tr": "İyi iş yükü dengesi tükenmişliği önler.",
+          "register": "formal",
+          "highlight": "workload balance"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"workload balance\" when you talk about is yuku dengesi.",
+          "tr": "Bu derste \"workload balance\" ifadesi \"iş yükü dengesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "workload balance"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "improve workload balance",
+        "a healthy workload balance"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"iş yükü dengesi\" anlamında kullanılır; yaygın kalıp: \"improve workload balance\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-021",
+      "word": "team building",
+      "phonetic": "/tiːm ˈbɪldɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-team-building",
+        "root": "team building",
+        "role": "phrase",
+        "members": [
+          "team building"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ekip oluşturma",
+          "en": "team building — an English phrase in the work vocabulary; Turkish: ekip oluşturma.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Team building helped new members settle in.",
+          "tr": "Ekip oluşturma yeni üyelerin uyum sağlamasına yardım etti.",
+          "register": "formal",
+          "highlight": "team building"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"team building\" when you talk about ekip olusturma.",
+          "tr": "Bu derste \"team building\" ifadesi \"ekip oluşturma\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "team building"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "organise team building",
+        "a team building activity"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ekip oluşturma\" anlamında kullanılır; yaygın kalıp: \"organise team building\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-022",
+      "word": "leadership style",
+      "phonetic": "/ˈlidərˌʃɪp staɪl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-leadership-style",
+        "root": "leadership style",
+        "role": "phrase",
+        "members": [
+          "leadership style"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "liderlik tarzı",
+          "en": "leadership style — an English phrase in the work vocabulary; Turkish: liderlik tarzı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Her leadership style is collaborative.",
+          "tr": "Liderlik tarzı işbirlikçi.",
+          "register": "formal",
+          "highlight": "leadership style"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"leadership style\" when you talk about liderlik tarzı.",
+          "tr": "Bu derste \"leadership style\" ifadesi \"liderlik tarzı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "leadership style"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "adapt your leadership style",
+        "a collaborative leadership style"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"liderlik tarzı\" anlamında kullanılır; yaygın kalıp: \"adapt your leadership style\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-023",
+      "word": "decision making",
+      "phonetic": "/dɪˈsɪʒ.ən ˈmeɪkɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-decision-making",
+        "root": "decision making",
+        "role": "phrase",
+        "members": [
+          "decision making"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "karar verme",
+          "en": "decision making — an English phrase in the work vocabulary; Turkish: karar verme.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Decision making was slow yesterday.",
+          "tr": "Karar verme dün yavaştı.",
+          "register": "formal",
+          "highlight": "decision making"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"decision making\" when you talk about karar verme.",
+          "tr": "Bu derste \"decision making\" ifadesi \"karar verme\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "decision making"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "improve decision making",
+        "a decision making process"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"karar verme\" anlamında kullanılır; yaygın kalıp: \"improve decision making\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-024",
+      "word": "problem solving",
+      "phonetic": "/ˈprɒb.ləm ˈsɒlvɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-problem-solving",
+        "root": "problem solving",
+        "role": "phrase",
+        "members": [
+          "problem solving"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "problem çözme",
+          "en": "problem solving — an English phrase in the work vocabulary; Turkish: problem çözme.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Problem solving is a key skill.",
+          "tr": "Problem çözme temel bir beceridir.",
+          "register": "formal",
+          "highlight": "problem solving"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"problem solving\" when you talk about problem cozme.",
+          "tr": "Bu derste \"problem solving\" ifadesi \"problem çözme\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "problem solving"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a problem solving approach",
+        "practise problem solving"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"problem çözme\" anlamında kullanılır; yaygın kalıp: \"a problem solving approach\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-025",
+      "word": "critical thinking",
+      "phonetic": "/ˈkrɪt.ɪ.kəl ˈθɪŋkɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-critical-thinking",
+        "root": "critical thinking",
+        "role": "phrase",
+        "members": [
+          "critical thinking"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "eleştirel düşünme",
+          "en": "critical thinking — an English phrase in the academic vocabulary; Turkish: eleştirel düşünme.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Critical thinking helps us test claims.",
+          "tr": "Eleştirel düşünme iddiaları sınamamıza yardım eder.",
+          "register": "academic",
+          "highlight": "critical thinking"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"critical thinking\" when you talk about elestirel dusunme.",
+          "tr": "Bu derste \"critical thinking\" ifadesi \"eleştirel düşünme\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "critical thinking"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "teach critical thinking",
+        "a critical thinking exercise"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"eleştirel düşünme\" anlamında kullanılır; yaygın kalıp: \"teach critical thinking\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-026",
+      "word": "creative thinking",
+      "phonetic": "/kriˈeɪ.tɪv ˈθɪŋkɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-creative-thinking",
+        "root": "creative thinking",
+        "role": "phrase",
+        "members": [
+          "creative thinking"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yaratıcı düşünme",
+          "en": "creative thinking — an English phrase in the work vocabulary; Turkish: yaratıcı düşünme.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Creative thinking produced new ideas.",
+          "tr": "Yaratıcı düşünme yeni fikirler üretti.",
+          "register": "formal",
+          "highlight": "creative thinking"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"creative thinking\" when you talk about yaratıcı dusunme.",
+          "tr": "Bu derste \"creative thinking\" ifadesi \"yaratıcı düşünme\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "creative thinking"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "encourage creative thinking",
+        "a creative thinking session"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yaratıcı düşünme\" anlamında kullanılır; yaygın kalıp: \"encourage creative thinking\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-027",
+      "word": "active listening",
+      "phonetic": "/ˈæk.tɪv ˈlɪsnɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-active-listening",
+        "root": "active listening",
+        "role": "phrase",
+        "members": [
+          "active listening"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "aktif dinleme",
+          "en": "active listening — an English phrase in the work vocabulary; Turkish: aktif dinleme.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Active listening builds trust.",
+          "tr": "Aktif dinleme güven oluşturur.",
+          "register": "formal",
+          "highlight": "active listening"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"active listening\" when you talk about aktif dinleme.",
+          "tr": "Bu derste \"active listening\" ifadesi \"aktif dinleme\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "active listening"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "practise active listening",
+        "an active listening exercise"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"aktif dinleme\" anlamında kullanılır; yaygın kalıp: \"practise active listening\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-028",
+      "word": "body language",
+      "phonetic": "/ˈbɑdi ˈlæŋ.ɡwɪdʒ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-body-language",
+        "root": "body language",
+        "role": "phrase",
+        "members": [
+          "body language"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "beden dili",
+          "en": "body language — an English phrase in the general vocabulary; Turkish: beden dili.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "His body language showed doubt.",
+          "tr": "Beden dili şüphe gösteriyordu.",
+          "register": "daily",
+          "highlight": "body language"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"body language\" when you talk about beden dili.",
+          "tr": "Bu derste \"body language\" ifadesi \"beden dili\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "body language"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "read body language",
+        "open body language"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"beden dili\" anlamında kullanılır; yaygın kalıp: \"read body language\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-c1-029",
+      "word": "eye contact",
+      "phonetic": "/aɪ ˈkɑnˌtækt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-eye-contact",
+        "root": "eye contact",
+        "role": "phrase",
+        "members": [
+          "eye contact"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "göz teması",
+          "en": "eye contact — an English phrase in the general vocabulary; Turkish: göz teması.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She kept eye contact during the interview.",
+          "tr": "Görüşme boyunca göz temasını korudu.",
+          "register": "daily",
+          "highlight": "eye contact"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"eye contact\" when you talk about goz teması.",
+          "tr": "Bu derste \"eye contact\" ifadesi \"göz teması\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "eye contact"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "make eye contact",
+        "steady eye contact"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"göz teması\" anlamında kullanılır; yaygın kalıp: \"make eye contact\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-c1-030",
+      "word": "public speaking",
+      "phonetic": "/ˈpʌb.lɪk ˈspikɪŋ/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-public-speaking",
+        "root": "public speaking",
+        "role": "phrase",
+        "members": [
+          "public speaking"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "halka konuşma",
+          "en": "public speaking — an English phrase in the general vocabulary; Turkish: halka konuşma.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Public speaking feels easier with practice.",
+          "tr": "Halka konuşma pratikle daha kolay geliyor.",
+          "register": "daily",
+          "highlight": "public speaking"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"public speaking\" when you talk about halka konusma.",
+          "tr": "Bu derste \"public speaking\" ifadesi \"halka konuşma\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "public speaking"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "improve public speaking",
+        "a public speaking club"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"halka konuşma\" anlamında kullanılır; yaygın kalıp: \"improve public speaking\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-c1-031",
+      "word": "presentation skill",
+      "phonetic": "/ˌprɛzənˈteɪʃən skɪl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-presentation-skill",
+        "root": "presentation skill",
+        "role": "phrase",
+        "members": [
+          "presentation skill"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sunum becerisi",
+          "en": "presentation skill — an English phrase in the work vocabulary; Turkish: sunum becerisi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A clear story is a key presentation skill.",
+          "tr": "Açık bir hikâye temel bir sunum becerisidir.",
+          "register": "formal",
+          "highlight": "presentation skill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"presentation skill\" when you talk about sunum becerisi.",
+          "tr": "Bu derste \"presentation skill\" ifadesi \"sunum becerisi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "presentation skill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "improve presentation skill",
+        "a presentation skill workshop"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sunum becerisi\" anlamında kullanılır; yaygın kalıp: \"improve presentation skill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-032",
+      "word": "negotiation skill",
+      "phonetic": "/nɪˌgoʊʃiˈeɪʃən skɪl/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-negotiation-skill",
+        "root": "negotiation skill",
+        "role": "phrase",
+        "members": [
+          "negotiation skill"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "müzakere becerisi",
+          "en": "negotiation skill — an English phrase in the work vocabulary; Turkish: müzakere becerisi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Patience is a negotiation skill.",
+          "tr": "Sabır bir müzakere becerisidir.",
+          "register": "formal",
+          "highlight": "negotiation skill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"negotiation skill\" when you talk about muzakere becerisi.",
+          "tr": "Bu derste \"negotiation skill\" ifadesi \"müzakere becerisi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "negotiation skill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "develop negotiation skill",
+        "a negotiation skill course"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"müzakere becerisi\" anlamında kullanılır; yaygın kalıp: \"develop negotiation skill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-033",
+      "word": "conflict resolution",
+      "phonetic": "/ˈkɒn.flɪkt ˌrɛzəˈluʃən/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-conflict-resolution",
+        "root": "conflict resolution",
+        "role": "phrase",
+        "members": [
+          "conflict resolution"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çatışma çözümü",
+          "en": "conflict resolution — an English phrase in the work vocabulary; Turkish: çatışma çözümü.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Conflict resolution needs neutral language.",
+          "tr": "Çatışma çözümü tarafsız dil ister.",
+          "register": "formal",
+          "highlight": "conflict resolution"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"conflict resolution\" when you talk about catısma cozumu.",
+          "tr": "Bu derste \"conflict resolution\" ifadesi \"çatışma çözümü\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "conflict resolution"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a conflict resolution process",
+        "handle conflict resolution"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"çatışma çözümü\" anlamında kullanılır; yaygın kalıp: \"a conflict resolution process\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-034",
+      "word": "mediation service",
+      "phonetic": "/ˌmidiˈeɪʃən ˈsɜː.vɪs/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-mediation-service",
+        "root": "mediation service",
+        "role": "phrase",
+        "members": [
+          "mediation service"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "arabuluculuk hizmeti",
+          "en": "mediation service — an English phrase in the work vocabulary; Turkish: arabuluculuk hizmeti.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The mediation service helped both teams.",
+          "tr": "Arabuluculuk hizmeti iki takıma da yardım etti.",
+          "register": "formal",
+          "highlight": "mediation service"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"mediation service\" when you talk about arabuluculuk hizmeti.",
+          "tr": "Bu derste \"mediation service\" ifadesi \"arabuluculuk hizmeti\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "mediation service"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "offer a mediation service",
+        "a mediation service agreement"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"arabuluculuk hizmeti\" anlamında kullanılır; yaygın kalıp: \"offer a mediation service\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-035",
+      "word": "peer review",
+      "phonetic": "/pɪr ˌrivˈju/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-peer-review",
+        "root": "peer review",
+        "role": "phrase",
+        "members": [
+          "peer review"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hakem incelemesi",
+          "en": "peer review — an English phrase in the academic vocabulary; Turkish: hakem incelemesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Peer review improved the article.",
+          "tr": "Hakem incelemesi makaleyi geliştirdi.",
+          "register": "academic",
+          "highlight": "peer review"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"peer review\" when you talk about hakem incelemesi.",
+          "tr": "Bu derste \"peer review\" ifadesi \"hakem incelemesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "peer review"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "undergo peer review",
+        "a peer review process"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hakem incelemesi\" anlamında kullanılır; yaygın kalıp: \"undergo peer review\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-036",
+      "word": "field notes",
+      "phonetic": "/fild nəʊts/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-field-notes",
+        "root": "field notes",
+        "role": "phrase",
+        "members": [
+          "field notes"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "saha notları",
+          "en": "field notes — an English phrase in the academic vocabulary; Turkish: saha notları.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Her field notes were very detailed.",
+          "tr": "Saha notları çok ayrıntılıydı.",
+          "register": "academic",
+          "highlight": "field notes"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"field notes\" when you talk about saha notları.",
+          "tr": "Bu derste \"field notes\" ifadesi \"saha notları\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "field notes"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "take field notes",
+        "a field notes template"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"saha notları\" anlamında kullanılır; yaygın kalıp: \"take field notes\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-037",
+      "word": "case study",
+      "phonetic": "/keɪs ˈstʌdi/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-case-study",
+        "root": "case study",
+        "role": "phrase",
+        "members": [
+          "case study"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "vaka çalışması",
+          "en": "case study — an English phrase in the academic vocabulary; Turkish: vaka çalışması.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The case study explains the failure.",
+          "tr": "Vaka çalışması başarısızlığı açıklıyor.",
+          "register": "academic",
+          "highlight": "case study"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"case study\" when you talk about vaka calısması.",
+          "tr": "Bu derste \"case study\" ifadesi \"vaka çalışması\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "case study"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "write a case study",
+        "a detailed case study"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"vaka çalışması\" anlamında kullanılır; yaygın kalıp: \"write a case study\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-038",
+      "word": "survey result",
+      "phonetic": "/ˈsɜː.veɪ rɪˈzʌlt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-survey-result",
+        "root": "survey result",
+        "role": "phrase",
+        "members": [
+          "survey result"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "anket sonucu",
+          "en": "survey result — an English phrase in the academic vocabulary; Turkish: anket sonucu.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The survey result surprised us.",
+          "tr": "Anket sonucu bizi şaşırttı.",
+          "register": "academic",
+          "highlight": "survey result"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"survey result\" when you talk about anket sonucu.",
+          "tr": "Bu derste \"survey result\" ifadesi \"anket sonucu\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "survey result"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "publish a survey result",
+        "a survey result chart"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"anket sonucu\" anlamında kullanılır; yaygın kalıp: \"publish a survey result\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-039",
+      "word": "sample size",
+      "phonetic": "/ˈsɑːm.pəl saɪz/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-sample-size",
+        "root": "sample size",
+        "role": "phrase",
+        "members": [
+          "sample size"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "örneklem büyüklüğü",
+          "en": "sample size — an English phrase in the academic vocabulary; Turkish: örneklem büyüklüğü.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The sample size was too small.",
+          "tr": "Örneklem büyüklüğü çok küçüktü.",
+          "register": "academic",
+          "highlight": "sample size"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sample size\" when you talk about orneklem buyuklugu.",
+          "tr": "Bu derste \"sample size\" ifadesi \"örneklem büyüklüğü\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "sample size"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "increase the sample size",
+        "a representative sample size"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"örneklem büyüklüğü\" anlamında kullanılır; yaygın kalıp: \"increase the sample size\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-040",
+      "word": "data set",
+      "phonetic": "/ˈdeɪ.tə sɛt/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-data-set",
+        "root": "data set",
+        "role": "phrase",
+        "members": [
+          "data set"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "veri kümesi",
+          "en": "data set — an English phrase in the academic vocabulary; Turkish: veri kümesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The data set has ten thousand rows.",
+          "tr": "Veri kümesinde on bin satır var.",
+          "register": "academic",
+          "highlight": "data set"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"data set\" when you talk about veri kumesi.",
+          "tr": "Bu derste \"data set\" ifadesi \"veri kümesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "data set"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "clean a data set",
+        "a large data set"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"veri kümesi\" anlamında kullanılır; yaygın kalıp: \"clean a data set\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-041",
+      "word": "research question",
+      "phonetic": "/rɪˈsɜːtʃ ˈkwes.tʃən/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-research-question",
+        "root": "research question",
+        "role": "phrase",
+        "members": [
+          "research question"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "araştırma sorusu",
+          "en": "research question — an English phrase in the academic vocabulary; Turkish: araştırma sorusu.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The research question is very specific.",
+          "tr": "Araştırma sorusu çok özel.",
+          "register": "academic",
+          "highlight": "research question"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"research question\" when you talk about arastırma sorusu.",
+          "tr": "Bu derste \"research question\" ifadesi \"araştırma sorusu\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "research question"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "refine a research question",
+        "a clear research question"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"araştırma sorusu\" anlamında kullanılır; yaygın kalıp: \"refine a research question\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-042",
+      "word": "hypothesis test",
+      "phonetic": "/haɪˈpɒθ.ə.sɪs tɛst/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-hypothesis-test",
+        "root": "hypothesis test",
+        "role": "phrase",
+        "members": [
+          "hypothesis test"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hipotez testi",
+          "en": "hypothesis test — an English phrase in the academic vocabulary; Turkish: hipotez testi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We ran a hypothesis test on the results.",
+          "tr": "Sonuçlar üzerinde bir hipotez testi yaptık.",
+          "register": "academic",
+          "highlight": "hypothesis test"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"hypothesis test\" when you talk about hipotez testi.",
+          "tr": "Bu derste \"hypothesis test\" ifadesi \"hipotez testi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "hypothesis test"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "conduct a hypothesis test",
+        "a hypothesis test result"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hipotez testi\" anlamında kullanılır; yaygın kalıp: \"conduct a hypothesis test\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-043",
+      "word": "control group",
+      "phonetic": "/kənˈtrəʊl ɡruːp/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-control-group",
+        "root": "control group",
+        "role": "phrase",
+        "members": [
+          "control group"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kontrol grubu",
+          "en": "control group — an English phrase in the academic vocabulary; Turkish: kontrol grubu.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The control group received no treatment.",
+          "tr": "Kontrol grubu tedavi almadı.",
+          "register": "academic",
+          "highlight": "control group"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"control group\" when you talk about kontrol grubu.",
+          "tr": "Bu derste \"control group\" ifadesi \"kontrol grubu\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "control group"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a control group",
+        "compare with a control group"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kontrol grubu\" anlamında kullanılır; yaygın kalıp: \"a control group\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-044",
+      "word": "evidence base",
+      "phonetic": "/ˈev.ɪ.dəns beɪs/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-evidence-base",
+        "root": "evidence base",
+        "role": "phrase",
+        "members": [
+          "evidence base"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kanıt temeli",
+          "en": "evidence base — an English phrase in the academic vocabulary; Turkish: kanıt temeli.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The evidence base is still limited.",
+          "tr": "Kanıt temeli hâlâ sınırlı.",
+          "register": "academic",
+          "highlight": "evidence base"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"evidence base\" when you talk about kanıt temeli.",
+          "tr": "Bu derste \"evidence base\" ifadesi \"kanıt temeli\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "evidence base"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a strong evidence base",
+        "build an evidence base"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kanıt temeli\" anlamında kullanılır; yaygın kalıp: \"a strong evidence base\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-045",
+      "word": "policy paper",
+      "phonetic": "/ˈpɒl.ə.si ˈpeɪpər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-policy-paper",
+        "root": "policy paper",
+        "role": "phrase",
+        "members": [
+          "policy paper"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "politika belgesi",
+          "en": "policy paper — an English phrase in the academic vocabulary; Turkish: politika belgesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The policy paper recommends reform.",
+          "tr": "Politika belgesi reform öneriyor.",
+          "register": "academic",
+          "highlight": "policy paper"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"policy paper\" when you talk about politika belgesi.",
+          "tr": "Bu derste \"policy paper\" ifadesi \"politika belgesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "policy paper"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "publish a policy paper",
+        "a policy paper draft"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"politika belgesi\" anlamında kullanılır; yaygın kalıp: \"publish a policy paper\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-046",
+      "word": "working paper",
+      "phonetic": "/ˈwərkɪŋ ˈpeɪpər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-working-paper",
+        "root": "working paper",
+        "role": "phrase",
+        "members": [
+          "working paper"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çalışma tebliği",
+          "en": "working paper — an English phrase in the academic vocabulary; Turkish: çalışma tebliği.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The working paper is not final.",
+          "tr": "Çalışma tebliği nihai değil.",
+          "register": "academic",
+          "highlight": "working paper"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"working paper\" when you talk about calısma tebligi.",
+          "tr": "Bu derste \"working paper\" ifadesi \"çalışma tebliği\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "working paper"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "circulate a working paper",
+        "a working paper series"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"çalışma tebliği\" anlamında kullanılır; yaygın kalıp: \"circulate a working paper\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-047",
+      "word": "position paper",
+      "phonetic": "/pəˈzɪʃən ˈpeɪpər/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-position-paper",
+        "root": "position paper",
+        "role": "phrase",
+        "members": [
+          "position paper"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "görüş belgesi",
+          "en": "position paper — an English phrase in the work vocabulary; Turkish: görüş belgesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Our position paper explains the decision.",
+          "tr": "Görüş belgemiz kararı açıklıyor.",
+          "register": "formal",
+          "highlight": "position paper"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"position paper\" when you talk about gorus belgesi.",
+          "tr": "Bu derste \"position paper\" ifadesi \"görüş belgesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "position paper"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "submit a position paper",
+        "a formal position paper"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"görüş belgesi\" anlamında kullanılır; yaygın kalıp: \"submit a position paper\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-c1-048",
+      "word": "reference list",
+      "phonetic": "/ˈref.ər.əns lɪst/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-reference-list",
+        "root": "reference list",
+        "role": "phrase",
+        "members": [
+          "reference list"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kaynakça",
+          "en": "reference list — an English phrase in the academic vocabulary; Turkish: kaynakça.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The reference list has thirty entries.",
+          "tr": "Kaynakçada otuz girdi var.",
+          "register": "academic",
+          "highlight": "reference list"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"reference list\" when you talk about kaynakca.",
+          "tr": "Bu derste \"reference list\" ifadesi \"kaynakça\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "reference list"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "update the reference list",
+        "a reference list entry"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kaynakça\" anlamında kullanılır; yaygın kalıp: \"update the reference list\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-049",
+      "word": "research design",
+      "phonetic": "/rɪˈsɜːtʃ dɪˈzaɪn/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-research-design",
+        "root": "research design",
+        "role": "phrase",
+        "members": [
+          "research design"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "araştırma tasarımı",
+          "en": "research design — an English phrase in the academic vocabulary; Turkish: araştırma tasarımı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The research design was careful.",
+          "tr": "Araştırma tasarımı özenliydi.",
+          "register": "academic",
+          "highlight": "research design"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"research design\" when you talk about arastırma tasarımı.",
+          "tr": "Bu derste \"research design\" ifadesi \"araştırma tasarımı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "research design"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "review the research design",
+        "a research design plan"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"araştırma tasarımı\" anlamında kullanılır; yaygın kalıp: \"review the research design\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-c1-050",
+      "word": "data collection",
+      "phonetic": "/ˈdeɪ.tə kəˈlɛkʃən/",
+      "level": "C1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "extended",
+      "wordFamily": {
+        "id": "fam-r6-data-collection",
+        "root": "data collection",
+        "role": "phrase",
+        "members": [
+          "data collection"
+        ]
+      },
+      "usageGoal": "receptive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "veri toplama",
+          "en": "data collection — an English phrase in the academic vocabulary; Turkish: veri toplama.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Data collection took three weeks.",
+          "tr": "Veri toplama üç hafta sürdü.",
+          "register": "academic",
+          "highlight": "data collection"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"data collection\" when you talk about veri toplama.",
+          "tr": "Bu derste \"data collection\" ifadesi \"veri toplama\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "data collection"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "plan data collection",
+        "a data collection method"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"veri toplama\" anlamında kullanılır; yaygın kalıp: \"plan data collection\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "c1",
+        "phrase",
+        "academic"
+      ]
     }
   ]
 }

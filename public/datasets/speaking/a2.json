@@ -763,6 +763,196 @@
       "learningObjectiveEn": "Request repetition, clarify meaning and ask for simple advice.",
       "communicativeFunctionTr": "İletişim kopukluğunu onarma.",
       "communicativeFunctionEn": "Use repair strategies in everyday interactions."
+    },
+    {
+      "id": "spk2-directions-a2",
+      "category": "travelHousing",
+      "level": "A2",
+      "title": "Giving Directions and Describing a Route",
+      "titleTr": "Yol Tarifi Verme ve Güzergâh Anlatma",
+      "contextTr": "Bir yere nasıl gidileceğini adım adım ve anlaşılır biçimde anlatma.",
+      "keyPhrases": [
+        {
+          "en": "Go straight and turn left.",
+          "tr": "Düz git ve sola dön.",
+          "phonetic": "/ɡəʊ streɪt ənd tɜːn left/",
+          "register": "daily",
+          "tipTr": "Kısa ve net yön tarifi."
+        },
+        {
+          "en": "It is opposite the station.",
+          "tr": "İstasyonun karşısında.",
+          "phonetic": "/ɪt ɪz ˈɒpəzɪt ðə ˈsteɪʃən/",
+          "register": "daily",
+          "tipTr": "Konumu tarif etme."
+        },
+        {
+          "en": "You can take the number five bus.",
+          "tr": "Beş numaralı otobüsü alabilirsin.",
+          "phonetic": "/juː kæn teɪk ðə ˈnʌmbə faɪv bʌs/",
+          "register": "daily",
+          "tipTr": "Toplu taşıma önerisi."
+        },
+        {
+          "en": "It takes about ten minutes.",
+          "tr": "Yaklaşık on dakika sürer.",
+          "phonetic": "/ɪt teɪks əˈbaʊt ten ˈmɪnɪts/",
+          "register": "daily",
+          "tipTr": "Süreyi tahmin etme."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Excuse me, how can I get to the train station?",
+          "tr": "Affedersiniz, tren istasyonuna nasıl gidebilirim?",
+          "noteTr": "Excuse me ile nazikçe başlayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Go straight and turn left at the park.",
+          "tr": "Düz gidin ve parkta sola dönün.",
+          "noteTr": "Adımları sırayla söyleyin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Is it far from here?",
+          "tr": "Buradan uzak mı?",
+          "noteTr": "Mesafeyi kontrol etmek için kısa soru."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "No, it takes about ten minutes. It is opposite the bank.",
+          "tr": "Hayır, yaklaşık on dakika. Bankanın karşısında.",
+          "noteTr": "Süre ve konum birlikte verilir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "turn left — sola dönmek",
+        "ipa": "/tɜːn left/",
+        "tipTr": "Turn kelimesindeki /t/ ve /ɜː/ seslerini ayırt edin.",
+        "words": [
+          "turn",
+          "station",
+          "straight",
+          "minutes"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you start a polite question to a stranger?",
+          "sampleAnswerEn": "Excuse me, how can I get to the museum?",
+          "sampleAnswerTr": "Excuse me, how can I get to the museum?"
+        },
+        {
+          "promptTr": "How do you say the place is across from something?",
+          "sampleAnswerEn": "It is opposite the bank.",
+          "sampleAnswerTr": "It is opposite the bank."
+        }
+      ],
+      "learningObjectiveTr": "Yol tarifini sırayla ve anlaşılır biçimde verebilir.",
+      "learningObjectiveEn": "Give simple step-by-step directions to a place.",
+      "communicativeFunctionTr": "Bir yeri tarif ederken mesafe ve konum bildirmek.",
+      "communicativeFunctionEn": "Guide someone to a destination using clear landmarks."
+    },
+    {
+      "id": "spk2-symptoms-a2",
+      "category": "healthOfficial",
+      "level": "A2",
+      "title": "Describing Symptoms at the Pharmacy",
+      "titleTr": "Eczanede Belirtileri Anlatma",
+      "contextTr": "Sağlık sorununu kısa cümlelerle tarif etmek ve basit bir öneri almak.",
+      "keyPhrases": [
+        {
+          "en": "I have a headache.",
+          "tr": "Başım ağrıyor.",
+          "phonetic": "/aɪ hæv ə ˈhedeɪk/",
+          "register": "daily",
+          "tipTr": "Belirtiyi have ile anlatın."
+        },
+        {
+          "en": "It started yesterday.",
+          "tr": "Dün başladı.",
+          "phonetic": "/ɪt ˈstɑːtɪd ˈjestədeɪ/",
+          "register": "daily",
+          "tipTr": "Başlangıç zamanını ekleyin."
+        },
+        {
+          "en": "Do I need a prescription?",
+          "tr": "Reçete gerekli mi?",
+          "phonetic": "/duː aɪ niːd ə prɪˈskrɪpʃən/",
+          "register": "daily",
+          "tipTr": "Eczacıya sorulabilir soru."
+        },
+        {
+          "en": "Take this twice a day.",
+          "tr": "Bunu günde iki kez al.",
+          "phonetic": "/teɪk ðɪs twaɪs ə deɪ/",
+          "register": "daily",
+          "tipTr": "Kullanım talimatı."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello, I have a sore throat.",
+          "tr": "Merhaba, boğazım ağrıyor.",
+          "noteTr": "Belirtiyi hemen söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "How long have you had it?",
+          "tr": "Bu ne kadar sürdü?",
+          "noteTr": "Süreyi soran yaygın sağlık sorusu."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Since yesterday evening.",
+          "tr": "Dün akşamdan beri.",
+          "noteTr": "Since ile başlangıç noktası verilir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Take this twice a day and drink more water.",
+          "tr": "Bunu günde iki kez al ve daha fazla su iç.",
+          "noteTr": "Talimatlar kısa ve net olur."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "a sore throat — boğaz ağrısı",
+        "ipa": "/ə sɔː θrəʊt/",
+        "tipTr": "throat içindeki /θr/ birleşimini yavaşça tekrar edin.",
+        "words": [
+          "throat",
+          "headache",
+          "prescription",
+          "water"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you say your head hurts?",
+          "sampleAnswerEn": "I have a headache.",
+          "sampleAnswerTr": "I have a headache."
+        },
+        {
+          "promptTr": "How do you ask about how long a symptom lasted?",
+          "sampleAnswerEn": "How long have you had it?",
+          "sampleAnswerTr": "How long have you had it?"
+        }
+      ],
+      "learningObjectiveTr": "Belirtileri ve süreyi eczanede anlatabilir.",
+      "learningObjectiveEn": "Describe common symptoms and understand simple advice.",
+      "communicativeFunctionTr": "Bir sağlık sorununu özetleyip talimatı tekrar etmek.",
+      "communicativeFunctionEn": "Explain a symptom and repeat basic medical instructions."
     }
   ]
 }

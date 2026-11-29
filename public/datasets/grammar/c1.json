@@ -996,6 +996,176 @@
       "learningObjectiveEn": "Reduce relative clauses without losing meaning.",
       "communicativeFunctionTr": "Bilgiyi sıkıştırmadan akıcı anlatım kurma.",
       "communicativeFunctionEn": "Use participle postmodifiers in concise academic prose."
+    },
+    {
+      "id": "gram2-apposition-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Apposition & Parenthetical Framing",
+      "titleTr": "Apposition ve Parantez içi Açıklama",
+      "summaryTr": "Bir ismi hemen ardından gelen ikinci bir isim öbeğiyle açıklamak veya cümle arasına kısa bir not yerleştirmek mümkündür.",
+      "formula": "noun, appositive, ... | the + noun + of + noun | — brief aside —",
+      "rulesTr": [
+        "An appositive renames or explains a noun: Ms Aydin, the lead researcher, presented the data.",
+        "Commas mark a non-defining appositive; the sentence still works without it.",
+        "A parenthetical aside can use dashes or brackets for a short comment.",
+        "Keep the appositive close to the noun it explains to avoid ambiguity."
+      ],
+      "examples": [
+        {
+          "en": "Ms Aydin, the lead researcher, explained the method.",
+          "tr": "Araştırmanın baş araştırmacısı Sayın Aydin yöntemi anlattı.",
+          "highlight": "the lead researcher",
+          "explanationTr": "Öncesindeki ismi yeniden adlandırır."
+        },
+        {
+          "en": "The proposal — a short policy paper — was circulated.",
+          "tr": "Öneri — kısa bir politika belgesi — dağıtıldı.",
+          "highlight": "a short policy paper",
+          "explanationTr": "Kısa parantez içi açıklama."
+        },
+        {
+          "en": "Our main concern, data quality, remained unresolved.",
+          "tr": "Asıl kaygımız olan veri kalitesi çözülmemişti.",
+          "highlight": "data quality",
+          "explanationTr": "Concern ismini açıklar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Ms Aydin the lead researcher explained the method.",
+          "right": "Ms Aydin, the lead researcher, explained the method.",
+          "whyTr": "Açıklayıcı apposition virgülle ayrılır."
+        },
+        {
+          "wrong": "The proposal, a short policy paper was circulated.",
+          "right": "The proposal, a short policy paper, was circulated.",
+          "whyTr": "İkinci virgül eksik."
+        },
+        {
+          "wrong": "Our main concern, data quality remained.",
+          "right": "Our main concern, data quality, remained.",
+          "whyTr": "Apposition sonrası virgül gerekir."
+        }
+      ],
+      "wordConnections": [
+        "report",
+        "evidence",
+        "policy"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which part is the appositive? \"The director, a former teacher, spoke.\"",
+          "options": [
+            "The director",
+            "a former teacher",
+            "spoke",
+            "The director spoke"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İkinci isim öbeği ilk ismi açıklar."
+        },
+        {
+          "prompt": "Choose the correctly punctuated sentence.",
+          "options": [
+            "The plan a draft policy paper was shared.",
+            "The plan, a draft policy paper, was shared.",
+            "The plan, a draft policy paper was shared.",
+            "The plan a draft, policy paper was shared."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Apposition iki virgülle ayrılır."
+        }
+      ],
+      "learningObjectiveTr": "Apposition ve kısa ara notlarla cümlede yoğun bilgi verebilir.",
+      "learningObjectiveEn": "Add compact explanation with appositive and parenthetical structures.",
+      "communicativeFunctionTr": "Karmaşık bilgiyi akıcı biçimde sıkıştırma.",
+      "communicativeFunctionEn": "Condense detailed information in professional writing."
+    },
+    {
+      "id": "gram2-condition-conj-c1",
+      "category": "conditionals",
+      "level": "C1",
+      "title": "Nuanced Condition Connectors",
+      "titleTr": "İnce Koşul Bağlaçları",
+      "summaryTr": "Koşul ve varsayım anlamı \"provided that\", \"assuming that\", \"granting that\" ve \"unless\" ile daha kesin verilebilir.",
+      "formula": "provided that + clause | assuming that + clause | granting that + clause | unless + clause",
+      "rulesTr": [
+        "Provided that means only if and sets a firm condition.",
+        "Assuming that introduces something taken as true for the argument.",
+        "Granting that concedes a point before making a stronger claim.",
+        "Unless means except if; do not add not after unless."
+      ],
+      "examples": [
+        {
+          "en": "We can proceed provided that the budget is approved.",
+          "tr": "Bütçe onaylanırsa devam edebiliriz.",
+          "highlight": "provided that the budget is approved",
+          "explanationTr": "Kesin koşul bildirir."
+        },
+        {
+          "en": "Assuming that the data is correct, the result is clear.",
+          "tr": "Veri doğruysa sonuç açıktır.",
+          "highlight": "Assuming that the data is correct",
+          "explanationTr": "Varsayımı niteler."
+        },
+        {
+          "en": "Unless the client objects, we will use this draft.",
+          "tr": "Müşteri itiraz etmezse bu taslağı kullanacağız.",
+          "highlight": "Unless the client objects",
+          "explanationTr": "İstisna koşulu verir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Provided that the budget will be approved.",
+          "right": "Provided that the budget is approved.",
+          "whyTr": "Koşul cümlesinde present simple kullanılır."
+        },
+        {
+          "wrong": "Unless you do not object, we will start.",
+          "right": "Unless you object, we will start.",
+          "whyTr": "Unless zaten olumsuz anlam taşır."
+        },
+        {
+          "wrong": "Assuming that the data are corrects.",
+          "right": "Assuming that the data is correct.",
+          "whyTr": "Correct sıfat, fiil değil."
+        }
+      ],
+      "wordConnections": [
+        "decision",
+        "plan",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "___ the figures are reliable, we can publish.",
+          "options": [
+            "Provided that",
+            "Although",
+            "Despite",
+            "Because of"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Bu bir koşul cümlesidir."
+        },
+        {
+          "prompt": "\"Unless we act now\" means:",
+          "options": [
+            "if we act now",
+            "if we do not act now",
+            "because we act now",
+            "although we act now"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Unless, if not anlamı verir."
+        }
+      ],
+      "learningObjectiveTr": "Koşul, varsayım ve istisna anlamlarını ileri bağlaçlarla ifade eder.",
+      "learningObjectiveEn": "Use precise conditional connectors in argument and planning.",
+      "communicativeFunctionTr": "Bir öneriyi koşullara bağlayarak sunma.",
+      "communicativeFunctionEn": "Frame proposals with clear conditions and assumptions."
     }
   ]
 }

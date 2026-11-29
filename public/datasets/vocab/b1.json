@@ -213454,6 +213454,3306 @@
         "conjunction",
         "general"
       ]
+    },
+    {
+      "id": "en-r6-b1-001",
+      "word": "study skill",
+      "phonetic": "/ˈstʌdi skɪl/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-study-skill",
+        "root": "study skill",
+        "role": "phrase",
+        "members": [
+          "study skill"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çalışma becerisi",
+          "en": "study skill — an English phrase in the academic vocabulary; Turkish: çalışma becerisi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Note taking is an important study skill.",
+          "tr": "Not alma önemli bir çalışma becerisidir.",
+          "register": "academic",
+          "highlight": "study skill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"study skill\" when you talk about calısma becerisi.",
+          "tr": "Bu derste \"study skill\" ifadesi \"çalışma becerisi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "study skill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a useful study skill",
+        "practise a study skill"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"çalışma becerisi\" anlamında kullanılır; yaygın kalıp: \"a useful study skill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-002",
+      "word": "note taking",
+      "phonetic": "/noʊt ˈteɪkɪŋ/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-note-taking",
+        "root": "note taking",
+        "role": "phrase",
+        "members": [
+          "note taking"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "not alma",
+          "en": "note taking — an English phrase in the academic vocabulary; Turkish: not alma.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Note taking helps me remember details.",
+          "tr": "Not alma ayrıntıları hatırlamamı sağlar.",
+          "register": "academic",
+          "highlight": "note taking"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"note taking\" when you talk about not alma.",
+          "tr": "Bu derste \"note taking\" ifadesi \"not alma\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "note taking"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "improve note taking",
+        "during note taking"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"not alma\" anlamında kullanılır; yaygın kalıp: \"improve note taking\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-003",
+      "word": "mind map",
+      "phonetic": "/maɪnd mæp/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-mind-map",
+        "root": "mind map",
+        "role": "phrase",
+        "members": [
+          "mind map"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "zihin haritası",
+          "en": "mind map — an English phrase in the academic vocabulary; Turkish: zihin haritası.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I drew a mind map for the essay.",
+          "tr": "Kompozisyon için bir zihin haritası çizdim.",
+          "register": "academic",
+          "highlight": "mind map"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"mind map\" when you talk about zihin haritası.",
+          "tr": "Bu derste \"mind map\" ifadesi \"zihin haritası\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "mind map"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "make a mind map",
+        "a simple mind map"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"zihin haritası\" anlamında kullanılır; yaygın kalıp: \"make a mind map\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-004",
+      "word": "flash card",
+      "phonetic": "/flæʃ kɑrd/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-flash-card",
+        "root": "flash card",
+        "role": "phrase",
+        "members": [
+          "flash card"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bilgi kartı",
+          "en": "flash card — an English phrase in the academic vocabulary; Turkish: bilgi kartı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I use a flash card for each new word.",
+          "tr": "Her yeni kelime için bir bilgi kartı kullanıyorum.",
+          "register": "academic",
+          "highlight": "flash card"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"flash card\" when you talk about bilgi kartı.",
+          "tr": "Bu derste \"flash card\" ifadesi \"bilgi kartı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "flash card"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "make a flash card",
+        "review a flash card"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bilgi kartı\" anlamında kullanılır; yaygın kalıp: \"make a flash card\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-005",
+      "word": "vocabulary list",
+      "phonetic": "/voʊˈkæbjəˌlɛri lɪst/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-vocabulary-list",
+        "root": "vocabulary list",
+        "role": "phrase",
+        "members": [
+          "vocabulary list"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kelime listesi",
+          "en": "vocabulary list — an English phrase in the academic vocabulary; Turkish: kelime listesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Our vocabulary list has fifty words.",
+          "tr": "Kelime listemizde elli kelime var.",
+          "register": "academic",
+          "highlight": "vocabulary list"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"vocabulary list\" when you talk about kelime listesi.",
+          "tr": "Bu derste \"vocabulary list\" ifadesi \"kelime listesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "vocabulary list"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "write a vocabulary list",
+        "a weekly vocabulary list"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kelime listesi\" anlamında kullanılır; yaygın kalıp: \"write a vocabulary list\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-006",
+      "word": "grammar book",
+      "phonetic": "/ˈgræmər bʊk/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-grammar-book",
+        "root": "grammar book",
+        "role": "phrase",
+        "members": [
+          "grammar book"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dilbilgisi kitabı",
+          "en": "grammar book — an English phrase in the academic vocabulary; Turkish: dilbilgisi kitabı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The grammar book explains the rule clearly.",
+          "tr": "Dilbilgisi kitabı kuralı açıkça anlatır.",
+          "register": "academic",
+          "highlight": "grammar book"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"grammar book\" when you talk about dilbilgisi kitabı.",
+          "tr": "Bu derste \"grammar book\" ifadesi \"dilbilgisi kitabı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "grammar book"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use a grammar book",
+        "a good grammar book"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"dilbilgisi kitabı\" anlamında kullanılır; yaygın kalıp: \"use a grammar book\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-007",
+      "word": "exercise book",
+      "phonetic": "/ˈɛksərˌsaɪz bʊk/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-exercise-book",
+        "root": "exercise book",
+        "role": "phrase",
+        "members": [
+          "exercise book"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "alıştırma kitabı",
+          "en": "exercise book — an English phrase in the academic vocabulary; Turkish: alıştırma kitabı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I finished three pages in my exercise book.",
+          "tr": "Alıştırma kitabımda üç sayfayı bitirdim.",
+          "register": "academic",
+          "highlight": "exercise book"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"exercise book\" when you talk about alıstırma kitabı.",
+          "tr": "Bu derste \"exercise book\" ifadesi \"alıştırma kitabı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "exercise book"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "open your exercise book",
+        "a new exercise book"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"alıştırma kitabı\" anlamında kullanılır; yaygın kalıp: \"open your exercise book\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-008",
+      "word": "answer key",
+      "phonetic": "/ˈɑːn.sər kiː/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-answer-key",
+        "root": "answer key",
+        "role": "phrase",
+        "members": [
+          "answer key"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "cevap anahtarı",
+          "en": "answer key — an English phrase in the academic vocabulary; Turkish: cevap anahtarı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Check your answers with the answer key.",
+          "tr": "Cevaplarını cevap anahtarıyla kontrol et.",
+          "register": "academic",
+          "highlight": "answer key"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"answer key\" when you talk about cevap anahtarı.",
+          "tr": "Bu derste \"answer key\" ifadesi \"cevap anahtarı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "answer key"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use the answer key",
+        "a printed answer key"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"cevap anahtarı\" anlamında kullanılır; yaygın kalıp: \"use the answer key\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-009",
+      "word": "practice test",
+      "phonetic": "/ˈpræktɪs tɛst/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-practice-test",
+        "root": "practice test",
+        "role": "phrase",
+        "members": [
+          "practice test"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "deneme sınavı",
+          "en": "practice test — an English phrase in the academic vocabulary; Turkish: deneme sınavı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I took a practice test before the exam.",
+          "tr": "Sınavdan önce bir deneme sınavı yaptım.",
+          "register": "academic",
+          "highlight": "practice test"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"practice test\" when you talk about deneme sınavı.",
+          "tr": "Bu derste \"practice test\" ifadesi \"deneme sınavı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "practice test"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "do a practice test",
+        "a short practice test"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"deneme sınavı\" anlamında kullanılır; yaygın kalıp: \"do a practice test\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-010",
+      "word": "mock exam",
+      "phonetic": "/mɑk ɪɡˈzæm/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-mock-exam",
+        "root": "mock exam",
+        "role": "phrase",
+        "members": [
+          "mock exam"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "deneme sınavı",
+          "en": "mock exam — an English phrase in the academic vocabulary; Turkish: deneme sınavı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The mock exam starts at nine.",
+          "tr": "Deneme sınavı dokuzda başlıyor.",
+          "register": "academic",
+          "highlight": "mock exam"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"mock exam\" when you talk about deneme sınavı.",
+          "tr": "Bu derste \"mock exam\" ifadesi \"deneme sınavı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "mock exam"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "sit a mock exam",
+        "a full mock exam"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"deneme sınavı\" anlamında kullanılır; yaygın kalıp: \"sit a mock exam\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-011",
+      "word": "final exam",
+      "phonetic": "/ˈfaɪnəl ɪɡˈzæm/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-final-exam",
+        "root": "final exam",
+        "role": "phrase",
+        "members": [
+          "final exam"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "final sınavı",
+          "en": "final exam — an English phrase in the academic vocabulary; Turkish: final sınavı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The final exam covers all units.",
+          "tr": "Final sınavı tüm üniteleri kapsıyor.",
+          "register": "academic",
+          "highlight": "final exam"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"final exam\" when you talk about final sınavı.",
+          "tr": "Bu derste \"final exam\" ifadesi \"final sınavı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "final exam"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "prepare for the final exam",
+        "a difficult final exam"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"final sınavı\" anlamında kullanılır; yaygın kalıp: \"prepare for the final exam\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-012",
+      "word": "midterm exam",
+      "phonetic": "/ˈmɪdˌtərm ɪɡˈzæm/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-midterm-exam",
+        "root": "midterm exam",
+        "role": "phrase",
+        "members": [
+          "midterm exam"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ara sınav",
+          "en": "midterm exam — an English phrase in the academic vocabulary; Turkish: ara sınav.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My midterm exam is on Tuesday.",
+          "tr": "Ara sınavım salı günü.",
+          "register": "academic",
+          "highlight": "midterm exam"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"midterm exam\" when you talk about ara sınav.",
+          "tr": "Bu derste \"midterm exam\" ifadesi \"ara sınav\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "midterm exam"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "take a midterm exam",
+        "a midterm exam result"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ara sınav\" anlamında kullanılır; yaygın kalıp: \"take a midterm exam\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-013",
+      "word": "term paper",
+      "phonetic": "/tərm ˈpeɪpər/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-term-paper",
+        "root": "term paper",
+        "role": "phrase",
+        "members": [
+          "term paper"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "dönem ödevi",
+          "en": "term paper — an English phrase in the academic vocabulary; Turkish: dönem ödevi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I handed in my term paper late.",
+          "tr": "Dönem ödevimi geç teslim ettim.",
+          "register": "academic",
+          "highlight": "term paper"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"term paper\" when you talk about donem odevi.",
+          "tr": "Bu derste \"term paper\" ifadesi \"dönem ödevi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "term paper"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "write a term paper",
+        "a long term paper"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"dönem ödevi\" anlamında kullanılır; yaygın kalıp: \"write a term paper\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-014",
+      "word": "research paper",
+      "phonetic": "/rɪˈsɜːtʃ ˈpeɪpər/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-research-paper",
+        "root": "research paper",
+        "role": "phrase",
+        "members": [
+          "research paper"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "araştırma makalesi",
+          "en": "research paper — an English phrase in the academic vocabulary; Turkish: araştırma makalesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She published a research paper last year.",
+          "tr": "Geçen yıl bir araştırma makalesi yayımladı.",
+          "register": "academic",
+          "highlight": "research paper"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"research paper\" when you talk about arastırma makalesi.",
+          "tr": "Bu derste \"research paper\" ifadesi \"araştırma makalesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "research paper"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "read a research paper",
+        "a short research paper"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"araştırma makalesi\" anlamında kullanılır; yaygın kalıp: \"read a research paper\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-015",
+      "word": "thesis statement",
+      "phonetic": "/ˈθiˌsɪs ˈsteɪt.mənt/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-thesis-statement",
+        "root": "thesis statement",
+        "role": "phrase",
+        "members": [
+          "thesis statement"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tez cümlesi",
+          "en": "thesis statement — an English phrase in the academic vocabulary; Turkish: tez cümlesi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A clear thesis statement guides the essay.",
+          "tr": "Açık bir tez cümlesi kompozisyonu yönlendirir.",
+          "register": "academic",
+          "highlight": "thesis statement"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"thesis statement\" when you talk about tez cumlesi.",
+          "tr": "Bu derste \"thesis statement\" ifadesi \"tez cümlesi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "thesis statement"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "write a thesis statement",
+        "a strong thesis statement"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"tez cümlesi\" anlamında kullanılır; yaygın kalıp: \"write a thesis statement\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-016",
+      "word": "literature review",
+      "phonetic": "/ˈlɪt.ər.ə.tʃər ˌrivˈju/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-literature-review",
+        "root": "literature review",
+        "role": "phrase",
+        "members": [
+          "literature review"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "literatür taraması",
+          "en": "literature review — an English phrase in the academic vocabulary; Turkish: literatür taraması.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The literature review has twenty sources.",
+          "tr": "Literatür taramasında yirmi kaynak var.",
+          "register": "academic",
+          "highlight": "literature review"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"literature review\" when you talk about literatur taraması.",
+          "tr": "Bu derste \"literature review\" ifadesi \"literatür taraması\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "literature review"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "write a literature review",
+        "a brief literature review"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"literatür taraması\" anlamında kullanılır; yaygın kalıp: \"write a literature review\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-017",
+      "word": "lab report",
+      "phonetic": "/læb rɪˈpɔrt/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-lab-report",
+        "root": "lab report",
+        "role": "phrase",
+        "members": [
+          "lab report"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "laboratuvar raporu",
+          "en": "lab report — an English phrase in the academic vocabulary; Turkish: laboratuvar raporu.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We wrote a lab report after the experiment.",
+          "tr": "Deneyden sonra laboratuvar raporu yazdık.",
+          "register": "academic",
+          "highlight": "lab report"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"lab report\" when you talk about laboratuvar raporu.",
+          "tr": "Bu derste \"lab report\" ifadesi \"laboratuvar raporu\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "lab report"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "submit a lab report",
+        "a detailed lab report"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"laboratuvar raporu\" anlamında kullanılır; yaygın kalıp: \"submit a lab report\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-018",
+      "word": "lab experiment",
+      "phonetic": "/læb ɪkˈspɛrəmənt/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-lab-experiment",
+        "root": "lab experiment",
+        "role": "phrase",
+        "members": [
+          "lab experiment"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "laboratuvar deneyi",
+          "en": "lab experiment — an English phrase in the academic vocabulary; Turkish: laboratuvar deneyi.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The lab experiment took two hours.",
+          "tr": "Laboratuvar deneyi iki saat sürdü.",
+          "register": "academic",
+          "highlight": "lab experiment"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"lab experiment\" when you talk about laboratuvar deneyi.",
+          "tr": "Bu derste \"lab experiment\" ifadesi \"laboratuvar deneyi\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "lab experiment"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "run a lab experiment",
+        "a simple lab experiment"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"laboratuvar deneyi\" anlamında kullanılır; yaygın kalıp: \"run a lab experiment\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-019",
+      "word": "science fair",
+      "phonetic": "/ˈsaɪ.əns feər/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "academic",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-science-fair",
+        "root": "science fair",
+        "role": "phrase",
+        "members": [
+          "science fair"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bilim fuarı",
+          "en": "science fair — an English phrase in the academic vocabulary; Turkish: bilim fuarı.",
+          "register": "academic",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Our science fair is in March.",
+          "tr": "Bilim fuarımız martta.",
+          "register": "academic",
+          "highlight": "science fair"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"science fair\" when you talk about bilim fuarı.",
+          "tr": "Bu derste \"science fair\" ifadesi \"bilim fuarı\" anlamında kullanılır.",
+          "register": "academic",
+          "highlight": "science fair"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "enter a science fair",
+        "a school science fair"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bilim fuarı\" anlamında kullanılır; yaygın kalıp: \"enter a science fair\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "academic"
+      ]
+    },
+    {
+      "id": "en-r6-b1-020",
+      "word": "history museum",
+      "phonetic": "/ˈhɪstəri mjuːˈziː.əm/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-history-museum",
+        "root": "history museum",
+        "role": "phrase",
+        "members": [
+          "history museum"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tarih müzesi",
+          "en": "history museum — an English phrase in the travel vocabulary; Turkish: tarih müzesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The history museum opens at ten.",
+          "tr": "Tarih müzesi onda açılıyor.",
+          "register": "daily",
+          "highlight": "history museum"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"history museum\" when you talk about tarih muzesi.",
+          "tr": "Bu derste \"history museum\" ifadesi \"tarih müzesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "history museum"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "visit a history museum",
+        "a local history museum"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"tarih müzesi\" anlamında kullanılır; yaygın kalıp: \"visit a history museum\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r6-b1-021",
+      "word": "art museum",
+      "phonetic": "/ɑrt mjuːˈziː.əm/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-art-museum",
+        "root": "art museum",
+        "role": "phrase",
+        "members": [
+          "art museum"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sanat müzesi",
+          "en": "art museum — an English phrase in the travel vocabulary; Turkish: sanat müzesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We walked through the art museum.",
+          "tr": "Sanat müzesinde dolaştık.",
+          "register": "daily",
+          "highlight": "art museum"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"art museum\" when you talk about sanat muzesi.",
+          "tr": "Bu derste \"art museum\" ifadesi \"sanat müzesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "art museum"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "go to an art museum",
+        "a modern art museum"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sanat müzesi\" anlamında kullanılır; yaygın kalıp: \"go to an art museum\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r6-b1-022",
+      "word": "city hall",
+      "phonetic": "/ˈsɪt.i hɔl/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-city-hall",
+        "root": "city hall",
+        "role": "phrase",
+        "members": [
+          "city hall"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "belediye binası",
+          "en": "city hall — an English phrase in the general vocabulary; Turkish: belediye binası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "City hall is opposite the park.",
+          "tr": "Belediye binası parkın karşısında.",
+          "register": "daily",
+          "highlight": "city hall"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"city hall\" when you talk about belediye binası.",
+          "tr": "Bu derste \"city hall\" ifadesi \"belediye binası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "city hall"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "go to city hall",
+        "at city hall"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"belediye binası\" anlamında kullanılır; yaygın kalıp: \"go to city hall\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-023",
+      "word": "town hall",
+      "phonetic": "/taʊn hɔl/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-town-hall",
+        "root": "town hall",
+        "role": "phrase",
+        "members": [
+          "town hall"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "belediye binası",
+          "en": "town hall — an English phrase in the general vocabulary; Turkish: belediye binası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The town hall has a small hall.",
+          "tr": "Belediye binasında küçük bir salon var.",
+          "register": "daily",
+          "highlight": "town hall"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"town hall\" when you talk about belediye binası.",
+          "tr": "Bu derste \"town hall\" ifadesi \"belediye binası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "town hall"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "meet at town hall",
+        "outside town hall"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"belediye binası\" anlamında kullanılır; yaygın kalıp: \"meet at town hall\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-024",
+      "word": "community center",
+      "phonetic": "/kəˈmjuː.nə.ti ˈsɛnər/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-community-center",
+        "root": "community center",
+        "role": "phrase",
+        "members": [
+          "community center"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "toplum merkezi",
+          "en": "community center — an English phrase in the general vocabulary; Turkish: toplum merkezi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The community center offers free classes.",
+          "tr": "Toplum merkezi ücretsiz kurslar sunuyor.",
+          "register": "daily",
+          "highlight": "community center"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"community center\" when you talk about toplum merkezi.",
+          "tr": "Bu derste \"community center\" ifadesi \"toplum merkezi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "community center"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "visit the community center",
+        "a local community center"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"toplum merkezi\" anlamında kullanılır; yaygın kalıp: \"visit the community center\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-025",
+      "word": "community garden",
+      "phonetic": "/kəˈmjuː.nə.ti ˈɡɑː.dən/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-community-garden",
+        "root": "community garden",
+        "role": "phrase",
+        "members": [
+          "community garden"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "toplum bahçesi",
+          "en": "community garden — an English phrase in the general vocabulary; Turkish: toplum bahçesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We grow herbs in the community garden.",
+          "tr": "Toplum bahçesinde otlar yetiştiriyoruz.",
+          "register": "daily",
+          "highlight": "community garden"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"community garden\" when you talk about toplum bahcesi.",
+          "tr": "Bu derste \"community garden\" ifadesi \"toplum bahçesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "community garden"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "work in a community garden",
+        "a small community garden"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"toplum bahçesi\" anlamında kullanılır; yaygın kalıp: \"work in a community garden\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-026",
+      "word": "public library",
+      "phonetic": "/ˈpʌb.lɪk ˈlaɪ.brər.i/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-public-library",
+        "root": "public library",
+        "role": "phrase",
+        "members": [
+          "public library"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "halk kütüphanesi",
+          "en": "public library — an English phrase in the general vocabulary; Turkish: halk kütüphanesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The public library is quiet today.",
+          "tr": "Halk kütüphanesi bugün sessiz.",
+          "register": "daily",
+          "highlight": "public library"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"public library\" when you talk about halk kutuphanesi.",
+          "tr": "Bu derste \"public library\" ifadesi \"halk kütüphanesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "public library"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "go to the public library",
+        "a public library card"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"halk kütüphanesi\" anlamında kullanılır; yaygın kalıp: \"go to the public library\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-027",
+      "word": "public park",
+      "phonetic": "/ˈpʌb.lɪk pɑːk/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-public-park",
+        "root": "public park",
+        "role": "phrase",
+        "members": [
+          "public park"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "halk parkı",
+          "en": "public park — an English phrase in the general vocabulary; Turkish: halk parkı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Children play in the public park.",
+          "tr": "Çocuklar halk parkında oynuyor.",
+          "register": "daily",
+          "highlight": "public park"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"public park\" when you talk about halk parkı.",
+          "tr": "Bu derste \"public park\" ifadesi \"halk parkı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "public park"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "walk in the public park",
+        "a large public park"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"halk parkı\" anlamında kullanılır; yaygın kalıp: \"walk in the public park\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-028",
+      "word": "national park",
+      "phonetic": "/ˈnæʃənəl pɑːk/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-national-park",
+        "root": "national park",
+        "role": "phrase",
+        "members": [
+          "national park"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ulusal park",
+          "en": "national park — an English phrase in the travel vocabulary; Turkish: ulusal park.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The national park has two trails.",
+          "tr": "Ulusal parkta iki patika var.",
+          "register": "daily",
+          "highlight": "national park"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"national park\" when you talk about ulusal park.",
+          "tr": "Bu derste \"national park\" ifadesi \"ulusal park\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "national park"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "visit a national park",
+        "a national park entrance"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ulusal park\" anlamında kullanılır; yaygın kalıp: \"visit a national park\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r6-b1-029",
+      "word": "nature reserve",
+      "phonetic": "/ˈneɪ.tʃər rɪˈzɜːv/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-nature-reserve",
+        "root": "nature reserve",
+        "role": "phrase",
+        "members": [
+          "nature reserve"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "doğa koruma alanı",
+          "en": "nature reserve — an English phrase in the travel vocabulary; Turkish: doğa koruma alanı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Birds live in the nature reserve.",
+          "tr": "Kuşlar doğa koruma alanında yaşıyor.",
+          "register": "daily",
+          "highlight": "nature reserve"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"nature reserve\" when you talk about doga koruma alanı.",
+          "tr": "Bu derste \"nature reserve\" ifadesi \"doğa koruma alanı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "nature reserve"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "protect a nature reserve",
+        "a local nature reserve"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"doğa koruma alanı\" anlamında kullanılır; yaygın kalıp: \"protect a nature reserve\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r6-b1-030",
+      "word": "wildlife sanctuary",
+      "phonetic": "/ˈwaɪlˌdlaɪf ˈsæŋkʧuˌɛri/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-wildlife-sanctuary",
+        "root": "wildlife sanctuary",
+        "role": "phrase",
+        "members": [
+          "wildlife sanctuary"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yaban hayatı barınağı",
+          "en": "wildlife sanctuary — an English phrase in the travel vocabulary; Turkish: yaban hayatı barınağı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The wildlife sanctuary rescues animals.",
+          "tr": "Yaban hayatı barınağı hayvanları kurtarır.",
+          "register": "daily",
+          "highlight": "wildlife sanctuary"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"wildlife sanctuary\" when you talk about yaban hayatı barınagı.",
+          "tr": "Bu derste \"wildlife sanctuary\" ifadesi \"yaban hayatı barınağı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "wildlife sanctuary"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "support a wildlife sanctuary",
+        "a wildlife sanctuary visit"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yaban hayatı barınağı\" anlamında kullanılır; yaygın kalıp: \"support a wildlife sanctuary\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r6-b1-031",
+      "word": "animal shelter",
+      "phonetic": "/ˈænəməl ˈʃɛltər/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-animal-shelter",
+        "root": "animal shelter",
+        "role": "phrase",
+        "members": [
+          "animal shelter"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hayvan barınağı",
+          "en": "animal shelter — an English phrase in the general vocabulary; Turkish: hayvan barınağı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We adopted a cat from the animal shelter.",
+          "tr": "Hayvan barınağından bir kedi sahiplendik.",
+          "register": "daily",
+          "highlight": "animal shelter"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"animal shelter\" when you talk about hayvan barınagı.",
+          "tr": "Bu derste \"animal shelter\" ifadesi \"hayvan barınağı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "animal shelter"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "volunteer at an animal shelter",
+        "a busy animal shelter"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hayvan barınağı\" anlamında kullanılır; yaygın kalıp: \"volunteer at an animal shelter\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-032",
+      "word": "pet store",
+      "phonetic": "/pɛt stɔr/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-pet-store",
+        "root": "pet store",
+        "role": "phrase",
+        "members": [
+          "pet store"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "evcil hayvan dükkânı",
+          "en": "pet store — an English phrase in the general vocabulary; Turkish: evcil hayvan dükkânı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The pet store sells fish and birds.",
+          "tr": "Evcil hayvan dükkânı balık ve kuş satıyor.",
+          "register": "daily",
+          "highlight": "pet store"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"pet store\" when you talk about evcil hayvan dukkanı.",
+          "tr": "Bu derste \"pet store\" ifadesi \"evcil hayvan dükkânı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "pet store"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "go to the pet store",
+        "a small pet store"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"evcil hayvan dükkânı\" anlamında kullanılır; yaygın kalıp: \"go to the pet store\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-033",
+      "word": "pet care",
+      "phonetic": "/pɛt kɛr/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-pet-care",
+        "root": "pet care",
+        "role": "phrase",
+        "members": [
+          "pet care"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "evcil hayvan bakımı",
+          "en": "pet care — an English phrase in the general vocabulary; Turkish: evcil hayvan bakımı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Pet care takes time and patience.",
+          "tr": "Evcil hayvan bakımı zaman ve sabır ister.",
+          "register": "daily",
+          "highlight": "pet care"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"pet care\" when you talk about evcil hayvan bakımı.",
+          "tr": "Bu derste \"pet care\" ifadesi \"evcil hayvan bakımı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "pet care"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "learn pet care",
+        "daily pet care"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"evcil hayvan bakımı\" anlamında kullanılır; yaygın kalıp: \"learn pet care\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-034",
+      "word": "dog walking",
+      "phonetic": "/dɒɡ ˈwɔkɪŋ/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-dog-walking",
+        "root": "dog walking",
+        "role": "phrase",
+        "members": [
+          "dog walking"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "köpek gezdirme",
+          "en": "dog walking — an English phrase in the general vocabulary; Turkish: köpek gezdirme.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Dog walking is my morning routine.",
+          "tr": "Köpek gezdirme sabah rutinim.",
+          "register": "daily",
+          "highlight": "dog walking"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"dog walking\" when you talk about kopek gezdirme.",
+          "tr": "Bu derste \"dog walking\" ifadesi \"köpek gezdirme\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "dog walking"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "go dog walking",
+        "a dog walking service"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"köpek gezdirme\" anlamında kullanılır; yaygın kalıp: \"go dog walking\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-035",
+      "word": "babysitting",
+      "phonetic": "/ˈbeɪbiˌsɪtɪŋ/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-babysitting",
+        "root": "babysitting",
+        "role": "phrase",
+        "members": [
+          "babysitting"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bebek bakıcılığı",
+          "en": "babysitting — an English phrase in the general vocabulary; Turkish: bebek bakıcılığı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Babysitting pays well on weekends.",
+          "tr": "Bebek bakıcılığı hafta sonları iyi ödeyor.",
+          "register": "daily",
+          "highlight": "babysitting"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"babysitting\" when you talk about bebek bakıcılıgı.",
+          "tr": "Bu derste \"babysitting\" ifadesi \"bebek bakıcılığı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "babysitting"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "do babysitting",
+        "a babysitting job"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bebek bakıcılığı\" anlamında kullanılır; yaygın kalıp: \"do babysitting\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-036",
+      "word": "child care",
+      "phonetic": "/tʃaɪld kɛr/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-child-care",
+        "root": "child care",
+        "role": "phrase",
+        "members": [
+          "child care"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çocuk bakımı",
+          "en": "child care — an English phrase in the general vocabulary; Turkish: çocuk bakımı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Child care starts at eight.",
+          "tr": "Çocuk bakımı sekizde başlıyor.",
+          "register": "daily",
+          "highlight": "child care"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"child care\" when you talk about cocuk bakımı.",
+          "tr": "Bu derste \"child care\" ifadesi \"çocuk bakımı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "child care"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "arrange child care",
+        "a child care centre"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"çocuk bakımı\" anlamında kullanılır; yaygın kalıp: \"arrange child care\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-037",
+      "word": "elderly care",
+      "phonetic": "/ˈel.dəl.i kɛr/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-elderly-care",
+        "root": "elderly care",
+        "role": "phrase",
+        "members": [
+          "elderly care"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yaşlı bakımı",
+          "en": "elderly care — an English phrase in the general vocabulary; Turkish: yaşlı bakımı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Elderly care needs patience.",
+          "tr": "Yaşlı bakımı sabır ister.",
+          "register": "daily",
+          "highlight": "elderly care"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"elderly care\" when you talk about yaslı bakımı.",
+          "tr": "Bu derste \"elderly care\" ifadesi \"yaşlı bakımı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "elderly care"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "provide elderly care",
+        "home elderly care"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yaşlı bakımı\" anlamında kullanılır; yaygın kalıp: \"provide elderly care\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-038",
+      "word": "home care",
+      "phonetic": "/hoʊm kɛr/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-home-care",
+        "root": "home care",
+        "role": "phrase",
+        "members": [
+          "home care"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "evde bakım",
+          "en": "home care — an English phrase in the general vocabulary; Turkish: evde bakım.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Home care helps people stay independent.",
+          "tr": "Evde bakım insanların bağımsız kalmasına yardım eder.",
+          "register": "daily",
+          "highlight": "home care"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"home care\" when you talk about evde bakım.",
+          "tr": "Bu derste \"home care\" ifadesi \"evde bakım\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "home care"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "arrange home care",
+        "a home care nurse"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"evde bakım\" anlamında kullanılır; yaygın kalıp: \"arrange home care\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-039",
+      "word": "health check",
+      "phonetic": "/helθ tʃek/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-health-check",
+        "root": "health check",
+        "role": "phrase",
+        "members": [
+          "health check"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sağlık kontrolü",
+          "en": "health check — an English phrase in the general vocabulary; Turkish: sağlık kontrolü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I had a health check last month.",
+          "tr": "Geçen ay sağlık kontrolü oldum.",
+          "register": "daily",
+          "highlight": "health check"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"health check\" when you talk about saglık kontrolu.",
+          "tr": "Bu derste \"health check\" ifadesi \"sağlık kontrolü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "health check"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "book a health check",
+        "a routine health check"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sağlık kontrolü\" anlamında kullanılır; yaygın kalıp: \"book a health check\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-040",
+      "word": "medical check",
+      "phonetic": "/ˈmɛdɪkəl tʃek/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-medical-check",
+        "root": "medical check",
+        "role": "phrase",
+        "members": [
+          "medical check"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "tıbbi kontrol",
+          "en": "medical check — an English phrase in the general vocabulary; Turkish: tıbbi kontrol.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The medical check was quick.",
+          "tr": "Tıbbi kontrol kısa sürdü.",
+          "register": "daily",
+          "highlight": "medical check"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"medical check\" when you talk about tıbbi kontrol.",
+          "tr": "Bu derste \"medical check\" ifadesi \"tıbbi kontrol\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "medical check"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "have a medical check",
+        "a medical check result"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"tıbbi kontrol\" anlamında kullanılır; yaygın kalıp: \"have a medical check\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-041",
+      "word": "blood test",
+      "phonetic": "/bləd tɛst/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-blood-test",
+        "root": "blood test",
+        "role": "phrase",
+        "members": [
+          "blood test"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kan testi",
+          "en": "blood test — an English phrase in the general vocabulary; Turkish: kan testi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The blood test took five minutes.",
+          "tr": "Kan testi beş dakika sürdü.",
+          "register": "daily",
+          "highlight": "blood test"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"blood test\" when you talk about kan testi.",
+          "tr": "Bu derste \"blood test\" ifadesi \"kan testi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "blood test"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "have a blood test",
+        "a routine blood test"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kan testi\" anlamında kullanılır; yaygın kalıp: \"have a blood test\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-042",
+      "word": "flu shot",
+      "phonetic": "/fluː ʃɑt/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-flu-shot",
+        "root": "flu shot",
+        "role": "phrase",
+        "members": [
+          "flu shot"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "grip aşısı",
+          "en": "flu shot — an English phrase in the general vocabulary; Turkish: grip aşısı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I got a flu shot in October.",
+          "tr": "Ekimde grip aşısı oldum.",
+          "register": "daily",
+          "highlight": "flu shot"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"flu shot\" when you talk about grip asısı.",
+          "tr": "Bu derste \"flu shot\" ifadesi \"grip aşısı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "flu shot"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "get a flu shot",
+        "an annual flu shot"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"grip aşısı\" anlamında kullanılır; yaygın kalıp: \"get a flu shot\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-043",
+      "word": "dental check",
+      "phonetic": "/ˈdɛntəl tʃek/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-dental-check",
+        "root": "dental check",
+        "role": "phrase",
+        "members": [
+          "dental check"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "diş kontrolü",
+          "en": "dental check — an English phrase in the general vocabulary; Turkish: diş kontrolü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My dental check is tomorrow.",
+          "tr": "Diş kontrolüm yarın.",
+          "register": "daily",
+          "highlight": "dental check"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"dental check\" when you talk about dis kontrolu.",
+          "tr": "Bu derste \"dental check\" ifadesi \"diş kontrolü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "dental check"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "book a dental check",
+        "a regular dental check"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"diş kontrolü\" anlamında kullanılır; yaygın kalıp: \"book a dental check\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-044",
+      "word": "eye test",
+      "phonetic": "/aɪ tɛst/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-eye-test",
+        "root": "eye test",
+        "role": "phrase",
+        "members": [
+          "eye test"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "göz testi",
+          "en": "eye test — an English phrase in the general vocabulary; Turkish: göz testi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The eye test showed I need glasses.",
+          "tr": "Göz testi gözlük gerektiğini gösterdi.",
+          "register": "daily",
+          "highlight": "eye test"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"eye test\" when you talk about goz testi.",
+          "tr": "Bu derste \"eye test\" ifadesi \"göz testi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "eye test"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "have an eye test",
+        "a simple eye test"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"göz testi\" anlamında kullanılır; yaygın kalıp: \"have an eye test\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-045",
+      "word": "prescription medicine",
+      "phonetic": "/prəˈskrɪpʃən ˈmed.ɪ.sən/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-prescription-medicine",
+        "root": "prescription medicine",
+        "role": "phrase",
+        "members": [
+          "prescription medicine"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "reçeteli ilaç",
+          "en": "prescription medicine — an English phrase in the general vocabulary; Turkish: reçeteli ilaç.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "This prescription medicine needs a doctor’s note.",
+          "tr": "Bu reçeteli ilaç doktor notu gerektiriyor.",
+          "register": "daily",
+          "highlight": "prescription medicine"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"prescription medicine\" when you talk about receteli ilac.",
+          "tr": "Bu derste \"prescription medicine\" ifadesi \"reçeteli ilaç\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "prescription medicine"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "take prescription medicine",
+        "a prescription medicine bottle"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"reçeteli ilaç\" anlamında kullanılır; yaygın kalıp: \"take prescription medicine\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-046",
+      "word": "pain killer",
+      "phonetic": "/peɪn ˈkɪlər/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-pain-killer",
+        "root": "pain killer",
+        "role": "phrase",
+        "members": [
+          "pain killer"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ağrı kesici",
+          "en": "pain killer — an English phrase in the general vocabulary; Turkish: ağrı kesici.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A pain killer helped my headache.",
+          "tr": "Bir ağrı kesici baş ağrıma iyi geldi.",
+          "register": "daily",
+          "highlight": "pain killer"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"pain killer\" when you talk about agrı kesici.",
+          "tr": "Bu derste \"pain killer\" ifadesi \"ağrı kesici\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "pain killer"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "take a pain killer",
+        "a mild pain killer"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ağrı kesici\" anlamında kullanılır; yaygın kalıp: \"take a pain killer\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-047",
+      "word": "cold remedy",
+      "phonetic": "/kəʊld ˈrɛmədi/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-cold-remedy",
+        "root": "cold remedy",
+        "role": "phrase",
+        "members": [
+          "cold remedy"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "soğuk algınlığı ilacı",
+          "en": "cold remedy — an English phrase in the general vocabulary; Turkish: soğuk algınlığı ilacı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Tea is my favourite cold remedy.",
+          "tr": "Çay en sevdiğim soğuk algınlığı ilacı.",
+          "register": "daily",
+          "highlight": "cold remedy"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cold remedy\" when you talk about soguk algınlıgı ilacı.",
+          "tr": "Bu derste \"cold remedy\" ifadesi \"soğuk algınlığı ilacı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cold remedy"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "try a cold remedy",
+        "a natural cold remedy"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"soğuk algınlığı ilacı\" anlamında kullanılır; yaygın kalıp: \"try a cold remedy\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-048",
+      "word": "first aid",
+      "phonetic": "/fərst eɪd/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-first-aid",
+        "root": "first aid",
+        "role": "phrase",
+        "members": [
+          "first aid"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ilk yardım",
+          "en": "first aid — an English phrase in the general vocabulary; Turkish: ilk yardım.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I learned first aid at school.",
+          "tr": "Okulda ilk yardım öğrendim.",
+          "register": "daily",
+          "highlight": "first aid"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"first aid\" when you talk about ilk yardım.",
+          "tr": "Bu derste \"first aid\" ifadesi \"ilk yardım\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "first aid"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "give first aid",
+        "a first aid kit"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ilk yardım\" anlamında kullanılır; yaygın kalıp: \"give first aid\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b1-049",
+      "word": "emergency exit",
+      "phonetic": "/ɪˈmɜː.dʒən.si ˈɛksət/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "travel",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-emergency-exit",
+        "root": "emergency exit",
+        "role": "phrase",
+        "members": [
+          "emergency exit"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "acil çıkış",
+          "en": "emergency exit — an English phrase in the travel vocabulary; Turkish: acil çıkış.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The emergency exit is at the back.",
+          "tr": "Acil çıkış arkada.",
+          "register": "daily",
+          "highlight": "emergency exit"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"emergency exit\" when you talk about acil cıkıs.",
+          "tr": "Bu derste \"emergency exit\" ifadesi \"acil çıkış\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "emergency exit"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use the emergency exit",
+        "a marked emergency exit"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"acil çıkış\" anlamında kullanılır; yaygın kalıp: \"use the emergency exit\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "travel"
+      ]
+    },
+    {
+      "id": "en-r6-b1-050",
+      "word": "blood pressure",
+      "phonetic": "/bləd ˈpreʃ.ər/",
+      "level": "B1",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top5k",
+      "wordFamily": {
+        "id": "fam-r6-blood-pressure",
+        "root": "blood pressure",
+        "role": "phrase",
+        "members": [
+          "blood pressure"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kan basıncı",
+          "en": "blood pressure — an English phrase in the general vocabulary; Turkish: kan basıncı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The nurse checked my blood pressure.",
+          "tr": "Hemşire kan basıncımı ölçtü.",
+          "register": "daily",
+          "highlight": "blood pressure"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"blood pressure\" when you talk about kan basıncı.",
+          "tr": "Bu derste \"blood pressure\" ifadesi \"kan basıncı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "blood pressure"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "measure blood pressure",
+        "high blood pressure"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kan basıncı\" anlamında kullanılır; yaygın kalıp: \"measure blood pressure\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b1",
+        "phrase",
+        "general"
+      ]
     }
   ]
 }

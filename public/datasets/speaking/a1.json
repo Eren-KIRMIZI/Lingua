@@ -571,6 +571,196 @@
       "learningObjectiveEn": "Describe your home and people you know in simple sentences.",
       "communicativeFunctionTr": "Kendin ve yakın çevren hakkında kısa konuşma yapma.",
       "communicativeFunctionEn": "Give a short personal description at A1 level."
+    },
+    {
+      "id": "spk2-contact-a1",
+      "category": "introductions",
+      "level": "A1",
+      "title": "Sharing Contact Details Politely",
+      "titleTr": "İletişim Bilgilerini Nazikçe Paylaşma",
+      "contextTr": "Adını, e-posta adresini ve telefon numaranı kısa ve nazik bir şekilde paylaşma pratiği.",
+      "keyPhrases": [
+        {
+          "en": "Can I have your email address?",
+          "tr": "E-posta adresini alabilir miyim?",
+          "phonetic": "/kæn aɪ hæv jɔː ˈiːmeɪl əˈdres/",
+          "register": "daily",
+          "tipTr": "İzin isteyen nazik bir soru."
+        },
+        {
+          "en": "My phone number is 555-0142.",
+          "tr": "Telefon numaram 555-0142.",
+          "phonetic": "/maɪ fəʊn ˈnʌmbə ɪz faɪv faɪv faɪv zɪərəʊ wʌn fɔː tuː/",
+          "register": "daily",
+          "tipTr": "Numaraları tek tek söyleyin."
+        },
+        {
+          "en": "Let me write it down for you.",
+          "tr": "Onun için yazayım.",
+          "phonetic": "/let mi raɪt ɪt daʊn fɔː juː/",
+          "register": "daily",
+          "tipTr": "Yardım öneren doğal bir ifade."
+        },
+        {
+          "en": "Thanks, I will send you a message.",
+          "tr": "Teşekkürler, sana bir mesaj göndereceğim.",
+          "phonetic": "/θæŋks, aɪ wɪl send juː ə ˈmesɪdʒ/",
+          "register": "daily",
+          "tipTr": "Teşekkür ve niyet bildirimi birlikte gelir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hi, I am Deniz. Can I have your email address?",
+          "tr": "Merhaba, ben Deniz. E-posta adresini alabilir miyim?",
+          "noteTr": "Kısa tanışma ardından nazik istek."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Of course. It is deniz@example.com.",
+          "tr": "Tabii. deniz@example.com.",
+          "noteTr": "Adresi yavaş ve net söyleyin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Let me write it down. Thank you.",
+          "tr": "Yazayım. Teşekkür ederim.",
+          "noteTr": "Yazdığınızı söylemek konuşmayı doğal kılar."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "No problem. I will send you a message tonight.",
+          "tr": "Sorun değil. Bu akşam sana mesaj göndereceğim.",
+          "noteTr": "Will ile gelecek niyeti ifade eder."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "email address — e-posta adresi",
+        "ipa": "/ˈiːmeɪl əˈdres/",
+        "tipTr": "Vurgu genellikle “address” kelimesindedir: e-MAIL ad-DRESS.",
+        "words": [
+          "address",
+          "email",
+          "message",
+          "number"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you ask for someone’s email address politely?",
+          "sampleAnswerEn": "Can I have your email address?",
+          "sampleAnswerTr": "Can I have your email address?"
+        },
+        {
+          "promptTr": "How do you say your phone number in English?",
+          "sampleAnswerEn": "My phone number is 555-0142.",
+          "sampleAnswerTr": "My phone number is 555-0142."
+        }
+      ],
+      "learningObjectiveTr": "İletişim bilgilerini nazikçe sorabilir ve paylaşabilir.",
+      "learningObjectiveEn": "Exchange contact details politely in a short conversation.",
+      "communicativeFunctionTr": "Tanışma sonrası iletişim bilgisi alıp vermek.",
+      "communicativeFunctionEn": "Close an introduction by exchanging contact information."
+    },
+    {
+      "id": "spk2-prices-a1",
+      "category": "dailySituations",
+      "level": "A1",
+      "title": "Asking About Prices and Opening Hours",
+      "titleTr": "Fiyat ve Çalışma Saatlerini Sorma",
+      "contextTr": "Bir dükkânda fiyat, saat ve ödeme yöntemi hakkında basit sorular sorma.",
+      "keyPhrases": [
+        {
+          "en": "How much is this?",
+          "tr": "Bu ne kadar?",
+          "phonetic": "/haʊ mʌtʃ ɪz ðɪs/",
+          "register": "daily",
+          "tipTr": "En yaygın fiyat sorusu."
+        },
+        {
+          "en": "What time do you close?",
+          "tr": "Saat kaçta kapanıyorsunuz?",
+          "phonetic": "/wɒt taɪm duː juː kləʊz/",
+          "register": "daily",
+          "tipTr": "Kapanış saatini sorma."
+        },
+        {
+          "en": "Can I pay by card?",
+          "tr": "Kartla ödeyebilir miyim?",
+          "phonetic": "/kæn aɪ peɪ baɪ kɑːd/",
+          "register": "daily",
+          "tipTr": "Ödeme yöntemi sorusu."
+        },
+        {
+          "en": "It is five pounds, please.",
+          "tr": "Beş pound, lütfen.",
+          "phonetic": "/ɪz faɪv paʊndz, pliːz/",
+          "register": "daily",
+          "tipTr": "Fiyatı nazikçe söyleme."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello. How much is this notebook?",
+          "tr": "Merhaba. Bu defter ne kadar?",
+          "noteTr": "How much ile fiyat sorun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "It is three pounds.",
+          "tr": "Üç pound.",
+          "noteTr": "Fiyat cevabı kısa olur."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "What time do you close today?",
+          "tr": "Bugün saat kaçta kapanıyorsunuz?",
+          "noteTr": "Günü eklemek cümleyi netleştirir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "We close at six. Can I help you with anything else?",
+          "tr": "Altıda kapanıyoruz. Başka bir şeyde yardımcı olabilir miyim?",
+          "noteTr": "Ek yardım sorusu satışta yaygındır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "How much is this? — Bu ne kadar?",
+        "ipa": "/haʊ mʌtʃ ɪz ðɪs/",
+        "tipTr": "much ve this kelimelerindeki vurguya dikkat edin.",
+        "words": [
+          "much",
+          "price",
+          "time",
+          "close"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you ask the price of one item?",
+          "sampleAnswerEn": "How much is this?",
+          "sampleAnswerTr": "How much is this?"
+        },
+        {
+          "promptTr": "How do you ask if cards are accepted?",
+          "sampleAnswerEn": "Can I pay by card?",
+          "sampleAnswerTr": "Can I pay by card?"
+        }
+      ],
+      "learningObjectiveTr": "Basit alışveriş sorularıyla fiyat ve saat bilgisi alabilir.",
+      "learningObjectiveEn": "Ask about prices, hours and payment in a shop.",
+      "communicativeFunctionTr": "Küçük bir dükkânda bilgi sormak ve cevaplamak.",
+      "communicativeFunctionEn": "Handle a short shopping exchange with clear questions."
     }
   ]
 }

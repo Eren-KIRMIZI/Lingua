@@ -245496,6 +245496,3306 @@
         "adjective",
         "general"
       ]
+    },
+    {
+      "id": "en-r6-b2-001",
+      "word": "fire exit",
+      "phonetic": "/faɪər ˈɛksət/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-fire-exit",
+        "root": "fire exit",
+        "role": "phrase",
+        "members": [
+          "fire exit"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yangın çıkışı",
+          "en": "fire exit — an English phrase in the general vocabulary; Turkish: yangın çıkışı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Keep the fire exit clear.",
+          "tr": "Yangın çıkışını açık tut.",
+          "register": "daily",
+          "highlight": "fire exit"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"fire exit\" when you talk about yangın cıkısı.",
+          "tr": "Bu derste \"fire exit\" ifadesi \"yangın çıkışı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "fire exit"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "use the fire exit",
+        "a marked fire exit"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yangın çıkışı\" anlamında kullanılır; yaygın kalıp: \"use the fire exit\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-002",
+      "word": "fire alarm",
+      "phonetic": "/faɪər əˈlɑrm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-fire-alarm",
+        "root": "fire alarm",
+        "role": "phrase",
+        "members": [
+          "fire alarm"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yangın alarmı",
+          "en": "fire alarm — an English phrase in the general vocabulary; Turkish: yangın alarmı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The fire alarm rang at noon.",
+          "tr": "Yangın alarmı öğleden sonra çaldı.",
+          "register": "daily",
+          "highlight": "fire alarm"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"fire alarm\" when you talk about yangın alarmı.",
+          "tr": "Bu derste \"fire alarm\" ifadesi \"yangın alarmı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "fire alarm"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "hear the fire alarm",
+        "a loud fire alarm"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yangın alarmı\" anlamında kullanılır; yaygın kalıp: \"hear the fire alarm\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-003",
+      "word": "smoke detector",
+      "phonetic": "/smoʊk dɪˈtektər/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-smoke-detector",
+        "root": "smoke detector",
+        "role": "phrase",
+        "members": [
+          "smoke detector"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "duman dedektörü",
+          "en": "smoke detector — an English phrase in the general vocabulary; Turkish: duman dedektörü.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We tested the smoke detector last week.",
+          "tr": "Geçen hafta duman dedektörünü test ettik.",
+          "register": "daily",
+          "highlight": "smoke detector"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"smoke detector\" when you talk about duman dedektoru.",
+          "tr": "Bu derste \"smoke detector\" ifadesi \"duman dedektörü\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "smoke detector"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "install a smoke detector",
+        "a smoke detector battery"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"duman dedektörü\" anlamında kullanılır; yaygın kalıp: \"install a smoke detector\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-004",
+      "word": "burglar alarm",
+      "phonetic": "/ˈbərglər əˈlɑrm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-burglar-alarm",
+        "root": "burglar alarm",
+        "role": "phrase",
+        "members": [
+          "burglar alarm"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "hırsız alarmı",
+          "en": "burglar alarm — an English phrase in the general vocabulary; Turkish: hırsız alarmı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The burglar alarm woke us up.",
+          "tr": "Hırsız alarmı bizi uyandırdı.",
+          "register": "daily",
+          "highlight": "burglar alarm"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"burglar alarm\" when you talk about hırsız alarmı.",
+          "tr": "Bu derste \"burglar alarm\" ifadesi \"hırsız alarmı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "burglar alarm"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "set the burglar alarm",
+        "a loud burglar alarm"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"hırsız alarmı\" anlamında kullanılır; yaygın kalıp: \"set the burglar alarm\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-005",
+      "word": "security camera",
+      "phonetic": "/sɪˈkjʊə.rə.ti ˈkæm.ər.ə/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-security-camera",
+        "root": "security camera",
+        "role": "phrase",
+        "members": [
+          "security camera"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güvenlik kamerası",
+          "en": "security camera — an English phrase in the general vocabulary; Turkish: güvenlik kamerası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A security camera covers the entrance.",
+          "tr": "Bir güvenlik kamerası girişi kapsıyor.",
+          "register": "daily",
+          "highlight": "security camera"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"security camera\" when you talk about guvenlik kamerası.",
+          "tr": "Bu derste \"security camera\" ifadesi \"güvenlik kamerası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "security camera"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "install a security camera",
+        "a security camera recording"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"güvenlik kamerası\" anlamında kullanılır; yaygın kalıp: \"install a security camera\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-006",
+      "word": "home security",
+      "phonetic": "/hoʊm sɪˈkjʊə.rə.ti/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-home-security",
+        "root": "home security",
+        "role": "phrase",
+        "members": [
+          "home security"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ev güvenliği",
+          "en": "home security — an English phrase in the general vocabulary; Turkish: ev güvenliği.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Home security starts with good locks.",
+          "tr": "Ev güvenliği iyi kilitlerle başlar.",
+          "register": "daily",
+          "highlight": "home security"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"home security\" when you talk about ev guvenligi.",
+          "tr": "Bu derste \"home security\" ifadesi \"ev güvenliği\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "home security"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "improve home security",
+        "a home security system"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ev güvenliği\" anlamında kullanılır; yaygın kalıp: \"improve home security\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-007",
+      "word": "neighborhood watch",
+      "phonetic": "/ˈneɪ.bə.hʊd wɒtʃ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-neighborhood-watch",
+        "root": "neighborhood watch",
+        "role": "phrase",
+        "members": [
+          "neighborhood watch"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "mahalle gözetim grubu",
+          "en": "neighborhood watch — an English phrase in the general vocabulary; Turkish: mahalle gözetim grubu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Our neighborhood watch meets monthly.",
+          "tr": "Mahalle gözetim grubumuz ayda bir toplanır.",
+          "register": "daily",
+          "highlight": "neighborhood watch"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"neighborhood watch\" when you talk about mahalle gozetim grubu.",
+          "tr": "Bu derste \"neighborhood watch\" ifadesi \"mahalle gözetim grubu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "neighborhood watch"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "join a neighborhood watch",
+        "a local neighborhood watch"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"mahalle gözetim grubu\" anlamında kullanılır; yaygın kalıp: \"join a neighborhood watch\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-008",
+      "word": "garbage collection",
+      "phonetic": "/ˈgɑrbɪʤ kəˈlɛkʃən/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-garbage-collection",
+        "root": "garbage collection",
+        "role": "phrase",
+        "members": [
+          "garbage collection"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "çöp toplama",
+          "en": "garbage collection — an English phrase in the general vocabulary; Turkish: çöp toplama.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Garbage collection is on Mondays.",
+          "tr": "Çöp toplama pazartesi günleri.",
+          "register": "daily",
+          "highlight": "garbage collection"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"garbage collection\" when you talk about cop toplama.",
+          "tr": "Bu derste \"garbage collection\" ifadesi \"çöp toplama\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "garbage collection"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "schedule garbage collection",
+        "a garbage collection day"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"çöp toplama\" anlamında kullanılır; yaygın kalıp: \"schedule garbage collection\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-009",
+      "word": "recycling bin",
+      "phonetic": "/riˈsaɪkəlɪŋ bɪn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-recycling-bin",
+        "root": "recycling bin",
+        "role": "phrase",
+        "members": [
+          "recycling bin"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "geri dönüşüm kutusu",
+          "en": "recycling bin — an English phrase in the general vocabulary; Turkish: geri dönüşüm kutusu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Put paper in the recycling bin.",
+          "tr": "Kağıdı geri dönüşüm kutusuna koy.",
+          "register": "daily",
+          "highlight": "recycling bin"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"recycling bin\" when you talk about geri donusum kutusu.",
+          "tr": "Bu derste \"recycling bin\" ifadesi \"geri dönüşüm kutusu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "recycling bin"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "empty the recycling bin",
+        "a blue recycling bin"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"geri dönüşüm kutusu\" anlamında kullanılır; yaygın kalıp: \"empty the recycling bin\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-010",
+      "word": "compost bin",
+      "phonetic": "/ˈkɑmpoʊst bɪn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-compost-bin",
+        "root": "compost bin",
+        "role": "phrase",
+        "members": [
+          "compost bin"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kompost kutusu",
+          "en": "compost bin — an English phrase in the general vocabulary; Turkish: kompost kutusu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The compost bin is behind the garden.",
+          "tr": "Kompost kutusu bahçenin arkasında.",
+          "register": "daily",
+          "highlight": "compost bin"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"compost bin\" when you talk about kompost kutusu.",
+          "tr": "Bu derste \"compost bin\" ifadesi \"kompost kutusu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "compost bin"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "fill the compost bin",
+        "a small compost bin"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kompost kutusu\" anlamında kullanılır; yaygın kalıp: \"fill the compost bin\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-011",
+      "word": "waste management",
+      "phonetic": "/weɪst ˈmænɪʤmənt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-waste-management",
+        "root": "waste management",
+        "role": "phrase",
+        "members": [
+          "waste management"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "atık yönetimi",
+          "en": "waste management — an English phrase in the general vocabulary; Turkish: atık yönetimi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The city improved waste management.",
+          "tr": "Şehir atık yönetimini geliştirdi.",
+          "register": "daily",
+          "highlight": "waste management"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"waste management\" when you talk about atık yonetimi.",
+          "tr": "Bu derste \"waste management\" ifadesi \"atık yönetimi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "waste management"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "plan waste management",
+        "a waste management service"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"atık yönetimi\" anlamında kullanılır; yaygın kalıp: \"plan waste management\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-012",
+      "word": "water supply",
+      "phonetic": "/ˈwɔːtər səˈplaɪ/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-water-supply",
+        "root": "water supply",
+        "role": "phrase",
+        "members": [
+          "water supply"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "su temini",
+          "en": "water supply — an English phrase in the general vocabulary; Turkish: su temini.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The water supply was cut off.",
+          "tr": "Su temini kesildi.",
+          "register": "daily",
+          "highlight": "water supply"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"water supply\" when you talk about su temini.",
+          "tr": "Bu derste \"water supply\" ifadesi \"su temini\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "water supply"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "check the water supply",
+        "a clean water supply"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"su temini\" anlamında kullanılır; yaygın kalıp: \"check the water supply\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-013",
+      "word": "electricity bill",
+      "phonetic": "/ɪˌlɛkˈtrɪsəti bɪl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-electricity-bill",
+        "root": "electricity bill",
+        "role": "phrase",
+        "members": [
+          "electricity bill"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "elektrik faturası",
+          "en": "electricity bill — an English phrase in the general vocabulary; Turkish: elektrik faturası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The electricity bill was high.",
+          "tr": "Elektrik faturası yüksekti.",
+          "register": "daily",
+          "highlight": "electricity bill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"electricity bill\" when you talk about elektrik faturası.",
+          "tr": "Bu derste \"electricity bill\" ifadesi \"elektrik faturası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "electricity bill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "pay the electricity bill",
+        "a monthly electricity bill"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"elektrik faturası\" anlamında kullanılır; yaygın kalıp: \"pay the electricity bill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-014",
+      "word": "gas bill",
+      "phonetic": "/gæs bɪl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-gas-bill",
+        "root": "gas bill",
+        "role": "phrase",
+        "members": [
+          "gas bill"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "doğalgaz faturası",
+          "en": "gas bill — an English phrase in the general vocabulary; Turkish: doğalgaz faturası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We paid the gas bill online.",
+          "tr": "Doğalgaz faturasını çevrimiçi ödedik.",
+          "register": "daily",
+          "highlight": "gas bill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"gas bill\" when you talk about dogalgaz faturası.",
+          "tr": "Bu derste \"gas bill\" ifadesi \"doğalgaz faturası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "gas bill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "receive a gas bill",
+        "a winter gas bill"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"doğalgaz faturası\" anlamında kullanılır; yaygın kalıp: \"receive a gas bill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-015",
+      "word": "internet bill",
+      "phonetic": "/ˈɪn.tə.net bɪl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "tech",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-internet-bill",
+        "root": "internet bill",
+        "role": "phrase",
+        "members": [
+          "internet bill"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "internet faturası",
+          "en": "internet bill — an English phrase in the tech vocabulary; Turkish: internet faturası.",
+          "register": "technical",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The internet bill includes the router.",
+          "tr": "İnternet faturası yönlendiriciyi kapsıyor.",
+          "register": "technical",
+          "highlight": "internet bill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"internet bill\" when you talk about internet faturası.",
+          "tr": "Bu derste \"internet bill\" ifadesi \"internet faturası\" anlamında kullanılır.",
+          "register": "technical",
+          "highlight": "internet bill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "pay the internet bill",
+        "a monthly internet bill"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"internet faturası\" anlamında kullanılır; yaygın kalıp: \"pay the internet bill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "tech"
+      ]
+    },
+    {
+      "id": "en-r6-b2-016",
+      "word": "phone bill",
+      "phonetic": "/fəʊn bɪl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-phone-bill",
+        "root": "phone bill",
+        "role": "phrase",
+        "members": [
+          "phone bill"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "telefon faturası",
+          "en": "phone bill — an English phrase in the general vocabulary; Turkish: telefon faturası.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My phone bill arrived today.",
+          "tr": "Telefon faturam bugün geldi.",
+          "register": "daily",
+          "highlight": "phone bill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"phone bill\" when you talk about telefon faturası.",
+          "tr": "Bu derste \"phone bill\" ifadesi \"telefon faturası\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "phone bill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "check the phone bill",
+        "a mobile phone bill"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"telefon faturası\" anlamında kullanılır; yaygın kalıp: \"check the phone bill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-017",
+      "word": "utility bill",
+      "phonetic": "/juˈtɪləti bɪl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-utility-bill",
+        "root": "utility bill",
+        "role": "phrase",
+        "members": [
+          "utility bill"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "fatura",
+          "en": "utility bill — an English phrase in the general vocabulary; Turkish: fatura.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Keep your utility bill for the records.",
+          "tr": "Faturanı kayıtlar için sakla.",
+          "register": "daily",
+          "highlight": "utility bill"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"utility bill\" when you talk about fatura.",
+          "tr": "Bu derste \"utility bill\" ifadesi \"fatura\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "utility bill"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "pay a utility bill",
+        "a household utility bill"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"fatura\" anlamında kullanılır; yaygın kalıp: \"pay a utility bill\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-018",
+      "word": "rent payment",
+      "phonetic": "/rɛnt ˈpeɪmənt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-rent-payment",
+        "root": "rent payment",
+        "role": "phrase",
+        "members": [
+          "rent payment"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kira ödemesi",
+          "en": "rent payment — an English phrase in the general vocabulary; Turkish: kira ödemesi.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Rent payment is due on the first.",
+          "tr": "Kira ödemesi ayın birinde.",
+          "register": "daily",
+          "highlight": "rent payment"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"rent payment\" when you talk about kira odemesi.",
+          "tr": "Bu derste \"rent payment\" ifadesi \"kira ödemesi\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "rent payment"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "make a rent payment",
+        "a monthly rent payment"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kira ödemesi\" anlamında kullanılır; yaygın kalıp: \"make a rent payment\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-019",
+      "word": "mortgage payment",
+      "phonetic": "/ˈmɔː.ɡɪdʒ ˈpeɪmənt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-mortgage-payment",
+        "root": "mortgage payment",
+        "role": "phrase",
+        "members": [
+          "mortgage payment"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "ipotek ödemesi",
+          "en": "mortgage payment — an English phrase in the work vocabulary; Turkish: ipotek ödemesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The mortgage payment increased slightly.",
+          "tr": "İpotek ödemesi biraz arttı.",
+          "register": "formal",
+          "highlight": "mortgage payment"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"mortgage payment\" when you talk about ipotek odemesi.",
+          "tr": "Bu derste \"mortgage payment\" ifadesi \"ipotek ödemesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "mortgage payment"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "make a mortgage payment",
+        "a monthly mortgage payment"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"ipotek ödemesi\" anlamında kullanılır; yaygın kalıp: \"make a mortgage payment\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-020",
+      "word": "bank statement",
+      "phonetic": "/bæŋk ˈsteɪt.mənt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-bank-statement",
+        "root": "bank statement",
+        "role": "phrase",
+        "members": [
+          "bank statement"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "banka ekstresi",
+          "en": "bank statement — an English phrase in the work vocabulary; Turkish: banka ekstresi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I checked my bank statement online.",
+          "tr": "Banka ekstremi çevrimiçi kontrol ettim.",
+          "register": "formal",
+          "highlight": "bank statement"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"bank statement\" when you talk about banka ekstresi.",
+          "tr": "Bu derste \"bank statement\" ifadesi \"banka ekstresi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "bank statement"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "download a bank statement",
+        "a monthly bank statement"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"banka ekstresi\" anlamında kullanılır; yaygın kalıp: \"download a bank statement\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-021",
+      "word": "credit score",
+      "phonetic": "/ˈkred.ɪt skɔr/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-credit-score",
+        "root": "credit score",
+        "role": "phrase",
+        "members": [
+          "credit score"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kredi notu",
+          "en": "credit score — an English phrase in the work vocabulary; Turkish: kredi notu.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "A good credit score helps with loans.",
+          "tr": "İyi kredi notu kredi almayı kolaylaştırır.",
+          "register": "formal",
+          "highlight": "credit score"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"credit score\" when you talk about kredi notu.",
+          "tr": "Bu derste \"credit score\" ifadesi \"kredi notu\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "credit score"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "improve your credit score",
+        "a high credit score"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kredi notu\" anlamında kullanılır; yaygın kalıp: \"improve your credit score\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-022",
+      "word": "savings account",
+      "phonetic": "/ˈseɪvɪŋz əˈkaʊnt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-savings-account",
+        "root": "savings account",
+        "role": "phrase",
+        "members": [
+          "savings account"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "birikim hesabı",
+          "en": "savings account — an English phrase in the work vocabulary; Turkish: birikim hesabı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "She opened a savings account.",
+          "tr": "Bir birikim hesabı açtı.",
+          "register": "formal",
+          "highlight": "savings account"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"savings account\" when you talk about birikim hesabı.",
+          "tr": "Bu derste \"savings account\" ifadesi \"birikim hesabı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "savings account"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "put money in a savings account",
+        "a savings account balance"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"birikim hesabı\" anlamında kullanılır; yaygın kalıp: \"put money in a savings account\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-023",
+      "word": "checking account",
+      "phonetic": "/ˈtʃekɪŋ əˈkaʊnt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-checking-account",
+        "root": "checking account",
+        "role": "phrase",
+        "members": [
+          "checking account"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "vadesiz hesap",
+          "en": "checking account — an English phrase in the work vocabulary; Turkish: vadesiz hesap.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "My checking account pays the bills.",
+          "tr": "Vadesiz hesabım faturaları ödüyor.",
+          "register": "formal",
+          "highlight": "checking account"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"checking account\" when you talk about vadesiz hesap.",
+          "tr": "Bu derste \"checking account\" ifadesi \"vadesiz hesap\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "checking account"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "open a checking account",
+        "a checking account fee"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"vadesiz hesap\" anlamında kullanılır; yaygın kalıp: \"open a checking account\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-024",
+      "word": "investment fund",
+      "phonetic": "/ˌɪnˈvɛstmənt fʌnd/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-investment-fund",
+        "root": "investment fund",
+        "role": "phrase",
+        "members": [
+          "investment fund"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yatırım fonu",
+          "en": "investment fund — an English phrase in the work vocabulary; Turkish: yatırım fonu.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The investment fund grew slowly.",
+          "tr": "Yatırım fonu yavaşça büyüdü.",
+          "register": "formal",
+          "highlight": "investment fund"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"investment fund\" when you talk about yatırım fonu.",
+          "tr": "Bu derste \"investment fund\" ifadesi \"yatırım fonu\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "investment fund"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "buy an investment fund",
+        "a long-term investment fund"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yatırım fonu\" anlamında kullanılır; yaygın kalıp: \"buy an investment fund\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-025",
+      "word": "retirement plan",
+      "phonetic": "/rɪˈtaɪərmənt plæn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-retirement-plan",
+        "root": "retirement plan",
+        "role": "phrase",
+        "members": [
+          "retirement plan"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "emeklilik planı",
+          "en": "retirement plan — an English phrase in the work vocabulary; Turkish: emeklilik planı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He started a retirement plan at work.",
+          "tr": "İşte bir emeklilik planına başladı.",
+          "register": "formal",
+          "highlight": "retirement plan"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"retirement plan\" when you talk about emeklilik planı.",
+          "tr": "Bu derste \"retirement plan\" ifadesi \"emeklilik planı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "retirement plan"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "have a retirement plan",
+        "a simple retirement plan"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"emeklilik planı\" anlamında kullanılır; yaygın kalıp: \"have a retirement plan\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-026",
+      "word": "pension plan",
+      "phonetic": "/ˈpɛnʃən plæn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-pension-plan",
+        "root": "pension plan",
+        "role": "phrase",
+        "members": [
+          "pension plan"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "emeklilik maaşı planı",
+          "en": "pension plan — an English phrase in the work vocabulary; Turkish: emeklilik maaşı planı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The pension plan pays monthly.",
+          "tr": "Emeklilik maaşı planı aylık ödeme yapar.",
+          "register": "formal",
+          "highlight": "pension plan"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"pension plan\" when you talk about emeklilik maası planı.",
+          "tr": "Bu derste \"pension plan\" ifadesi \"emeklilik maaşı planı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "pension plan"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "join a pension plan",
+        "a company pension plan"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"emeklilik maaşı planı\" anlamında kullanılır; yaygın kalıp: \"join a pension plan\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-027",
+      "word": "insurance policy",
+      "phonetic": "/ɪnˈʃʊə.rəns ˈpɒl.ə.si/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-insurance-policy",
+        "root": "insurance policy",
+        "role": "phrase",
+        "members": [
+          "insurance policy"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sigorta poliçesi",
+          "en": "insurance policy — an English phrase in the work vocabulary; Turkish: sigorta poliçesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Read the insurance policy carefully.",
+          "tr": "Sigorta poliçesini dikkatle oku.",
+          "register": "formal",
+          "highlight": "insurance policy"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"insurance policy\" when you talk about sigorta policesi.",
+          "tr": "Bu derste \"insurance policy\" ifadesi \"sigorta poliçesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "insurance policy"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "buy an insurance policy",
+        "a home insurance policy"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sigorta poliçesi\" anlamında kullanılır; yaygın kalıp: \"buy an insurance policy\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-028",
+      "word": "legal advice",
+      "phonetic": "/ˈliː.ɡəl ədˈvaɪs/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-legal-advice",
+        "root": "legal advice",
+        "role": "phrase",
+        "members": [
+          "legal advice"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yasal tavsiye",
+          "en": "legal advice — an English phrase in the work vocabulary; Turkish: yasal tavsiye.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I asked a lawyer for legal advice.",
+          "tr": "Avukattan yasal tavsiye istedim.",
+          "register": "formal",
+          "highlight": "legal advice"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"legal advice\" when you talk about yasal tavsiye.",
+          "tr": "Bu derste \"legal advice\" ifadesi \"yasal tavsiye\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "legal advice"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "get legal advice",
+        "free legal advice"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yasal tavsiye\" anlamında kullanılır; yaygın kalıp: \"get legal advice\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-029",
+      "word": "tax return",
+      "phonetic": "/tæks rɪˈtɜːn/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-tax-return",
+        "root": "tax return",
+        "role": "phrase",
+        "members": [
+          "tax return"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "vergi beyannamesi",
+          "en": "tax return — an English phrase in the work vocabulary; Turkish: vergi beyannamesi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I filed my tax return early.",
+          "tr": "Vergi beyannamemi erken verdim.",
+          "register": "formal",
+          "highlight": "tax return"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"tax return\" when you talk about vergi beyannamesi.",
+          "tr": "Bu derste \"tax return\" ifadesi \"vergi beyannamesi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "tax return"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "file a tax return",
+        "an annual tax return"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"vergi beyannamesi\" anlamında kullanılır; yaygın kalıp: \"file a tax return\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-030",
+      "word": "tax form",
+      "phonetic": "/tæks fɔrm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-tax-form",
+        "root": "tax form",
+        "role": "phrase",
+        "members": [
+          "tax form"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "vergi formu",
+          "en": "tax form — an English phrase in the work vocabulary; Turkish: vergi formu.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Fill in the tax form online.",
+          "tr": "Vergi formunu çevrimiçi doldur.",
+          "register": "formal",
+          "highlight": "tax form"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"tax form\" when you talk about vergi formu.",
+          "tr": "Bu derste \"tax form\" ifadesi \"vergi formu\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "tax form"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "complete a tax form",
+        "a short tax form"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"vergi formu\" anlamında kullanılır; yaygın kalıp: \"complete a tax form\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-031",
+      "word": "income tax",
+      "phonetic": "/ˈɪnˌkəm tæks/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-income-tax",
+        "root": "income tax",
+        "role": "phrase",
+        "members": [
+          "income tax"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "gelir vergisi",
+          "en": "income tax — an English phrase in the work vocabulary; Turkish: gelir vergisi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Income tax is taken from your salary.",
+          "tr": "Gelir vergisi maaşından kesilir.",
+          "register": "formal",
+          "highlight": "income tax"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"income tax\" when you talk about gelir vergisi.",
+          "tr": "Bu derste \"income tax\" ifadesi \"gelir vergisi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "income tax"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "pay income tax",
+        "an income tax rate"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"gelir vergisi\" anlamında kullanılır; yaygın kalıp: \"pay income tax\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-032",
+      "word": "sales tax",
+      "phonetic": "/seɪlz tæks/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-sales-tax",
+        "root": "sales tax",
+        "role": "phrase",
+        "members": [
+          "sales tax"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "satış vergisi",
+          "en": "sales tax — an English phrase in the work vocabulary; Turkish: satış vergisi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Sales tax is added at the till.",
+          "tr": "Satış vergisi kasada eklenir.",
+          "register": "formal",
+          "highlight": "sales tax"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sales tax\" when you talk about satıs vergisi.",
+          "tr": "Bu derste \"sales tax\" ifadesi \"satış vergisi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "sales tax"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "pay sales tax",
+        "a local sales tax"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"satış vergisi\" anlamında kullanılır; yaygın kalıp: \"pay sales tax\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-033",
+      "word": "property tax",
+      "phonetic": "/ˈprɒp.ə.ti tæks/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-property-tax",
+        "root": "property tax",
+        "role": "phrase",
+        "members": [
+          "property tax"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "emlak vergisi",
+          "en": "property tax — an English phrase in the work vocabulary; Turkish: emlak vergisi.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Property tax depends on the value.",
+          "tr": "Emlak vergisi değere bağlıdır.",
+          "register": "formal",
+          "highlight": "property tax"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"property tax\" when you talk about emlak vergisi.",
+          "tr": "Bu derste \"property tax\" ifadesi \"emlak vergisi\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "property tax"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "pay property tax",
+        "an annual property tax"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"emlak vergisi\" anlamında kullanılır; yaygın kalıp: \"pay property tax\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-034",
+      "word": "cooking oil",
+      "phonetic": "/ˈkʊkɪŋ ɔɪl/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-cooking-oil",
+        "root": "cooking oil",
+        "role": "phrase",
+        "members": [
+          "cooking oil"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yemeklik yağ",
+          "en": "cooking oil — an English phrase in the general vocabulary; Turkish: yemeklik yağ.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Use a little cooking oil in the pan.",
+          "tr": "Tavaya biraz yemeklik yağ koy.",
+          "register": "daily",
+          "highlight": "cooking oil"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"cooking oil\" when you talk about yemeklik yag.",
+          "tr": "Bu derste \"cooking oil\" ifadesi \"yemeklik yağ\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "cooking oil"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "heat the cooking oil",
+        "a bottle of cooking oil"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yemeklik yağ\" anlamında kullanılır; yaygın kalıp: \"heat the cooking oil\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-035",
+      "word": "green tea",
+      "phonetic": "/ɡriːn tiː/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-green-tea",
+        "root": "green tea",
+        "role": "phrase",
+        "members": [
+          "green tea"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yeşil çay",
+          "en": "green tea — an English phrase in the general vocabulary; Turkish: yeşil çay.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Green tea is popular in the afternoon.",
+          "tr": "Yeşil çay öğleden sonra popüler.",
+          "register": "daily",
+          "highlight": "green tea"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"green tea\" when you talk about yesil cay.",
+          "tr": "Bu derste \"green tea\" ifadesi \"yeşil çay\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "green tea"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "drink green tea",
+        "a cup of green tea"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yeşil çay\" anlamında kullanılır; yaygın kalıp: \"drink green tea\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-036",
+      "word": "sparkling water",
+      "phonetic": "/ˈspɑrkəlɪŋ ˈwɔːtər/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-sparkling-water",
+        "root": "sparkling water",
+        "role": "phrase",
+        "members": [
+          "sparkling water"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "maden suyu",
+          "en": "sparkling water — an English phrase in the general vocabulary; Turkish: maden suyu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "I ordered sparkling water with lunch.",
+          "tr": "Öğle yemeğiyle maden suyu sipariş ettim.",
+          "register": "daily",
+          "highlight": "sparkling water"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"sparkling water\" when you talk about maden suyu.",
+          "tr": "Bu derste \"sparkling water\" ifadesi \"maden suyu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "sparkling water"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a bottle of sparkling water",
+        "drink sparkling water"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"maden suyu\" anlamında kullanılır; yaygın kalıp: \"a bottle of sparkling water\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-037",
+      "word": "fruit juice",
+      "phonetic": "/fruːt dʒuːs/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-fruit-juice",
+        "root": "fruit juice",
+        "role": "phrase",
+        "members": [
+          "fruit juice"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "meyve suyu",
+          "en": "fruit juice — an English phrase in the general vocabulary; Turkish: meyve suyu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The fruit juice was fresh.",
+          "tr": "Meyve suyu tazeydi.",
+          "register": "daily",
+          "highlight": "fruit juice"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"fruit juice\" when you talk about meyve suyu.",
+          "tr": "Bu derste \"fruit juice\" ifadesi \"meyve suyu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "fruit juice"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a glass of fruit juice",
+        "fresh fruit juice"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"meyve suyu\" anlamında kullanılır; yaygın kalıp: \"a glass of fruit juice\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-038",
+      "word": "energy drink",
+      "phonetic": "/ˈen.ə.dʒi drɪŋk/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-energy-drink",
+        "root": "energy drink",
+        "role": "phrase",
+        "members": [
+          "energy drink"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "enerji içeceği",
+          "en": "energy drink — an English phrase in the general vocabulary; Turkish: enerji içeceği.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "He does not need an energy drink.",
+          "tr": "Onun enerji içeceğine ihtiyacı yok.",
+          "register": "daily",
+          "highlight": "energy drink"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"energy drink\" when you talk about enerji icecegi.",
+          "tr": "Bu derste \"energy drink\" ifadesi \"enerji içeceği\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "energy drink"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "drink an energy drink",
+        "a can of energy drink"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"enerji içeceği\" anlamında kullanılır; yaygın kalıp: \"drink an energy drink\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-039",
+      "word": "baby food",
+      "phonetic": "/ˈbeɪ.bi fud/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-baby-food",
+        "root": "baby food",
+        "role": "phrase",
+        "members": [
+          "baby food"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "bebek maması",
+          "en": "baby food — an English phrase in the general vocabulary; Turkish: bebek maması.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The baby food is in the small jar.",
+          "tr": "Bebek maması küçük kavanozda.",
+          "register": "daily",
+          "highlight": "baby food"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"baby food\" when you talk about bebek maması.",
+          "tr": "Bu derste \"baby food\" ifadesi \"bebek maması\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "baby food"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a jar of baby food",
+        "homemade baby food"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"bebek maması\" anlamında kullanılır; yaygın kalıp: \"a jar of baby food\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-040",
+      "word": "pet food",
+      "phonetic": "/pɛt fud/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-pet-food",
+        "root": "pet food",
+        "role": "phrase",
+        "members": [
+          "pet food"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "evcil hayvan maması",
+          "en": "pet food — an English phrase in the general vocabulary; Turkish: evcil hayvan maması.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Pet food is on the bottom shelf.",
+          "tr": "Evcil hayvan maması alt rafta.",
+          "register": "daily",
+          "highlight": "pet food"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"pet food\" when you talk about evcil hayvan maması.",
+          "tr": "Bu derste \"pet food\" ifadesi \"evcil hayvan maması\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "pet food"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "buy pet food",
+        "a bag of pet food"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"evcil hayvan maması\" anlamında kullanılır; yaygın kalıp: \"buy pet food\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-041",
+      "word": "dog bed",
+      "phonetic": "/dɒɡ bɛd/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-dog-bed",
+        "root": "dog bed",
+        "role": "phrase",
+        "members": [
+          "dog bed"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "köpek yatağı",
+          "en": "dog bed — an English phrase in the general vocabulary; Turkish: köpek yatağı.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The dog bed is near the window.",
+          "tr": "Köpek yatağı pencerenin yakınında.",
+          "register": "daily",
+          "highlight": "dog bed"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"dog bed\" when you talk about kopek yatagı.",
+          "tr": "Bu derste \"dog bed\" ifadesi \"köpek yatağı\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "dog bed"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a soft dog bed",
+        "buy a dog bed"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"köpek yatağı\" anlamında kullanılır; yaygın kalıp: \"a soft dog bed\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-042",
+      "word": "rain coat",
+      "phonetic": "/reɪn kəʊt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-rain-coat",
+        "root": "rain coat",
+        "role": "phrase",
+        "members": [
+          "rain coat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yağmurluk",
+          "en": "rain coat — an English phrase in the general vocabulary; Turkish: yağmurluk.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Take a rain coat; it may rain.",
+          "tr": "Yağmurluk al, yağmur yağabilir.",
+          "register": "daily",
+          "highlight": "rain coat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"rain coat\" when you talk about yagmurluk.",
+          "tr": "Bu derste \"rain coat\" ifadesi \"yağmurluk\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "rain coat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "wear a rain coat",
+        "a light rain coat"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yağmurluk\" anlamında kullanılır; yaygın kalıp: \"wear a rain coat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-043",
+      "word": "winter coat",
+      "phonetic": "/ˈwɪn.tər kəʊt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-winter-coat",
+        "root": "winter coat",
+        "role": "phrase",
+        "members": [
+          "winter coat"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "kışlık palto",
+          "en": "winter coat — an English phrase in the general vocabulary; Turkish: kışlık palto.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Her winter coat is very warm.",
+          "tr": "Kışlık paltosu çok sıcak.",
+          "register": "daily",
+          "highlight": "winter coat"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"winter coat\" when you talk about kıslık palto.",
+          "tr": "Bu derste \"winter coat\" ifadesi \"kışlık palto\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "winter coat"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "put on your winter coat",
+        "a thick winter coat"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"kışlık palto\" anlamında kullanılır; yaygın kalıp: \"put on your winter coat\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-044",
+      "word": "school uniform",
+      "phonetic": "/skuːl ˈjunəˌfɔrm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-school-uniform",
+        "root": "school uniform",
+        "role": "phrase",
+        "members": [
+          "school uniform"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "okul üniforması",
+          "en": "school uniform — an English phrase in the general vocabulary; Turkish: okul üniforması.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The school uniform is blue and white.",
+          "tr": "Okul üniforması mavi ve beyaz.",
+          "register": "daily",
+          "highlight": "school uniform"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"school uniform\" when you talk about okul uniforması.",
+          "tr": "Bu derste \"school uniform\" ifadesi \"okul üniforması\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "school uniform"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "wear a school uniform",
+        "a school uniform policy"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"okul üniforması\" anlamında kullanılır; yaygın kalıp: \"wear a school uniform\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-045",
+      "word": "work uniform",
+      "phonetic": "/wɜːk ˈjunəˌfɔrm/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-work-uniform",
+        "root": "work uniform",
+        "role": "phrase",
+        "members": [
+          "work uniform"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "iş üniforması",
+          "en": "work uniform — an English phrase in the work vocabulary; Turkish: iş üniforması.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The work uniform has a logo.",
+          "tr": "İş üniformasında bir logo var.",
+          "register": "formal",
+          "highlight": "work uniform"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"work uniform\" when you talk about is uniforması.",
+          "tr": "Bu derste \"work uniform\" ifadesi \"iş üniforması\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "work uniform"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "put on a work uniform",
+        "a clean work uniform"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"iş üniforması\" anlamında kullanılır; yaygın kalıp: \"put on a work uniform\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-046",
+      "word": "safety shoes",
+      "phonetic": "/ˈseɪf.ti ʃuːz/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "work",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-safety-shoes",
+        "root": "safety shoes",
+        "role": "phrase",
+        "members": [
+          "safety shoes"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "güvenlik ayakkabısı",
+          "en": "safety shoes — an English phrase in the work vocabulary; Turkish: güvenlik ayakkabısı.",
+          "register": "formal",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Workers must wear safety shoes.",
+          "tr": "İşçiler güvenlik ayakkabısı giymeli.",
+          "register": "formal",
+          "highlight": "safety shoes"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"safety shoes\" when you talk about guvenlik ayakkabısı.",
+          "tr": "Bu derste \"safety shoes\" ifadesi \"güvenlik ayakkabısı\" anlamında kullanılır.",
+          "register": "formal",
+          "highlight": "safety shoes"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "wear safety shoes",
+        "a pair of safety shoes"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"güvenlik ayakkabısı\" anlamında kullanılır; yaygın kalıp: \"wear safety shoes\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Bu ifade daha çok resmî, akademik veya teknik bağlamda görülür."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "work"
+      ]
+    },
+    {
+      "id": "en-r6-b2-047",
+      "word": "table salt",
+      "phonetic": "/ˈteɪ.bəl sɔːlt/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-table-salt",
+        "root": "table salt",
+        "role": "phrase",
+        "members": [
+          "table salt"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "sofra tuzu",
+          "en": "table salt — an English phrase in the general vocabulary; Turkish: sofra tuzu.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Add a little table salt.",
+          "tr": "Biraz sofra tuzu ekle.",
+          "register": "daily",
+          "highlight": "table salt"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"table salt\" when you talk about sofra tuzu.",
+          "tr": "Bu derste \"table salt\" ifadesi \"sofra tuzu\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "table salt"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a pinch of table salt",
+        "pass the table salt"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"sofra tuzu\" anlamında kullanılır; yaygın kalıp: \"a pinch of table salt\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-048",
+      "word": "black pepper",
+      "phonetic": "/blæk ˈpɛpər/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-black-pepper",
+        "root": "black pepper",
+        "role": "phrase",
+        "members": [
+          "black pepper"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "karabiber",
+          "en": "black pepper — an English phrase in the general vocabulary; Turkish: karabiber.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "Black pepper makes the soup warmer.",
+          "tr": "Karabiber çorbayı daha sıcak hissettirir.",
+          "register": "daily",
+          "highlight": "black pepper"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"black pepper\" when you talk about karabiber.",
+          "tr": "Bu derste \"black pepper\" ifadesi \"karabiber\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "black pepper"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a dash of black pepper",
+        "ground black pepper"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"karabiber\" anlamında kullanılır; yaygın kalıp: \"a dash of black pepper\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-049",
+      "word": "green salad",
+      "phonetic": "/ɡriːn ˈsæl.əd/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-green-salad",
+        "root": "green salad",
+        "role": "phrase",
+        "members": [
+          "green salad"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "yeşil salata",
+          "en": "green salad — an English phrase in the general vocabulary; Turkish: yeşil salata.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "We ordered a green salad.",
+          "tr": "Bir yeşil salata sipariş ettik.",
+          "register": "daily",
+          "highlight": "green salad"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"green salad\" when you talk about yesil salata.",
+          "tr": "Bu derste \"green salad\" ifadesi \"yeşil salata\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "green salad"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a fresh green salad",
+        "a bowl of green salad"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"yeşil salata\" anlamında kullanılır; yaygın kalıp: \"a fresh green salad\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
+    },
+    {
+      "id": "en-r6-b2-050",
+      "word": "mixed salad",
+      "phonetic": "/mɪkst ˈsæl.əd/",
+      "level": "B2",
+      "partOfSpeech": "phrase",
+      "domain": "general",
+      "frequencyBand": "top10k",
+      "wordFamily": {
+        "id": "fam-r6-mixed-salad",
+        "root": "mixed salad",
+        "role": "phrase",
+        "members": [
+          "mixed salad"
+        ]
+      },
+      "usageGoal": "productive",
+      "meanings": [
+        {
+          "id": "m1",
+          "senseType": "primary",
+          "tr": "karışık salata",
+          "en": "mixed salad — an English phrase in the general vocabulary; Turkish: karışık salata.",
+          "register": "daily",
+          "context": null
+        }
+      ],
+      "examples": [
+        {
+          "id": "e1",
+          "en": "The mixed salad has tomatoes and beans.",
+          "tr": "Karışık salatada domates ve fasulye var.",
+          "register": "daily",
+          "highlight": "mixed salad"
+        },
+        {
+          "id": "e2",
+          "en": "You can use the phrase \"mixed salad\" when you talk about karısık salata.",
+          "tr": "Bu derste \"mixed salad\" ifadesi \"karışık salata\" anlamında kullanılır.",
+          "register": "daily",
+          "highlight": "mixed salad"
+        }
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "a large mixed salad",
+        "order a mixed salad"
+      ],
+      "relatedWords": [],
+      "grammar": {
+        "other": {
+          "patternTr": "Bu ifade \"karışık salata\" anlamında kullanılır; yaygın kalıp: \"a large mixed salad\"."
+        }
+      },
+      "usageNotes": {
+        "turkishTrap": null,
+        "falseFriend": null,
+        "registerNote": "Günlük konuşma ve yazıda doğal bir ifadedir."
+      },
+      "tags": [
+        "b2",
+        "phrase",
+        "general"
+      ]
     }
   ]
 }

@@ -833,6 +833,176 @@
       "learningObjectiveEn": "Maintain cohesion with lexical reference chains.",
       "communicativeFunctionTr": "Uzun anlatımda tekrarı zarif biçimde yönetme.",
       "communicativeFunctionEn": "Link extended discourse through precise reference."
+    },
+    {
+      "id": "gram2-generic-articles-c2",
+      "category": "nounsArticles",
+      "level": "C2",
+      "title": "Definite Article in Generic & Abstract Reference",
+      "titleTr": "Genel ve Soyut Anlatımda Belirli Artikel",
+      "summaryTr": "Genel bir sınıfı tekil isimle anlatırken \"the\" kullanılabilir; çoğul ve sayılamayan isimlerde ise genellikle artikel kullanılmaz.",
+      "formula": "the + singular countable (class) | zero article + plural/uncountable | the + adjective (group)",
+      "rulesTr": [
+        "The singular countable noun can represent a whole class: The tiger is a powerful animal.",
+        "Zero article with plural or uncountable nouns makes a general statement: Problems require attention.",
+        "The + adjective names a group: the elderly, the undecided.",
+        "Avoid the with abstract nouns used generally unless a specific instance is meant."
+      ],
+      "examples": [
+        {
+          "en": "The individual often adapts faster than expected.",
+          "tr": "Birey genellikle beklenenden hızlı uyum sağlar.",
+          "highlight": "The individual",
+          "explanationTr": "Tekil isim genel sınıfı temsil eder."
+        },
+        {
+          "en": "Evidence matters more than opinion here.",
+          "tr": "Burada kanıt, görüşten daha önemlidir.",
+          "highlight": "Evidence",
+          "explanationTr": "Sayılamayan isimde artikel yok."
+        },
+        {
+          "en": "The undecided need clear information.",
+          "tr": "Kararsızlar açık bilgiye ihtiyaç duyar.",
+          "highlight": "the undecided",
+          "explanationTr": "The + sıfat bir grubu anlatır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The evidence are strong.",
+          "right": "The evidence is strong.",
+          "whyTr": "Evidence tekil sayılamayan isimdir."
+        },
+        {
+          "wrong": "The problems need attention in general.",
+          "right": "Problems need attention in general.",
+          "whyTr": "Genel çoğul isimde artikel kullanılmaz."
+        },
+        {
+          "wrong": "Elderly need support.",
+          "right": "The elderly need support.",
+          "whyTr": "The + adjective bir grubu ifade eder."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "evidence",
+        "student"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which sentence is a general statement?",
+          "options": [
+            "The students are in class.",
+            "Students need feedback.",
+            "The student left early.",
+            "A student called me."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Çoğul ve articlesız isim genel anlatım verir."
+        },
+        {
+          "prompt": "Choose the correct group expression.",
+          "options": [
+            "undecided need time",
+            "the undecided need time",
+            "an undecided need time",
+            "undecideds need time"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "The + adjective grubu anlatır."
+        }
+      ],
+      "learningObjectiveTr": "Genel ve soyut anlatımda artikel kullanımını ayırt eder.",
+      "learningObjectiveEn": "Distinguish generic and specific reference with articles.",
+      "communicativeFunctionTr": "Genel yargı ile özel örneği net biçimde ayırma.",
+      "communicativeFunctionEn": "Separate general claims from specific examples in academic prose."
+    },
+    {
+      "id": "gram2-correlative-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Correlative Coordination & Balanced Emphasis",
+      "titleTr": "İkili Uyum ve Dengeli Vurgu",
+      "summaryTr": "İki öğeyi dengeli biçimde bağlamak için \"not only ... but also\", \"neither ... nor\", \"both ... and\" ve \"rather than\" kullanılır.",
+      "formula": "not only ... but also | neither ... nor | both ... and | rather than",
+      "rulesTr": [
+        "Correlative pairs must connect grammatically similar elements.",
+        "With neither ... nor and not only ... but also, the verb usually agrees with the nearer subject.",
+        "Rather than compares alternatives and can be followed by a noun, gerund or base form.",
+        "Both ... and always takes a plural verb when it joins subjects."
+      ],
+      "examples": [
+        {
+          "en": "Not only the policy but also its timing was criticised.",
+          "tr": "Yalnızca politika değil, zamanlaması da eleştirildi.",
+          "highlight": "Not only ... but also",
+          "explanationTr": "İki öğeyi dengeli bağlar."
+        },
+        {
+          "en": "Neither the manager nor the staff were informed.",
+          "tr": "Ne müdür ne de personel bilgilendirildi.",
+          "highlight": "Neither ... nor",
+          "explanationTr": "Yakın özneye göre çoğul fiil kullanıldı."
+        },
+        {
+          "en": "The team chose revision rather than rejection.",
+          "tr": "Ekip reddetmek yerine revizyonu seçti.",
+          "highlight": "rather than",
+          "explanationTr": "Alternatifleri karşılaştırır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Not only the plan but also the budget were weak.",
+          "right": "Not only the plan but also the budget was weak.",
+          "whyTr": "En yakın özne tekil olduğu için was gerekir."
+        },
+        {
+          "wrong": "Both the owner and the manager is attending.",
+          "right": "Both the owner and the manager are attending.",
+          "whyTr": "Both ... and çoğul fiil ister."
+        },
+        {
+          "wrong": "Neither the report nor the figures shows the trend.",
+          "right": "Neither the report nor the figures show the trend.",
+          "whyTr": "Figures çoğul olduğu için show kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "decision",
+        "policy",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Neither the director nor the advisers ___ convinced.",
+          "options": [
+            "was",
+            "were",
+            "is being",
+            "has"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "En yakın özne advisers çoğul, dolayısıyla were doğru."
+        },
+        {
+          "prompt": "Choose the balanced pair meaning \"A and B\".",
+          "options": [
+            "either ... or",
+            "both ... and",
+            "neither ... nor",
+            "rather than"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Both ... and iki öğeyi birlikte bildirir."
+        }
+      ],
+      "learningObjectiveTr": "İkili yapılarla anlamı dengeli ve kesin biçimde vurgulayabilir.",
+      "learningObjectiveEn": "Use correlative structures for balanced and precise emphasis.",
+      "communicativeFunctionTr": "İki seçeneği veya iki paydaşı aynı cümlede tartma.",
+      "communicativeFunctionEn": "Weigh alternatives and stakeholders with balanced phrasing."
     }
   ]
 }

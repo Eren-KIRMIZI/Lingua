@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-29T18:18:00.518Z",
+  "timestamp": "2026-11-29T18:45:23.699Z",
   "passed": true,
   "errorCount": 0,
   "warningCount": 0,
   "stats": {
-    "vocabWords": 28573,
-    "vocabSurfaceForms": 66069,
-    "grammarLessons": 73,
-    "speakingLessons": 45,
+    "vocabWords": 28823,
+    "vocabSurfaceForms": 66319,
+    "grammarLessons": 85,
+    "speakingLessons": 57,
     "readingTexts": 27,
     "mistakes": 65
   },

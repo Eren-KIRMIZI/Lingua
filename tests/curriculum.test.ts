@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const root = process.cwd();
 const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;
 const EXPECTED_PATHS: Record<string, number> = {
-  a1: 1097, a2: 1638, b1: 2871, b2: 3289, c1: 5200, c2: 7500,
+  a1: 1147, a2: 1688, b1: 2921, b2: 3339, c1: 5250, c2: 7500,
 };
 
 function readJson<T>(relativePath: string): T {
@@ -91,6 +91,27 @@ test('all grammar and speaking lessons carry the four objective fields', () => {
       }
     }
   }
-  assert.equal(lessons, 118);
-  assert.equal(lessons * fields.length, 472);
+  assert.equal(lessons, 142);
+  assert.equal(lessons * fields.length, 568);
+});
+
+test('balanced round adds phrases and two lessons per level without touching C2', () => {
+  const phrases = words.filter((w) => w.id.startsWith('en-r6-'));
+  assert.equal(phrases.length, 250);
+  assert.equal(phrases.filter((w) => w.level === 'C2').length, 0);
+  for (const level of LEVELS.filter((l) => l !== 'c2')) {
+    assert.equal(phrases.filter((w) => w.level === level.toUpperCase()).length, 50, `${level} phrases`);
+  }
+
+  for (const module of ['grammar', 'speaking'] as const) {
+    const prefix = module === 'grammar' ? 'gram2-' : 'spk2-';
+    const additions = LEVELS.flatMap((level) =>
+      readJson<LessonShard>(`public/datasets/${module}/${level}.json`).lessons
+        .filter((lesson) => lesson.id.startsWith(prefix)));
+    assert.equal(additions.length, 12, `${module} additions`);
+    assert.equal(additions.filter((l) => l.level === 'C2').length, 2);
+    for (const level of LEVELS) {
+      assert.equal(additions.filter((l) => l.level === level.toUpperCase()).length, 2, `${module} ${level}`);
+    }
+  }
 });

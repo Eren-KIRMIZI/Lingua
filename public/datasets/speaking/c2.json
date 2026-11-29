@@ -588,6 +588,196 @@
       "learningObjectiveEn": "Use understatement, irony and pause for rhetorical effect.",
       "communicativeFunctionTr": "Azla çok anlatma sanatını sesle yansıtma.",
       "communicativeFunctionEn": "Convey nuanced stance through restraint and timing."
+    },
+    {
+      "id": "spk2-policy-c2",
+      "category": "meetingsDebate",
+      "level": "C2",
+      "title": "Framing a Policy Recommendation",
+      "titleTr": "Politika Önerisi Sunma",
+      "contextTr": "Bir öneriyi kanıt, kapsam ve olası itirazla birlikte dengeli biçimde sunma.",
+      "keyPhrases": [
+        {
+          "en": "The evidence base, though limited, favours a phased approach.",
+          "tr": "Kanıt temeli sınırlı olsa da aşamalı bir yaklaşımı destekliyor.",
+          "phonetic": "/ðə ˈevɪdəns beɪs, ðəʊ ˈlɪmɪtɪd, ˈfeɪvəz ə ˈfeɪzd əˈprəʊtʃ/",
+          "register": "formal",
+          "tipTr": "Though ile önce sınırlılık verilir."
+        },
+        {
+          "en": "A phased rollout would reduce operational risk.",
+          "tr": "Aşamalı uygulama operasyonel riski azaltır.",
+          "phonetic": "/ə ˈfeɪzd ˈrəʊlaʊt wʊd rɪˈdjuːs ˌɒpəˈreɪʃənəl rɪsk/",
+          "register": "formal",
+          "tipTr": "Önerinin gerekçesi."
+        },
+        {
+          "en": "Critics may argue that delay carries its own cost.",
+          "tr": "Eleştirmenler gecikmenin de bir maliyeti olduğunu savunabilir.",
+          "phonetic": "/ˈkrɪtɪks meɪ ˈɑːɡjuː ðæt dɪˈleɪ ˈkæriɪz ɪts əʊn kɒst/",
+          "register": "formal",
+          "tipTr": "Olası itirazı önce siz söyleyin."
+        },
+        {
+          "en": "On balance, the benefits outweigh that concern.",
+          "tr": "Genel olarak faydalar bu kaygıdan ağır basıyor.",
+          "phonetic": "/ɒn ˈbæləns, ðə ˈbenɪfɪts ˈaʊtweɪ ðæt kənˈsɜːn/",
+          "register": "formal",
+          "tipTr": "Dengeli sonuç cümlesi."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The evidence base favours a phased approach, though it remains limited.",
+          "tr": "Kanıt temeli sınırlı kalsa da aşamalı bir yaklaşımı destekliyor.",
+          "noteTr": "Sınırlılığı erken kabul edin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Critics will say that delay costs money.",
+          "tr": "Eleştirmenler gecikmenin para kaybettirdiğini söyleyecek.",
+          "noteTr": "Makul bir itiraz getirin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "That concern is real; on balance, the benefits outweigh it.",
+          "tr": "O kaygı gerçek; genel olarak faydalar buna üstün.",
+          "noteTr": "İtirazı kabul edip sonuç verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Can we put that into a short recommendation for the board?",
+          "tr": "Bunu yönetim kurulu için kısa bir öneriye dönüştürebilir miyiz?",
+          "noteTr": "Konuşmayı karara taşıyın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "on balance — genel olarak",
+        "ipa": "/ɒn ˈbæləns/",
+        "tipTr": "Bu ifade bir değerlendirmeyi yumuşakça sonuçlandırır.",
+        "words": [
+          "evidence",
+          "approach",
+          "risk",
+          "benefits"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you acknowledge weak evidence in a recommendation?",
+          "sampleAnswerEn": "The evidence base is limited, but it favours a phased approach.",
+          "sampleAnswerTr": "The evidence base is limited, but it favours a phased approach."
+        },
+        {
+          "promptTr": "How do you close a balanced argument?",
+          "sampleAnswerEn": "On balance, the benefits outweigh that concern.",
+          "sampleAnswerTr": "On balance, the benefits outweigh that concern."
+        }
+      ],
+      "learningObjectiveTr": "Bir öneriyi kanıt, itiraz ve dengeyle birlikte sunabilir.",
+      "learningObjectiveEn": "Frame a recommendation with evidence and a counterargument.",
+      "communicativeFunctionTr": "Kurul önünde ölçülü ve ikna edici öneri yapmak.",
+      "communicativeFunctionEn": "Deliver a nuanced policy recommendation under scrutiny."
+    },
+    {
+      "id": "spk2-stakeholders-c2",
+      "category": "mediation",
+      "level": "C2",
+      "title": "Mediating Between Conflicting Stakeholders",
+      "titleTr": "Çatışan Paydaşlar Arasında Aracılık",
+      "contextTr": "İki tarafın önceliklerini yeniden çerçeveleyip ortak bir ölçüt etrafında uzlaşma sağlama.",
+      "keyPhrases": [
+        {
+          "en": "Both positions are reasonable within their own constraints.",
+          "tr": "İki tutum da kendi kısıtları içinde makul.",
+          "phonetic": "/bəʊθ pəˈzɪʃənz ɑː ˈriːznəbəl wɪˈðɪn ðeɪr əʊn kənˈstreɪnts/",
+          "register": "formal",
+          "tipTr": "Tarafsız bir başlangıç."
+        },
+        {
+          "en": "Let us separate the principle from the timing.",
+          "tr": "İlkeyi zamanlamadan ayıralım.",
+          "phonetic": "/let ʌs ˈsepəreɪt ðə ˈprɪnsəpəl frɒm ðə ˈtaɪmɪŋ/",
+          "register": "formal",
+          "tipTr": "Çatışmayı yeniden çerçeveleme."
+        },
+        {
+          "en": "What measure would both sides accept as fair?",
+          "tr": "İki tarafın da adil sayacağı ölçüt ne olur?",
+          "phonetic": "/wɒt ˈmeʒə wʊd bəʊθ saɪdz əˈsept æz feə/",
+          "register": "formal",
+          "tipTr": "Ortak ölçüt arama."
+        },
+        {
+          "en": "I suggest we record the decision and review it in June.",
+          "tr": "Kararı kaydedip haziranda gözden geçirmemi öneriyorum.",
+          "phonetic": "/aɪ səˈdʒest wiː rɪˈkɔːd ðə dɪˈsɪʒən ənd rɪˈvjuː ɪt ɪn dʒuːn/",
+          "register": "formal",
+          "tipTr": "Somut ve izlenebilir kapanış."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Both positions are reasonable within their own constraints.",
+          "tr": "İki tutum da kendi kısıtları içinde makul.",
+          "noteTr": "Taraf tutmadan başlayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "But our teams need different things from this plan.",
+          "tr": "Ama ekiplerimiz bu plandan farklı şeyler istiyor.",
+          "noteTr": "Farkı açıkça ifade edin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Let us separate the principle from the timing. What measure is fair?",
+          "tr": "İlkeyi zamanlamadan ayıralım. Adil ölçüt ne?",
+          "noteTr": "Soruyu ortak ölçüte çevirin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "A short pilot with a June review would work for both sides.",
+          "tr": "Haziran incelemeli kısa bir pilot iki taraf için de işe yarar.",
+          "noteTr": "Uygulanabilir bir çözüm önerin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "within their own constraints — kendi kısıtları içinde",
+        "ipa": "/wɪˈðɪn ðeɪr əʊn kənˈstreɪnts/",
+        "tipTr": "constraints kelimesinin sonundaki /ts/ bileşimini net telaffuz edin.",
+        "words": [
+          "positions",
+          "principle",
+          "measure",
+          "decision"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you start a neutral mediation statement?",
+          "sampleAnswerEn": "Both positions are reasonable within their own constraints.",
+          "sampleAnswerTr": "Both positions are reasonable within their own constraints."
+        },
+        {
+          "promptTr": "How do you propose a reviewable agreement?",
+          "sampleAnswerEn": "I suggest we record the decision and review it in June.",
+          "sampleAnswerTr": "I suggest we record the decision and review it in June."
+        }
+      ],
+      "learningObjectiveTr": "İki tarafın konumunu tarafsızca çerçeveleyip ortak bir karara yönlendirebilir.",
+      "learningObjectiveEn": "Reframe conflicting positions and steer towards a reviewable agreement.",
+      "communicativeFunctionTr": "Yüksek riskli bir anlaşmazlıkta yapıcı aracılık yapmak.",
+      "communicativeFunctionEn": "Guide stakeholders towards a fair, measurable compromise."
     }
   ]
 }

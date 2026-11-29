@@ -858,6 +858,196 @@
       "learningObjectiveEn": "Relay a short message with accurate source and summary.",
       "communicativeFunctionTr": "Bilgiyi doğru ve sorumlu biçimde iletme.",
       "communicativeFunctionEn": "Mediate simple information between speakers."
+    },
+    {
+      "id": "spk2-opinions-b1",
+      "category": "meetingsDebate",
+      "level": "B1",
+      "title": "Giving and Supporting an Opinion",
+      "titleTr": "Görüş Bildirme ve Gerekçelendirme",
+      "contextTr": "Bir konuda görüş bildirip kısa bir gerekçe sunma ve başkasının görüşüne nazikçe katılma.",
+      "keyPhrases": [
+        {
+          "en": "In my view, this plan is practical.",
+          "tr": "Bence bu plan uygulanabilir.",
+          "phonetic": "/ɪn maɪ vjuː, ðɪs plæn ɪz ˈpræktɪkəl/",
+          "register": "formal",
+          "tipTr": "Görüş bildiren resmî ifade."
+        },
+        {
+          "en": "I agree because the cost is low.",
+          "tr": "Maliyet düşük olduğu için katılıyorum.",
+          "phonetic": "/aɪ əˈɡriː bɪˈkɒz ðə kɒst ɪz ləʊ/",
+          "register": "formal",
+          "tipTr": "Gerekçeli katılım."
+        },
+        {
+          "en": "I see your point, but I am not sure.",
+          "tr": "Haklısın ama emin değilim.",
+          "phonetic": "/aɪ siː jɔː pɔɪnt, bʌt aɪ æm nɒt ʃʊə/",
+          "register": "daily",
+          "tipTr": "Nazikçe itiraz hazırlığı."
+        },
+        {
+          "en": "Could you explain that a bit more?",
+          "tr": "Bunu biraz daha açıklar mısın?",
+          "phonetic": "/kʊd juː ɪkˈspleɪn ðæt ə bɪt mɔː/",
+          "register": "daily",
+          "tipTr": "Açıklama isteyen soru."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "In my view, the new schedule works better.",
+          "tr": "Bence yeni program daha iyi işliyor.",
+          "noteTr": "Görüşünüzü ilk cümlede net verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I am not sure. It may be hard for the team.",
+          "tr": "Emin değilim. Ekip için zor olabilir.",
+          "noteTr": "Karşı görüşü nazikçe sunun."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I see your point, but the old schedule was slower.",
+          "tr": "Haklısın ama eski program daha yavaştı.",
+          "noteTr": "Kabul + gerekçe yapısı ikna edicidir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Could you explain the time you save each week?",
+          "tr": "Haftada kazandığın zamanı biraz açıklar mısın?",
+          "noteTr": "Somut bir soru tartışmayı ilerletir."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "In my view ... — Bence ...",
+        "ipa": "/ɪn maɪ vjuː/",
+        "tipTr": "view kelimesindeki /v/ sesini dişlerle değil dudakla üretin.",
+        "words": [
+          "view",
+          "agree",
+          "point",
+          "explain"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you introduce your opinion formally?",
+          "sampleAnswerEn": "In my view, this option is safer.",
+          "sampleAnswerTr": "In my view, this option is safer."
+        },
+        {
+          "promptTr": "How do you disagree politely?",
+          "sampleAnswerEn": "I see your point, but I am not sure.",
+          "sampleAnswerTr": "I see your point, but I am not sure."
+        }
+      ],
+      "learningObjectiveTr": "Görüşünü gerekçeyle sunabilir ve nazikçe karşı görüş bildirebilir.",
+      "learningObjectiveEn": "State and support an opinion in a short discussion.",
+      "communicativeFunctionTr": "Bir öneriyi tartışırken görüş ve gerekçe sunmak.",
+      "communicativeFunctionEn": "Contribute a reasoned opinion to a group discussion."
+    },
+    {
+      "id": "spk2-story-b1",
+      "category": "fluencyPronunciation",
+      "level": "B1",
+      "title": "Telling a Story About a Past Experience",
+      "titleTr": "Geçmiş Bir Deneyimi Anlatma",
+      "contextTr": "Olayları sırayla anlatmak, bağlaçlarla akıcılığı korumak ve duyguyu ifade etmek.",
+      "keyPhrases": [
+        {
+          "en": "It all started last summer.",
+          "tr": "Her şey geçen yaz başladı.",
+          "phonetic": "/ɪt ɔːl ˈstɑːtɪd lɑːst ˈsʌmə/",
+          "register": "daily",
+          "tipTr": "Hikâyeye giriş cümlesi."
+        },
+        {
+          "en": "At first, everything was fine.",
+          "tr": "Önce her şey iyiydi.",
+          "phonetic": "/ət fɜːst, ˈevriθɪŋ wəz faɪn/",
+          "register": "daily",
+          "tipTr": "Sıralama bildirimi."
+        },
+        {
+          "en": "Then something unexpected happened.",
+          "tr": "Sonra beklenmedik bir şey oldu.",
+          "phonetic": "/ðen ˈsʌmθɪŋ ˌʌnɪkˈspektɪd ˈhæpənd/",
+          "register": "daily",
+          "tipTr": "Dönüm noktası."
+        },
+        {
+          "en": "In the end, we laughed about it.",
+          "tr": "Sonunda buna güldük.",
+          "phonetic": "/ɪn ði end, wiː lɑːft əˈbaʊt ɪt/",
+          "register": "daily",
+          "tipTr": "Hikâyeyi kapatma."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "It all started on a rainy morning.",
+          "tr": "Her şey yağmurlu bir sabah başladı.",
+          "noteTr": "Zaman bilgisiyle başlayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "What happened next?",
+          "tr": "Sonra ne oldu?",
+          "noteTr": "Kısa soru anlatımı sürdürür."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "At first we waited, then the bus arrived late.",
+          "tr": "Önce bekledik, sonra otobüs geç geldi.",
+          "noteTr": "At first / then akıcılığı artırır."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "In the end, did you still enjoy the trip?",
+          "tr": "Sonunda yine de geziden keyif aldın mı?",
+          "noteTr": "In the end hikâyeyi sonlandırır."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "At first ... then ... — Önce ... sonra ...",
+        "ipa": "/ət fɜːst ðen/",
+        "tipTr": "Bağlaçları kısa duraklamayla ayırın; “then” vurgulanır.",
+        "words": [
+          "first",
+          "then",
+          "happened",
+          "morning"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "How do you begin a personal story?",
+          "sampleAnswerEn": "It all started last winter.",
+          "sampleAnswerTr": "It all started last winter."
+        },
+        {
+          "promptTr": "How do you end a story positively?",
+          "sampleAnswerEn": "In the end, we laughed about it.",
+          "sampleAnswerTr": "In the end, we laughed about it."
+        }
+      ],
+      "learningObjectiveTr": "Bir olayı başlangıç, gelişme ve sonuç olarak anlatabilir.",
+      "learningObjectiveEn": "Narrate a past experience with clear sequencing.",
+      "communicativeFunctionTr": "Kişisel bir deneyimi akıcı biçimde paylaşmak.",
+      "communicativeFunctionEn": "Tell a coherent story using sequence markers."
     }
   ]
 }

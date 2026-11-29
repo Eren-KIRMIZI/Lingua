@@ -2,6 +2,11 @@
 
 Bu belge **tekrarlanabilir ölçüm** ve **eşik** tanımlar. Kaynak veriye, CEFR etiketlerine ve çiftlik ekonomi kurallarına dokunmaz. Gerçek cihaz sonuçları kullanıcı tarafından girilene kadar “bekliyor” olarak kalır; tahmini sonuç yazılmaz.
 
+> Not: aşağıdaki 28.573 kelime / 55,67 MiB değerleri ölçüm tarihindeki veri
+> kümesine aittir. Dengeli turdan sonra ham kelime sayısı **28.823**'tür;
+> benchmark yeniden çalıştırılmadığı için eski ölçüm sonuçları olduğu gibi
+> korunmuştur.
+
 ## 1. Vocab yükleme / arama (Sprint 3.1)
 
 ```bash
