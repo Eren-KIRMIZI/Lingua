@@ -21,6 +21,7 @@
 @import './styles/practice.css';
 @import './styles/reading.css';
 @import './styles/writing-listening.css';
+@import './styles/roadmap.css';
 @import './styles/placement.css';
 
 .storage-warning {

@@ -100,3 +100,24 @@ test('P0 review exporter writes the complete queue without touching source data'
     rmSync(tempDir, { recursive: true, force: true });
   }
 });
+
+test('readable P0 report is generated from the same queue without touching source data', () => {
+  const before = fingerprints();
+  const reportPath = join(root, 'data', 'p0-review-report.md');
+  const generator = join(root, 'scripts', 'generate_level_review_report.mjs');
+
+  const result = spawnSync(process.execPath, [generator], { cwd: root, encoding: 'utf8' });
+  assert.equal(result.status, 0, result.stderr || result.stdout);
+  assert.match(result.stderr, new RegExp(`${EXPECTED_P0_ROWS} P0`));
+
+  const report = readFileSync(reportPath, 'utf8');
+  assert.match(report, /^# Lingua P0 Seviye İnceleme Raporu/m);
+  assert.match(report, /Salt okunur/);
+  assert.match(report, new RegExp(`Toplam P0 satır: \\*\\*${EXPECTED_P0_ROWS}\\*\\*`));
+  assert.match(report, /B1 → A2 \| 210/);
+
+  const tableRows = report.split('\n').filter((line) => /^\| \d+ \| .+ \| .+ \| .+ \| \d+ \|/.test(line));
+  assert.equal(tableRows.length, EXPECTED_P0_ROWS, 'markdown tables must include every P0 row');
+
+  assert.deepEqual(fingerprints(), before, 'report generator must be read-only');
+});

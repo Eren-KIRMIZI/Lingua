@@ -2,7 +2,7 @@
 
 ## Amaç ve sınırlar
 
-`data/curriculum-alignment-report.md` 583 P0 satırı raporluyor; ancak `data/curriculum-alignment.json` içindeki detay dizileri 500 öğeyle sınırlıdır. Bu nedenle tam kuyruk `scripts/export_content_review_queue.mjs` ile yeniden üretilir. Bu betik **salt okunur**; kaynak veri dosyalarını, CEFR etiketlerini, grammar veri setini veya raporları değiştirmez.
+`data/curriculum-alignment-report.md` 583 P0 satırı raporluyor; ancak `data/curriculum-alignment.json` içindeki detay dizileri 500 öğeyle sınırlıdır. Bu nedenle tam kuyruk, `scripts/lib/content_review_queue.mjs` içindeki ortak `collectP0Rows()` fonksiyonundan yeniden üretilir. CSV görünümü `scripts/export_content_review_queue.mjs`, okunabilir markdown görünümü `scripts/generate_level_review_report.mjs` tarafından yazılır. İki betik de **salt okunur**; kaynak veri dosyalarını, CEFR etiketlerini, grammar veri setini veya raporları değiştirmez. Markdown raporu `data/p0-review-report.md` adresindedir ve `check_all` adımı olarak doğrulanır.
 
 Bu plan yalnızca A1/A2 ile ilişkili seviye uyuşmazlıklarını kapsar. Tüm içerik `lingua-original-v24` kuralı altında `internal` olduğundan provenance kaynaklı bir inceleme kalemi yoktur; grammar/speaking hedef-iletişim alanı eksikleri ayrı iş kalemleridir. Mevcut etiketler otomatik değiştirilmez; her değişiklik ayrı, insan onaylı bir içerik PR’ı ile yapılır.
 
@@ -51,10 +51,10 @@ Geçersiz veya boş bir `decision` kabul edilmez. `change` ve `ambiguous` satır
 
 ## Kabul kriterleri
 
-- Exporter regression testi başlık, 583 satır, benzersiz imzalar ve kaynak dosya hash’lerinin değişmediğini doğrular.
+- Exporter ve markdown rapor regression testleri başlık, 583 satır, benzersiz imzalar ve kaynak dosya hash’lerinin değişmediğini doğrular; iki görünüm aynı kuyruktan üretildiği için satır sayıları eşleşir.
 - 583 satırın tamamında `decision` üç geçerli değerden biri, `reviewer` dolu ve `notes` delil içeriyor.
 - Her `change` satırında hedef seviye ve en az bir doğrulanabilir kaynak/örnek var; her `ambiguous` satırında takip kimliği var.
-- Grammar veri setine ve mevcut otomatik etiketleme akışına dokunulmaz; `npm run check` 61/61 test dahil temiz geçer.
+- Grammar veri setine ve mevcut otomatik etiketleme akışına dokunulmaz; `npm run check` 77/77 test dahil temiz geçer.
 - İnceleme tamamlandığında sonuç sayıları (`keep` / `change` / `ambiguous`) ve tarih bu belgeye veya bağlı issue’ya kaydedilir; uygulanan değişiklikler ayrı PR’larda izlenebilir.
 
 ## Kapsam dışı

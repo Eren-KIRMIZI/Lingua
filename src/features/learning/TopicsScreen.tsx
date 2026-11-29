@@ -91,7 +91,7 @@ export default function TopicsScreen() {
               <div className="topics-head"><LevelBadge level={l} solid /><span>{entries.length} {t('topics.count')}</span></div>
               <div className="topics-grid">
                 {entries.map((entry) => (
-                  <button key={`${entry.route}:${entry.label}`} className="topic-card" onClick={() => push({ name: entry.route })}>
+                  <button key={`${entry.route}:${entry.label}`} className="topic-card" onClick={() => push({ name: 'topicPack', level: l, topic: entry.label })}>
                     <span className="topic-label">{entry.label}</span>
                     <span className="topic-meta">{t(`topics.${entry.route}`)} · {entry.count}</span>
                   </button>

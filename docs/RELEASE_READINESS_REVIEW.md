@@ -1,8 +1,8 @@
 # Sürüm hazırlık incelemesi — triage
 
-Kaynak: kullanıcı tarafından yapıştırılan sürüm incelemesi bulguları. Temel triage depo üzerinde (`4f4d144`) yapıldı; aşağıdaki ✅ satırları **bu partideki yeni düzeltmeleri** de kapsar. Son doğrulama (P7): `node scripts/check_all.mjs` temiz (75 regresyon testi, `unverified: 0`, secret taramasında 0 bulgu). Güncel kapsam: 29.323 ham kelime / 22.345 kelime yolu, 109 grammar, 81 speaking, 27 okuma metni, 65 hata kaydı, 12 writing görevi, 12 listening öğesi; B7 satırındaki 28.573 sayısı ilk özgün içerik turuna aittir.
+Kaynak: kullanıcı tarafından yapıştırılan sürüm incelemesi bulguları. Temel triage depo üzerinde (`4f4d144`) yapıldı; aşağıdaki ✅ satırları **bu partideki yeni düzeltmeleri** de kapsar. Son doğrulama (P8): `node scripts/check_all.mjs` temiz (77 regresyon testi, `unverified: 0`, secret taramasında 0 bulgu). Güncel kapsam: 29.429 ham kelime / 22.345 kelime yolu, 109 grammar, 81 speaking, 27 okuma metni, 65 hata kaydı, 24 writing görevi, 24 listening öğesi; B7 satırındaki 28.573 sayısı ilk özgün içerik turuna aittir.
 
-> P7 notu: Writing Studio ve Listening Lab mevcut **Öğren** sekmesinde; alt navigasyon değişmez (Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar). Topic Map, mevcut grammar/speaking/reading/writing/listening konularının seviye bazlı toplu görünümüdür; yeni veri seti değildir. 214 kayıtta 856/856 hedef alanı dolu; C2 etiketleri ve mevcut ders metinleri değişmedi, APK yeniden derlenmedi.
+> P8 notu: Writing Studio ve Listening Lab mevcut **Öğren** sekmesinde; alt navigasyon değişmez (Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar). Topic Map, mevcut grammar/speaking/reading/writing/listening konularının seviye bazlı toplu görünümüdür; yeni veri seti değildir. Seviye Yol Haritası ve Konu Paketi ekranları da Öğren sekmesindedir. 238 kayıtta 952/952 hedef alanı dolu; 583 P0 satırı manuel incelemede tutuluyor ve okunabilir raporu `data/p0-review-report.md`. Mevcut CEFR etiketleri ve ders/görev metinleri değişmedi; APK yeniden derlenmedi.
 
 Durum etiketleri:
 
@@ -54,4 +54,4 @@ Durum etiketleri:
 
 Bu belge bir **rapordur**; yukarıdaki 🟦 maddeler için depoda yapılmış bir düzeltme iddia edilmez. ✅ maddeler bu partideki kod değişikliklerini de içerir; canlı DB, Android cihaz/Play ve 🟦 hukuki/ürün onayları ayrıca bekler.
 
-P7 sonrası da açık kalanlar aynıdır: canlı Supabase projesi ve RLS/RPC doğrulaması, KVKK metnindeki yer tutucu iletişim bilgileri, yaş/veli onayı ve sosyal onay akışı, Play hedef kitle beyanı, Buddy Streak davranışı ve meydan okuma ödülünün kalıcılığı, isteğe bağlı P4 C2→C1 etiket güncellemesi, terfi eden kelimeler için öğretmen incelemesi, AI sağlayıcısının ticari koşulları ve yerel Android SDK/keystore.
+P8 sonrası da açık kalanlar aynıdır: 583 P0 satırının manuel incelemesi, canlı Supabase projesi ve RLS/RPC doğrulaması, KVKK metnindeki yer tutucu iletişim bilgileri, yaş/veli onayı ve sosyal onay akışı, Play hedef kitle beyanı, Buddy Streak davranışı ve meydan okuma ödülünün kalıcılığı, isteğe bağlı P4 C2→C1 etiket güncellemesi, terfi eden kelimeler için öğretmen incelemesi, AI sağlayıcısının ticari koşulları ve yerel Android SDK/keystore.

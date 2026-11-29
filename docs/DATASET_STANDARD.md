@@ -230,7 +230,7 @@ Her `MistakeEntry`:
   "version": 1,
   "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
   "categories": [ /* personal | everyday | workplace | academic | creative | digital */ ],
-  "totalTasks": 12,
+  "totalTasks": 24,
   "note": "Writing Studio görevleri; hedef kelimeler vocab, dilbilgisi referansları grammar veri setinden çözülür."
 }
 ```
@@ -244,7 +244,7 @@ Her `MistakeEntry`:
 }
 ```
 
-Seviye başına **2 görev**, toplam **12 görev**. Seviye dosyasındaki dizi anahtarı `tasks`'tır.
+Seviye başına **4 görev**, toplam **24 görev**. Seviye dosyasındaki dizi anahtarı `tasks`'tır; ilk 2 görev P7'den, son 2 görev P8'den gelir ve mevcut metinler değişmemiştir.
 
 ### `WritingTask` Standart Alanları
 
@@ -278,7 +278,7 @@ Seviye başına **2 görev**, toplam **12 görev**. Seviye dosyasındaki dizi an
   "version": 1,
   "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
   "categories": [ /* daily | travel | workplace | academic | media | service */ ],
-  "totalTasks": 12,
+  "totalTasks": 24,
   "note": "Listening Lab metinleri; ses cihaz TTS ile üretilir, sorular metindeki bilgiye dayanır."
 }
 ```
@@ -292,7 +292,7 @@ Seviye başına **2 görev**, toplam **12 görev**. Seviye dosyasındaki dizi an
 }
 ```
 
-Seviye başına **2 öğe**, toplam **12 öğe**. Seviye dosyasındaki dizi anahtarı `items`'tır; `index.json` alanı `totalTasks` olarak kalır.
+Seviye başına **4 öğe**, toplam **24 öğe**. Seviye dosyasındaki dizi anahtarı `items`'tır; `index.json` alanı `totalTasks` olarak kalır. İlk 2 öğe P7'den, son 2 öğe P8'den gelir; mevcut metinler değişmemiştir.
 
 ### `ListeningItem` Standart Alanları
 

@@ -78,6 +78,84 @@
       "learningObjectiveEn": "Learners can write a daily routine with simple time and place expressions.",
       "communicativeFunctionTr": "Günlük alışkanlıkları anlatmak.",
       "communicativeFunctionEn": "Describing everyday habits in order."
+    },
+    {
+      "id": "write-a1-03",
+      "level": "A1",
+      "category": "personal",
+      "title": "My family at home",
+      "titleTr": "Evde ailem",
+      "topic": "family",
+      "promptTr": "Ailenle evde geçirdiğin bir akşamı yaz. Kimler olduğunu, ne yaptığını ve nasıl hissettiğini anlat. Kısa cümleler kullan.",
+      "structureTr": [
+        "Evde kaç kişi olduğunu yaz.",
+        "Aile bireylerinin birer işini anlat.",
+        "Birlikte yaptığınız şeyi ekle.",
+        "O akşam nasıl hissettiğini söyle."
+      ],
+      "targetWords": 40,
+      "modelAnswerEn": "There are four people in my family. My sister reads a book on the sofa. My father makes tea in the kitchen. I help my mother with dinner, and our dog sleeps near the garden door. After dinner we sit together and talk about the day. I am happy because the room is warm and everyone is here.",
+      "modelAnswerTr": "Ailemde dört kişi var. Kız kardeşim kanapede kitap okuyor. Babam mutfakta çay yapıyor. Anneme akşam yemeğinde yardım ediyorum, köpeğimiz de bahçe kapısının yanında uyuyor. Yemekten sonra birlikte oturup günü konuşuyoruz. Oda sıcak ve herkes burada olduğu için mutluyum.",
+      "checklistTr": [
+        "Kaç kişi olduğunu yazdım mı?",
+        "En az iki kişinin yaptığı iş var mı?",
+        "Birlikte yaptığımız şeyi ekledim mi?",
+        "Son cümlede bir duygu var mı?"
+      ],
+      "focusWords": [
+        "family",
+        "home",
+        "sister",
+        "dog",
+        "garden"
+      ],
+      "focusGrammar": [
+        "gram-tobe-a1",
+        "gram-havegot-a1"
+      ],
+      "learningObjectiveTr": "Öğrenci, aile içindeki günlük bir sahneyi kısa cümlelerle yazabilir.",
+      "learningObjectiveEn": "Learners can describe a simple family scene in short sentences.",
+      "communicativeFunctionTr": "Ev ortamını ve aile bireylerinin yaptıklarını anlatmak.",
+      "communicativeFunctionEn": "Describing a home setting and what family members do."
+    },
+    {
+      "id": "write-a1-04",
+      "level": "A1",
+      "category": "everyday",
+      "title": "A rainy afternoon",
+      "titleTr": "Yağmurlu bir öğleden sonra",
+      "topic": "weather",
+      "promptTr": "Yağmurlu bir öğleden sonrayı yaz. Havanın nasıl olduğunu, nerede olduğunu ve ne yaptığını belirt.",
+      "structureTr": [
+        "Hava durumunu ilk cümlede yaz.",
+        "Nerede olduğunu belirt.",
+        "Yaptığın iki şeyi sırala.",
+        "Sonunda kısa bir duygu cümlesi yaz."
+      ],
+      "targetWords": 40,
+      "modelAnswerEn": "It rains on Saturday afternoon. I am at home with my friend. We drink water and read a book at the table. The weather is cold, but the room is nice. I like quiet days like this.",
+      "modelAnswerTr": "Cumartesi öğleden sonra yağmur yağıyor. Evde arkadaşımla birlikteyim. Masada su içiyor ve kitap okuyoruz. Hava soğuk, ama oda güzel. Bu gibi sessiz günleri seviyorum.",
+      "checklistTr": [
+        "Hava durumu açık mı?",
+        "Yer belirtilmiş mi?",
+        "İki eylem yazdım mı?",
+        "Son cümle anlaşılır mı?"
+      ],
+      "focusWords": [
+        "weather",
+        "rain",
+        "book",
+        "home",
+        "friend"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a1-present",
+        "gram-prep-a1-time-place"
+      ],
+      "learningObjectiveTr": "Öğrenci, hava durumunu ve basit bir etkinliği zaman ve yer ifadeleriyle yazabilir.",
+      "learningObjectiveEn": "Learners can write about weather and a simple activity with time and place phrases.",
+      "communicativeFunctionTr": "Günlük bir durumu sırayla anlatmak.",
+      "communicativeFunctionEn": "Narrating a simple everyday situation in order."
     }
   ]
 }

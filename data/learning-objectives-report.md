@@ -1,14 +1,14 @@
 # Lingua — Öğrenme hedefi / iletişim işlevi açığı
 
-> Oluşturulma: 2026-11-29T21:30:30.732Z
+> Oluşturulma: 2026-11-29T21:57:20.160Z
 > Kaynak veriye **yazılmaz**. Grammar/Speaking/Writing/Listening kayıtları korunur; bu rapor yazarlık kuyruğudur.
 > Üretim: `node scripts/audit_learning_objectives.mjs` → `data/learning-objectives-report.md` + `data/learning-objectives-report.json`
 
 ## 1. Özet
 
-- İncelenen ders: **214** (Grammar 109, Speaking 81, Writing 12, Listening 12).
-- Hedef/işlev alanı kontrolü: **856**; eksik alan: **0**.
-- En az bir alanı eksik olan ders: **0**; tüm alanları dolu ders: **214**.
+- İncelenen ders: **238** (Grammar 109, Speaking 81, Writing 24, Listening 24).
+- Hedef/işlev alanı kontrolü: **952**; eksik alan: **0**.
+- En az bir alanı eksik olan ders: **0**; tüm alanları dolu ders: **238**.
 - Kabul kriteri "ders sayısı değil, hedef + işlev bazında eksikler raporlanır": aşağıdaki gruplar seviye ve kategori bazında kırılır.
 
 ## 2.1 Grammar
@@ -132,62 +132,67 @@ Toplam 81 ders; 81 dersin dört alanı da dolu.
 
 ## 2.3 Writing
 
-Toplam 12 ders; 12 dersin dört alanı da dolu.
+Toplam 24 ders; 24 dersin dört alanı da dolu.
 
 | Alan | Dolu | Eksik |
 |---|---:|---:|
-| Öğrenme hedefi (TR) (`learningObjectiveTr`) | 12 | 0 |
-| Öğrenme hedefi (EN) (`learningObjectiveEn`) | 12 | 0 |
-| İletişim işlevi (TR) (`communicativeFunctionTr`) | 12 | 0 |
-| İletişim işlevi (EN) (`communicativeFunctionEn`) | 12 | 0 |
+| Öğrenme hedefi (TR) (`learningObjectiveTr`) | 24 | 0 |
+| Öğrenme hedefi (EN) (`learningObjectiveEn`) | 24 | 0 |
+| İletişim işlevi (TR) (`communicativeFunctionTr`) | 24 | 0 |
+| İletişim işlevi (EN) (`communicativeFunctionEn`) | 24 | 0 |
 
 ### Seviye + kategori bazında açık
 
 | Seviye | Kategori | Ders | Hedef TR eksik | Hedef EN eksik | İşlev TR eksik | İşlev EN eksik |
 |---|---|---:|---:|---:|---:|---:|
-| A1 | everyday | 1 | 0 | 0 | 0 | 0 |
-| A1 | personal | 1 | 0 | 0 | 0 | 0 |
+| A1 | everyday | 2 | 0 | 0 | 0 | 0 |
+| A1 | personal | 2 | 0 | 0 | 0 | 0 |
 | A2 | digital | 1 | 0 | 0 | 0 | 0 |
-| A2 | everyday | 1 | 0 | 0 | 0 | 0 |
-| B1 | academic | 1 | 0 | 0 | 0 | 0 |
+| A2 | everyday | 3 | 0 | 0 | 0 | 0 |
+| B1 | academic | 2 | 0 | 0 | 0 | 0 |
+| B1 | everyday | 1 | 0 | 0 | 0 | 0 |
 | B1 | workplace | 1 | 0 | 0 | 0 | 0 |
 | B2 | academic | 1 | 0 | 0 | 0 | 0 |
-| B2 | workplace | 1 | 0 | 0 | 0 | 0 |
-| C1 | academic | 1 | 0 | 0 | 0 | 0 |
-| C1 | workplace | 1 | 0 | 0 | 0 | 0 |
-| C2 | academic | 1 | 0 | 0 | 0 | 0 |
+| B2 | creative | 1 | 0 | 0 | 0 | 0 |
+| B2 | workplace | 2 | 0 | 0 | 0 | 0 |
+| C1 | academic | 2 | 0 | 0 | 0 | 0 |
+| C1 | workplace | 2 | 0 | 0 | 0 | 0 |
+| C2 | academic | 2 | 0 | 0 | 0 | 0 |
 | C2 | creative | 1 | 0 | 0 | 0 | 0 |
+| C2 | workplace | 1 | 0 | 0 | 0 | 0 |
 
 ### Eksik alanlı dersler (ilk 40)
 
 
 ## 2.4 Listening
 
-Toplam 12 ders; 12 dersin dört alanı da dolu.
+Toplam 24 ders; 24 dersin dört alanı da dolu.
 
 | Alan | Dolu | Eksik |
 |---|---:|---:|
-| Öğrenme hedefi (TR) (`learningObjectiveTr`) | 12 | 0 |
-| Öğrenme hedefi (EN) (`learningObjectiveEn`) | 12 | 0 |
-| İletişim işlevi (TR) (`communicativeFunctionTr`) | 12 | 0 |
-| İletişim işlevi (EN) (`communicativeFunctionEn`) | 12 | 0 |
+| Öğrenme hedefi (TR) (`learningObjectiveTr`) | 24 | 0 |
+| Öğrenme hedefi (EN) (`learningObjectiveEn`) | 24 | 0 |
+| İletişim işlevi (TR) (`communicativeFunctionTr`) | 24 | 0 |
+| İletişim işlevi (EN) (`communicativeFunctionEn`) | 24 | 0 |
 
 ### Seviye + kategori bazında açık
 
 | Seviye | Kategori | Ders | Hedef TR eksik | Hedef EN eksik | İşlev TR eksik | İşlev EN eksik |
 |---|---|---:|---:|---:|---:|---:|
-| A1 | daily | 1 | 0 | 0 | 0 | 0 |
-| A1 | service | 1 | 0 | 0 | 0 | 0 |
-| A2 | service | 1 | 0 | 0 | 0 | 0 |
+| A1 | daily | 2 | 0 | 0 | 0 | 0 |
+| A1 | service | 2 | 0 | 0 | 0 | 0 |
+| A2 | daily | 1 | 0 | 0 | 0 | 0 |
+| A2 | service | 2 | 0 | 0 | 0 | 0 |
 | A2 | travel | 1 | 0 | 0 | 0 | 0 |
 | B1 | academic | 1 | 0 | 0 | 0 | 0 |
-| B1 | workplace | 1 | 0 | 0 | 0 | 0 |
-| B2 | academic | 1 | 0 | 0 | 0 | 0 |
-| B2 | workplace | 1 | 0 | 0 | 0 | 0 |
-| C1 | academic | 1 | 0 | 0 | 0 | 0 |
-| C1 | media | 1 | 0 | 0 | 0 | 0 |
-| C2 | academic | 1 | 0 | 0 | 0 | 0 |
-| C2 | media | 1 | 0 | 0 | 0 | 0 |
+| B1 | travel | 1 | 0 | 0 | 0 | 0 |
+| B1 | workplace | 2 | 0 | 0 | 0 | 0 |
+| B2 | academic | 2 | 0 | 0 | 0 | 0 |
+| B2 | workplace | 2 | 0 | 0 | 0 | 0 |
+| C1 | academic | 2 | 0 | 0 | 0 | 0 |
+| C1 | media | 2 | 0 | 0 | 0 | 0 |
+| C2 | academic | 2 | 0 | 0 | 0 | 0 |
+| C2 | media | 2 | 0 | 0 | 0 | 0 |
 
 ### Eksik alanlı dersler (ilk 40)
 

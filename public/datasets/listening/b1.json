@@ -90,6 +90,96 @@
       "learningObjectiveEn": "Learners can extract borrowing conditions and room rules from a library orientation.",
       "communicativeFunctionTr": "Kuralları dinlemek ve kendi davranışını buna göre planlamak.",
       "communicativeFunctionEn": "Listening to rules and planning one’s own use of a shared space."
+    },
+    {
+      "id": "listen-b1-03",
+      "level": "B1",
+      "category": "travel",
+      "title": "Planning a study trip",
+      "titleTr": "Bir çalışma gezisi planlamak",
+      "topic": "study trip",
+      "transcript": "Thanks for coming. We need to plan the study trip to the coast. The train leaves at eight in the morning, so everyone must be at the station by seven thirty. I have booked the tickets already, and the seats are together. The journey takes about two hours. Please bring your student card and a packed lunch. We will meet at the museum entrance at ten. If you are late, send a message to the group chat and we will wait near the ticket office. The decision about the return time will depend on the weather, so check the forecast tonight. I will send the final plan by email tomorrow morning.",
+      "transcriptTr": "Katıldığınız için teşekkürler. Kıyıya yapacağımız çalışma gezisini planlamalıyız. Tren sabah sekizde kalkıyor, bu yüzden herkes saat yedi buçuğa kadar istasyonda olmalı. Biletleri zaten ayırttım ve koltuklar yan yana. Yolculuk yaklaşık iki saat sürüyor. Lütfen öğrenci kartınızı ve yanınıza alacağınız öğle yemeğini getirin. Saat onda müze girişinde buluşacağız. Geç kalırsanız grup sohbetine mesaj gönderin, bilet ofisinin yakınında bekleyeceğiz. Dönüş saatiyle ilgili karar hava durumuna bağlı, bu yüzden akşam tahmini kontrol edin. Nihai planı yarın sabah e-postayla göndereceğim.",
+      "focusWords": [
+        "student",
+        "ticket",
+        "station",
+        "journey",
+        "decision"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Herkes istasyonda saat kaça kadar olmalı?",
+          "optionsTr": [
+            "Yedi buçuğa kadar.",
+            "Sekize kadar.",
+            "Dokuza kadar."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"everyone must be at the station by seven thirty\" ifadesi saati verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Geç kalan kişi ne yapmalı?",
+          "optionsTr": [
+            "Grup sohbetine mesaj göndermeli.",
+            "Yeni bilet almalı.",
+            "Müzeye tek başına gitmeli."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"send a message to the group chat and we will wait\" talimatı açıktır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir gezi planında saat, hazırlık ve iletişim talimatlarını ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish times, preparations and communication instructions in a trip plan.",
+      "communicativeFunctionTr": "Bir grup gezisini koordine etmek ve talimat vermek.",
+      "communicativeFunctionEn": "Coordinating a group trip and giving clear instructions."
+    },
+    {
+      "id": "listen-b1-04",
+      "level": "B1",
+      "category": "workplace",
+      "title": "A message thread about the report",
+      "titleTr": "Rapor hakkında bir mesaj dizisi",
+      "topic": "report",
+      "transcript": "Hi everyone, a quick update on the weekly report. I sent the first version by email last night, but I forgot to include the customer figures. Please do not use that file. I have added the figures and uploaded a new version this morning. The main change is in the second section, where the result of the survey is now complete. Could two of you check the numbers before lunch and send me a short message if anything looks wrong? After that, I will share the final report with the team. If you have a question about the format, write it in the email thread so that everyone can see the answer. Thanks for your help.",
+      "transcriptTr": "Merhaba herkese, haftalık raporla ilgili kısa bir güncelleme. İlk sürümü dün akşam e-postayla gönderdim, ama müşteri rakamlarını eklemeyi unuttum. Lütfen o dosyayı kullanmayın. Rakamları ekledim ve bu sabah yeni bir sürüm yükledim. Ana değişiklik ikinci bölümde; anketin sonucu artık eksiksiz. İkiniz öğle yemeğinden önce rakamları kontrol edip bir sorun görürseniz bana kısa bir mesaj gönderebilir misiniz? Sonrasında nihai raporu ekiple paylaşacağım. Biçimle ilgili sorunuz varsa herkesin yanıtı görebilmesi için e-postaya yazın. Yardımınız için teşekkürler.",
+      "focusWords": [
+        "message",
+        "email",
+        "report",
+        "customer",
+        "result"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Neden ilk dosya kullanılmamalı?",
+          "optionsTr": [
+            "Müşteri rakamları eksik olduğu için.",
+            "Çok uzun olduğu için.",
+            "Yanlış kişiye gönderildiği için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"I forgot to include the customer figures\" ve \"do not use that file\" ifadeleri nedeni verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Biçimle ilgili sorular nereye yazılmalı?",
+          "optionsTr": [
+            "E-posta dizisine.",
+            "Özel bir mesaja.",
+            "Raporun içine."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"write it in the email thread so that everyone can see\" talimatı açıktır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir iş mesajında düzeltme nedenini ve takip talimatlarını ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish the reason for a correction and follow-up instructions in a work message.",
+      "communicativeFunctionTr": "Bir hatayı düzeltmek ve ekibe net talimat vermek.",
+      "communicativeFunctionEn": "Correcting an error and giving the team clear instructions."
     }
   ]
 }

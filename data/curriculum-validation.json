@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:30:31.526Z",
+  "generatedAt": "2026-11-29T21:57:20.779Z",
   "paths": {
     "A1": 1247,
     "A2": 1788,
@@ -9,10 +9,10 @@
     "C2": 7500
   },
   "promotedToC1": 3300,
-  "archive": 6978,
+  "archive": 7084,
   "c2c1Ratio": 1.402,
-  "lessons": 214,
-  "objectiveFieldsChecked": 856,
+  "lessons": 238,
+  "objectiveFieldsChecked": 952,
   "errors": [],
   "warnings": []
 }

@@ -8,10 +8,12 @@
 > **30 → 45** çıkarıldı. (5) Üç dengeli turda A1–C1 için 750 özgün phrase
 > (`en-r6-*`, `en-r7-*`, `en-r8-*`), her seviyeye tur başına 2 grammar + 2
 > speaking dersi eklendi: grammar **109**, speaking **81**, kelime yolu
-> **22.345**, ham kelime **29.323**; C1 yolu **5.350**, C2/C1 = **1,402**.
-> P7'de ayrıca Writing Studio (12 görev) ve Listening Lab (12 öğe) eklendi;
-> 214 kayıtta **856/856** hedef alanı dolu. CEFR etiketleri sabit, C2'ye yeni
-> kelime eklenmedi. Dayanak ve kaynaklar:
+> **22.345**; C1 yolu **5.350**, C2/C1 = **1,402**.
+> P7'de Writing Studio (12 görev) ve Listening Lab (12 öğe) eklendi; P8'de
+> ikisi de seviye başına 4'e çıkarıldı (24 + 24) ve 106 özgün C2 QA kaydı
+> dahili omurga boşluklarını kapattı. Ham veri **29.429**, hedef alanlar
+> **238 kayıtta 952/952** dolu. Müfredat yolu ve mevcut CEFR etiketleri
+> değişmedi; P8'in C2 kayıtları hiçbir müfredat yolunda değildir. Dayanak ve kaynaklar:
 > [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md).
 
 ## 1. Neden gerekiyor?
@@ -53,7 +55,8 @@ bağlantılı değil (0 referans); tümü koleksiyonlarda geçiyor (76.074 refer
 ## 3. Kelime hedef tablosu (öneri)
 
 "Hedef", öğrencinin müfredat yolunda gördüğü kelime sayısıdır. Üç dengeli tur
-sonrası ham veri **29.323**'tür (üç turda 750 yeni phrase); hedefler aşağıdadır.
+ve P8 C2 QA kapanışı sonrası ham veri **29.429**'dur (750 phrase + 106 C2 kaydı);
+hedefler aşağıdadır.
 
 | Seviye | Ham veri | Hedef | Kabul aralığı | Delta | Not |
 |---|---:|---:|---:|---:|---|
@@ -62,8 +65,8 @@ sonrası ham veri **29.323**'tür (üç turda 750 yeni phrase); hedefler aşağ�
 | B1 | 3.021 | 3.021 | 2.700–3.300 | +150 | 2-kelimeli özgün phrase |
 | B2 | 3.439 | 3.439 | 3.100–3.600 | +150 | 2-kelimeli özgün phrase |
 | **C1** | **2.050** | **5.350** | 4.800–5.600 | **+150 +3.300** | Phrase + C2 `r4` havuzu |
-| **C2** | **17.778** | **7.500** | 7.000–8.000 | **0** | Yeni C2 etiketli kelime yok |
-| **Toplam** | 29.323 | **22.345** | — | +750 / −6.978 | Arşiv = 6.978 kelime |
+| **C2** | **17.884** | **7.500** | 7.000–8.000 | **+106** | P8 C2 QA kayıtları arşivde; yolda değişiklik yok |
+| **Toplam** | 29.429 | **22.345** | — | +750 / −7.084 | Arşiv = 7.084 kelime |
 
 Sonuç: B1 → B2 → C1 → C2 = 3.021 → 3.439 → 5.350 → 7.500. C2 hâlâ en
 büyük seviye ama C1'in yalnızca **1,402 katı**; artış eğrisi korunur.
@@ -84,8 +87,10 @@ olarak üretilir; onay olmadan etiket veya koleksiyon değişmez.
 | C2 | 4 → 16 | 3 → 12 | 2 → 4 | 6 → 8 |
 | **Toplam** | **48 → 109** | **30 → 81** | **12 → 27** | **58 → 65** |
 
-Writing Studio ve Listening Lab her seviyede 2'şer girdi ekler; toplam
-**12 yazma görevi** ve **12 dinleme öğesi** (seviye başına 2 + 2).
+Writing Studio ve Listening Lab her seviyede 4'er girdi ekler; toplam
+**24 yazma görevi** ve **24 dinleme öğesi** (seviye başına 4 + 4). P7'de seviye
+başına 2 + 2 olan mevcut görev/öğe metinleri değiştirilmedi; P8 yalnızca yeni
+kimlikler ekledi.
 
 İleri seviyelerde yeni kural sayısı artsa da önceki seviyelerin tekrarı
 (spiral tekrar) müfredatın parçası sayılır; hedef alanlar bu bağı tarif eder.
@@ -105,7 +110,8 @@ Her kayıt şu 4 alanı içerir ve **hepsi dolu** olur:
 
 Writing Studio görevleri ve Listening Lab öğeleri de aynı 4 alanı taşır.
 Başlangıçta bu alanlar 78 dersin tamamında eksikti; P2 ile dolduruldu. Yeni
-dersler de aynı zorunlulukla üretilir.
+dersler de aynı zorunlulukla üretilir. P8 itibarıyla 238 kayıt × 4 alan =
+**952/952** dolu, 0 eksik.
 
 ## 5. Uygulama aşamaları
 
@@ -120,15 +126,16 @@ dersler de aynı zorunlulukla üretilir.
 | P5b | Yeni reading/mistakes içeriği (15 metin + 7 kayıt) | Reading + mistakes | ✅ Tamam (`scripts/expand_curriculum_content.mjs`) |
 | P5c | Dengeli tur: 250 phrase + 12 grammar + 12 speaking | Vocab + grammar + speaking | ✅ Tamam (`scripts/expand_curriculum_vocab.mjs`, `scripts/expand_curriculum_balanced.mjs`) |
 | P7 | Üçüncü dengeli tur: 250 phrase + 12 grammar + 12 speaking; Writing Studio (12) + Listening Lab (12) + Topic Map | Vocab + grammar + speaking + writing + listening | ✅ Tamam (P7 üretim betikleri; bkz. `CONTENT_GENERATION_POLICY.md`) |
+| P8 | C2 omurga QA kapanışı (106 kayıt); writing/listening 12 → 24; okunabilir P0 inceleme raporu; Seviye Yol Haritası + Konu Paketi ekranları | Vocab (C2 arşiv) + writing + listening + UI + raporlar | ✅ Tamam (`scripts/content_vocab_p8.mjs`, `scripts/generate_level_review_report.mjs`) |
 
 P1 tamamlandığında mevcut veri hedefleri karşılamadığı için doğrulama
 "bilgi" (warn) modunda çalışır; P2/P3 tamamlandıktan sonra **yol bütünlüğü ve
-hedef alanları hata (error) modunda** doğrulanır. P5a/P5b/P5c/P6/P7
+hedef alanları hata (error) modunda** doğrulanır. P5a/P5b/P5c/P6/P7/P8
 tamamlandıktan sonra tüm modül sayıları hedeflere ulaştı: `validate_curriculum`
 **0 hata, 0 uyarı**. Birleşik kapı `node scripts/check_all.mjs` de geçti
 (TypeScript, production build, şema, içerik referansları, provenance, müfredat
-hizalaması, hedefler, curriculum, kelime kalitesi, secret taraması — 0 bulgu —
-ve 75 regresyon testi); APK yeniden derlenmedi.
+hizalaması, P0 inceleme raporu, hedefler, curriculum, kelime kalitesi, secret
+taraması — 0 bulgu — ve 77 regresyon testi); APK yeniden derlenmedi.
 Üretim yöntemi ve yasal sınırlar için
 [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md).
 
@@ -139,7 +146,7 @@ ve 75 regresyon testi); APK yeniden derlenmedi.
 - A1 ≤ A2 ≤ B1 ≤ B2 (modül bazında); C1/C2 sayıları §4 hedef tablosundaki sabit değerlerle doğrulanır.
 - Her müfredat yolu kelimesi tam bir seviyede, arşiv kelimesi hiçbir yolda değil.
 - Grammar/speaking/writing/listening: 4 hedef alanı dolu, boş alan = hata
-  (214 kayıt, 856/856).
+  (238 kayıt, 952/952).
 - Özgünlük: `unverified: 0`, tek `lingua-original-v24` kuralı.
 
 ## 7. Kararlar ve üretilen artefaktlar
@@ -188,4 +195,15 @@ ve 75 regresyon testi); APK yeniden derlenmedi.
     Birleşik kapı `node scripts/check_all.mjs` geçti: `validate_curriculum`
     0 hata / 0 uyarı, provenance `unverified: 0`, secret taraması 0 bulgu,
     75 regresyon testi. C2 etiketleri ve mevcut ders metinleri değişmedi;
-    APK yeniden derlenmedi.
+    APK yeniden derlenmedi. (P7 anlık görüntüsü.)
+13. P8: C2 omurga boşlukları 106 özgün kayıtla (`en-r9-c2-001` …
+    `en-r9-c2-106`) kapatıldı; hepsi arşivde, hiçbir müfredat yolunda değil.
+    Yol sayıları (22.345), C1 yolu (5.350) ve oran (1,402) sabit kaldı; ham
+    veri 29.429, arşiv 7.084. Writing Studio ve Listening Lab seviye başına
+    4'e çıkarıldı (24 + 24); mevcut 12 + 12 görev/öğe metni değişmedi.
+    Hedef alanlar 238 kayıtta 952/952 dolu. 583 P0 satırı için CSV ile aynı
+    kuyruktan üretilen okunabilir `data/p0-review-report.md` ve Seviye Yol
+    Haritası / Konu Paketi ekranları Öğren sekmesinde; alt navigasyon değişmedi.
+    P0 kuyruğu manuel incelemede tutuldu; CEFR etiketleri otomatik
+    düzeltilmedi. Birleşik kapı 77 regresyon testiyle temiz; APK yeniden
+    derlenmedi.

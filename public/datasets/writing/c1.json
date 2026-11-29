@@ -78,6 +78,84 @@
       "learningObjectiveEn": "Learners can defend a workplace policy with reasons, a risk and a concrete proposal.",
       "communicativeFunctionTr": "Kurumsal bir konumu gerekçelendirmek ve riski yönetmek.",
       "communicativeFunctionEn": "Justifying an organisational position and managing its risk."
+    },
+    {
+      "id": "write-c1-03",
+      "level": "C1",
+      "category": "academic",
+      "title": "A briefing note on reading habits",
+      "titleTr": "Okuma alışkanlıkları hakkında bilgi notu",
+      "topic": "briefing note",
+      "promptTr": "Okuma alışkanlıkları hakkında kısa bir bilgi notu yaz. Durumu, kanıtı, olası yorumu ve dikkatli bir öneriyi ayır.",
+      "structureTr": [
+        "Durumu bir cümlede özetle.",
+        "Kanıtın kaynağını ve sınırını belirt.",
+        "Bir olası yorum sun, kesin iddia etme.",
+        "Ölçülü bir öneriyle bitir."
+      ],
+      "targetWords": 120,
+      "modelAnswerEn": "Recent surveys suggest that short reading sessions are replacing longer ones among adult learners. The evidence comes from self-reported logs, so it should be read as a description of habit rather than a measure of comprehension. One plausible interpretation is that learners protect small, predictable slots of attention; another is that digital interfaces encourage frequent switching. These explanations are not mutually exclusive, and the available data cannot rank them confidently. A cautious response would be to keep short sessions but add a weekly longer passage with a simple reflection task. Such a change would not require new technology and could be evaluated with the same logs. It is worth noting, however, that any gain would depend on how consistently the reflection is completed rather than on the length of the passage alone.",
+      "modelAnswerTr": "Son anketler, yetişkin öğrenciler arasında kısa okuma oturumlarının uzunların yerini aldığını gösteriyor. Kanıt, kişisel kayıtlardan geliyor; bu nedenle anlama ölçüsü değil, alışkanlık betimlemesi olarak okunmalı. Makul bir yorum, öğrencilerin kısa ve öngörülebilir dikkat aralıklarını koruması; bir diğeri ise dijital arayüzlerin sık geçişi teşvik etmesi. Bu açıklamalar birbirini dışlamaz ve mevcut veriler aralarında kesin bir sıralama yapamaz. Dikkatli bir yanıt, kısa oturumları koruyup haftalık daha uzun bir metin ve basit bir düşünme görevi eklemek olabilir. Bu değişiklik yeni teknoloji gerektirmez ve aynı kayıtlarla değerlendirilebilir. Ancak elde edilecek fayda, yalnızca metin uzunluğuna değil, düşünme görevinin ne kadar düzenli yapıldığına bağlıdır.",
+      "checklistTr": [
+        "Durum tek cümlede özetlendi mi?",
+        "Kanıtın sınırı belirtildi mi?",
+        "Kesin olmayan bir yorum kullanıldı mı?",
+        "Öneri ölçülü ve uygulanabilir mi?"
+      ],
+      "focusWords": [
+        "research",
+        "evidence",
+        "accuracy",
+        "conclusion",
+        "method"
+      ],
+      "focusGrammar": [
+        "gram-nominal-c1",
+        "gram-ellipsis-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, sınırlı kanıtı abartmadan bir bilgi notunda yorum ve öneriye dönüştürebilir.",
+      "learningObjectiveEn": "Learners can turn limited evidence into careful interpretation and advice in a briefing note.",
+      "communicativeFunctionTr": "Belirsiz veriyi sorumlu biçimde sunmak ve öneri çıkarmak.",
+      "communicativeFunctionEn": "Presenting uncertain data responsibly and deriving a measured recommendation."
+    },
+    {
+      "id": "write-c1-04",
+      "level": "C1",
+      "category": "workplace",
+      "title": "A response to a complaint",
+      "titleTr": "Bir şikâyete yanıt",
+      "topic": "complaint response",
+      "promptTr": "Bir müşterinin gecikme şikâyetine kurumsal bir yanıt yaz. Anlayış göster, olayı açıkla, sorumluluğu üstlen ve bir telafi öner.",
+      "structureTr": [
+        "Şikâyeti aldığını ve anladığını belirt.",
+        "Olayı abartmadan açıkla.",
+        "Sorumluluğu net biçimde üstlen.",
+        "Somut bir telafi ve takip adımı öner."
+      ],
+      "targetWords": 120,
+      "modelAnswerEn": "Thank you for taking the time to write to us. I understand how frustrating it was to wait for your order without a clear update, and I am sorry that we did not communicate the delay sooner. The shipment was held at the warehouse because of an incorrect address label; our system showed the parcel as dispatched, but it did not leave on the expected date. That was our error, not a problem caused by your instructions. We have corrected the address and arranged priority delivery for tomorrow. I have also asked the team to review the dispatch check so that a label mismatch triggers an alert before the parcel is marked as sent. If the parcel has not arrived by midday, please contact me directly and I will handle it personally. We value the trust you have placed in us and regret the inconvenience.",
+      "modelAnswerTr": "Bize yazdığınız için teşekkür ederiz. Siparişinizi net bir bilgilendirme olmadan beklemenin ne kadar sinir bozucu olduğunu anlıyorum ve gecikmeyi daha erken bildirmediğimiz için özür dileriz. Sevkiyat, hatalı bir adres etiketi nedeniyle depoda tutuldu; sistemimiz paketi gönderilmiş olarak gösteriyordu, ancak beklenen tarihte yola çıkmadı. Bu bizim hatamızdı, sizin talimatlarınızdan kaynaklanmadı. Adresi düzelttik ve yarına öncelikli teslimat ayarladık. Ayrıca ekipten, etiket uyuşmazlığının paket gönderilmiş olarak işaretlenmeden önce uyarı vermesi için sevk kontrolünü gözden geçirmesini istedim. Paket öğleye kadar gelmezse lütfen doğrudan benimle iletişime geçin; sorunu şahsen takip edeceğim. Bize duyduğunuz güveni takdir ediyor ve yaşanan zahmetten üzüntü duyuyoruz.",
+      "checklistTr": [
+        "Anlayış ve özür var mı?",
+        "Açıklama abartılmadan yapıldı mı?",
+        "Sorumluluk açıkça üstlenildi mi?",
+        "Telafi ve takip somut mu?"
+      ],
+      "focusWords": [
+        "claim",
+        "intention",
+        "result",
+        "policy",
+        "decision"
+      ],
+      "focusGrammar": [
+        "gram-concession-c1",
+        "gram3-hedging-verbs-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir şikâyete sorumluluk alan, net ve telafi odaklı bir yanıt yazabilir.",
+      "learningObjectiveEn": "Learners can answer a complaint with accountability, clarity and a concrete remedy.",
+      "communicativeFunctionTr": "Özür dilemek, açıklama sunmak ve telafi önermek.",
+      "communicativeFunctionEn": "Apologising, explaining and offering a remedy."
     }
   ]
 }

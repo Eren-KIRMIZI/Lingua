@@ -2,8 +2,9 @@
 
 > Durum: Uygulandı (grammar 48 → 109, speaking 30 → 81). Üç dengeli turda A1–C1
 > için 750 iki kelimeli phrase ve seviye başına tur başına 2 grammar + 2 speaking
-> dersi eklendi; P7'de Writing Studio (12 görev) ve Listening Lab (12 öğe) de
-> Öğren sekmesine girdi. CEFR etiketleri ve mevcut ders içeriği korundu.
+> dersi eklendi; P7'de Writing Studio (12 görev) ve Listening Lab (12 öğe), P8'de
+> ikisinde de seviye başına 4 girdi, 106 C2 QA kaydı, Seviye Yol Haritası ve
+> Konu Paketi Öğren sekmesine girdi. Mevcut CEFR etiketleri ve ders içeriği korundu.
 > Bu belge, `docs/CURRICULUM_SPEC.md` içindeki onaylı hedeflerin **neden**
 > makul olduğunu ve hangi boşlukların kapatıldığını açıklar.
 
@@ -52,10 +53,11 @@ C2 hedefiyle uyumludur. Kritik bulgu: **C1/C2'de büyüme çoğunlukla yeni
 başlık değil, bildiğin kelimenin yeni anlamı, collocation'ı ve register'ıdır.**
 Lingua veri seti bunu zaten `meanings`, `examples` ve `collocations`
 alanlarıyla taşıyor; bu yüzden kelime silinmedi, etiket değiştirilmedi, yalnızca
-3.300 C2 `r4` girdisi C1 öğrenme yoluna alındı (arşiv 6.978). Üç dengeli turda
+3.300 C2 `r4` girdisi C1 öğrenme yoluna alındı (arşiv 7.084). Üç dengeli turda
 Capel'in "yeni anlam/collocation/phrase" bulgusuyla uyumlu olarak A1–C1 için
-tur başına 50'şer, toplam 150'şer iki kelimeli özgün phrase eklendi; C2'ye yeni
-kelime eklenmedi.
+tur başına 50'şer, toplam 150'şer iki kelimeli özgün phrase eklendi; dengeli
+turlarda C2'ye yeni kelime eklenmedi. P8'de yalnızca dahili omurga kapanışı için
+106 özgün C2 kaydı arşive eklendi; C2 müfredat yolu 7.500'de sabit kaldı.
 
 Yakın tarihli bir çalışma ([IJAL, 2026](https://onlinelibrary.wiley.com/doi/full/10.1111/ijal.70313))
 A1'de 5.300, C2'de 11.200 **alıcı** word-family bildirir; aynı örneklemde
@@ -109,39 +111,43 @@ eşiğine ulaşmasıdır.
 | Modül | Önce | Sonra | Hedef | Durum |
 |---|---:|---:|---:|---|
 | Kelime yolu | 21.595 | 22.345 | 22.345 | ✅ +750 phrase |
-| Ham kelime | 28.573 | 29.323 | 29.323 | ✅ C2 sabit |
+| Ham kelime | 28.573 | 29.429 | 29.429 | ✅ C2 yolu sabit, +106 arşiv kaydı |
 | Grammar | 48 | 109 | 109 | ✅ Tamam |
 | Speaking | 30 | 81 | 81 | ✅ Tamam |
-| Hedef alanı | 312 | 856 | 856 | ✅ 214 kayıt × 4 |
+| Hedef alanı | 312 | 952 | 952 | ✅ 238 kayıt × 4 |
 | Reading | 12 | 27 | 27 | ✅ Tamam |
 | Mistakes | 58 | 65 | 65 | ✅ Tamam |
-| Writing | 0 | 12 | 12 | ✅ seviye başına 2 |
-| Listening | 0 | 12 | 12 | ✅ seviye başına 2 |
+| Writing | 0 | 24 | 24 | ✅ seviye başına 4 |
+| Listening | 0 | 24 | 24 | ✅ seviye başına 4 |
 
 Dengeli turlar (P5c, P6, P7): A1/A2/B1/B2/C1 için tur başına 50'şer iki
 kelimeli phrase (`en-r6-*`, `en-r7-*`, `en-r8-*`), her seviyede 2 grammar
 dersi (`gram2-*`, `gram3-*`, `gram4-*`) ve 2 speaking
 modülü (`spk2-*`, `spk3-*`, `spk4-*`). Mevcut derslerin kural, örnek ve quiz
-metinleri değiştirilmedi; C2 etiketli yeni kelime eklenmedi.
+metinleri değiştirilmedi; dengeli turlarda C2 etiketli yeni kelime eklenmedi.
+P8 C2 kayıtları (`en-r9-*`) hiçbir müfredat yolunda değildir.
 
-P7 notu: Writing Studio görevleri plan (`structureTr`), öz kontrol
+P8 notu: Writing Studio görevleri plan (`structureTr`), öz kontrol
 (`checklistTr`) ve model cevap (`modelAnswerEn/Tr`) sunar; otomatik yazma puanı
 yoktur. Listening Lab metindeki transcript'ten cihaz TTS ile ses üretir; ses
 dosyası ve otomatik telaffuz puanı yoktur. Topic Map, mevcut
 grammar/speaking/reading/writing/listening konularını seviye bazında toplayan
-toplu görünümdür, yeni veri seti değildir. Yeni içerik YZ destekli özgün
+toplu görünümdür, yeni veri seti değildir. Seviye Yol Haritası ve Konu Paketi
+aynı modüllerin seviye/başlık bazında gezinmesini sağlar. Yeni içerik YZ destekli özgün
 yazarlık + editör/şema doğrulamasıyla üretildi; üçüncü taraf tanım veya örnek
 kopyalanmadı. Kaynaklar kapsam/rehber niteliğindedir; resmî CEFR onayı iddiası
 yoktur.
 
 Doğrulama: `node scripts/check_all.mjs` geçti (0 hata, 0 hedef uyarısı;
-curriculum 0 hata / 0 uyarı, 75 regresyon testi, `unverified: 0`, secret
+curriculum 0 hata / 0 uyarı, 77 regresyon testi, `unverified: 0`, secret
 taramasında 0 bulgu). Yeni içerik üretimi `scripts/expand_curriculum_research.mjs`,
 `scripts/expand_curriculum_content.mjs`, `scripts/expand_curriculum_vocab.mjs`,
 `scripts/expand_curriculum_vocab_p6.mjs`, `scripts/expand_curriculum_vocab_p7.mjs`,
-`scripts/expand_curriculum_balanced.mjs`, `scripts/expand_curriculum_p6.mjs`,
-`scripts/expand_curriculum_p7.mjs`, `scripts/content_writing.mjs`,
-`scripts/content_listening.mjs` ve
+`scripts/expand_curriculum_vocab_p8.mjs`, `scripts/expand_curriculum_balanced.mjs`,
+`scripts/expand_curriculum_p6.mjs`, `scripts/expand_curriculum_p7.mjs`,
+`scripts/content_writing.mjs`, `scripts/content_listening.mjs`,
+`scripts/content_vocab_p8.mjs`,
+`scripts/generate_level_review_report.mjs` ve
 `scripts/build_writing_listening_datasets.mjs` ile tekrarlanabilir; betikler
 idempotenttir. Üretim yöntemi ve yasal sınır:
 [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md).

@@ -65,6 +65,50 @@ const IPA_FALLBACK = {
   taking: '/ˈteɪkɪŋ/',
   thinking: '/ˈθɪŋkɪŋ/',
   works: '/wɜːks/',
+  // P8 C2 QA closure: headwords absent from every published shard.
+  individualism: '/ˌɪndɪˈvɪdʒuəlɪzəm/',
+  metalled: '/ˈmetəld/',
+  materialism: '/məˈtɪəriəlɪzəm/',
+  spuriously: '/ˈspjʊəriəsli/',
+  voracity: '/vɔːˈræsəti/',
+  habitation: '/ˌhæbɪˈteɪʃən/',
+  modernism: '/ˈmɒdənɪzəm/',
+  materialize: '/məˈtɪəriəlaɪz/',
+  pervasiveness: '/pəˈveɪsɪvnəs/',
+  notoriously: '/nəʊˈtɔːriəsli/',
+  haphazardly: '/ˌhæpˈhæzədli/',
+  inducement: '/ɪnˈdjuːsmənt/',
+  lamentation: '/ˌlæmenˈteɪʃən/',
+  flagging: '/ˈflæɡɪŋ/',
+  posterity: '/pɒˈsterəti/',
+  intrinsically: '/ɪnˈtrɪnsɪkli/',
+  nonchalantly: '/ˈnɒnʃələntli/',
+  ponderously: '/ˈpɒndərəsli/',
+  superfluously: '/sʊˈpɜːfluəsli/',
+  magnanimously: '/ˌmæɡnəˈnɪməsli/',
+  magnanimity: '/ˌmæɡnəˈnɪməti/',
+  redundantly: '/rɪˈdʌndəntli/',
+  rhetorical: '/rɪˈtɒrɪkəl/',
+  rhetorically: '/rɪˈtɒrɪkəli/',
+  flighty: '/ˈflaɪti/',
+  sandwiched: '/ˈsændwɪtʃt/',
+  singe: '/sɪndʒ/',
+  presentational: '/ˌprezenˈteɪʃənəl/',
+  plume: '/pluːm/',
+  hauntingly: '/ˈhɔːntɪŋli/',
+  scholarly: '/ˈskɒləli/',
+  patchy: '/ˈpætʃi/',
+  jarring: '/ˈdʒɑːrɪŋ/',
+  standing: '/ˈstændɪŋ/',
+  selectivity: '/ˌsɪlekˈtɪvəti/',
+  subsidy: '/ˈsʌbsədi/',
+  tacitly: '/ˈtæsɪtli/',
+  taciturnity: '/ˌtæsɪˈtɜːnəti/',
+  surreptitiously: '/ˌsʌrəpˈtɪʃəsli/',
+  seedy: '/ˈsiːdi/',
+  incongruously: '/ɪnˈkɒŋɡruəsli/',
+  incongruity: '/ˌɪnkɒŋˈɡruːəti/',
+  incise: '/ɪnˈsaɪz/',
 };
 
 const REGISTER = {
@@ -180,6 +224,152 @@ export function buildPhraseEntries(rows, prefix = 'r6') {
     const level = String(row[1]).toUpperCase();
     sequence[level] = (sequence[level] ?? 0) + 1;
     out.push(buildPhraseEntry(row, sequence[level], prefix));
+  }
+  return out;
+}
+
+/** IPA for a single headword, reusing a phonetic already published in any shard. */
+export function wordIpa(word) {
+  const key = foldEnglish(word);
+  const found = componentIpa.get(key) ?? IPA_FALLBACK[key];
+  if (!found) throw new Error(`No IPA source for C2 headword "${word}"`);
+  return `/${stripIpa(found)}/`;
+}
+
+const P8_UNCOUNTABLE_NOUNS = new Set([
+  'individualism', 'materialism', 'modernism', 'pervasiveness', 'repute',
+  'pluck', 'repose', 'voracity', 'posterity', 'dribble', 'selectivity',
+  'standing', 'taciturnity',
+]);
+const P8_NOUN_PLURALS = {
+  echo: 'echoes',
+  blitz: 'blitzes',
+  egalitarian: 'egalitarians',
+  perquisite: 'perquisites',
+  rebuke: 'rebukes',
+  subsidy: 'subsidies',
+  incongruity: 'incongruities',
+};
+const P8_VERB_FORMS = {
+  ally: ['allies', 'allied', 'allied', 'allying'],
+  'materialize': ['materializes', 'materialized', 'materialized', 'materializing'],
+  merit: ['merits', 'merited', 'merited', 'meriting'],
+  singe: ['singes', 'singed', 'singed', 'singeing'],
+};
+const P8_ADJECTIVE_FORMS = {
+  flighty: ['flightier', 'flightiest'],
+  patchy: ['patchier', 'patchiest'],
+  seedy: ['seedier', 'seediest'],
+};
+
+function p8Grammar(word, pos) {
+  if (pos === 'noun') {
+    const plural = P8_UNCOUNTABLE_NOUNS.has(foldEnglish(word))
+      ? '—'
+      : (P8_NOUN_PLURALS[foldEnglish(word)] ?? `${word}s`);
+    return { noun: { plural, countable: plural !== '—' } };
+  }
+  if (pos === 'verb') {
+    const key = foldEnglish(word);
+    const forms = P8_VERB_FORMS[key] ?? [`${word}s`, `${word}ed`, `${word}ed`, `${word}ing`];
+    return {
+      verb: {
+        base: word,
+        thirdPerson: forms[0],
+        pastSimple: forms[1],
+        pastParticiple: forms[2],
+        gerund: forms[3],
+      },
+    };
+  }
+  if (pos === 'adjective') {
+    const forms = P8_ADJECTIVE_FORMS[foldEnglish(word)] ?? [`more ${word}`, `most ${word}`];
+    return { adjective: { comparative: forms[0], superlative: forms[1] } };
+  }
+  if (pos === 'adverb') {
+    return { adverb: { position: 'before the main verb or after the auxiliary verb' } };
+  }
+  return { other: { patternTr: `Bu kayıt "${word}" başlığını ${pos} olarak kullanır.` } };
+}
+
+/**
+ * Row shape for the P8 C2 QA closure:
+ *   [word, pos, TurkishGloss, EnglishGloss, domain, exampleEn, exampleTr, collocation1, collocation2]
+ */
+export function buildWordEntry(row, sequence, prefix = 'r9') {
+  const [word, pos, trGloss, enGloss, domain, exampleEn, exampleTr, coll1, coll2] = row;
+  const key = String(pos).toLowerCase().trim();
+  if (!['noun', 'verb', 'adjective', 'adverb'].includes(key)) {
+    throw new Error(`Unsupported P8 part of speech "${pos}" for "${word}"`);
+  }
+  if (!foldEnglish(trGloss) || !foldEnglish(enGloss)) {
+    throw new Error(`Missing gloss for "${word}"`);
+  }
+
+  const gloss = String(trGloss).replace(/\.+$/, '');
+  const register = REGISTER[domain] ?? 'daily';
+  const id = `en-${prefix}-c2-${String(sequence).padStart(3, '0')}`;
+  const familyId = `fam-${prefix}-${foldEnglish(word).replace(/\s+/g, '-')}`;
+
+  return {
+    id,
+    word,
+    phonetic: wordIpa(word),
+    level: 'C2',
+    partOfSpeech: key,
+    domain,
+    frequencyBand: 'extended',
+    wordFamily: {
+      id: familyId,
+      root: word,
+      role: 'root',
+      members: [word],
+    },
+    usageGoal: 'receptive',
+    meanings: [
+      {
+        id: 'm1',
+        senseType: 'primary',
+        tr: gloss,
+        en: `${word} — ${String(enGloss).replace(/\.+$/, '')} (Turkish: ${gloss}).`,
+        register,
+        context: null,
+      },
+    ],
+    examples: [
+      { id: 'e1', en: exampleEn, tr: exampleTr, register, highlight: word },
+      {
+        id: 'e2',
+        en: `You can use the word "${word}" when you talk about ${foldEnglish(gloss)}.`,
+        tr: `Bu derste "${word}" kelimesi "${gloss}" anlamında kullanılır.`,
+        register,
+        highlight: word,
+      },
+    ],
+    synonyms: [],
+    antonyms: [],
+    collocations: [coll1, coll2],
+    relatedWords: [],
+    grammar: p8Grammar(word, key),
+    usageNotes: {
+      turkishTrap: null,
+      falseFriend: null,
+      registerNote: 'Bu C2 kaydı daha çok uzun metinlerde, akademik ya da edebî bağlamda görülür.',
+    },
+    tags: ['c2', key, domain],
+  };
+}
+
+export function buildWordEntries(rows, prefix = 'r9') {
+  const seen = new Set();
+  let sequence = 0;
+  const out = [];
+  for (const row of rows) {
+    const key = `${foldEnglish(row[0])}|${String(row[1]).toLowerCase().trim()}`;
+    if (seen.has(key)) throw new Error(`Duplicate C2 headword|POS "${key}"`);
+    seen.add(key);
+    sequence += 1;
+    out.push(buildWordEntry(row, sequence, prefix));
   }
   return out;
 }

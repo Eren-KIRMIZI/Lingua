@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "pack": "lingua-en-core-v23",
-  "note": "Tüm tanım, örnek ve collocation metinleri Lingua tarafından yazılmıştır. İngilizce başlıklar ve seviye etiketleri dilbilgisel fakttır; üçüncü taraf kaynak metni veya atıf yükümlülüğü yoktur. Üç dengeli turda 750 iki kelimeli phrase YZ destekli özgün yazarlıkla eklenmiştir.",
+  "note": "Tüm tanım, örnek ve collocation metinleri Lingua tarafından yazılmıştır. İngilizce başlıklar ve seviye etiketleri dilbilgisel fakttır; üçüncü taraf kaynak metni veya atıf yükümlülüğü yoktur. Üç dengeli turda 750 iki kelimeli phrase, P8'de ise 106 özgün C2 QA kaydı YZ destekli özgün yazarlıkla eklenmiştir; mevcut CEFR etiketleri ve müfredat yolu değişmemiştir.",
   "sources": [
     {
       "id": "lingua-original-v24",
@@ -9,7 +9,7 @@
       "match": { "idPrefix": "en-" },
       "license": "Lingua internal original content",
       "licenseStatus": "internal",
-      "method": "Başlıklar/seviyeler korundu; tanım, örnek cümle, collocation ve etiketler Lingua tarafından yeniden yazıldı; üç dengeli turda 750 yeni phrase YZ destekli özgün yazarlık + editör ve şema doğrulamasıyla eklendi",
+      "method": "Başlıklar/seviyeler korundu; tanım, örnek cümle, collocation ve etiketler Lingua tarafından yeniden yazıldı; üç dengeli turda 750 yeni phrase ve P8'de 106 C2 QA kaydı YZ destekli özgün yazarlık + editör ve şema doğrulamasıyla eklendi",
       "verification": "internal"
     }
   ],
@@ -46,14 +46,14 @@
       "id": "lingua-editorial-writing",
       "label": "Lingua writing studio editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün yazma görevi, plan, kontrol listesi ve model cevap yazarlığı + editör/şema doğrulaması",
+      "method": "YZ destekli özgün yazma görevi, plan, kontrol listesi ve model cevap yazarlığı + editör/şema doğrulaması; 24 görev (seviye başına 4), otomatik yazma puanı yok",
       "verification": "internal"
     },
     "listening": {
       "id": "lingua-editorial-listening",
       "label": "Lingua listening lab editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün dinleme metni, çeviri ve anlama soruları + editör/şema doğrulaması; ses cihaz TTS ile üretilir",
+      "method": "YZ destekli özgün dinleme metni, çeviri ve anlama soruları + editör/şema doğrulaması; 24 öğe (seviye başına 4), ses cihaz TTS ile üretilir, otomatik telaffuz puanı yok",
       "verification": "internal"
     }
   },

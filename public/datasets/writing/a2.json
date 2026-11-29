@@ -78,6 +78,84 @@
       "learningObjectiveEn": "Learners can arrange a meeting in a friendly digital message.",
       "communicativeFunctionTr": "Bir davet göndermek ve alternatif saat önermek.",
       "communicativeFunctionEn": "Making an invitation and offering an alternative time."
+    },
+    {
+      "id": "write-a2-03",
+      "level": "A2",
+      "category": "everyday",
+      "title": "A trip to the station",
+      "titleTr": "İstasyona yolculuk",
+      "topic": "station",
+      "promptTr": "Tren istasyonuna gittiğin bir sabahı yaz. Biletini, peronu ve yolculuktan önce yaptığın bir şeyi anlat.",
+      "structureTr": [
+        "Sabah evden nasıl çıktığını yaz.",
+        "Bilet ve peron bilgisini ver.",
+        "Yolculuktan önce ne yaptığını ekle.",
+        "Yolculuk hakkında bir cümleyle bitir."
+      ],
+      "targetWords": 55,
+      "modelAnswerEn": "Yesterday morning I took the bus to the station with my sister. I bought a ticket at the small office and checked the platform number twice. We had enough time, so we drank water and sat near the window. The train came at ten fifteen and we found our seats quickly. I was a little nervous, but the journey was calm and comfortable.",
+      "modelAnswerTr": "Dün sabah kız kardeşimle otobüsle istasyona gittim. Küçük ofisten bilet aldım ve peron numarasını iki kez kontrol ettim. Yeterli zamanımız vardı, bu yüzden su içip pencerenin yakınında oturduk. Tren saat on on beşte geldi ve koltuklarımızı çabuk bulduk. Biraz gergindim ama yolculuk sakin ve rahattı.",
+      "checklistTr": [
+        "Ulaşım bilgisi var mı?",
+        "Bilet ve peron yazıldı mı?",
+        "Yolculuk öncesi bir eylem ekledim mi?",
+        "Son cümlede bir duygu var mı?"
+      ],
+      "focusWords": [
+        "ticket",
+        "train",
+        "station",
+        "journey",
+        "morning"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-prep-a2"
+      ],
+      "learningObjectiveTr": "Öğrenci, geçmiş bir yolculuğu bilet, peron ve sıralama bilgileriyle yazabilir.",
+      "learningObjectiveEn": "Learners can write about a past journey with ticket, platform and sequence details.",
+      "communicativeFunctionTr": "Bir yolculuk deneyimini sırasıyla anlatmak.",
+      "communicativeFunctionEn": "Narrating a travel experience in sequence."
+    },
+    {
+      "id": "write-a2-04",
+      "level": "A2",
+      "category": "everyday",
+      "title": "Cooking a new recipe",
+      "titleTr": "Yeni bir tarif denemek",
+      "topic": "food",
+      "promptTr": "Evde yeni bir tarif denediğini yaz. Malzemeleri, yapılışını ve sonucu anlat. 50 kelime civarında olsun.",
+      "structureTr": [
+        "Hangi yemeği denediğini yaz.",
+        "Üç malzemeyi sırala.",
+        "Yapılışın iki adımını anlat.",
+        "Sonucun nasıl olduğunu söyle."
+      ],
+      "targetWords": 55,
+      "modelAnswerEn": "On Sunday I tried a new recipe with my mother. We needed rice, onions and tomatoes. First we cut the onions and cooked them with a little water. Then we added the rice and waited for twenty minutes. The food was not perfect, but it was warm and tasty. My father asked us to make it again next week.",
+      "modelAnswerTr": "Pazar günü annemle yeni bir tarif denedim. Pirinç, soğan ve domates gerekiyordu. Önce soğanları doğrayıp az suyla pişirdik. Sonra pirinci ekledik ve yirmi dakika bekledik. Yemek mükemmel değildi ama sıcak ve lezzetliydi. Babamız gelecek hafta tekrar yapmamızı istedi.",
+      "checklistTr": [
+        "Yemeğin adı veya konusu var mı?",
+        "Üç malzeme yazdım mı?",
+        "İki yapılış adımı var mı?",
+        "Sonuç cümlesi net mi?"
+      ],
+      "focusWords": [
+        "recipe",
+        "water",
+        "market",
+        "dinner",
+        "family"
+      ],
+      "focusGrammar": [
+        "gram-nouns-a2",
+        "gram-modals-a2-obligation"
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir yemek tarifini malzeme ve adımlarla yazabilir.",
+      "learningObjectiveEn": "Learners can write a simple recipe with ingredients and steps.",
+      "communicativeFunctionTr": "Bir süreci adım adım anlatmak.",
+      "communicativeFunctionEn": "Explaining a process step by step."
     }
   ]
 }

@@ -38,13 +38,16 @@ doğrulayıcılardan geçer:
 | Vocab (P7 phrase turu) | `scripts/content_vocab_p7.mjs` + `scripts/expand_curriculum_vocab_p7.mjs` | 250 phrase |
 | Grammar (P7) | `scripts/content_grammar_p7.mjs` + `scripts/expand_curriculum_p7.mjs` | 12 ders |
 | Speaking (P7) | `scripts/content_speaking_p7.mjs` + `scripts/expand_curriculum_p7.mjs` | 12 modül |
-| Writing | `scripts/content_writing.mjs` + `scripts/build_writing_listening_datasets.mjs` | 12 görev |
-| Listening | `scripts/content_listening.mjs` + `scripts/build_writing_listening_datasets.mjs` | 12 öğe |
+| Writing | `scripts/content_writing.mjs` + `scripts/build_writing_listening_datasets.mjs` | 24 görev |
+| Listening | `scripts/content_listening.mjs` + `scripts/build_writing_listening_datasets.mjs` | 24 öğe |
+| Vocab (P8 C2 QA) | `scripts/content_vocab_p8.mjs` + `scripts/expand_curriculum_vocab_p8.mjs` | 106 C2 kaydı |
 
 Üç dengeli turda toplam 750 iki kelimeli özgün phrase (`en-r6-*`, `en-r7-*`,
-`en-r8-*`); P7'de üçüncü taraf tanım/örnek kopyalanmadı. Mevcut grammar/speaking
-derslerinin kural, örnek ve quiz metinleri değiştirilmedi; yalnızca yeni dersler
-eklendi.
+`en-r8-*`); P7/P8'de üçüncü taraf tanım/örnek kopyalanmadı. Mevcut grammar/speaking
+derslerinin kural, örnek ve quiz metinleri; mevcut writing/listening görev, soru
+ve transkript metinleri değiştirilmedi; yalnızca yeni dersler, görevler ve
+öğeler eklendi. P8 C2 kayıtları (`en-r9-*`) dahili omurga boşluklarını kapatır ve
+hiçbir müfredat yolunda yer almaz.
 
 ## 2. Yasal sınır
 
@@ -98,8 +101,11 @@ P7 kayıtları `scripts/content_vocab_p7.mjs`, `scripts/expand_curriculum_vocab_
 `scripts/content_grammar_p7.mjs`, `scripts/content_speaking_p7.mjs`,
 `scripts/expand_curriculum_p7.mjs`, `scripts/content_writing.mjs`,
 `scripts/content_listening.mjs` ve
-`scripts/build_writing_listening_datasets.mjs` ile üretildi.
+`scripts/build_writing_listening_datasets.mjs` ile üretildi. P8 kayıtları
+`scripts/content_vocab_p8.mjs`, `scripts/expand_curriculum_vocab_p8.mjs` ve
+aynı writing/listening üretim betiğiyle üretildi; 583 P0 satırının okunabilir
+görünümü `scripts/generate_level_review_report.mjs` ile oluşturulur.
 
 `verification: "internal"` ve `license: "Lingua internal original content"`
-değişmedi; son `check_all` çalıştırmasında `unverified: 0` (75 regresyon testi,
+değişmedi; son `check_all` çalıştırmasında `unverified: 0` (77 regresyon testi,
 secret taramasında 0 bulgu).

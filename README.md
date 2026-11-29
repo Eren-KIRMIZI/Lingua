@@ -33,7 +33,7 @@ node node_modules/vite/bin/vite.js build
 
 ## Veri setleri
 
-Yedi bağımsız A1–C2 veri yolu bulunur: `vocab`, `grammar`, `speaking`, `reading`, `mistakes`, `writing`, `listening`. Topic Map, grammar/speaking/reading/writing/listening konularını seviye bazında toplayan bir toplu görünümdür; ayrı bir veri seti değildir. Yazma parçalarında `tasks`, dinleme parçalarında `items` dizisi kullanılır; indeks kimlikleri `lingua-writing` ve `lingua-listening`'tir. Yeni modüller mevcut **Öğren** sekmesinde yer alır; alt navigasyon değişmez (Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar). Şemayı doğrulamak için:
+Yedi bağımsız A1–C2 veri yolu bulunur: `vocab`, `grammar`, `speaking`, `reading`, `mistakes`, `writing`, `listening`. Topic Map, grammar/speaking/reading/writing/listening konularını seviye bazında toplayan bir toplu görünümdür; ayrı bir veri seti değildir. Seviye Yol Haritası ve Konu Paketi ekranları bu modüllere seviye/konu bazında gezinme sağlar. Yazma parçalarında `tasks`, dinleme parçalarında `items` dizisi kullanılır; indeks kimlikleri `lingua-writing` ve `lingua-listening`'tir. Yeni modüller mevcut **Öğren** sekmesinde yer alır; alt navigasyon değişmez (Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar). Şemayı doğrulamak için:
 
 ```bash
 node scripts/build_and_validate_dataset.mjs
@@ -99,4 +99,4 @@ Sosyal veriler `supabase/schema.sql` içindeki RLS’li tabloları kullanır. İ
 
 ## İçerik durumu
 
-`data/curriculum-alignment-report.md`, `data/learning-objectives-report.md` ve `data/provenance-report.json` güncel otomatik raporlardır. Birleşik kapı `node scripts/check_all.mjs` geçti: provenance `unverified: 0`, secret taramasında 0 bulgu, 75 regresyon testi. 214 kayıtta (109 grammar + 81 speaking + 12 writing + 12 listening) 856/856 hedef alanı dolu, 0 eksik. Mevcut grammar/speaking kural, örnek ve quiz metinleri değiştirilmedi; yalnızca yeni dersler eklendi. CEFR etiketleri otomatik değiştirilmez; isteğe bağlı P4 C2→C1 etiket güncellemesi ayrı onay bekler. APK yeniden derlenmedi.
+`data/curriculum-alignment-report.md`, `data/learning-objectives-report.md`, `data/p0-review-report.md` ve `data/provenance-report.json` güncel otomatik raporlardır. Birleşik kapı `node scripts/check_all.mjs` geçti: provenance `unverified: 0`, secret taramasında 0 bulgu, 77 regresyon testi. 238 kayıtta (109 grammar + 81 speaking + 24 writing + 24 listening) 952/952 hedef alanı dolu, 0 eksik. 583 P0 satırı CSV ile aynı kuyruktan üretilen okunabilir raporda manuel inceleme için tutulur; CEFR etiketleri otomatik değiştirilmez. Mevcut grammar/speaking kural, örnek ve quiz metinleri ile mevcut writing/listening görev ve soru metinleri değiştirilmedi; yalnızca yeni içerik eklendi. İsteğe bağlı P4 C2→C1 etiket güncellemesi ayrı onay bekler. APK yeniden derlenmedi.

@@ -90,6 +90,96 @@
       "learningObjectiveEn": "Learners can follow a distinction between institutional memory, coherence and accuracy in an academic talk.",
       "communicativeFunctionTr": "Bir kaynağın işlevini sorgulamak ve ölçülü bir uyarıyı değerlendirmek.",
       "communicativeFunctionEn": "Questioning what a source does and weighing a cautious warning."
+    },
+    {
+      "id": "listen-c2-03",
+      "level": "C2",
+      "category": "academic",
+      "title": "Agreement is not accuracy",
+      "titleTr": "Uyum doğruluk değildir",
+      "topic": "historical memory",
+      "transcript": "Chair: Your paper argues that agreement among witnesses should not be mistaken for accuracy. Could you develop that point? Professor: Certainly. In three towns, collections of oral histories used almost identical phrases for an event, even though the details conflicted with contemporary records. That agreement did not show that the accounts were true. It showed that the accounts had been shaped by the same public story. Chair: So coherence can be manufactured? Professor: It can, but not only by design. Repetition in schools, newspapers and family conversations gradually gives a version a natural shape. People then recall the shape rather than the source. Chair: Does that make memory unreliable? Professor: Memory is selective, not unreliable in a simple sense. An institution that keeps only certain documents creates silence around other voices. The absence is informative. Chair: What is the practical conclusion? Professor: We should read any coherent account by asking what conditions made it coherent. If a version was rewarded and an alternative was quietly dropped, agreement tells us about the conditions, not about the event. That distinction is modest, but it protects us from treating a smooth story as a complete one.",
+      "transcriptTr": "Başkan: Makaleniz tanıklar arasındaki uyumun doğrulukla karıştırılmaması gerektiğini savunuyor. Bu noktayı açabilir misiniz? Profesör: Elbette. Üç kasabada sözlü tarih derlemeleri bir olay için neredeyse aynı ifadeleri kullandı, oysa ayrıntılar dönemin kayıtlarıyla çelişiyordu. Bu uyum anlatıların doğru olduğunu göstermedi. Aynı kamu öyküsü tarafından biçimlendirildiklerini gösterdi. Başkan: Yani tutarlılık üretilebilir mi? Profesör: Evet, ama yalnızca tasarım yoluyla değil. Okullarda, gazetelerde ve aile sohbetlerinde tekrar, bir sürüme doğal bir biçim kazandırır. İnsanlar sonra kaynağı değil biçimi hatırlar. Başkan: Bu hafızayı güvenilmez yapar mı? Profesör: Hafıza seçicidir; basit anlamda güvenilmez değildir. Yalnızca belirli belgeleri saklayan bir kurum, diğer seslerin etrafında sessizlik yaratır. Bu yokluk da bilgi verir. Başkan: Pratik sonuç ne? Profesör: Tutarlı bir anlatımı, hangi koşulların onu tutarlı kıldığını sorarak okumalıyız. Bir sürüm ödüllendirilmiş ve bir alternatif sessizce düşürülmüşse uyum bize olayı değil koşulları anlatır. Bu ayrım mütevazıdır, ama pürüzsüz bir öyküyü eksiksiz sanmaktan bizi korur.",
+      "focusWords": [
+        "witness",
+        "accuracy",
+        "coherence",
+        "institution",
+        "memory"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Sözlü tarihlerdeki uyum neyi gösterdi?",
+          "optionsTr": [
+            "Anlatıların doğru olduğunu.",
+            "Aynı kamu öyküsü tarafından biçimlendirildiklerini.",
+            "Kayıtların yanlış olduğunu."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"shaped by the same public story\" ifadesi bulguyu verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Profesörün pratik önerisi ne?",
+          "optionsTr": [
+            "Tutarlı anlatımı hangi koşulların yarattığını sormak.",
+            "Tüm sözlü tarihleri reddetmek.",
+            "Sadece resmî belgeleri kabul etmek."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"asking what conditions made it coherent\" cümlesi öneridir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir akademik tartışmada uyum, doğruluk ve koşullar arasındaki ayrımı takip edebilir.",
+      "learningObjectiveEn": "Learners can follow a distinction between coherence, accuracy and the conditions that shape an account.",
+      "communicativeFunctionTr": "Bir anlatımın tutarlılığını sorgulamak ve ölçülü bir sonuç çıkarmak.",
+      "communicativeFunctionEn": "Questioning the coherence of an account and drawing a cautious conclusion."
+    },
+    {
+      "id": "listen-c2-04",
+      "level": "C2",
+      "category": "media",
+      "title": "A briefing on resources",
+      "titleTr": "Kaynaklar hakkında bir bilgi notu",
+      "topic": "policy briefing",
+      "transcript": "Chair: The proposal asks for a small change, but it depends on resources we do not yet have. Could you explain the intention? Director: The intention is not to expand the programme. It is to protect the parts that already work. We have three trained staff, and the current demand exceeds what they can handle. Chair: What would change if the proposal were accepted? Director: We would redirect the existing budget toward the busiest weeks and ask volunteers to cover the quieter ones. That is a shift in timing, not an increase in spending. Chair: What is the strongest objection? Director: That volunteers cannot replace trained staff when a difficult decision is needed. I take that seriously. The plan therefore keeps a trained person on call for every session. Chair: How will we know whether the decision was right? Director: We will track two measures: waiting time and the share of cases resolved in a single visit. If either worsens, we will return to the old pattern. The claim is modest, but it is testable, and I would rather defend a small result than promise a large one we cannot resource.",
+      "transcriptTr": "Başkan: Öneri küçük bir değişiklik istiyor, ama henüz sahip olmadığımız kaynaklara bağlı. Niyeti açıklar mısınız? Müdür: Niyet programı genişletmek değil. İşleyen parçaları korumak. Üç eğitimli personelimiz var ve mevcut talep onların karşılayabileceğinden fazla. Başkan: Öneri kabul edilirse ne değişir? Müdür: Mevcut bütçeyi en yoğun haftalara yönlendirir, sakin haftaları gönüllülerle kapatırız. Bu bir zamanlama değişikliği, harcama artışı değil. Başkan: En güçlü itiraz ne? Müdür: Zor bir karar gerektiğinde gönüllülerin eğitimli personelin yerini alamayacağı. Bunu ciddiye alıyorum. Bu nedenle plan her oturumda bir eğitimli kişiyi hazır bulunduruyor. Başkan: Kararın doğru olup olmadığını nasıl bileceğiz? Müdür: İki ölçütü takip edeceğiz: bekleme süresi ve tek ziyarette çözülen vaka oranı. Biri kötüleşirse eski düzene döneriz. İddia mütevazı ama sınanabilir; kaynaklandıramayacağımız büyük bir sonuç yerine küçük bir sonucu savunmayı tercih ederim.",
+      "focusWords": [
+        "resource",
+        "intention",
+        "staff",
+        "decision",
+        "claim"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Önerinin niyeti ne?",
+          "optionsTr": [
+            "Programı genişletmek.",
+            "İşleyen parçaları korumak.",
+            "Tüm personeli değiştirmek."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"not to expand the programme. It is to protect the parts that already work\" ifadesi niyeti verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Başarı nasıl ölçülecek?",
+          "optionsTr": [
+            "Bekleme süresi ve tek ziyarette çözülen vaka oranıyla.",
+            "Yalnızca harcama miktarıyla.",
+            "Gönüllü sayısıyla."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"waiting time and the share of cases resolved in a single visit\" ölçütleri açıkça verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir bilgi notunda niyet, itiraz ve ölçülebilir sonucu ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish intention, objection and measurable outcome in a briefing.",
+      "communicativeFunctionTr": "Mütevazı bir öneriyi savunmak ve başarı ölçütlerini önceden tanımlamak.",
+      "communicativeFunctionEn": "Defending a modest proposal and defining success criteria in advance."
     }
   ]
 }

@@ -277,6 +277,30 @@ export const tr = {
     cardDesc: 'Seviyeye göre tüm temalar', levelFilter: 'Seviye', empty: 'Bu seviyede konu kaydı yok.', count: 'konu',
     grammar: 'Dilbilgisi', speaking: 'Konuşma', reading: 'Okuma', writing: 'Yazma', listening: 'Dinleme',
   },
+  roadmap: {
+    title: 'Seviye Yol Haritası', subtitle: 'A1’den C2’ye tek bakışta',
+    intro: 'Her seviyede çalışabileceğin tüm modülleri ve kaynak sayılarını burada gör. Seviye etiketleri sabittir; ilerleme kaydın yalnızca sana aittir.',
+    cardDesc: 'Tüm modüller seviye seviye', current: 'Mevcut seviyen',
+    words: 'kelime', items: 'kayıt', legendWords: 'Kelime yolu', legendModules: 'Modül kayıtları',
+    topicPack: 'Konu paketi',
+    levels: {
+      A1: 'A1 — Başlangıç', A2: 'A2 — Temel', B1: 'B1 — Orta',
+      B2: 'B2 — Orta üstü', C1: 'C1 — İleri', C2: 'C2 — Ustalık',
+    },
+    descriptions: {
+      A1: 'Günlük hayatın temel kelimeleri ve en basit cümle yapıları.',
+      A2: 'Kısa konuşmalar, alışveriş ve basit geçmiş anlatımları.',
+      B1: 'Fikirlerini açıklama, görüş bildirme ve uzun metinleri anlama.',
+      B2: 'Karmaşık tartışmalar, resmî yazışma ve uzmanlık konuları.',
+      C1: 'İnce ayrımlar, akademik metinler ve ölçülü ifade.',
+      C2: 'Edebi ve akademik üslup, karmaşık argümanlar ve kesin anlatım.',
+    },
+  },
+  topicPack: {
+    title: 'Konu Paketi', intro: 'Bu konuya ait tüm modül kayıtları tek ekranda. Lingua özgün içeriği; resmî CEFR konu listesi değildir.',
+    allTopics: 'Tüm konular', items: 'kayıt', empty: 'Bu seviyede bu konuya ait kayıt yok.',
+    note: 'Yazma ve dinleme bölümleri puan vermez; öz değerlendirme ve anlama içindir.',
+  },
   placement: {
     title: 'Seviye Belirleme Testi', subtitle: 'Kısa ve uyarlanır test',
     intro: 'Kelime ve gramer sorularını cevapla; seviyeni birlikte belirleyelim.',

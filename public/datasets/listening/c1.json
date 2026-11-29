@@ -90,6 +90,96 @@
       "learningObjectiveEn": "Learners can grasp the distinction between confidence and accuracy and a reported method finding.",
       "communicativeFunctionTr": "Bir iddianın dayanağını sorgulamak ve bulguyu ölçülü biçimde aktarmak.",
       "communicativeFunctionEn": "Questioning the basis of a claim and reporting a finding with caution."
+    },
+    {
+      "id": "listen-c1-03",
+      "level": "C1",
+      "category": "academic",
+      "title": "Checking the method",
+      "titleTr": "Yöntemi kontrol etmek",
+      "topic": "research methods",
+      "transcript": "Before we accept the result, I would like to return to the method. The research team interviewed sixty students, but the questions were written in a way that encouraged a particular answer. That does not make the study worthless; it means the accuracy of the conclusion is weaker than the headline suggests. A useful check is to ask whether the same pattern appears when the wording changes. In a follow-up test, the method was adjusted and the effect became much smaller. This is not unusual. Findings often shrink when a measure is made more neutral. The lesson is not that the first result was dishonest, but that a result should be read together with the conditions that produced it. When we report it, we should state both the conclusion and the limitation in the same sentence, so that listeners can judge the strength of the claim for themselves.",
+      "transcriptTr": "Sonucu kabul etmeden önce yönteme dönmek istiyorum. Araştırma ekibi altmış öğrenciyle görüştü, ancak sorular belirli bir yanıtı teşvik edecek biçimde yazılmıştı. Bu çalışmayı değersiz yapmaz; sonucun doğruluğunun manşetin ima ettiğinden daha zayıf olduğu anlamına gelir. Yararlı bir kontrol, aynı örüntünün ifade değiştiğinde de görünüp görünmediğini sormaktır. Takip testinde yöntem değiştirildi ve etki çok daha küçük hale geldi. Bu alışılmadık bir durum değil. Bir ölçüm daha tarafsız hale getirildiğinde bulgular çoğu zaman küçülür. Ders, ilk sonucun dürüst olmadığı değil; bir sonucun onu üreten koşullarla birlikte okunması gerektiğidir. Bunu bildirirken sonucu ve sınırı aynı cümlede vermeliyiz, böylece dinleyiciler iddianın gücünü kendileri değerlendirebilir.",
+      "focusWords": [
+        "research",
+        "method",
+        "accuracy",
+        "conclusion",
+        "claim"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Takip testinde ne oldu?",
+          "optionsTr": [
+            "Yöntem değiştirildi ve etki küçüldü.",
+            "Daha fazla öğrenci eklendi ve etki arttı.",
+            "Sonuç hiç yayınlanmadı."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"the method was adjusted and the effect became much smaller\" ifadesi cevabı verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Konuşmacı sonucun nasıl bildirilmesini öneriyor?",
+          "optionsTr": [
+            "Sonuç ve sınır aynı cümlede verilmeli.",
+            "Yalnızca olumlu sonuç gösterilmeli.",
+            "Sınır tamamen gizlenmeli."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"state both the conclusion and the limitation in the same sentence\" öneridir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir araştırma sonucunun yönteme bağlı gücünü ve sorumlu bildirim ilkesini takip edebilir.",
+      "learningObjectiveEn": "Learners can follow how a finding depends on its method and why a limitation should be reported.",
+      "communicativeFunctionTr": "Bir iddianın gücünü sorgulamak ve ölçülü bir bildirim yapmak.",
+      "communicativeFunctionEn": "Questioning the strength of a claim and reporting it with appropriate caution."
+    },
+    {
+      "id": "listen-c1-04",
+      "level": "C1",
+      "category": "media",
+      "title": "When a claim becomes familiar",
+      "titleTr": "Bir iddia tanıdık hale geldiğinde",
+      "topic": "radio interview",
+      "transcript": "Interviewer: Why do some claims feel true simply because we hear them often? Guest: Familiarity is not evidence, but it feels like evidence. When a statement is repeated in different places, the mind starts to treat it as settled. Interviewer: Is that why a correction sometimes fails? Guest: Yes. A correction asks people to replace a story they already know with one they have to learn. The old story is easier to recall, so it returns unless the new account is also clear and repeated. Interviewer: What should responsible reporting do? Guest: It should give the reliable version first, explain briefly why the other one is wrong, and then move on. Repeating the false claim in order to deny it often makes the claim stronger. Interviewer: So accuracy depends on presentation as well as facts? Guest: Exactly. The same evidence can support a careful conclusion or a misleading one, depending on what the audience remembers. That is why the order of information matters. A good report leaves people with a reliable account they can recall, not just a warning they forget.",
+      "transcriptTr": "Sunucu: Bazı iddialar sadece sık duyduğumuz için neden doğru gibi gelir? Konuk: Tanıdıklık kanıt değildir, ama kanıt gibi hissettirir. Bir ifade farklı yerlerde tekrar edildiğinde zihin onu yerleşmiş gibi ele almaya başlar. Sunucu: Düzeltmenin bazen işe yaramamasının nedeni bu mu? Konuk: Evet. Bir düzeltme, insanlardan bildikleri bir öyküyü öğrenmek zorunda oldukları biriyle değiştirmelerini ister. Eski öyküyü hatırlamak kolaydır, bu yüzden yeni anlatım da net ve tekrar edilmedikçe geri gelir. Sunucu: Sorumlu habercilik ne yapmalı? Konuk: Güvenilir sürümü önce vermeli, diğerinin neden yanlış olduğunu kısaca açıklamalı ve sonra devam etmeli. Yanlış iddiayı reddetmek için tekrar etmek çoğu zaman o iddiayı güçlendirir. Sunucu: Yani doğruluk gerçekler kadar sunuma da mı bağlı? Konuk: Tam olarak. Aynı kanıt, izleyicinin neyi hatırladığına bağlı olarak özenli bir sonucu veya yanıltıcı bir sonucu destekleyebilir. Bilginin sırası bu yüzden önemlidir. İyi bir haber, insanlarda sadece unuttukları bir uyarı değil, hatırlayabildikleri güvenilir bir anlatım bırakır.",
+      "focusWords": [
+        "claim",
+        "reliable",
+        "accuracy",
+        "evidence",
+        "conclusion"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Konuğa göre düzeltme neden bazen başarısız olur?",
+          "optionsTr": [
+            "Eski öykü hatırlanması daha kolay olduğu için.",
+            "İnsanlar hiç dinlemediği için.",
+            "Yanlış iddia yasaklandığı için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"The old story is easier to recall, so it returns\" ifadesi nedeni verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Sorumlu habercilik ne yapmalı?",
+          "optionsTr": [
+            "Güvenilir sürümü önce verip kısaca gerekçeyi açıklamalı.",
+            "Yanlış iddiayı defalarca tekrar etmeli.",
+            "Hiçbir açıklama yapmamalı."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"give the reliable version first, explain briefly why the other one is wrong\" öneridir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir röportajda tanıdıklık ile kanıt ayrımını ve bilgi sırasının etkisini takip edebilir.",
+      "learningObjectiveEn": "Learners can follow the distinction between familiarity and evidence and the effect of information order.",
+      "communicativeFunctionTr": "Bir iddianın tekrarının etkisini sorgulamak ve ölçülü bir açıklamayı değerlendirmek.",
+      "communicativeFunctionEn": "Questioning the effect of repetition and weighing a measured explanation."
     }
   ]
 }

@@ -13,7 +13,7 @@ function readJson<T>(relativePath: string): T {
   return JSON.parse(readFileSync(join(root, relativePath), 'utf8')) as T;
 }
 
-type Word = { id: string; level: string; word: string };
+type Word = { id: string; level: string; word: string; partOfSpeech?: string };
 type VocabShard = { words: Word[] };
 type Collection = { id: string; kind?: string; level?: string; wordIds: string[] };
 type VocabIndex = { collections: Collection[] };
@@ -68,7 +68,7 @@ test('C1 promotion and C2 archive follow the approved rule without relabelling',
   assert.equal(promoted.length, 3300);
   assert.ok(promoted.every((id) => id.startsWith('en-r4-')));
   const archived = words.filter((w) => w.level === 'C2' && !allPathIds.has(w.id));
-  assert.equal(archived.length, 6978);
+  assert.equal(archived.length, 7084);
   const promotedSet = new Set(promoted);
   assert.ok(paths.get('c2')!.wordIds.every((id) => byId.get(id)?.level === 'C2' && !promotedSet.has(id)));
 });
@@ -139,7 +139,7 @@ test('writing and listening cover every level with complete objective fields', (
       const shard = readJson<Record<string, unknown>>(`public/datasets/${dir}/${level}.json`);
       const records = shard[key] as Lesson[];
       assert.ok(Array.isArray(records), `${dir}/${level}.${key} must be an array`);
-      assert.equal(records.length, 2, `${dir}/${level} item count`);
+      assert.equal(records.length, 4, `${dir}/${level} item count`);
       for (const record of records) {
         count += 1;
         assert.ok(!ids.has(record.id), `duplicate lesson id ${record.id}`);
@@ -151,6 +151,16 @@ test('writing and listening cover every level with complete objective fields', (
         }
       }
     }
-    assert.equal(count, 12, `${dir} total`);
+    assert.equal(count, 24, `${dir} total`);
   }
+});
+
+test('P8 adds 106 original C2 QA records without relabelling or touching paths', () => {
+  const c2 = words.filter((w) => w.id.startsWith('en-r9-'));
+  assert.equal(c2.length, 106);
+  assert.ok(c2.every((w) => w.level === 'C2'), 'every P8 record stays at C2');
+  assert.ok(c2.every((w) => !allPathIds.has(w.id)), 'P8 records are outside every curriculum path');
+  const keys = new Set(c2.map((w) => `${w.word.trim().toLowerCase()}|${w.partOfSpeech}`));
+  assert.equal(keys.size, 106, 'each P8 headword|POS pair is unique');
+  assert.ok(c2.every((w, index) => w.id === `en-r9-c2-${String(index + 1).padStart(3, '0')}`), 'P8 ids are sequential');
 });

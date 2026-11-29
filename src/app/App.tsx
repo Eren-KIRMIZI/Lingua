@@ -26,6 +26,8 @@ import WritingTaskScreen from '../features/learning/WritingTaskScreen';
 import ListeningLibraryScreen from '../features/learning/ListeningLibraryScreen';
 import ListeningItemScreen from '../features/learning/ListeningItemScreen';
 import TopicsScreen from '../features/learning/TopicsScreen';
+import LevelRoadmapScreen from '../features/learning/LevelRoadmapScreen';
+import TopicPackScreen from '../features/learning/TopicPackScreen';
 import PlacementScreen from '../features/learning/PlacementScreen';
 import FriendsScreen from '../features/social/FriendsScreen';
 import FriendProfileScreen from '../features/social/FriendProfileScreen';
@@ -69,6 +71,8 @@ function RouteView({ route }: { route: Route }) {
     case 'listening': return <ListeningLibraryScreen />;
     case 'listeningDetail': return <ListeningItemScreen id={route.id} />;
     case 'topics': return <TopicsScreen />;
+    case 'levelRoadmap': return <LevelRoadmapScreen />;
+    case 'topicPack': return <TopicPackScreen level={route.level} topic={route.topic} />;
     case 'placement': return <PlacementScreen />;
     case 'stats': return <StatsScreen />;
     case 'friends': return <FriendsScreen />;

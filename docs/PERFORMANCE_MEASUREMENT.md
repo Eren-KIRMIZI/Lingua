@@ -3,9 +3,9 @@
 Bu belge **tekrarlanabilir ölçüm** ve **eşik** tanımlar. Kaynak veriye, CEFR etiketlerine ve çiftlik ekonomi kurallarına dokunmaz. Gerçek cihaz sonuçları kullanıcı tarafından girilene kadar “bekliyor” olarak kalır; tahmini sonuç yazılmaz.
 
 > Not: aşağıdaki 28.573 kelime / 55,67 MiB değerleri ölçüm tarihindeki veri
-> kümesine aittir. Üç dengeli turdan sonra ham kelime sayısı **29.323**'tür;
-> benchmark yeniden çalıştırılmadığı için eski ölçüm sonuçları olduğu gibi
-> korunmuştur.
+> kümesine aittir. Üç dengeli tur ve P8 C2 QA kapanışından sonra ham kelime
+> sayısı **29.429**'dur; benchmark yeniden çalıştırılmadığı için eski ölçüm
+> sonuçları olduğu gibi korunmuştur.
 
 ## 1. Vocab yükleme / arama (Sprint 3.1)
 

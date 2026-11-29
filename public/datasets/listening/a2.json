@@ -90,6 +90,96 @@
       "learningObjectiveEn": "Learners can extract dosage instructions and payment details from a pharmacy dialogue.",
       "communicativeFunctionTr": "Bir şikâyeti anlatmak ve talimatları takip etmek.",
       "communicativeFunctionEn": "Describing a complaint and following given instructions."
+    },
+    {
+      "id": "listen-a2-03",
+      "level": "A2",
+      "category": "daily",
+      "title": "A letter from a friend",
+      "titleTr": "Bir arkadaştan mektup",
+      "topic": "friendship",
+      "transcript": "Hello! My name is Emma. I am writing to you from school. Today we had a new student in our class. She comes from a small town near the sea. She likes books and dogs, like me. At lunch we sat together and she told me about her old school. After class we walked to the library and chose a book about animals. Tomorrow I will bring her to our park. Please write to me soon and tell me about your family. Best wishes, Emma.",
+      "transcriptTr": "Merhaba! Adım Emma. Sana okuldan yazıyorum. Bugün sınıfımıza yeni bir öğrenci geldi. Deniz kenarındaki küçük bir kasabadan geliyor. Benim gibi kitapları ve köpekleri seviyor. Öğle yemeğinde birlikte oturduk ve bana eski okulunu anlattı. Derslerden sonra kütüphaneye yürüdük ve hayvanlar hakkında bir kitap seçtik. Yarın onu parkımıza getireceğim. Lütfen bana yakında yaz ve ailen hakkında bilgi ver. Sevgiler, Emma.",
+      "focusWords": [
+        "letter",
+        "student",
+        "school",
+        "library",
+        "family"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Yeni öğrenci nereden geliyor?",
+          "optionsTr": [
+            "Deniz kenarındaki küçük bir kasabadan.",
+            "Büyük bir şehirden.",
+            "Dağdaki bir köyden."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"She comes from a small town near the sea\" cümlesi yeri verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Emma yarın ne yapacak?",
+          "optionsTr": [
+            "Yeni öğrenciyi parka getirecek.",
+            "Yeni bir kitap yazacak.",
+            "Eski okula gidecek."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"Tomorrow I will bring her to our park\" ifadesi planı açıkça söyler."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir mektupta tanışma bilgilerini ve yakın tarihli bir planı ayırt edebilir.",
+      "learningObjectiveEn": "Learners can identify introduction details and a near-future plan in a letter.",
+      "communicativeFunctionTr": "Bir arkadaşa yeni bir tanışmayı anlatmak.",
+      "communicativeFunctionEn": "Telling a friend about a new acquaintance."
+    },
+    {
+      "id": "listen-a2-04",
+      "level": "A2",
+      "category": "service",
+      "title": "A visit to the doctor",
+      "titleTr": "Doktor ziyareti",
+      "topic": "health",
+      "transcript": "Good morning. Please sit down. What is the problem today? I have a headache and I feel tired. Did you sleep well last night? Not very well. I was busy with a project. I see. Drink more water and rest for two days. Here is a prescription for the headache. Take one tablet in the morning and one in the evening. If you still feel tired on Friday, come back. Thank you. How much is the medicine? It is five euros. Keep the receipt in case you need it again.",
+      "transcriptTr": "Günaydın. Lütfen oturun. Bugün sorun nedir? Başım ağrıyor ve yorgun hissediyorum. Dün gece iyi uyudunuz mu? Pek iyi değil. Bir projeyle meşguldüm. Anladım. Daha fazla su için ve iki gün dinlenin. İşte baş ağrısı için bir reçete. Sabah bir tablet, akşam bir tablet alın. Cuma hâlâ yorgun hissederseniz tekrar gelin. Teşekkür ederim. İlaç ne kadar? Beş euro. Tekrar gerekirse diye fişi saklayın.",
+      "focusWords": [
+        "doctor",
+        "medicine",
+        "water",
+        "receipt",
+        "project"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Doktor ne kadar dinlenmesini öneriyor?",
+          "optionsTr": [
+            "İki gün.",
+            "Beş gün.",
+            "Bir hafta."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"rest for two days\" talimatı açıktır."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Hasta ne zaman tekrar gelmeli?",
+          "optionsTr": [
+            "Cuma hâlâ yorgunsa.",
+            "Hemen ertesi gün.",
+            "Sadece ilaç biterse."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"If you still feel tired on Friday, come back\" koşulu verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir sağlık konuşmasından talimatları ve takip koşulunu çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract instructions and a follow-up condition from a health dialogue.",
+      "communicativeFunctionTr": "Belirti anlatmak ve verilen talimatları takip etmek.",
+      "communicativeFunctionEn": "Describing symptoms and following given medical instructions."
     }
   ]
 }

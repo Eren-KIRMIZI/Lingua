@@ -1,0 +1,87 @@
+/* ---------- Level Roadmap / Topic Pack ---------- */
+.roadmap-legend {
+  display: flex; flex-wrap: wrap; gap: 0.85rem;
+  margin: 0 0 0.9rem; font-size: 0.72rem; color: var(--text-3);
+}
+.roadmap-legend span { display: inline-flex; align-items: center; gap: 0.3rem; }
+.roadmap-legend span::before {
+  content: ''; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--primary);
+}
+.roadmap-legend span + span::before { background: var(--green); }
+
+.roadmap-list { display: grid; gap: 0.8rem; }
+.roadmap-card {
+  padding: 1rem; border-radius: var(--r-lg);
+  border: 1px solid var(--border); border-left: 4px solid var(--primary);
+  background: var(--surface); box-shadow: var(--shadow-card);
+}
+.roadmap-head { display: flex; align-items: flex-start; gap: 0.6rem; }
+.roadmap-head-text { flex: 1; min-width: 0; }
+.roadmap-head-text h2 { margin: 0; font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.25; }
+.roadmap-head-text span { display: block; margin-top: 0.15rem; font-size: 0.78rem; color: var(--text-2); line-height: 1.45; }
+.roadmap-head .chip { flex-shrink: 0; }
+
+.roadmap-stats {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem;
+  margin: 0.8rem 0; padding: 0.6rem 0.7rem; border-radius: var(--r-md);
+  background: var(--bg); border: 1px solid var(--border);
+}
+.roadmap-stat {
+  display: inline-flex; align-items: center; gap: 0.25rem;
+  font-size: 0.72rem; color: var(--text-3);
+}
+.roadmap-stat strong { color: var(--text); font-weight: 700; }
+.roadmap-stat.vocab strong { color: var(--primary); }
+
+.roadmap-actions { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.4rem; }
+.roadmap-action {
+  display: flex; align-items: center; gap: 0.35rem; text-align: left;
+  padding: 0.5rem 0.6rem; border-radius: var(--r-md);
+  border: 1px solid var(--border); background: var(--surface);
+  color: var(--text-2); font-size: 0.76rem; cursor: pointer;
+}
+.roadmap-action svg:last-child { margin-left: auto; color: var(--text-3); }
+.roadmap-action:hover { border-color: var(--primary); color: var(--text); }
+.roadmap-action.pack { border-color: var(--primary); background: var(--tint); color: var(--text); font-weight: 700; }
+.roadmap-foot { margin-top: 0.7rem; font-size: 0.7rem; color: var(--text-3); text-align: right; }
+
+.pack-head {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem;
+  margin-bottom: 0.9rem; font-size: 0.76rem; color: var(--text-3);
+}
+.pack-head .chip { display: inline-flex; align-items: center; gap: 0.3rem; margin-left: auto; cursor: pointer; }
+
+.pack-section { margin-top: 1.1rem; }
+.pack-section-head { display: flex; align-items: baseline; gap: 0.6rem; margin-bottom: 0.55rem; }
+.pack-section-head h2 {
+  margin: 0; font-size: 0.84rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-2);
+}
+.pack-section-head span { font-size: 0.72rem; color: var(--text-3); }
+.pack-list { display: grid; gap: 0.45rem; }
+.pack-card {
+  display: flex; align-items: flex-start; gap: 0.6rem; text-align: left;
+  padding: 0.7rem 0.8rem; border-radius: var(--r-md);
+  border: 1px solid var(--border); background: var(--surface);
+  box-shadow: var(--shadow-card); cursor: pointer;
+}
+.pack-card:hover { border-color: var(--primary); }
+.pack-module {
+  flex: 0 0 auto; padding: 0.15rem 0.45rem; border-radius: 999px;
+  background: var(--tint); color: var(--primary);
+  font-size: 0.66rem; font-weight: 700;
+}
+.pack-module.speaking { color: var(--green-text, var(--green)); }
+.pack-module.listening { color: var(--violet, var(--primary)); }
+.pack-module.writing { color: var(--blue, var(--primary)); }
+.pack-module.reading { color: #8a5a13; }
+.pack-card-body { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; flex: 1; }
+.pack-card-body strong { font-size: 0.9rem; line-height: 1.35; }
+.pack-card-tr { font-size: 0.78rem; color: var(--text-2); }
+.pack-objective { font-size: 0.72rem; color: var(--text-3); line-height: 1.4; }
+.pack-arrow { flex-shrink: 0; margin-top: 0.2rem; color: var(--text-3); }
+.pack-note {
+  margin: 1.2rem 0 0; padding: 0.7rem 0.8rem; border-radius: var(--r-md);
+  background: var(--bg); border: 1px solid var(--border);
+  font-size: 0.74rem; color: var(--text-3); line-height: 1.5;
+}

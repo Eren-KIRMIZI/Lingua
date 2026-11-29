@@ -40,7 +40,7 @@ const LISTENING_CATEGORIES = [
 
 function assertContent(items, label, categories) {
   if (!Array.isArray(items)) throw new Error(`${label}: content must be an array`);
-  if (items.length !== 12) throw new Error(`${label}: expected 12 items, got ${items.length}`);
+  if (items.length !== 24) throw new Error(`${label}: expected 24 items, got ${items.length}`);
 
   const categoryIds = new Set(categories.map((c) => c.id));
   const seenIds = new Set();
@@ -68,8 +68,8 @@ function assertContent(items, label, categories) {
   });
 
   for (const level of LEVELS) {
-    if (counts[level] !== 2) {
-      throw new Error(`${label}: expected 2 items for ${level}, got ${counts[level]}`);
+    if (counts[level] !== 4) {
+      throw new Error(`${label}: expected 4 items for ${level}, got ${counts[level]}`);
     }
   }
   return counts;

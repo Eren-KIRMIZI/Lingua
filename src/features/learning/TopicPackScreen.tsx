@@ -1,0 +1,140 @@
+import { useEffect, useMemo, useState } from 'react';
+import { Compass, ArrowRight, Layers3 } from 'lucide-react';
+import { useNav, Route } from '../../app/navigation';
+import { useI18n } from '../../localization';
+import { CEFRLevel } from '../../core/types';
+import {
+  loadGrammarDataset, loadListeningDataset, loadReadingDataset,
+  loadSpeakingDataset, loadWritingDataset,
+} from '../../core/datasetLoaders';
+import { LevelBadge, TopBar } from '../../shared/ui';
+
+type ModuleKey = 'grammar' | 'speaking' | 'reading' | 'writing' | 'listening';
+
+interface PackItem {
+  id: string;
+  module: ModuleKey;
+  topic: string;
+  title: string;
+  titleTr: string;
+  objective?: string;
+  route: Route;
+}
+
+export default function TopicPackScreen({ level, topic }: { level: CEFRLevel; topic?: string }) {
+  const { t } = useI18n();
+  const { push, back } = useNav();
+  const [items, setItems] = useState<PackItem[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    let alive = true;
+    void Promise.all([
+      loadGrammarDataset(), loadSpeakingDataset(), loadReadingDataset(),
+      loadWritingDataset(), loadListeningDataset(),
+    ]).then(([grammar, speaking, reading, writing, listening]) => {
+      if (!alive) return;
+      const next: PackItem[] = [];
+      for (const lesson of (grammar?.lessons ?? []).filter((x) => x.level === level)) {
+        next.push({
+          id: lesson.id, module: 'grammar', topic: lesson.category,
+          title: lesson.title, titleTr: lesson.titleTr, objective: lesson.learningObjectiveTr,
+          route: { name: 'grammar', lessonId: lesson.id },
+        });
+      }
+      for (const lesson of (speaking?.lessons ?? []).filter((x) => x.level === level)) {
+        next.push({
+          id: lesson.id, module: 'speaking', topic: lesson.category,
+          title: lesson.title, titleTr: lesson.titleTr, objective: lesson.learningObjectiveTr,
+          route: { name: 'speaking', lessonId: lesson.id },
+        });
+      }
+      for (const text of (reading?.texts ?? []).filter((x) => x.level === level)) {
+        next.push({
+          id: text.id, module: 'reading', topic: text.topic,
+          title: text.title, titleTr: text.titleTr,
+          route: { name: 'readingDetail', id: text.id },
+        });
+      }
+      for (const task of (writing?.tasks ?? []).filter((x) => x.level === level)) {
+        next.push({
+          id: task.id, module: 'writing', topic: task.topic,
+          title: task.title, titleTr: task.titleTr, objective: task.learningObjectiveTr,
+          route: { name: 'writingDetail', id: task.id },
+        });
+      }
+      for (const item of (listening?.items ?? []).filter((x) => x.level === level)) {
+        next.push({
+          id: item.id, module: 'listening', topic: item.topic,
+          title: item.title, titleTr: item.titleTr, objective: item.learningObjectiveTr,
+          route: { name: 'listeningDetail', id: item.id },
+        });
+      }
+      setItems(next);
+      setLoading(false);
+    });
+    return () => { alive = false; };
+  }, [level]);
+
+  const groups = useMemo(() => {
+    const filtered = topic ? items.filter((item) => item.topic === topic) : items;
+    const map = new Map<string, PackItem[]>();
+    for (const item of filtered) {
+      if (!map.has(item.topic)) map.set(item.topic, []);
+      map.get(item.topic)!.push(item);
+    }
+    return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+  }, [items, topic]);
+
+  const title = topic ?? t('topicPack.allTopics');
+
+  return (
+    <div className="screen">
+      <TopBar title={t('topicPack.title')} icon={<Compass size={19} />} onBack={back} />
+      <div className="screen-body">
+        <div className="reading-intro">
+          <div className="reading-intro-icon"><Compass size={22} /></div>
+          <div>
+            <h2>{title}</h2>
+            <p>{t('topicPack.intro')}</p>
+          </div>
+        </div>
+
+        <div className="pack-head">
+          <LevelBadge level={level} solid />
+          <span>{groups.reduce((sum, [, list]) => sum + list.length, 0)} {t('topicPack.items')}</span>
+          <button className="chip" onClick={() => push({ name: 'levelRoadmap' })}>
+            <Layers3 size={13} /> {t('roadmap.title')}
+          </button>
+        </div>
+
+        {loading ? <p className="modal-desc">{t('common.loading')}</p> : null}
+        {!loading && groups.length === 0 ? <p className="modal-desc">{t('topicPack.empty')}</p> : null}
+
+        {groups.map(([label, list]) => (
+          <section key={label} className="pack-section">
+            <div className="pack-section-head">
+              <h2>{label}</h2>
+              <span>{list.length} {t('topicPack.items')}</span>
+            </div>
+            <div className="pack-list">
+              {list.map((item) => (
+                <button key={`${item.module}:${item.id}`} className="pack-card" onClick={() => push(item.route)}>
+                  <span className={`pack-module ${item.module}`}>{t(`topics.${item.module}`)}</span>
+                  <span className="pack-card-body">
+                    <strong>{item.title}</strong>
+                    <span className="pack-card-tr">{item.titleTr}</span>
+                    {item.objective ? <span className="pack-objective">{item.objective}</span> : null}
+                  </span>
+                  <ArrowRight size={15} className="pack-arrow" />
+                </button>
+              ))}
+            </div>
+          </section>
+        ))}
+
+        <p className="pack-note">{t('topicPack.note')}</p>
+      </div>
+    </div>
+  );
+}

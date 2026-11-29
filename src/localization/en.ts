@@ -279,6 +279,30 @@ export const en: Dict = {
     cardDesc: 'All themes by level', levelFilter: 'Level', empty: 'No topic records for this level.', count: 'topics',
     grammar: 'Grammar', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', listening: 'Listening',
   },
+  roadmap: {
+    title: 'Level Roadmap', subtitle: 'A1 to C2 at a glance',
+    intro: 'See every module and source count you can study at each level. CEFR labels are fixed; your progress stays yours.',
+    cardDesc: 'Every module by level', current: 'Your current level',
+    words: 'words', items: 'records', legendWords: 'Vocabulary path', legendModules: 'Module records',
+    topicPack: 'Topic pack',
+    levels: {
+      A1: 'A1 — Beginner', A2: 'A2 — Elementary', B1: 'B1 — Intermediate',
+      B2: 'B2 — Upper intermediate', C1: 'C1 — Advanced', C2: 'C2 — Mastery',
+    },
+    descriptions: {
+      A1: 'Everyday words and the simplest sentence patterns.',
+      A2: 'Short conversations, shopping and simple past accounts.',
+      B1: 'Explaining ideas, giving opinions and reading longer texts.',
+      B2: 'Complex discussion, formal writing and specialist topics.',
+      C1: 'Fine distinctions, academic texts and measured expression.',
+      C2: 'Literary and academic style, complex argument and precise wording.',
+    },
+  },
+  topicPack: {
+    title: 'Topic Pack', intro: 'Every module record for this topic on one screen. Lingua original content; not an official CEFR topic list.',
+    allTopics: 'All topics', items: 'records', empty: 'No records for this topic at this level.',
+    note: 'Writing and listening do not assign scores; they are for self-assessment and comprehension.',
+  },
   placement: {
     title: 'Placement Test', subtitle: 'Short adaptive test',
     intro: 'Answer vocabulary and grammar questions and let us find your level.',

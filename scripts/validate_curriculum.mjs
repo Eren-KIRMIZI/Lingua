@@ -8,7 +8,7 @@
  *  - C2/C1 ratio stays <= 1.6; archived words are outside every path;
  *  - every grammar/speaking/reading/writing/listening record carries the four objective fields.
  *
- * Lesson/task counts are checked against the approved P7 targets; a deviation
+ * Lesson/task counts are checked against the approved P8 targets; a deviation
  * is reported as a non-blocking content-target warning.
  *
  * Usage: node scripts/validate_curriculum.mjs
@@ -26,19 +26,20 @@ const PATH_RANGE = {
 };
 const PROMOTED = 3300;
 const C2_PATH = 7500;
-const ARCHIVE = 6978;
+const ARCHIVE = 7084;
 const OBJECTIVE_FIELDS = [
   'learningObjectiveTr', 'learningObjectiveEn',
   'communicativeFunctionTr', 'communicativeFunctionEn',
 ];
-// [target, tolerance] — P7 adds a third balanced +2 per level round.
+// [target, tolerance] — P7 added a third balanced +2 per level round;
+// P8 expands writing and listening to four tasks/items per level.
 const LESSON_TARGETS = {
   grammar: { A1: [16, 0], A2: [18, 0], B1: [20, 0], B2: [21, 0], C1: [18, 0], C2: [16, 0] },
   speaking: { A1: [12, 0], A2: [14, 0], B1: [15, 0], B2: [15, 0], C1: [13, 0], C2: [12, 0] },
   reading: { A1: [4, 1], A2: [4, 1], B1: [5, 1], B2: [5, 1], C1: [5, 1], C2: [4, 1] },
   mistakes: { A1: [10, 1], A2: [12, 1], B1: [13, 1], B2: [12, 1], C1: [10, 1], C2: [8, 1] },
-  writing: { A1: [2, 0], A2: [2, 0], B1: [2, 0], B2: [2, 0], C1: [2, 0], C2: [2, 0] },
-  listening: { A1: [2, 0], A2: [2, 0], B1: [2, 0], B2: [2, 0], C1: [2, 0], C2: [2, 0] },
+  writing: { A1: [4, 0], A2: [4, 0], B1: [4, 0], B2: [4, 0], C1: [4, 0], C2: [4, 0] },
+  listening: { A1: [4, 0], A2: [4, 0], B1: [4, 0], B2: [4, 0], C1: [4, 0], C2: [4, 0] },
 };
 
 const errors = [];

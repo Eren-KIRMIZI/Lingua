@@ -1,7 +1,7 @@
 import {
   BookOpen, ArrowLeft, Flame, Play, ArrowRight, ChevronRight, SlidersHorizontal,
   Copy, Repeat, ClipboardList, PenLine, Headphones, CircleDot, AlignLeft, Zap, Check,
-  BookMarked, MessageCircle, AlertCircle, BookOpenText, GraduationCap, Compass,
+  BookMarked, MessageCircle, AlertCircle, BookOpenText, GraduationCap, Compass, Layers3,
 } from 'lucide-react';
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
@@ -145,6 +145,14 @@ export default function LearnScreen() {
           <span className="section-title">Öğrenme Yolları</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem', marginBottom: '1.1rem' }} className="anim-in-1">
+          <button className="practice-card" onClick={() => push({ name: 'levelRoadmap' })}>
+            <span className="mode-icon violet"><Layers3 size={19} /></span>
+            <span className="practice-card-body">
+              <span className="practice-card-title">{t('roadmap.title')}</span>
+              <div className="practice-card-desc">{t('roadmap.subtitle')} · {t('roadmap.cardDesc')}</div>
+            </span>
+            <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
+          </button>
           <button className="practice-card" onClick={() => push({ name: 'grammar' })}>
             <span className="mode-icon indigo"><BookMarked size={19} /></span>
             <span className="practice-card-body">

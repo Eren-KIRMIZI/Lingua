@@ -78,6 +78,84 @@
       "learningObjectiveEn": "Learners can write a balanced opinion with a benefit, a drawback and an example.",
       "communicativeFunctionTr": "Bir konuda görüş bildirmek ve görüşü gerekçelendirmek.",
       "communicativeFunctionEn": "Stating an opinion and supporting it with reasons."
+    },
+    {
+      "id": "write-b1-03",
+      "level": "B1",
+      "category": "everyday",
+      "title": "Asking a neighbour for help",
+      "titleTr": "Komşudan yardım istemek",
+      "topic": "neighbourhood",
+      "promptTr": "Komşundan küçük bir yardım isteyen kısa bir not yaz. Durumu açıkla, nazik bir istekte bulun ve minnettarlığını göster.",
+      "structureTr": [
+        "Selamlaşma ile başla.",
+        "Neden yardıma ihtiyacın olduğunu açıkla.",
+        "Net ve nazik bir istek yaz.",
+        "Teşekkürle bitir."
+      ],
+      "targetWords": 75,
+      "modelAnswerEn": "Hi Mrs Kaya, I hope you are well. I have a small favour to ask. On Friday I have an early appointment in town, so I cannot be at home when the delivery arrives. Would it be possible for you to take the package for me? It is a small box with my name on it. I can collect it on Friday evening or on Saturday morning, whichever is easier for you. Please do not worry if the time is not convenient; I can ask someone else. Thank you very much for considering it. Best wishes, Deniz.",
+      "modelAnswerTr": "Merhaba Bayan Kaya, umarım iyisiniz. Küçük bir ricam var. Cuma şehirde erken bir randevum var, bu yüzden teslimat geldiğinde evde olamayacağım. Paketimi almanız mümkün olur mu? Üzerimde isim yazan küçük bir kutu. Cuma akşamı veya cumartesi sabahı, sizin için hangisi uygunsa alabilirim. Zaman uygun değirse lütfen endişelenmeyin; başka birinden isteyebilirim. Dikkatiniz için çok teşekkür ederim. Saygılarımla, Deniz.",
+      "checklistTr": [
+        "Durum açıkça anlatıldı mı?",
+        "İstek nazik ve net mi?",
+        "Alternatif seçenek sunuldum mu?",
+        "Kapanış uygun mu?"
+      ],
+      "focusWords": [
+        "neighbour",
+        "message",
+        "friend",
+        "home",
+        "decision"
+      ],
+      "focusGrammar": [
+        "gram-modals-b1",
+        "gram-questions-b1"
+      ],
+      "learningObjectiveTr": "Öğrenci, günlük bir yardım isteğini nazik ve net bir notta yazabilir.",
+      "learningObjectiveEn": "Learners can write a polite, clear note asking for a small favour.",
+      "communicativeFunctionTr": "İstekte bulunmak ve karşı tarafa seçenek bırakmak.",
+      "communicativeFunctionEn": "Making a request while leaving the other person a choice."
+    },
+    {
+      "id": "write-b1-04",
+      "level": "B1",
+      "category": "academic",
+      "title": "A review of a short course",
+      "titleTr": "Kısa bir kursun değerlendirmesi",
+      "topic": "course review",
+      "promptTr": "Katıldığın kısa bir kursu değerlendir. Ne öğrendiğini, hangi bölümün işe yaradığını ve bir önerini yaz.",
+      "structureTr": [
+        "Kursun adını ve süresini belirt.",
+        "Öğrendiğin iki şeyi sırala.",
+        "En faydalı bölümü açıkla.",
+        "Bir geliştirme önerisiyle bitir."
+      ],
+      "targetWords": 75,
+      "modelAnswerEn": "Last month I joined a four-week course on digital note-taking. I learned how to organise information and how to review it with short questions. The most useful part was the practice session, because we used our own notes and received immediate feedback. Before the course, my files were difficult to find; now I use clear titles and a simple weekly routine. I would like one more session on linking ideas between different projects. Overall, the course was practical and the teacher explained every step patiently.",
+      "modelAnswerTr": "Geçen ay dijital not alma hakkında dört haftalık bir kursa katıldım. Bilgiyi düzenlemeyi ve kısa sorularla tekrar etmeyi öğrendim. En faydalı bölüm uygulama oturumuydu, çünkü kendi notlarımızı kullandık ve hemen geri bildirim aldık. Kurstan önce dosyalarımı bulmak zordu; şimdi net başlıklar ve basit bir haftalık rutin kullanıyorum. Farklı projeler arasındaki fikirleri bağlamak için bir oturum daha isterdim. Genel olarak kurs pratikti ve öğretmen her adımı sabırla açıkladı.",
+      "checklistTr": [
+        "Kurs bilgisi var mı?",
+        "İki öğrenme çıktısı yazdım mı?",
+        "En faydalı bölümü açıkladım mı?",
+        "Önerim somut mu?"
+      ],
+      "focusWords": [
+        "student",
+        "example",
+        "method",
+        "result",
+        "change"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b1-perfect",
+        "gram-relative-b1"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir öğrenme deneyimini örnek ve öneriyle değerlendirebilir.",
+      "learningObjectiveEn": "Learners can evaluate a learning experience with examples and a suggestion.",
+      "communicativeFunctionTr": "Deneyimi özetlemek ve yapıcı geri bildirim vermek.",
+      "communicativeFunctionEn": "Summarising an experience and offering constructive feedback."
     }
   ]
 }

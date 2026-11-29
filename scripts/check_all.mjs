@@ -4,7 +4,7 @@
  *
  * Runs the same steps CI runs, in a deterministic order:
  *   TypeScript → production build → schema validator → content references
- *   → provenance → curriculum alignment → objective/function gaps
+ *   → provenance → curriculum alignment → P0 review report → objective/function gaps
  *   → vocabulary quality audit → secret scan → regression tests.
  *
  * Usage: node scripts/check_all.mjs
@@ -23,6 +23,7 @@ const steps = [
   ['Content references', ['scripts/validate_content_references.mjs']],
   ['Content provenance', ['scripts/validate_content_provenance.mjs']],
   ['Curriculum alignment', ['scripts/analyze_curriculum_gaps.mjs']],
+  ['P0 review report', ['scripts/generate_level_review_report.mjs']],
   ['Objective/function gaps', ['scripts/audit_learning_objectives.mjs']],
   ['Curriculum', ['scripts/validate_curriculum.mjs']],
   ['Vocabulary quality', ['scripts/audit_vocab_quality.mjs']],

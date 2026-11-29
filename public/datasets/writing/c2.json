@@ -78,6 +78,84 @@
       "learningObjectiveEn": "Learners can write an editorial that takes an opposing view seriously and ends with a measured proposal.",
       "communicativeFunctionTr": "Görünmeyen bir maliyeti kamuoyuna açıklamak ve tartışmayı yumuşak bir öneriye taşımak.",
       "communicativeFunctionEn": "Raising an invisible cost in public discourse and steering the debate toward a nuanced proposal."
+    },
+    {
+      "id": "write-c2-03",
+      "level": "C2",
+      "category": "academic",
+      "title": "A review essay on public archives",
+      "titleTr": "Kamu arşivleri üzerine bir değerlendirme yazısı",
+      "topic": "archive",
+      "promptTr": "Kamu arşivlerinin hafıza ile ilişkisi üzerine kısa bir değerlendirme yazısı yaz. Bir ayrım kur, karşıt görüşü ciddiye al ve ölçülü bir sonuç çıkar.",
+      "structureTr": [
+        "Arşivin işlevini tek cümlede kur.",
+        "Sessizlik ile ifade arasındaki ayrımı aç.",
+        "Arşivin tarafsızlığına dair itirazı sun.",
+        "Katkıyı ölçülü bir dille sınırla."
+      ],
+      "targetWords": 140,
+      "modelAnswerEn": "An archive is often described as a store of evidence, but it is equally a system of selection. What survives tells us as much about the priorities of the institution that kept it as about the event it records. This distinction matters because silence in a collection is not simply absence; it may be the result of routine decisions about what was worth filing. It would be too easy, however, to assume that every silence is deliberate suppression. Many records are lost through neglect, limited storage or changing administrative habits, and a theory that treats all gaps as conspiracy explains less than it claims. The more useful question is how archivists make their own criteria visible. Catalogues that note provenance, acquisition dates and known gaps allow researchers to distinguish preservation from authority. Such transparency does not make an archive neutral, but it makes its partiality legible. The contribution of this essay is therefore modest: it suggests that trust in public archives grows not from a fiction of completeness, but from an honest account of how completeness is approached and where it fails.",
+      "modelAnswerTr": "Bir arşiv çoğu zaman kanıt deposu olarak anlatılır, ancak aynı zamanda bir seçim sistemidir. Geriye kalanlar, kaydedilen olay kadar onu saklayan kurumun öncelikleri hakkında da bilgi verir. Bu ayrım önemlidir, çünkü bir koleksiyondaki sessizlik yalnızca yokluk değildir; dosyalanmaya değer görülen şeyler hakkındaki rutin kararların sonucu olabilir. Ancak her sessizliğin bilinçli bastırma olduğunu varsaymak fazla kolaydır. Birçok kayıt ihmal, sınırlı depolama veya değişen idari alışkanlıklar yüzünden kaybolur; tüm boşlukları komplo olarak gören bir kuram, iddia ettiğinden daha azını açıklar. Daha faydalı soru, arşivcilerin kendi ölçütlerini nasıl görünür kıldığıdır. Kökeni, edinim tarihlerini ve bilinen boşlukları not eden kataloglar, araştırmacıların koruma ile otoriteyi ayırmasını sağlar. Bu şeffaflık arşivi tarafsız yapmaz, ancak yanlılığını okunur kılar. Bu yazının katkısı bu nedenle ölçülüdür: kamu arşivlerine duyulan güven, eksiksizlik kurmacasından değil, eksiksizliğe nasıl yaklaşıldığının ve nerede başarısız olunduğunun dürüstçe anlatılmasından doğar.",
+      "checklistTr": [
+        "Seçim ile kanıt ayrımı kuruldu mu?",
+        "İtiraz güçlü biçimde sunuldu mu?",
+        "Kesin yargılardan kaçınıldı mı?",
+        "Katkı ölçülü biçimde sınırlandı mı?"
+      ],
+      "focusWords": [
+        "institution",
+        "memory",
+        "witness",
+        "evidence",
+        "coherence"
+      ],
+      "focusGrammar": [
+        "gram-nominalisation-c2",
+        "gram-absolutes-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, kurumsal hafızayı eleştirel ama ölçülü bir değerlendirme yazısında tartışabilir.",
+      "learningObjectiveEn": "Learners can discuss institutional memory in a critical yet measured review essay.",
+      "communicativeFunctionTr": "Bir kurumun seçme practicesini incelemek ve iddiayı sınırlandırmak.",
+      "communicativeFunctionEn": "Examining institutional selection practices and limiting the claim appropriately."
+    },
+    {
+      "id": "write-c2-04",
+      "level": "C2",
+      "category": "workplace",
+      "title": "A policy memo on slow travel",
+      "titleTr": "Yavaş seyahat hakkında bir politika notu",
+      "topic": "policy memo",
+      "promptTr": "Bir seyahat Kurumu için yavaş seyahat hakkında kısa bir politika notu yaz. Kaynakları, niyeti, olası itirazı ve kararın sonuçlarını açıkça ayır.",
+      "structureTr": [
+        "Öneriyi ve gerekçesini ilk cümlede ver.",
+        "Gerekli kaynakları ve sınırları belirt.",
+        "Hızlı seyahati savunan itirazı ciddiye al.",
+        "Kararın ölçülebilir sonucunu tanımla."
+      ],
+      "targetWords": 140,
+      "modelAnswerEn": "We recommend a limited slow-travel option for short study visits, not as a rejection of fast transport but as a way to protect attention and reduce avoidable rushing. The proposal requires three resources: flexible scheduling, local accommodation agreements and a clear safety protocol. Its limits should be stated plainly; participants with caring duties or tight working hours cannot be expected to choose longer journeys. A reasonable objection is that speed widens access, and for many people a fast train is the only feasible way to attend. That point should carry weight, which is why the option would remain voluntary and would not reduce the number of existing places. Success would not mean that everyone travels slowly. It would mean that a measurable share of participants reports enough time to prepare, reflect and return without exhaustion, while the overall cost per visit stays within budget. If those conditions are not met after one term, the scheme should be revised rather than defended.",
+      "modelAnswerTr": "Kısa çalışma ziyaretleri için sınırlı bir yavaş seyahat seçeneği öneriyoruz; bu hızlı ulaşıma karşı çıkmak değil, dikkati korumak ve gereksiz aceleyi azaltmak içindir. Öneri üç kaynak gerektirir: esnek planlama, yerel konaklama anlaşmaları ve net bir güvenlik protokolü. Sınırları açıkça belirtilmelidir; bakım sorumluluğu olan veya çalışma saatleri sıkışık olan katılımcılardan daha uzun yolculukları seçmeleri beklenemez. Makul bir itiraz, hızın erişimi artırdığı ve birçok kişi için hızlı trenin katılımın tek uygun yolu olduğu. Bu görüş dikkate alınmalı; bu nedenle seçenek gönüllü kalacak ve mevcut kontenjanları azaltmayacak. Başarı, herkesin yavaş seyahat etmesi anlamına gelmez. Ölçülebilir bir katılımcı payının hazırlanmak, düşünmek ve yorulmadan dönmek için yeterli zamana sahip olduğunu bildirmesi ve ziyaret başına maliyetin bütçe içinde kalmasıdır. Bir dönem sonra bu koşullar karşılanmazsa plan savunulmak yerine gözden geçirilmelidir.",
+      "checklistTr": [
+        "Öneri ve gerekçesi açık mı?",
+        "Kaynaklar ve sınırlar ayrıldı mı?",
+        "İtiraz ciddiye alındı mı?",
+        "Sonuç ölçülebilir biçimde tanımlandı mı?"
+      ],
+      "focusWords": [
+        "resource",
+        "intention",
+        "claim",
+        "decision",
+        "change"
+      ],
+      "focusGrammar": [
+        "gram-fronting-so-such-c2",
+        "gram-doublepassive-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir politika önerisini kaynak, itiraz ve ölçülebilir sonuçla birlikte yazabilir.",
+      "learningObjectiveEn": "Learners can write a policy recommendation with resources, an objection and a measurable outcome.",
+      "communicativeFunctionTr": "Öneriyi savunmak ve başarı ölçütlerini önceden tanımlamak.",
+      "communicativeFunctionEn": "Defending a proposal and defining its success criteria in advance."
     }
   ]
 }

@@ -90,6 +90,96 @@
       "learningObjectiveEn": "Learners can extract a choice and a location from a short café order dialogue.",
       "communicativeFunctionTr": "Basit bir sipariş vermek ve yer bilgisini anlamak.",
       "communicativeFunctionEn": "Placing a simple order and understanding where to sit."
+    },
+    {
+      "id": "listen-a1-03",
+      "level": "A1",
+      "category": "daily",
+      "title": "A walk in the park",
+      "titleTr": "Parkta yürüyüş",
+      "topic": "park",
+      "transcript": "It is Saturday morning. I go to the park with my friend and our dog. The park is near my home. We walk on the path and sit under a tree. I have a bottle of water in my bag. My friend has some bread for the dog. The bus stops at the gate, so we take the bus home at twelve. I like the park because it is quiet and green.",
+      "transcriptTr": "Cumartesi sabahı. Parka arkadaşımla ve köpeğimizle gidiyorum. Park evimin yakınında. Patikada yürüyüp bir ağacın altına oturuyoruz. Çantamda bir su şişesi var. Arkadaşımda köpek için biraz ekmek var. Otobüs kapının önünde duruyor, bu yüzden saat on iki de otobüsle eve dönüyoruz. Parkı seviyorum çünkü sessiz ve yeşil.",
+      "focusWords": [
+        "park",
+        "friend",
+        "dog",
+        "water",
+        "bus"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Park nerede?",
+          "optionsTr": [
+            "Evin yakınında.",
+            "Okulun içinde.",
+            "Şehrin dışında."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"The park is near my home\" ifadesi yeri açıkça verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Kaçta otobüsle eve dönüyorlar?",
+          "optionsTr": [
+            "Saat sekizde.",
+            "Saat on ikide.",
+            "Saat altıda."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"we take the bus home at twelve\" cümlesi saati verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir günlük anlatımdan yer ve zaman bilgilerini çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract place and time details from a short everyday account.",
+      "communicativeFunctionTr": "Basit bir geziyi sırayla anlamak.",
+      "communicativeFunctionEn": "Following a simple outing in sequence."
+    },
+    {
+      "id": "listen-a1-04",
+      "level": "A1",
+      "category": "service",
+      "title": "At the market",
+      "titleTr": "Pazarda",
+      "topic": "market",
+      "transcript": "Good morning. I am at the market with my mother. We need apples, bread and tea. The apples are on the first table. My mother takes six apples and a bag. We pay with cash because the card machine is slow today. The bread is fresh and the tea is in a small box. We put everything in the bag and walk home. I carry the bag because my mother has the tea.",
+      "transcriptTr": "Günaydın. Annemle pazarda bulunuyorum. Elma, ekmek ve çaya ihtiyacımız var. Elmalar ilk masada. Annem altı elma ve bir poşet alıyor. Kart cihazı bugün yavaş olduğu için nakit ödüyoruz. Ekmek taze, çay ise küçük bir kutuda. Her şeyi poşete koyup eve yürüyoruz. Annem çayı taşıdığı için poşeti ben taşıyorum.",
+      "focusWords": [
+        "market",
+        "apple",
+        "bread",
+        "cash",
+        "bag"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Neden nakit ödüyorlar?",
+          "optionsTr": [
+            "Kart cihazı yavaş olduğu için.",
+            "Para kalmadığı için.",
+            "Pazar kapandığı için."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "\"the card machine is slow today\" ifadesi nedeni verir."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Poşeti kim taşıyor?",
+          "optionsTr": [
+            "Anne.",
+            "Konuşan kişi.",
+            "Satıcı."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "\"I carry the bag because my mother has the tea\" cümlesi cevabı verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir alışveriş konuşmasından ödeme nedenini ve eşya dağılımını bulabilir.",
+      "learningObjectiveEn": "Learners can find the reason for a payment method and who carries what in a market scene.",
+      "communicativeFunctionTr": "Basit bir alışverişi ve sorumlulukları anlamak.",
+      "communicativeFunctionEn": "Understanding a simple shopping trip and who carries each item."
     }
   ]
 }

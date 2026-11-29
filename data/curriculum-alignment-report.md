@@ -1,6 +1,6 @@
 # Lingua Müfredat Hizalaması Raporu
 
-> Oluşturulma: 2026-11-29T21:30:30.569Z
+> Oluşturulma: 2026-11-29T21:57:19.358Z
 > Kaynak dosyalar **değiştirilmedi**; bu rapor salt okunur karşılaştırmadır. Seviye etiketlerinde otomatik düzeltme yapılmaz.
 > Üretim: `node scripts/analyze_curriculum_gaps.mjs` → `data/curriculum-alignment-report.md` + `data/curriculum-alignment.json`
 
@@ -8,7 +8,7 @@
 
 - Omurga: `data/reference/cefr-backbone-v1.json` (9935 satır; `entries` dizisi).
 - Eksik listesi referansı: `data/reference/missing-by-level.json` (7217 kayıt; seviye anahtarlı sözlük).
-- Mevcut içerik: `public/datasets/vocab/{a1..c2}.json` (29323 kelime).
+- Mevcut içerik: `public/datasets/vocab/{a1..c2}.json` (29429 kelime).
 - Kapsam sayımları: `public/datasets/grammar/{a1..c2}.json` ve `public/datasets/speaking/{a1..c2}.json` (ders sayıları).
 - Eşleştirme anahtarı: **küçük harfe çevrilmiş ve trim edilmiş başlık + normalize edilmiş POS** (`headword|pos`).
 - POS normalizasyonu: küçük harf/trim, yaygın kısaltmalar (`n`, `v`, `adj`, `adv`, `prep`, `phrasal verb`, …) standart etikete çevrilir; bilinmeyen/boş değer eşleştirmeye sokulmaz, "bozuk POS" olarak raporlanır.
@@ -23,13 +23,13 @@ Dağıtılan tanım, örnek cümle ve collocation metinlerinin tamamı Lingua ö
 
 | Seviye | Vocab kelime | Grammar ders | Speaking ders | Writing görev | Listening metin | Omurga satır | Eksik listesi (referans) | Referanstan hâlâ eksik |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 1247 | 16 | 12 | 2 | 2 | 1164 | 541 | 0 |
-| A2 | 1788 | 18 | 14 | 2 | 2 | 1411 | 877 | 0 |
-| B1 | 3021 | 20 | 15 | 2 | 2 | 2446 | 1717 | 0 |
-| B2 | 3439 | 21 | 15 | 2 | 2 | 2778 | 2273 | 0 |
-| C1 | 2050 | 18 | 13 | 2 | 2 | 1111 | 929 | 1 |
-| C2 | 17778 | 16 | 12 | 2 | 2 | 1025 | 880 | 97 |
-| **Toplam** | **29323** | **109** | **81** | **12** | **12** | **9935** | **7217** | **98** |
+| A1 | 1247 | 16 | 12 | 4 | 4 | 1164 | 541 | 0 |
+| A2 | 1788 | 18 | 14 | 4 | 4 | 1411 | 877 | 0 |
+| B1 | 3021 | 20 | 15 | 4 | 4 | 2446 | 1717 | 0 |
+| B2 | 3439 | 21 | 15 | 4 | 4 | 2778 | 2273 | 0 |
+| C1 | 2050 | 18 | 13 | 4 | 4 | 1111 | 929 | 1 |
+| C2 | 17884 | 16 | 12 | 4 | 4 | 1025 | 880 | 0 |
+| **Toplam** | **29429** | **109** | **81** | **24** | **24** | **9935** | **7217** | **1** |
 
 Grammar `status` dağılımı: {"(yok)":109}; speaking `status` dağılımı: {"(yok)":81}.
 Kaynak pakette tüm dersler `status: "todo"` iskeleti olarak gelir; yukarıdaki sayımlar `public/datasets` içinde yayınlanmış dersleri esas alır.
@@ -43,9 +43,9 @@ Omurga kaynak dağılımı:
 
 ## 3. Tam eşleşme ve farklar
 
-- Tam eşleşen benzersiz `başlık|POS` çifti: **9668** (mevcut kelime 9668, omurga satır 9824).
+- Tam eşleşen benzersiz `başlık|POS` çifti: **9774** (mevcut kelime 9774, omurga satır 9933).
 - Mevcut vocab içinde omurgada olmayan: **19655 kelime / 19655 benzersiz çift**.
-- Omurgada olup mevcut vocab’da olmayan: **109 satır / 106 benzersiz çift**.
+- Omurgada olup mevcut vocab’da olmayan: **0 satır / 0 benzersiz çift**.
 - Seviye uyuşmazlığı: **1193 kombinasyon / 1182 farklı imza / 1165 çift**. Hiçbiri için seviye değiştirilmedi.
 
 ### 3.1 Mevcut vocab’da olup omurgada bulunmayanlar
@@ -105,7 +105,7 @@ Seviye bazında satır sayıları (listeler en fazla 40 öğe; sayılar tamdır)
 | B1 | 0 | 0 |
 | B2 | 0 | 0 |
 | C1 | 0 | 0 |
-| C2 | 109 | 106 |
+| C2 | 0 | 0 |
 
 #### A1 (0 satır)
 
@@ -122,49 +122,8 @@ Seviye bazında satır sayıları (listeler en fazla 40 öğe; sayılar tamdır)
 #### C1 (0 satır)
 
 
-#### C2 (109 satır)
+#### C2 (0 satır)
 
-- `marvel` (noun) — octanove-c1c2-1.0
-- `quirk` (verb) — octanove-c1c2-1.0
-- `individualism` (noun) — octanove-c1c2-1.0
-- `metalled` (adjective) — octanove-c1c2-1.0
-- `brief` (noun) — octanove-c1c2-1.0
-- `blight` (verb) — octanove-c1c2-1.0
-- `brood` (noun) — octanove-c1c2-1.0
-- `poise` (verb) — octanove-c1c2-1.0
-- `minster` (verb) — octanove-c1c2-1.0
-- `ally` (verb) — octanove-c1c2-1.0
-- `derelict` (noun) — octanove-c1c2-1.0
-- `materialism` (noun) — octanove-c1c2-1.0
-- `utter` (adjective) — octanove-c1c2-1.0
-- `echo` (noun) — octanove-c1c2-1.0
-- `blitz` (noun) — octanove-c1c2-1.0
-- `exact` (verb) — octanove-c1c2-1.0
-- `repute` (noun) — octanove-c1c2-1.0
-- `articulate` (adjective) — octanove-c1c2-1.0
-- `spuriously` (adverb) — octanove-c1c2-1.0
-- `posture` (verb) — octanove-c1c2-1.0
-- `posture` (verb) — octanove-c1c2-1.0
-- `voracity` (noun) — octanove-c1c2-1.0
-- `repose` (noun) — octanove-c1c2-1.0
-- `pluck` (noun) — octanove-c1c2-1.0
-- `graft` (noun) — octanove-c1c2-1.0
-- `idle` (verb) — octanove-c1c2-1.0
-- `habitation` (noun) — octanove-c1c2-1.0
-- `modernism` (noun) — octanove-c1c2-1.0
-- `diffuse` (verb) — octanove-c1c2-1.0
-- `egalitarian` (noun) — octanove-c1c2-1.0
-- `materialize` (verb) — octanove-c1c2-1.0
-- `pervasiveness` (noun) — octanove-c1c2-1.0
-- `secure` (verb) — octanove-c1c2-1.0
-- `plum` (adjective) — octanove-c1c2-1.0
-- `notoriously` (adverb) — octanove-c1c2-1.0
-- `prostrate` (adjective) — octanove-c1c2-1.0
-- `haphazardly` (adverb) — octanove-c1c2-1.0
-- `mold` (verb) — octanove-c1c2-1.0
-- `audit` (verb) — octanove-c1c2-1.0
-- `extracurricular` (noun) — octanove-c1c2-1.0
-- _(…) 69 kayıt daha; liste 40 öğeyle sınırlı._
 
 ### 3.3 Seviye uyuşmazlıkları (otomatik değişiklik yok)
 
@@ -304,7 +263,7 @@ Kuyruk yalnızca öneridir; hiçbir seviye otomatik değiştirilmez. Sıralama: 
 | P1 | Omurgadaki A1/A2 başlıkları mevcut vocab’da yok | 0 |
 | P2 | Mevcut kelimelerde kalite sinyali | 0 |
 | P3 | Omurgadaki B1/B2 başlıkları mevcut vocab’da yok | 0 |
-| P4 | Omurgadaki C1/C2 başlıkları (referans / ileri seviye) | 106 |
+| P4 | Omurgadaki C1/C2 başlıkları (referans / ileri seviye) | 0 |
 
 ### P0 — A1/A2 seviye uyuşmazlığı (acil inceleme) (583)
 
@@ -359,49 +318,8 @@ Kuyruk yalnızca öneridir; hiçbir seviye otomatik değiştirilmez. Sıralama: 
 ### P3 — Omurgadaki B1/B2 başlıkları mevcut vocab’da yok (0)
 
 
-### P4 — Omurgadaki C1/C2 başlıkları (referans / ileri seviye) (106)
+### P4 — Omurgadaki C1/C2 başlıkları (referans / ileri seviye) (0)
 
-- `additive` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `adept` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `ally` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `annex` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `articulate` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `attuned` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `audit` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `blight` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `blitz` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `brief` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `brood` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `buccaneer` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `burgeoning` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `cascade` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `converse` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `cordon` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `correlate` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `curate` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `depressive` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `derelict` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `deviant` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `diffuse` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `dribble` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `dwarf` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `echo` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `egalitarian` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `exact` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `extracurricular` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `flagging` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `flighty` (adjective, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `glint` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `graft` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `habitation` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `haphazardly` (adverb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `hauntingly` (adverb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `hazard` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `herald` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `huddle` (noun, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `idle` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- `incise` (verb, C2, octanove-c1c2-1.0) — Omurgada C2 / octanove-c1c2-1.0, mevcut vocab’da yok: C1/C2 referans / ileri seviye adayı.
-- _(…) 66 kayıt daha; liste 40 öğeyle sınırlı._
 
 ## 7. Makine çıktısı
 

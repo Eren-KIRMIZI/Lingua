@@ -20,6 +20,8 @@ export type Route =
   | { name: 'listening' }
   | { name: 'listeningDetail'; id: string }
   | { name: 'topics' }
+  | { name: 'levelRoadmap' }
+  | { name: 'topicPack'; level: Level; topic?: string }
   | { name: 'placement' }
   | { name: 'stats' }
   | { name: 'friends' }

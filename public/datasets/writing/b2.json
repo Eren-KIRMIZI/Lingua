@@ -78,6 +78,84 @@
       "learningObjectiveEn": "Learners can write a structured argument that acknowledges an opposing view.",
       "communicativeFunctionTr": "Bir politika önerisini savunmak ve itirazı değerlendirmek.",
       "communicativeFunctionEn": "Defending a policy proposal and weighing an objection."
+    },
+    {
+      "id": "write-b2-03",
+      "level": "B2",
+      "category": "workplace",
+      "title": "A letter about a local issue",
+      "titleTr": "Yerel bir sorun hakkında mektup",
+      "topic": "community",
+      "promptTr": "Mahallende bir sorun hakkında belediyeye kısa bir mektup yaz. Sorunu, etkisini ve somut bir çözüm önerisini açıkla.",
+      "structureTr": [
+        "Yazma nedenini ilk cümlede belirt.",
+        "Sorunu ve etkisini açıkla.",
+        "Bir çözüm öner ve gerekçesini ver.",
+        "Kibar bir kapanış yaz."
+      ],
+      "targetWords": 100,
+      "modelAnswerEn": "I am writing to draw attention to the pedestrian crossing near the primary school. Every afternoon, parents and children wait there for several minutes because cars turn quickly into the side street. The crossing is marked, but drivers often do not slow down, and the pavement is too narrow for a pram. This creates a real risk at the busiest time of day. I suggest that the council install a raised crossing and extend the pavement by one metre. A short trial would show whether the change helps without delaying traffic. Several residents have already raised the same point, and I hope the matter can be reviewed before the new term begins. Thank you for reading this request. Yours sincerely, Deniz Aksoy.",
+      "modelAnswerTr": "İlkokulun yakınındaki yaya geçidi hakkında dikkat çekmek için yazıyorum. Her öğleden sonra ebeveynler ve çocuklar birkaç dakika bekliyor, çünkü arabalar yan sokağa hızla dönüyor. Geçit işaretli olsa da sürücüler çoğu zaman yavaşlamıyor ve kaldırım bir bebek arabası için çok dar. Bu, günün en yoğun saatinde gerçek bir risk oluşturuyor. Belediyeden yükseltilmiş bir geçit yapmasını ve kaldırımı bir metre genişletmesini öneriyorum. Kısa bir deneme, değişikliğin trafiği geciktirmeden işe yarayıp yaramadığını gösterebilir. Birkaç komşu da aynı konuyu gündeme getirdi; yeni dönem başlamadan önce incelenmesini umuyorum. Bu talebi okuduğunuz için teşekkür ederim. Saygılarımla, Deniz Aksoy.",
+      "checklistTr": [
+        "Yazma nedeni açık mı?",
+        "Sorunun etkisi anlatıldı mı?",
+        "Öneri somut ve gerekçeli mi?",
+        "Ton resmî ve kibar mı?"
+      ],
+      "focusWords": [
+        "resident",
+        "street",
+        "policy",
+        "decision",
+        "evidence"
+      ],
+      "focusGrammar": [
+        "gram2-reason-contrast-b2",
+        "gram3-formal-prepositions-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, yerel bir sorunu kanıt ve çözüm önerisiyle resmî bir mektupta yazabilir.",
+      "learningObjectiveEn": "Learners can present a local problem with evidence and a solution in a formal letter.",
+      "communicativeFunctionTr": "Bir yetkiliye sorun bildirmek ve çözüm talep etmek.",
+      "communicativeFunctionEn": "Reporting a problem to an authority and requesting action."
+    },
+    {
+      "id": "write-b2-04",
+      "level": "B2",
+      "category": "creative",
+      "title": "A poster for a community event",
+      "titleTr": "Topluluk etkinliği için afiş metni",
+      "topic": "event",
+      "promptTr": "Mahallende düzenlenecek küçük bir etkinlik için afiş metni yaz. Ne, nerede, ne zaman ve kimler için olduğunu belirt; kısa ve çekici olsun.",
+      "structureTr": [
+        "Etkinliğin adını ve türünü yaz.",
+        "Yer ve saati ekle.",
+        "Kimin katılabileceğini belirt.",
+        "Kısa bir davet cümlesiyle bitir."
+      ],
+      "targetWords": 90,
+      "modelAnswerEn": "Come to the Saturday Garden Morning! Everyone is welcome, and you do not need any experience. We will plant herbs, share seeds and repair the benches together. The event will be held in the community garden behind the library, from nine to twelve on Saturday. Children can join the seed table with an adult, and tools will be provided. If you have an old watering can or spare pots, please bring them. Tea and fruit will be available near the gate. The garden is looked after by neighbours, and every helping hand makes the space better for the whole street. We hope to see you there.",
+      "modelAnswerTr": "Cumartesi Bahçe Sabahı’na bekleriz! Herkes davetlidir ve deneyim gerekmez. Birlikte ot bitkileri dikeceğiz, tohum paylaşacağız ve bankları onaracağız. Etkinlik cumartesi dokuzdan on ikiye kadar kütüphanenin arkasındaki topluluk bahçesinde yapılacak. Çocuklar bir yetişkinle tohum masasına katılabilir; aletler sağlanacak. Eski bir sulama kabanız veya fazla saksınız varsa lütfen getirin. Kapı yakınında çay ve meyve olacak. Bahçeyi komşular birlikte koruyor; her yardım eli sokağın tamamı için alanı güzelleştiriyor. Sizi orada görmeyi umuyoruz.",
+      "checklistTr": [
+        "Etkinliğin adı ve türü var mı?",
+        "Yer ve saat açık mı?",
+        "Herkesin katılabileceği belirtildi mi?",
+        "Davet cümlesi çekici mi?"
+      ],
+      "focusWords": [
+        "neighbour",
+        "street",
+        "park",
+        "family",
+        "ticket"
+      ],
+      "focusGrammar": [
+        "gram-passives-b2",
+        "gram-causative-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir topluluk duyurusunu net bilgi ve davet diliyle yazabilir.",
+      "learningObjectiveEn": "Learners can write a short community announcement with clear details and an invitation.",
+      "communicativeFunctionTr": "Bir etkinliği duyurmak ve katılımı teşvik etmek.",
+      "communicativeFunctionEn": "Announcing an event and encouraging participation."
     }
   ]
 }
