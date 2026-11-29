@@ -1,0 +1,99 @@
+# Android imzalama kontrol listesi (Sprint 5.2)
+
+Bu dosya, imzalı APK/AAB üretimi için gerekenleri ve mevcut depodaki tam noktaları özetler. Sırada **cihaz/keystore bilgisi** bekleniyor; sırada gizli anahtar yok, aşağıdaki dosyalara da yazılmamalı.
+
+## Mevcut durum (doğrulandı)
+
+- `applicationId` / `namespace`: `com.lingua.app` (`capacitor.config.ts`, `android/app/build.gradle`)
+- `versionCode 5`, `versionName "1.1.1"`
+- `minSdk 23`, `compileSdk 35`, `targetSdk 35` (`android/variables.gradle`)
+- **Release hâlâ `signingConfigs.debug` kullanıyor** (`android/app/build.gradle:22`) → yayın öncesi mutlaka değiştirilmeli.
+- `.gitignore` `*.jks`, `*.keystore`, `android/local.properties` zaten hariç tutuyor.
+- `android/gradle.properties` içinde `org.gradle.java.home=C:/Program Files/Android/openjdk/jdk-21.0.8` makineye özel; CI’da kullanılmamalı, `actions/setup-java` tercih edilmeli.
+
+## 1. Anahtar hazırlığı (kullanıcıdan gelecek)
+
+1. Upload keystore’u oluştur (Play App Signing kullanılacaksa ayrı upload anahtarı önerilir):
+
+   ```bash
+   keytool -genkeypair -v -storetype PKCS12 \
+     -keystore lingua-upload.jks \
+     -alias lingua-upload \
+     -keyalg RSA -keysize 2048 -validity 10000
+   ```
+
+2. Kayıt altına alınacak değerler: keystore dosyası, store şifresi, alias, key şifresi, sertifika SHA-256 parmak izi.
+3. Keystore’u depoya koymayın; yerelde `android/` dışında veya `*.jks` ile gitignore altında tutun.
+
+## 2. Yerel Gradle yapılandırması
+
+`android/local.properties` (gitignore altında, örnek):
+
+```properties
+LINGUA_KEYSTORE_FILE=/mutlak/yol/lingua-upload.jks
+LINGUA_KEYSTORE_PASSWORD=...
+LINGUA_KEY_ALIAS=lingua-upload
+LINGUA_KEY_PASSWORD=...
+```
+
+`android/app/build.gradle` içinde `android { }` bloğuna eklenecek yapı:
+
+```groovy
+signingConfigs {
+    release {
+        storeFile file(System.getenv('LINGUA_KEYSTORE_FILE')
+            ?: project.findProperty('LINGUA_KEYSTORE_FILE'))
+        storePassword System.getenv('LINGUA_KEYSTORE_PASSWORD')
+            ?: project.findProperty('LINGUA_KEYSTORE_PASSWORD')
+        keyAlias System.getenv('LINGUA_KEY_ALIAS')
+            ?: project.findProperty('LINGUA_KEY_ALIAS')
+        keyPassword System.getenv('LINGUA_KEY_PASSWORD')
+            ?: project.findProperty('LINGUA_KEY_PASSWORD')
+    }
+}
+buildTypes {
+    release {
+        signingConfig signingConfigs.release
+        minifyEnabled false
+        proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+    }
+}
+```
+
+Dosya yolu `file(...)` için mutlak yol veya `android/app`’e göreli yol olmalı. Değerler eksikse Gradle açıkça hata vermeli; debug anahtarına sessizce düşülmemeli.
+
+## 3. Derleme ve doğrulama
+
+```bash
+npm run build
+npx cap sync android
+cd android
+./gradlew :app:assembleRelease      # APK
+./gradlew :app:bundleRelease        # AAB (Play için tercih edilen)
+```
+
+Çıktılar: `android/app/build/outputs/apk/release/app-release.apk`, `android/app/build/outputs/bundle/release/app-release.aab`.
+
+Sertifika kontrolü:
+
+```bash
+keytool -list -v -keystore lingua-upload.jks -alias lingua-upload
+apksigner verify --print-certs app-release.apk
+jarsigner -verify -verbose -certs app-release.aab
+```
+
+Cihaz smoke testi (`adb install -r ...` sonrası): ana sayfa → çiftlik 3D canvas, `reduceMotion` açık/kapalı, context kaybı kurtarma, veri silme akışı, bildirim/widget. Konsol hatası olmamalı.
+
+## 4. CI’da imzalama (opsiyonel, credential gelince)
+
+GitHub Secrets: `LINGUA_KEYSTORE_BASE64`, `LINGUA_KEYSTORE_PASSWORD`, `LINGUA_KEY_ALIAS`, `LINGUA_KEY_PASSWORD`.
+
+Workflow mantığı: `base64 -d` ile keystore’u runner’ın geçici dizinine yaz → Gradle’a env olarak geç → artifact olarak yalnızca imzalı APK/AAB yükle → keystore dosyasını job sonunda sil. Secret’ları loglamayın; `npm run scan:secrets` zaten tracked dosyaları tarar, yine de base64 içeriği depoya yazılmamalı.
+
+## 5. Yayın öncesi son kontroller
+
+- `versionCode` her yeni build’de artırılmalı; `versionName` kullanıcıya görünen sürüm.
+- Play Console’da App Signing etkinleştirilmeli; upload sertifikası kaydedilmeli.
+- `google-services.json` yoksa Firebase/push devre dışı kalır; bu bilinçli bir tercih ise not edilmeli.
+- `npm run check` temiz olmalı; imzalama değişikliği TypeScript/testleri etkilemiyor olsa da gate tekrar çalıştırılmalı.
+- Commit yerel kalır; push yalnızca açık istekle yapılır.
