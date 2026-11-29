@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import type { FarmCatalogItem } from './farmCatalog';
 
 const matCache = new Map<string, THREE.MeshToonMaterial>();
@@ -47,12 +48,22 @@ export function getMat(
   return m;
 }
 
+/** Shadow proxies live on layer 1 so the main camera skips them entirely. */
+export const FARM_SHADOW_PROXY_LAYER = 1;
+
 /** Shared inverted-hull material used for selective cel outlines. */
 const outlineMat = new THREE.MeshBasicMaterial({
   color: 0x17301f,
   side: THREE.BackSide,
 });
 outlineMat.userData.shared = true;
+
+/** Never drawn by the main camera; only the shadow camera sees proxy geometry. */
+const shadowProxyMat = new THREE.MeshBasicMaterial({
+  colorWrite: false,
+  depthWrite: false,
+});
+shadowProxyMat.userData.shared = true;
 
 const smokeGeo = new THREE.SphereGeometry(0.12, 6, 5);
 smokeGeo.userData.shared = true;
@@ -763,27 +774,126 @@ const MODEL_SHADOW_SIZES: Record<string, number> = {
   beehive: 0.8,
 };
 
-function addSelectiveOutlines(group: THREE.Group) {
-  const candidates: THREE.Mesh[] = [];
+/**
+ * Sprint 3.4: batch two per-part costs into one draw call per model:
+ *  - inverted-hull outlines for large opaque parts
+ *  - shadow casters for every static part that casts a shadow
+ * Animated parts keep a child outline and native castShadow so both follow motion.
+ * The visual result is unchanged; static details cost two calls per model total.
+ */
+function batchStaticModelDetails(group: THREE.Group) {
+  const animatedRoots = new Set<THREE.Object3D>();
+  const collectRoots = (value: unknown) => {
+    if (value instanceof THREE.Object3D) animatedRoots.add(value);
+    else if (Array.isArray(value)) {
+      for (const item of value) if (item instanceof THREE.Object3D) animatedRoots.add(item);
+    }
+  };
+  collectRoots(group.userData.spinTarget);
+  collectRoots(group.userData.swayTarget);
+  collectRoots(group.userData.head);
+  collectRoots(group.userData.heads);
+  collectRoots(group.userData.tail);
+  collectRoots(group.userData.legs);
+  collectRoots(group.userData.waterSurfaces);
+  collectRoots(group.userData.waterJet);
+
+  const isAnimated = (obj: THREE.Object3D): boolean => {
+    let current: THREE.Object3D | null = obj;
+    while (current && current !== group) {
+      if (animatedRoots.has(current)) return true;
+      current = current.parent;
+    }
+    return false;
+  };
+
+  const outlineTargets: THREE.Mesh[] = [];
+  const shadowTargets: THREE.Mesh[] = [];
   group.traverse((obj) => {
     if (!(obj instanceof THREE.Mesh) || obj.userData.noOutline || obj.userData.isOutline) return;
     const material = Array.isArray(obj.material) ? obj.material[0] : obj.material;
-    if (!material || material.transparent) return;
-    if (!obj.geometry.boundingSphere) obj.geometry.computeBoundingSphere();
-    if ((obj.geometry.boundingSphere?.radius ?? 0) < 0.3) return;
-    candidates.push(obj);
+    if (!material) return;
+    if (!material.transparent) {
+      if (!obj.geometry.boundingSphere) obj.geometry.computeBoundingSphere();
+      if ((obj.geometry.boundingSphere?.radius ?? 0) >= 0.3) outlineTargets.push(obj);
+    }
+    if (obj.castShadow) shadowTargets.push(obj);
   });
-  for (const mesh of candidates) {
-    const outline = new THREE.Mesh(mesh.geometry, outlineMat);
-    outline.scale.setScalar(1.035);
-    outline.userData.isOutline = true;
-    outline.userData.sharedGeometry = true;
-    outline.userData.noOutline = true;
-    outline.castShadow = false;
-    outline.receiveShadow = false;
-    outline.renderOrder = -1;
-    mesh.add(outline);
+
+  group.updateWorldMatrix(true, false);
+  const groupInverse = new THREE.Matrix4().copy(group.matrixWorld).invert();
+  const outlineScale = new THREE.Matrix4().makeScale(1.035, 1.035, 1.035);
+  const outlineGeometries: THREE.BufferGeometry[] = [];
+  const shadowGeometries: THREE.BufferGeometry[] = [];
+
+  const relativeGeometry = (mesh: THREE.Mesh, scaleOutline: boolean): THREE.BufferGeometry => {
+    mesh.updateWorldMatrix(true, false);
+    const relative = new THREE.Matrix4().multiplyMatrices(groupInverse, mesh.matrixWorld);
+    // Normalise to non-indexed so mixed primitive types merge without errors.
+    const geometry = mesh.geometry.index ? mesh.geometry.toNonIndexed() : mesh.geometry.clone();
+    if (scaleOutline) geometry.applyMatrix4(outlineScale);
+    geometry.applyMatrix4(relative);
+    return geometry;
+  };
+
+  for (const mesh of outlineTargets) {
+    if (isAnimated(mesh)) {
+      const outline = new THREE.Mesh(mesh.geometry, outlineMat);
+      outline.scale.setScalar(1.035);
+      outline.userData.isOutline = true;
+      outline.userData.sharedGeometry = true;
+      outline.userData.noOutline = true;
+      outline.castShadow = false;
+      outline.receiveShadow = false;
+      outline.renderOrder = -1;
+      mesh.add(outline);
+      continue;
+    }
+    outlineGeometries.push(relativeGeometry(mesh, true));
   }
+
+  for (const mesh of shadowTargets) {
+    if (isAnimated(mesh)) continue; // animated caster must stay attached to its part
+    mesh.castShadow = false;
+    shadowGeometries.push(relativeGeometry(mesh, false));
+  }
+
+  const addMerged = (
+    geometries: THREE.BufferGeometry[],
+    material: THREE.Material,
+    configure: (mesh: THREE.Mesh) => void,
+  ) => {
+    if (geometries.length === 0) return;
+    const merged = mergeGeometries(geometries, false);
+    if (merged) {
+      for (const geometry of geometries) geometry.dispose();
+      const mesh = new THREE.Mesh(merged, material);
+      configure(mesh);
+      group.add(mesh);
+      return;
+    }
+    // Fallback: keep the old per-mesh look if a future geometry cannot merge.
+    for (const geometry of geometries) {
+      const mesh = new THREE.Mesh(geometry, material);
+      configure(mesh);
+      group.add(mesh);
+    }
+  };
+
+  addMerged(outlineGeometries, outlineMat, (mesh) => {
+    mesh.userData.isOutline = true;
+    mesh.userData.noOutline = true;
+    mesh.castShadow = false;
+    mesh.receiveShadow = false;
+    mesh.renderOrder = -1;
+  });
+
+  addMerged(shadowGeometries, shadowProxyMat, (mesh) => {
+    mesh.userData.noOutline = true;
+    mesh.castShadow = true;
+    mesh.receiveShadow = false;
+    mesh.layers.set(FARM_SHADOW_PROXY_LAYER);
+  });
 }
 
 export function createFarmModel3D(
@@ -793,7 +903,7 @@ export function createFarmModel3D(
 ): THREE.Group {
   const group = buildFarmModel3D(itemId, night);
   group.userData.animatedBehavior = behavior ?? null;
-  addSelectiveOutlines(group);
+  batchStaticModelDetails(group);
   addContactShadow(group, MODEL_SHADOW_SIZES[itemId] ?? 1);
   return group;
 }

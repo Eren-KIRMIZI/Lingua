@@ -37,6 +37,8 @@ setTimeout(() => { clearInterval(id); console.table(samples); }, 5000);
 
 `window.__linguaFarmStats()` yalnızca `DEV` derlemelerinde tanımlıdır ve şunları döner: `calls`, `triangles`, `geometries`, `textures`, `fps` (yumuşatılmış), `reduceMotion`, `contextLost` renderer bilgisi. FPS ölçümü gerçek `requestAnimationFrame` zamanından gelir; `reduceMotion` açıkken zaman donar ama etkileşim (OrbitControls, yerleşim, atmosfer değişimi) render edilmeye devam eder.
 
+Bazı headless/automation ortamları `requestAnimationFrame`’i askıya alır. Bu durumda `window.__linguaFarmRenderOnce()` senkron olarak tek bir frame çizer ve aynı renderer sayılarını döner; ölçüm rAF’a bağımlı kalmaz. Üretim derlemesinde iki hook da yoktur.
+
 Context kaybı senaryosu (aynı sekmede):
 
 ```js
@@ -69,12 +71,14 @@ Bu eşikler **rehber**; cihaz sonuçları gelene kadar “geçti” işareti ver
 
 | Cihaz / OS / Chrome | Boşta FPS | Etkileşim FPS | calls | triangles | Heap artışı | Context kurtarma | Tarih |
 |---|---:|---:|---:|---:|---:|---|---|
-| Chromium (headless smoke, bu ortam) | 230* | 20* | 211 | 24.008 | ölçülmedi | < 1 sn | 2026-11-29 |
+| Chromium (headless smoke, bu ortam) | 230* | 20* | 151 | 24.128 | ölçülmedi | < 1 sn | 2026-11-29 |
 | _gerçek cihaz bekliyor_ | — | — | — | — | — | — | — |
 
-\* Headless Chromium’da `requestAnimationFrame` gerçek ekran yenileme hızına bağlı değildir; FPS değerleri **gerçek cihaz yerine geçmez** ve eşik değerlendirmesinde kullanılmaz. Smoke testinde `reduceMotion` açıkken etiket “durağan atmosfer”, kapalıyken “canlı atmosfer” olarak doğrulandı; `stats.reduceMotion` değeri anlık olarak `true`/`false` döndü. `WEBGL_lose_context` ile context kaybı fallback’i göründü, `stats.contextLost: true` oldu; `restoreContext()` sonrası fallback kayboldu, canvas ve `calls: 211` geri geldi. Konsol hatası oluşmadı.
+\* Headless Chromium’da `requestAnimationFrame` gerçek ekran yenileme hızına bağlı değildir; FPS değerleri **gerçek cihaz yerine geçmez** ve eşik değerlendirmesinde kullanılmaz. Smoke testinde `reduceMotion` açıkken etiket “durağan atmosfer”, kapalıyken “canlı atmosfer” olarak doğrulandı; `stats.reduceMotion` değeri anlık olarak `true`/`false` döndü. `WEBGL_lose_context` ile context kaybı fallback’i göründü, `stats.contextLost: true` oldu; `restoreContext()` sonrası fallback kayboldu, canvas geri geldi. Konsol hatası oluşmadı.
 
-Smoke testindeki **211 draw call**, 60 call’lık rehber eşiğin üzerindedir; üçgen sayısı (24.008) ise 40.000’in altındadır. Bu, headless ortamda doğrulanmış bir göstergedir ve Sprint 3.4 (GLB/çarpışma/yerleşim sınırları) için adaydır; ancak gerçek cihaz sonucu gelene kadar ayrı ve geri alınabilir bir değişiklik yapılmaz. Kullanıcı bir cihazda yukarıdaki adımları çalıştırıp sonuçları paylaştığında tablo doldurulur ve eşik aşımı varsa 3.4 ele alınır.
+Sprint 3.4 ilk adımı olarak statik inverted-hull outline’lar ve statik gölge veren parçalar model başına tek birer birleştirilmiş geometry’ye indirildi. Hareketli parçaların outline’ı ve gölgesi kendi parçasına bağlı kalıyor; gölge proxy’si yalnızca gölge kamerasının layer’ında olduğu için ana render’a ek çağrı getirmiyor. Aynı headless smoke testinde çağrılar **211 → 151** (−%28), üçgenler 24.008 → 24.128, geometriler 88 → 99 oldu. Artan geometri sayısı, modele özel birleştirilmiş outline/proxy buffer’larının beklenen sonucudur.
+
+**151 draw call hâlâ 60 call’lık rehber eşiğin üzerindedir.** Üçgen sayısı (24.128) 40.000’in altındadır. Mevcut adaptif kalite akışı yavaş karelerde gölgeleri ve yüksek pixel ratio’yu zaten kapatır; gerçek cihaz ölçümü bu yolu tetikleyip tetiklemediğini gösterecek. Kullanıcı bir cihazda yukarıdaki adımları çalıştırıp sonuçları paylaştığında tablo doldurulur; eşik aşımı sürerse 3.4’ün bir sonraki, yine ayrı ve geri alınabilir adımı (küçük parça gölgelerinin kaldırılması / GLB yerleşim sınırları) değerlendirilir.
 
 ## 3. Doğrulama
 

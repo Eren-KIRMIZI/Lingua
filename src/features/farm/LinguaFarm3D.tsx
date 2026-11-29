@@ -24,6 +24,7 @@ import {
   createFarmModel3D,
   disposeFarmModel,
   disposeFarmModelMaterials,
+  FARM_SHADOW_PROXY_LAYER,
   updateModelNightState,
 } from './farm3dModels';
 import { cloneFarmGLBModel, disposeFarmGLBCache, loadFarmGLBModels } from './farmModelRegistry';
@@ -406,6 +407,22 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
           contextLost: contextLostRef.current,
         }),
       });
+      // Headless/automated browsers can suspend rAF. A synchronous single
+      // frame keeps draw-call measurements reproducible without that dependency.
+      Object.defineProperty(window, '__linguaFarmRenderOnce', {
+        configurable: true,
+        value: () => {
+          controls.update();
+          env.update(reduceMotionRef.current ? 0 : performance.now() / 1000);
+          renderer.render(scene, camera);
+          return {
+            calls: renderer.info.render.calls,
+            triangles: renderer.info.render.triangles,
+            geometries: renderer.info.memory.geometries,
+            textures: renderer.info.memory.textures,
+          };
+        },
+      });
     }
 
     const onContextLost = (e: Event) => {
@@ -450,6 +467,9 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     sun.shadow.camera.top = d;
     sun.shadow.camera.bottom = -d;
     sun.shadow.bias = -0.0005;
+    // Model shadow proxies live on layer 1: visible to the shadow camera,
+    // skipped by the main camera so they add no colour-pass draw call.
+    sun.shadow.camera.layers.enable(FARM_SHADOW_PROXY_LAYER);
     scene.add(sun);
 
     const env = createFarmEnvironment(scene, interactionRef.current.ambience, { sun, hemi });
@@ -586,6 +606,10 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
 
     return () => {
       stopLoop();
+      if ((import.meta as ImportMeta & { env?: { DEV?: boolean } }).env?.DEV) {
+        delete (window as unknown as Record<string, unknown>).__linguaFarmStats;
+        delete (window as unknown as Record<string, unknown>).__linguaFarmRenderOnce;
+      }
       io?.disconnect();
       document.removeEventListener('visibilitychange', onVisibility);
       ro.disconnect();
