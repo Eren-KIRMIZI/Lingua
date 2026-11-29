@@ -69,9 +69,12 @@ Bu eşikler **rehber**; cihaz sonuçları gelene kadar “geçti” işareti ver
 
 | Cihaz / OS / Chrome | Boşta FPS | Etkileşim FPS | calls | triangles | Heap artışı | Context kurtarma | Tarih |
 |---|---:|---:|---:|---:|---:|---|---|
-| _bekliyor_ | — | — | — | — | — | — | — |
+| Chromium (headless smoke, bu ortam) | 230* | 20* | 211 | 24.008 | ölçülmedi | < 1 sn | 2026-11-29 |
+| _gerçek cihaz bekliyor_ | — | — | — | — | — | — | — |
 
-Kullanıcı bir cihazda yukarıdaki adımları çalıştırıp sonuçları paylaştığında tablo doldurulur; eşik aşımı varsa Sprint 3.4 (GLB/çarpışma/yerleşim sınırları) ayrı ve geri alınabilir bir değişiklik olarak ele alınır.
+\* Headless Chromium’da `requestAnimationFrame` gerçek ekran yenileme hızına bağlı değildir; FPS değerleri **gerçek cihaz yerine geçmez** ve eşik değerlendirmesinde kullanılmaz. Smoke testinde `reduceMotion` açıkken etiket “durağan atmosfer”, kapalıyken “canlı atmosfer” olarak doğrulandı; `stats.reduceMotion` değeri anlık olarak `true`/`false` döndü. `WEBGL_lose_context` ile context kaybı fallback’i göründü, `stats.contextLost: true` oldu; `restoreContext()` sonrası fallback kayboldu, canvas ve `calls: 211` geri geldi. Konsol hatası oluşmadı.
+
+Smoke testindeki **211 draw call**, 60 call’lık rehber eşiğin üzerindedir; üçgen sayısı (24.008) ise 40.000’in altındadır. Bu, headless ortamda doğrulanmış bir göstergedir ve Sprint 3.4 (GLB/çarpışma/yerleşim sınırları) için adaydır; ancak gerçek cihaz sonucu gelene kadar ayrı ve geri alınabilir bir değişiklik yapılmaz. Kullanıcı bir cihazda yukarıdaki adımları çalıştırıp sonuçları paylaştığında tablo doldurulur ve eşik aşımı varsa 3.4 ele alınır.
 
 ## 3. Doğrulama
 

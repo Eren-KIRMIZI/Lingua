@@ -1,6 +1,6 @@
 # Lingua Müfredat Hizalaması Raporu
 
-> Oluşturulma: 2026-11-29T13:24:52.794Z
+> Oluşturulma: 2026-11-29T13:29:11.638Z
 > Kaynak dosyalar **değiştirilmedi**; bu rapor salt okunur karşılaştırmadır. Seviye etiketlerinde otomatik düzeltme yapılmaz.
 > Üretim: `node scripts/analyze_curriculum_gaps.mjs` → `data/curriculum-alignment-report.md` + `data/curriculum-alignment.json`
 
