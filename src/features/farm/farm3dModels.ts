@@ -775,11 +775,12 @@ const MODEL_SHADOW_SIZES: Record<string, number> = {
 };
 
 /**
- * Sprint 3.4: batch two per-part costs into one draw call per model:
- *  - inverted-hull outlines for large opaque parts
- *  - shadow casters for every static part that casts a shadow
- * Animated parts keep a child outline and native castShadow so both follow motion.
- * The visual result is unchanged; static details cost two calls per model total.
+ * Sprint 3.4: collapse per-part costs into a handful of draw calls:
+ *  - static inverted-hull outlines merge into one mesh per model
+ *  - static shadow casters merge into one layer-1 proxy per model
+ *  - animated outlines hug their own part; animated shadow casters merge
+ *    into one layer-1 proxy per animated root, so they still follow motion
+ * The visual result is unchanged; only the number of draw calls drops.
  */
 function batchStaticModelDetails(group: THREE.Group) {
   const animatedRoots = new Set<THREE.Object3D>();
@@ -798,13 +799,13 @@ function batchStaticModelDetails(group: THREE.Group) {
   collectRoots(group.userData.waterSurfaces);
   collectRoots(group.userData.waterJet);
 
-  const isAnimated = (obj: THREE.Object3D): boolean => {
+  const findAnimatedRoot = (obj: THREE.Object3D): THREE.Object3D | null => {
     let current: THREE.Object3D | null = obj;
     while (current && current !== group) {
-      if (animatedRoots.has(current)) return true;
+      if (animatedRoots.has(current)) return current;
       current = current.parent;
     }
-    return false;
+    return null;
   };
 
   const outlineTargets: THREE.Mesh[] = [];
@@ -821,14 +822,20 @@ function batchStaticModelDetails(group: THREE.Group) {
   });
 
   group.updateWorldMatrix(true, false);
-  const groupInverse = new THREE.Matrix4().copy(group.matrixWorld).invert();
   const outlineScale = new THREE.Matrix4().makeScale(1.035, 1.035, 1.035);
   const outlineGeometries: THREE.BufferGeometry[] = [];
   const shadowGeometries: THREE.BufferGeometry[] = [];
+  const animatedShadowGeometries = new Map<THREE.Object3D, THREE.BufferGeometry[]>();
 
-  const relativeGeometry = (mesh: THREE.Mesh, scaleOutline: boolean): THREE.BufferGeometry => {
+  const relativeGeometry = (
+    mesh: THREE.Mesh,
+    target: THREE.Object3D,
+    scaleOutline: boolean,
+  ): THREE.BufferGeometry => {
     mesh.updateWorldMatrix(true, false);
-    const relative = new THREE.Matrix4().multiplyMatrices(groupInverse, mesh.matrixWorld);
+    target.updateWorldMatrix(true, false);
+    const targetInverse = new THREE.Matrix4().copy(target.matrixWorld).invert();
+    const relative = new THREE.Matrix4().multiplyMatrices(targetInverse, mesh.matrixWorld);
     // Normalise to non-indexed so mixed primitive types merge without errors.
     const geometry = mesh.geometry.index ? mesh.geometry.toNonIndexed() : mesh.geometry.clone();
     if (scaleOutline) geometry.applyMatrix4(outlineScale);
@@ -837,7 +844,7 @@ function batchStaticModelDetails(group: THREE.Group) {
   };
 
   for (const mesh of outlineTargets) {
-    if (isAnimated(mesh)) {
+    if (findAnimatedRoot(mesh)) {
       const outline = new THREE.Mesh(mesh.geometry, outlineMat);
       outline.scale.setScalar(1.035);
       outline.userData.isOutline = true;
@@ -849,19 +856,26 @@ function batchStaticModelDetails(group: THREE.Group) {
       mesh.add(outline);
       continue;
     }
-    outlineGeometries.push(relativeGeometry(mesh, true));
+    outlineGeometries.push(relativeGeometry(mesh, group, true));
   }
 
   for (const mesh of shadowTargets) {
-    if (isAnimated(mesh)) continue; // animated caster must stay attached to its part
+    const root = findAnimatedRoot(mesh);
     mesh.castShadow = false;
-    shadowGeometries.push(relativeGeometry(mesh, false));
+    if (root) {
+      const geometries = animatedShadowGeometries.get(root) ?? [];
+      geometries.push(relativeGeometry(mesh, root, false));
+      animatedShadowGeometries.set(root, geometries);
+    } else {
+      shadowGeometries.push(relativeGeometry(mesh, group, false));
+    }
   }
 
   const addMerged = (
     geometries: THREE.BufferGeometry[],
     material: THREE.Material,
     configure: (mesh: THREE.Mesh) => void,
+    parent: THREE.Object3D = group,
   ) => {
     if (geometries.length === 0) return;
     const merged = mergeGeometries(geometries, false);
@@ -869,15 +883,22 @@ function batchStaticModelDetails(group: THREE.Group) {
       for (const geometry of geometries) geometry.dispose();
       const mesh = new THREE.Mesh(merged, material);
       configure(mesh);
-      group.add(mesh);
+      parent.add(mesh);
       return;
     }
     // Fallback: keep the old per-mesh look if a future geometry cannot merge.
     for (const geometry of geometries) {
       const mesh = new THREE.Mesh(geometry, material);
       configure(mesh);
-      group.add(mesh);
+      parent.add(mesh);
     }
+  };
+
+  const configureShadowProxy = (mesh: THREE.Mesh) => {
+    mesh.userData.noOutline = true;
+    mesh.castShadow = true;
+    mesh.receiveShadow = false;
+    mesh.layers.set(FARM_SHADOW_PROXY_LAYER);
   };
 
   addMerged(outlineGeometries, outlineMat, (mesh) => {
@@ -888,12 +909,10 @@ function batchStaticModelDetails(group: THREE.Group) {
     mesh.renderOrder = -1;
   });
 
-  addMerged(shadowGeometries, shadowProxyMat, (mesh) => {
-    mesh.userData.noOutline = true;
-    mesh.castShadow = true;
-    mesh.receiveShadow = false;
-    mesh.layers.set(FARM_SHADOW_PROXY_LAYER);
-  });
+  addMerged(shadowGeometries, shadowProxyMat, configureShadowProxy);
+  for (const [root, geometries] of animatedShadowGeometries) {
+    addMerged(geometries, shadowProxyMat, configureShadowProxy, root);
+  }
 }
 
 export function createFarmModel3D(
