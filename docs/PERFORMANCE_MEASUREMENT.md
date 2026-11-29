@@ -80,7 +80,20 @@ Sprint 3.4 ilk adımı olarak statik inverted-hull outline’lar ve statik gölg
 
 **136 draw call hâlâ 60 call’lık rehber eşiğin üzerindedir.** Üçgen sayısı (24.072) 40.000’in altındadır. Mevcut adaptif kalite akışı yavaş karelerde gölgeleri ve yüksek pixel ratio’yu zaten kapatır; gerçek cihaz ölçümü bu yolu tetikleyip tetiklemediğini gösterecek. Kullanıcı bir cihazda yukarıdaki adımları çalıştırıp sonuçları paylaştığında tablo doldurulur; eşik aşımı sürerse 3.4’ün bir sonraki, yine ayrı ve geri alınabilir adımı (küçük parça gölgelerinin kaldırılması / GLB yerleşim sınırları) değerlendirilir.
 
-## 3. Doğrulama
+## 3. Persist yazma maliyeti (Sprint 6.9)
+
+Zustand’ın varsayılan `createJSONStorage` katmanı her `set()` çağrısında tüm kalıcı state’i senkron olarak serileştirir. 28.573 kelime / 35.430.524 byte için bu işlem bu ortamda ort. **239,72 ms** sürer (Node v26.13.1, win32/x64, 5 tekrar) — tek bir kelime puanı güncellemesi bile ana iş parçacığını yüzlerce ms bloke edebilir.
+
+`src/core/deferredPersistStorage.ts` `PersistStorage` katmanında `setItem`’i kuyruğa alır: aynı anahtar için yalnızca son state tutulur, `JSON.stringify` + IDB yazımı 250 ms’lik pencerede bir kez yapılır. `pagehide`, `beforeunload` ve `visibilitychange:hidden` bekleyen yazıyı hemen temizler; `getItem` okumadan önce kuyruğu boşaltır, `removeItem` bekleyen yazıyı iptal eder (silme işleminin geri gelmesini önler). Disk biçimi değişmediği için mevcut yedekler okunmaya devam eder.
+
+| Ölçüm | Sonuç | Not |
+|---|---:|---|
+| Tam state serileştirme | 239,72 ms | 5 tekrar ortalaması, 35.430.524 byte |
+| Art arda 6 `setItem` | 1 yazı | `tests/persistDebounce.test.ts` ile doğrulandı |
+
+Gerçek cihazda serileştirme süresi ölçülmedi; üst sınır cihaz CPU’suna bağlı kalmaya devam eder. Bu değişiklik yazı **sayısını** azaltır, serileştirmenin kendisini ortadan kaldırmaz. Düşük cihaz sonuçlarına göre kademeli/parçalı yazım ayrı bir adım olarak değerlendirilecek.
+
+## 4. Doğrulama
 
 ```bash
 node scripts/check_all.mjs

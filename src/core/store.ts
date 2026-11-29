@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { createJSONStorage, persist } from 'zustand/middleware';
+import { persist } from 'zustand/middleware';
 import { BACKUP_VERSION, type BackupFile } from './backup';
 import {
   Collection, MistakeEntry, Rating, ReviewLog, SessionRecord, Settings, StudyMode, Word,
@@ -9,6 +9,7 @@ import { freshSrs, scheduleNext } from './srs';
 import { buildSeed } from './seed';
 import { DEFAULT_TURKISH_MISTAKES } from './mistakesSeed';
 import { idbStorage } from './idbStorage';
+import { createDeferredPersistStorage } from './deferredPersistStorage';
 import { computeStreak, todayProgress } from './selectors';
 import { FARM_CATALOG_MAP, FarmAmbience, getUnlockedFarmTier, isItemUnlocked } from '../features/farm/farmCatalog';
 
@@ -100,6 +101,13 @@ interface UndoBuffer {
 }
 
 export type { BackupFile } from './backup';
+
+/** State slices written to storage; see partialize() below. */
+type PersistedState = Pick<
+  AppState,
+  'words' | 'collections' | 'reviewLogs' | 'sessions' | 'settings' | 'sampleData'
+  | 'installedPacks' | 'mistakes' | 'completedLessonIds' | 'farm'
+>;
 
 /** Bump when the persisted state shape changes; old states go through migrate(). */
 export const PERSIST_VERSION = 1;
@@ -606,8 +614,9 @@ export const useStore = create<AppState>()(
     {
       name: 'lingua-studio-v1',
       version: PERSIST_VERSION,
-      storage: createJSONStorage(() => idbStorage),
-      migrate: migratePersistedState,
+      storage: createDeferredPersistStorage<PersistedState>(idbStorage),
+      // merge() below fills any slice the migration did not touch.
+      migrate: (persisted, fromVersion) => migratePersistedState(persisted, fromVersion) as PersistedState,
       merge: (persisted, current) => {
         const p = (persisted ?? {}) as Partial<AppState>;
         const learnedCount = Array.isArray(p.words) ? p.words.filter((w) => w.srs?.state === 'learned').length : 0;
@@ -638,7 +647,7 @@ export const useStore = create<AppState>()(
           farm,
         };
       },
-      partialize: (s) => ({
+      partialize: (s): PersistedState => ({
         words: s.words, collections: s.collections, reviewLogs: s.reviewLogs,
         sessions: s.sessions, settings: s.settings, sampleData: s.sampleData,
         installedPacks: s.installedPacks, mistakes: s.mistakes,

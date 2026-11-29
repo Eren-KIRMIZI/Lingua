@@ -92,10 +92,10 @@
 | 6.7 | Bildirim noktası okundu state’i + 320–360px header | Yapıldı | `unreadCount`; Arkadaşlar açılınca `markSeen`; ikonlar 44px+, streak kompakt |
 | 6.8 | targetSdk 36 + uyumlu AGP/Gradle, CI Android job | Yapıldı (yapılandırma) | AGP 8.13 + Gradle 8.13, compile/target 36, CI her build’de debug APK; imzalı AAB secret’lara bağlı. Gerçek cihaz/Play doğrulaması bekliyor |
 | 6.8b | API rate limit, CSP/güvenlik başlıkları, PKCE, KVKK metni, import undo | Yapıldı | Redis + fallback rate limit (429 + Retry-After), `vercel.json` CSP, Supabase PKCE, `docs/PRIVACY_KVKK.md` taslağı + uygulama içi özet, tek kullanımlık import snapshot/undo |
-| 6.9 | `words` alanını persist’ten çıkarma / debounce | Bekliyor | Düşük cihaz ölçümü sonrası; backup boyutunu da küçültecek |
+| 6.9 | Persist yazım maliyeti → serileştirme ertelemesi | Yapıldı | `deferredPersistStorage` 250 ms’lik pencerede tek yazı; pagehide/visibilitychange flush; `getItem` önce flush, `removeItem` bekleyen yazıyı iptal eder; disk biçimi aynı. `words` veri kaybı riski nedeniyle persist’ten çıkarılmadı |
 | 6.10 | Gerçek sosyal backend ve yazma işlemleri | Bekliyor | Ayrı sprint; mock yalnızca tasarım önizlemesi |
 
-**Doğrulama:** `node scripts/check_all.mjs` temiz; 42 test geçti. Testler silme zincirini (405/401), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını ve bildirim okundu durumunu kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
+**Doğrulama:** `node scripts/check_all.mjs` temiz; 47 test geçti. Testler silme zincirini (405/401), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu ve persist debounce/flush/iptal akışını kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
 
 ## Notlar
 

@@ -81,6 +81,7 @@ node --expose-gc scripts/benchmark_vocab_load.mjs
 - JSON yedek `version: 2` üretir; hata defteri, tamamlanan dersler ve yüklü paketleri de içerir. `version: 1` yedekler geriye uyumlu olarak okunur. İçe aktarmadan sonra **Son içe aktarmayı geri al** seçeneği önceki durumu geri yükler.
 - KVKK aydınlatma metni taslağı `docs/PRIVACY_KVKK.md` içindedir ve Ayarlar ekranında kısa özeti gösterilir; yayın öncesi hukuki onay ve iletişim bilgileri eklenmelidir.
 - `/api/backup` IP, kullanıcı ve silme işlemleri için ayrı sabit-pencere rate limit uygular (Redis, yoksa süreç içi fallback). Web dağıtımında `vercel.json` CSP ve güvenlik başlıklarını tanımlar.
+- Yerel kayıtlar 250 ms’lik pencerede birleştirilir; `pagehide`/sekme gizlenince bekleyen yazı hemen tamamlanır. Disk biçimi değişmediği için eski yedekler okunmaya devam eder (ölçüm: `docs/PERFORMANCE_MEASUREMENT.md`).
 - **Tüm verileri sil** işlemi yerel verileri (kelime, koleksiyon, günlük, oturum, hata defteri, ders ilerlemesi, çiftlik, widget/settings) sıfırlar; bekleyen bulut kuyruğunu temizler ve hesap bağlıysa Supabase satırını, Storage dosyasını ve Redis aynasını siler. DELETE yanıtı doğrulanır; `405` dahil her başarısızlık kullanıcıya gösterilir. `supabase/schema.sql` içindeki delete politikası olmadan satır sessizce silinmez.
 - Depoda secret bulunup bulunmadığı `npm run scan:secrets` ile denetlenir; rapor `data/secret-scan-report.json` içindedir. `.env.example` yalnızca boş şablon değerleri içerir.
 
