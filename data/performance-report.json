@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T13:18:31.576Z",
+  "readOnly": true,
+  "environment": {
+    "node": "v26.13.1",
+    "platform": "win32",
+    "arch": "x64",
+    "cpus": 32,
+    "exposeGc": true
+  },
+  "method": "Runtime wordLookup.ts bundled with esbuild; shards read from public/datasets/vocab. Advisory budgets, never a failing gate.",
+  "totals": {
+    "packId": "lingua-en-core",
+    "packVersion": 23,
+    "shards": 6,
+    "words": 28573,
+    "c2Words": 17778,
+    "c2SharePct": 62.2,
+    "bytes": 58374248,
+    "heapBeforeShardsMb": 9.94,
+    "heapAfterShardsMb": 82.48,
+    "parseAllMs": 342.91
+  },
+  "shards": [
+    {
+      "level": "A1",
+      "bytes": 2072986,
+      "words": 1097,
+      "parseMs": 10.16,
+      "heapDeltaMb": 2.72
+    },
+    {
+      "level": "A2",
+      "bytes": 3183312,
+      "words": 1638,
+      "parseMs": 16.31,
+      "heapDeltaMb": 4.14
+    },
+    {
+      "level": "B1",
+      "bytes": 5712102,
+      "words": 2871,
+      "parseMs": 27.22,
+      "heapDeltaMb": 7.42
+    },
+    {
+      "level": "B2",
+      "bytes": 6602946,
+      "words": 3289,
+      "parseMs": 31.45,
+      "heapDeltaMb": 8.56
+    },
+    {
+      "level": "C1",
+      "bytes": 3835968,
+      "words": 1900,
+      "parseMs": 18.28,
+      "heapDeltaMb": 4.95
+    },
+    {
+      "level": "C2",
+      "bytes": 34414733,
+      "words": 17778,
+      "parseMs": 225.99,
+      "heapDeltaMb": 43.98
+    }
+  ],
+  "lookup": {
+    "indexEntries": 93356,
+    "indexBuildMs": 115.94,
+    "indexHeapDeltaMb": 33.93,
+    "c2IndexBuildMs": 56.31,
+    "c2IndexEntries": 54528,
+    "c2IndexHeapDeltaMb": 19.27,
+    "queries": 22185,
+    "resolved": 21987,
+    "resolveRatePct": 99.1,
+    "totalMs": 14.21,
+    "avgUs": 0.641
+  },
+  "tokenize": {
+    "runs": 500,
+    "tokensPerRun": 267,
+    "totalMs": 10.81,
+    "avgMs": 0.022
+  },
+  "budgets": {
+    "parseAllMs": {
+      "budget": 1200,
+      "measured": 342.91,
+      "within": true
+    },
+    "lookupIndexMs": {
+      "budget": 800,
+      "measured": 115.94,
+      "within": true
+    },
+    "lookupAvgUs": {
+      "budget": 50,
+      "measured": 0.641,
+      "within": true
+    },
+    "retainedHeapMb": {
+      "budget": 200,
+      "measured": 115.87,
+      "within": true
+    }
+  }
+}

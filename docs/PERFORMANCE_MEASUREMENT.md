@@ -1,0 +1,82 @@
+# Lingua — performans ölçüm protokolü (Sprint 3)
+
+Bu belge **tekrarlanabilir ölçüm** ve **eşik** tanımlar. Kaynak veriye, CEFR etiketlerine ve çiftlik ekonomi kurallarına dokunmaz. Gerçek cihaz sonuçları kullanıcı tarafından girilene kadar “bekliyor” olarak kalır; tahmini sonuç yazılmaz.
+
+## 1. Vocab yükleme / arama (Sprint 3.1)
+
+```bash
+node --expose-gc scripts/benchmark_vocab_load.mjs
+# veya: npm run bench:vocab
+```
+
+Çıktı: `data/performance-report.json` ve `data/performance-report.md`. Betik salt okunur; `src/core/wordLookup.ts` esbuild ile bundle edilip doğrudan ölçülür, böylece benchmark ile çalışma zamanı kodu ayrışmaz.
+
+Referans çalıştırma (Node v26.13.1, win32/x64, GC açık, 2026-11-29):
+
+| Ölçüm | Sonuç | Not |
+|---|---:|---|
+| 6 shard / 28.573 kelime | 55,67 MiB JSON | C2: 17.778 kelime / 33,61 MiB (%62,2 / %60,4) |
+| Tüm shard parse | 342,91 ms | C2 tek başına 225,99 ms |
+| Lookup indeksi | 93.356 form / 115,94 ms | C2 alt indeksi 54.528 form / 56,31 ms |
+| Lookup | 22.185 sorgu / 14,21 ms | ort. 0,641 µs, çözülme %99,1 |
+| Tap-to-translate tokenize | 500 × 267 token | ort. 0,022 ms |
+| Tutulan heap | 115,87 MB | referans bütçe 200 MB |
+
+**Karar:** Şu an seviyeye göre parçalı yükleme gerekmiyor; lookup maliyeti ihmal edilebilir. C2 parse maliyeti yüksek olduğu için gerçek cihazda açılış süresi ölçülürse A1–B2 → C1/C2 sıralı yükleme tek iyileştirme adayıdır. Bu, mevcut etiketleri değiştirmeyi gerektirmez.
+
+## 2. Çiftlik 3D (Sprint 3.2 / 3.3)
+
+Geliştirme sunucusunda (`npm run dev`) çiftlik açıkken konsoldan:
+
+```js
+// 1) 10 saniye ısınma, sonra 20 örnek al (yaklaşık 5 saniye)
+const samples = [];
+const id = setInterval(() => samples.push(window.__linguaFarmStats()), 250);
+setTimeout(() => { clearInterval(id); console.table(samples); }, 5000);
+```
+
+`window.__linguaFarmStats()` yalnızca `DEV` derlemelerinde tanımlıdır ve şunları döner: `calls`, `triangles`, `geometries`, `textures`, `fps` (yumuşatılmış), `reduceMotion`, `contextLost` renderer bilgisi. FPS ölçümü gerçek `requestAnimationFrame` zamanından gelir; `reduceMotion` açıkken zaman donar ama etkileşim (OrbitControls, yerleşim, atmosfer değişimi) render edilmeye devam eder.
+
+Context kaybı senaryosu (aynı sekmede):
+
+```js
+const gl = document.querySelector('.farm-viewport canvas')?.getContext('webgl2')
+  ?? document.querySelector('.farm-viewport canvas')?.getContext('webgl');
+gl?.getExtension('WEBGL_lose_context')?.loseContext();
+// ~1 sn sonra "3D grafik bağlamı yenileniyor..." görünmeli;
+// restoreContext() çağrılınca sahne geri gelmeli.
+gl?.getExtension('WEBGL_lose_context')?.restoreContext();
+```
+
+Bellek için aynı sekmede çiftliği 3 kez aç/kapat; her turdan sonra `performance.memory.usedJSHeapSize` (Chrome, non-standard) veya Chrome Task Manager “JavaScript memory” değerini kaydet. Üretim derlemesinde `window.__linguaFarmStats()` kasıtlı olarak yoktur.
+
+### Eşikler (düşük güçlü cihaz hedefi: ≤4 CPU / ≤4 GB RAM)
+
+| Metrik | Hedef | Ölçüm yöntemi |
+|---|---:|---|
+| Boşta FPS | ≥ 30 | `__linguaFarmStats().fps` medyanı |
+| Etkileşimde FPS | ≥ 24 | yerleştirme/sürükleme sırasında medyan |
+| Draw calls | ≤ 60 | `calls` |
+| Üçgen | ≤ 40.000 | `triangles` |
+| 3 aç/kapat sonrası heap artışı | < 25 MB | Chrome bellek ölçümü |
+| Context kaybı kurtarma | < 3 sn | fallback görünür + sahne geri gelir |
+| Gizli sekme / ekran dışı | 0 render | mevcut `visibilitychange` + `IntersectionObserver` akışı |
+| `reduceMotion` açık | zaman bağlı animasyon yok | `fps` devam eder, `animatePlacedModel` t=0, hayvanlar başlangıçta |
+
+Bu eşikler **rehber**; cihaz sonuçları gelene kadar “geçti” işareti verilmez.
+
+### Gerçek cihaz sonuçları
+
+| Cihaz / OS / Chrome | Boşta FPS | Etkileşim FPS | calls | triangles | Heap artışı | Context kurtarma | Tarih |
+|---|---:|---:|---:|---:|---:|---|---|
+| _bekliyor_ | — | — | — | — | — | — | — |
+
+Kullanıcı bir cihazda yukarıdaki adımları çalıştırıp sonuçları paylaştığında tablo doldurulur; eşik aşımı varsa Sprint 3.4 (GLB/çarpışma/yerleşim sınırları) ayrı ve geri alınabilir bir değişiklik olarak ele alınır.
+
+## 3. Doğrulama
+
+```bash
+node scripts/check_all.mjs
+```
+
+Farm kodu için otomatik test yoktur (WebGL gerçek cihaz gerektirir); ancak TypeScript derlemesi ve production build her değişiklikte çalışır. Context kaybı, dispose ve `reduceMotion` davranışı yukarıdaki protokolle doğrulanır.

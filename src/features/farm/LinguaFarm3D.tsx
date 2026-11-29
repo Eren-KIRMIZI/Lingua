@@ -126,6 +126,13 @@ function animatePlacedModel(
     group.rotation.y = baseRotY;
   }
 
+  // Frozen time keeps every time-based animation above at t=0. Return roaming
+  // animals to their authored spot so a reduced-motion toggle looks intentional.
+  if (frozen && ROAMING_IDS.has(itemId)) {
+    group.position.set(baseX, 0, baseZ);
+    group.rotation.y = baseRotY;
+  }
+
   const behavior = group.userData.animatedBehavior as string | undefined;
   const heads = (group.userData.heads as THREE.Object3D[] | undefined)
     ?? (group.userData.head ? [group.userData.head as THREE.Object3D] : []);
@@ -314,6 +321,11 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
   const roamRef = useRef<Map<string, RoamBrain>>(new Map());
   const farmItemsRef = useRef(farm.items);
   const pointerDownPos = useRef<{ x: number; y: number } | null>(null);
+  // The scene is created once; refs carry live UI state into the stable loop.
+  const reduceMotionRef = useRef(settings.reduceMotion);
+  const contextLostRef = useRef(false);
+  const frameStatsRef = useRef({ fps: 0 });
+  reduceMotionRef.current = settings.reduceMotion;
 
   const interactionRef = useRef({
     pendingBuyId,
@@ -389,15 +401,22 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
           triangles: renderer.info.render.triangles,
           geometries: renderer.info.memory.geometries,
           textures: renderer.info.memory.textures,
+          fps: Math.round(frameStatsRef.current.fps),
+          reduceMotion: reduceMotionRef.current,
+          contextLost: contextLostRef.current,
         }),
       });
     }
 
     const onContextLost = (e: Event) => {
       e.preventDefault();
+      contextLostRef.current = true;
       setContextLost(true);
     };
-    const onContextRestored = () => setContextLost(false);
+    const onContextRestored = () => {
+      contextLostRef.current = false;
+      setContextLost(false);
+    };
     renderer.domElement.addEventListener('webglcontextlost', onContextLost);
     renderer.domElement.addEventListener('webglcontextrestored', onContextRestored);
 
@@ -484,13 +503,25 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
 
       const dt = Math.min(0.05, Math.max(0, (now - lastTs) / 1000));
       lastTs = now;
-      const tSec = now / 1000;
+      if (dt > 0) {
+        const instant = 1 / dt;
+        const prev = frameStatsRef.current.fps;
+        frameStatsRef.current.fps = prev > 0 ? prev * 0.9 + instant * 0.1 : instant;
+      }
+      if (contextLostRef.current) return; // no WebGL work until the context is restored
+
+      // Sprint 3.3: reduced motion freezes every time-based animation. The loop
+      // still runs so OrbitControls input, purchases and ambience changes render.
+      const frozen = reduceMotionRef.current;
+      controls.enableDamping = !frozen;
+      const tSec = frozen ? 0 : now / 1000;
+      const frameDt = frozen ? 0 : dt;
 
       controls.update();
       env.update(tSec);
 
       // Adaptive quality: only downgrade, never oscillate back up mid-session.
-      if (dt > 0.024) slowFrames++;
+      if (frameDt > 0.024) slowFrames++;
       else slowFrames = Math.max(0, slowFrames - 1);
       if (slowFrames > 60 && pixelCap > 1) {
         pixelCap = 1;
@@ -507,10 +538,10 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
           group,
           uid,
           now,
-          dt,
+          frameDt,
           tSec,
           night,
-          interactionRef.current.movingUid === uid || interactionRef.current.pendingBuyId !== null,
+          frozen || interactionRef.current.movingUid === uid || interactionRef.current.pendingBuyId !== null,
           roamRef,
         );
       });
@@ -580,6 +611,7 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
       selectionRingRef.current = null;
       rendererRef.current = null;
       sceneRef.current = null;
+      contextLostRef.current = false;
       if (renderer.domElement.parentNode === container) {
         container.removeChild(renderer.domElement);
       }
@@ -840,8 +872,8 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
         <div className="farm-weather-chip" aria-live="polite">
           <Sparkles size={12} />
           {isTr
-            ? `${AMBIENCE_OPTIONS.find((o) => o.id === farm.ambience)?.labelTr ?? ''} · canlı atmosfer`
-            : `${AMBIENCE_OPTIONS.find((o) => o.id === farm.ambience)?.labelEn ?? ''} · living atmosphere`}
+            ? `${AMBIENCE_OPTIONS.find((o) => o.id === farm.ambience)?.labelTr ?? ''} · ${settings.reduceMotion ? 'durağan atmosfer' : 'canlı atmosfer'}`
+            : `${AMBIENCE_OPTIONS.find((o) => o.id === farm.ambience)?.labelEn ?? ''} · ${settings.reduceMotion ? 'still atmosphere' : 'living atmosphere'}`}
         </div>
 
         {/* Ambience Selector */}

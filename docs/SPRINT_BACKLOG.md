@@ -51,6 +51,8 @@
 | 3.3 | `reduceMotion`, WebGL context kaybı ve sahne temizliği | 1.5 gün | `src/features/farm/LinguaFarm3D.tsx` | Animasyonlar kapanır; context kaybında geri dönüş çalışır |
 | 3.4 | GLB model/çarpışma/yerleşim sınırları | 2 gün | `farm3dModels.ts`, `farmModelRegistry.ts` | Ölçümden sonra, ayrı ve geri alınabilir değişiklik |
 
+**Sprint 3 uygulama notu:** 3.1 için `scripts/benchmark_vocab_load.mjs` eklendi (`npm run bench:vocab`); salt okunur ölçüm çalışma zamanı `wordLookup.ts` kodunu doğrudan bundle eder ve `data/performance-report.*` üretir. Referans çalıştırmada C2 parse yükü belirgin (226/343 ms) olsa da lookup 0,64 µs ve tüm bütçeler içinde; parçalı yükleme şu an gerekmiyor. 3.3’te `settings.reduceMotion` 3D render loop’una bağlandı: zaman sabitlenir, hayvanlar başlangıç noktasına döner, context kaybında WebGL işi atlanır; DEV `window.__linguaFarmStats()` artık FPS/reduceMotion/context bilgisi verir. 3.2 gerçek cihaz ölçümleri ve eşik protokolü `docs/PERFORMANCE_MEASUREMENT.md` içinde; cihaz sonuçları bekleniyor. 3.4’e geçilmedi (ölçüm sonucu bekleniyor).
+
 ## Sprint 4 — Sosyal öğrenme (P1 · 2 sprint)
 
 > Alt navigasyon **değişmez**: Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar.  
