@@ -115,6 +115,36 @@ export async function deleteUserBackup(userId: string): Promise<boolean> {
 }
 
 /**
+ * Sprint 7: erases social rows owned by or involving the user. RLS permits
+ * deleting own rows and any friendship the user participates in; a trigger on
+ * lingua_friendships also clears the counterpart's buddy streak.
+ */
+export async function deleteSocialData(userId: string): Promise<boolean> {
+  const sb = getSupabaseClient();
+  if (!sb) return false;
+  let ok = true;
+  const results = await Promise.allSettled([
+    sb.from('lingua_profiles').delete().eq('user_id', userId),
+    sb.from('lingua_friendships').delete().or(`requester_id.eq.${userId},addressee_id.eq.${userId}`),
+    sb.from('lingua_challenge_progress').delete().eq('user_id', userId),
+    sb.from('lingua_activities').delete().eq('actor_id', userId),
+    sb.from('lingua_buddy_streaks').delete().eq('user_id', userId),
+    sb.from('lingua_social_seen').delete().eq('user_id', userId),
+  ]);
+  for (const result of results) {
+    if (result.status === 'rejected' || result.value.error) ok = false;
+  }
+  // RLS can silently delete zero rows; re-read the two user-owned roots.
+  const [profile, friendships] = await Promise.all([
+    sb.from('lingua_profiles').select('user_id').eq('user_id', userId).maybeSingle(),
+    sb.from('lingua_friendships').select('id').or(`requester_id.eq.${userId},addressee_id.eq.${userId}`).limit(1),
+  ]);
+  if (profile.error || friendships.error) ok = false;
+  if (profile.data || (friendships.data && friendships.data.length > 0)) ok = false;
+  return ok;
+}
+
+/**
  * Client-side 24h keep-alive ("ping-pong") guard so active clients touch
  * Supabase at most once per day without spamming the backend.
  */

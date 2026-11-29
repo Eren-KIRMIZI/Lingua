@@ -93,9 +93,19 @@
 | 6.8 | targetSdk 36 + uyumlu AGP/Gradle, CI Android job | Yapıldı (yapılandırma) | AGP 8.13 + Gradle 8.13, compile/target 36, CI her build’de debug APK; imzalı AAB secret’lara bağlı. Gerçek cihaz/Play doğrulaması bekliyor |
 | 6.8b | API rate limit, CSP/güvenlik başlıkları, PKCE, KVKK metni, import undo | Yapıldı | Redis + fallback rate limit (429 + Retry-After), `vercel.json` CSP, Supabase PKCE, `docs/PRIVACY_KVKK.md` taslağı + uygulama içi özet, tek kullanımlık import snapshot/undo |
 | 6.9 | Persist yazım maliyeti → serileştirme ertelemesi | Yapıldı | `deferredPersistStorage` 250 ms’lik pencerede tek yazı; pagehide/visibilitychange flush; `getItem` önce flush, `removeItem` bekleyen yazıyı iptal eder; disk biçimi aynı. `words` veri kaybı riski nedeniyle persist’ten çıkarılmadı |
-| 6.10 | Gerçek sosyal backend ve yazma işlemleri | Bekliyor | Ayrı sprint; mock yalnızca tasarım önizlemesi |
+| 6.10 | Gerçek sosyal backend ve yazma işlemleri | Yapıldı (Sprint 7) | RLS’li sosyal tablolar, yazma RPC’leri ve repository adaptörü eklendi; offline mock önizlemesi korundu |
 
-**Doğrulama:** `node scripts/check_all.mjs` temiz; 47 test geçti. Testler silme zincirini (405/401), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu ve persist debounce/flush/iptal akışını kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
+**Doğrulama:** `node scripts/check_all.mjs` temiz; 58 test geçti. Testler silme zincirini (405/401 + sosyal satırlar), yedek v1/v2 + undo, rate limit pencereleri, yerel gece yarısı sınırını, bildirim okundu durumunu, persist debounce/flush/iptal akışını ve sosyal mapper/SQL korumalarını kapsıyor. Android API 36 yapılandırması yerel doğrulanamadı (JAVA_HOME/SDK yok); CI job ilk push sonrası doğrulayacak.
+
+## Sprint 7 — sosyal backend (kod tamamlandı, canlı DB bekliyor)
+
+| # | İş | Durum | Kabul kriteri |
+|---|---|---|---|
+| 7.1 | Sosyal tablolar + RLS | Kod tamam | `lingua_profiles`, `lingua_friendships`, `lingua_challenges`, `lingua_challenge_progress`, `lingua_activities`, `lingua_buddy_streaks`, `lingua_social_seen`; okuma kabul edilmiş arkadaşlarla sınırlı |
+| 7.2 | Buddy → Arkadaşlar → Meydan okuma → Akış → Profil → Davet → Çiftlik veri yolu | Kod tamam | `supabaseSocialRepository` tüm ekranları tek arayüzden besliyor; yapılandırma/oturum yoksa boş snapshot, mock adaptör açıkça önizleme olarak kalıyor |
+| 7.3 | Yazma işlemleri + davet spam koruması | Kod tamam | İstek gönder/kabul-ret, meydan okumaya katıl, günlük buddy tamamla; SQL tetikleyicisi doğrudan insert/update’da da saatte 10 istek sınırını ve sahiplik kontrolünü zorunlu kılıyor |
+| 7.4 | Silme zinciri | Kod tamam | `deleteAllCloudData` sosyal satırları da silip doğruluyor; arkadaşlık silme tetikleyicisi karşı tarafın buddy kaydını temizliyor; hata kodu UI’da görünür |
+| 7.5 | Canlı Supabase uygulaması | Bekliyor | `supabase/schema.sql` gerçek projede çalıştırılıp anon JWT + iki test kullanıcısıyla RLS/RPC akışları doğrulanmalı; yerel ortamda DB yok |
 
 ## Notlar
 

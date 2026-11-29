@@ -87,7 +87,9 @@ node --expose-gc scripts/benchmark_vocab_load.mjs
 
 ## Sosyal öğrenme önizlemesi
 
-Ana Sayfa sağ üstteki compact arkadaşlar ikonu Arkadaşlar ekranını açar; alt navigasyon değişmez. Buddy Streak, arkadaşlar, haftalık meydan okumalar, aktivite akışı, arkadaş profili ve çiftlik ziyareti akışları `mockSocialData` üzerinden çalışır. Bildirim noktası `unreadCount` kullanır; Arkadaşlar ekranı açıldığında okundu olarak işaretlenir. Katıl/isteği kabul et/davet gönder işlemleri yalnızca yerel UI önizlemesidir ve açıkça işaretlenir. Bu ekranlar tasarım önizlemesidir; production geçişinde `socialRepository.ts` adaptörünün yanı sıra yazma işlemleri de repository/API katmanına taşınmalı, sosyal tablolar ve RLS ayrı bir sprintte kurulmalıdır. API key/secret depoya eklenmez.
+Ana Sayfa sağ üstteki compact arkadaşlar ikonu Arkadaşlar ekranını açar; alt navigasyon değişmez. Buddy Streak, arkadaşlar, haftalık meydan okumalar, aktivite akışı, arkadaş profili ve çiftlik ziyareti akışları `socialRepository.ts` üzerinden okunur. Supabase yapılandırılmış ve kullanıcı giriş yapmışsa gerçek veri kullanılır; aksi hâlde `mockSocialData` açıkça “önizleme” olarak işaretlenir. Bildirim noktası `unreadCount` kullanır; Arkadaşlar ekranı açıldığında okundu olarak işaretlenir.
+
+Sosyal veriler `supabase/schema.sql` içindeki RLS’li tabloları kullanır. İstek gönder/kabul et, meydan okumaya katıl ve günlük buddy tamamla yazma işlemleri repository üzerinden çağrılır; davet kodu araması ve spam sınırı (saatte en fazla 10 istek) veritabanı tarafında zorunlu kılınır. **Tüm verileri sil** sosyal satırları da temizler ve silmeyi doğrular. SQL’i canlı Supabase projesinde uygulamak ve RLS/RPC’leri gerçek oturumla sınamak yayın öncesi adımdır. API key/secret depoya eklenmez; istemci yalnızca public anon anahtar + kullanıcı JWT’si kullanır.
 
 ## İçerik durumu
 

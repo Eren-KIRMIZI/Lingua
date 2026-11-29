@@ -291,6 +291,15 @@ export const tr = {
     invitationExpired: 'Davetin süresi doldu', accept: 'Kabul et', decline: 'Reddet', send: 'İstek gönder',
     inviteCode: 'Davet kodu', copyCode: 'Kodu kopyala', copied: 'Davet kodu kopyalandı',
     copyFailed: 'Kod kopyalanamadı',
+    buddySaved: 'Bugünün birlikte çalışma kaydı saklandı', joinedSaved: 'Meydan okumaya katıldın', leftChallenge: 'Meydan okumadan ayrıldın',
+    sendByCode: 'Kodla gönder',
+    socialSignInRequired: 'Sosyal özellikler için giriş yap.',
+    socialRateLimited: 'Çok fazla istek gönderdin. Bir saat sonra tekrar dene.',
+    socialInvalidCode: 'Bu davet kodu bulunamadı.',
+    socialSelfInvite: 'Kendini davet edemezsin.',
+    socialAlreadyFriends: 'Bu kullanıcıyla zaten bir isteğin veya arkadaşlığın var.',
+    socialInvalidRequest: 'Bu davet artık geçerli değil.',
+    socialGenericError: 'Kaydedilemedi. Lütfen tekrar dene.',
   },
 };
 

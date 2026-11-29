@@ -4,12 +4,14 @@ import { useI18n } from '../../localization';
 import { EmptyState, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
 import { Avatar, MiniWeek, ProgressTrack } from './SocialBits';
+import { getSocialRepository } from './socialRepository';
 import { useSocialSnapshot } from './useSocialSnapshot';
 
 export default function FriendProfileScreen({ id }: { id: string }) {
   const { t, lang } = useI18n();
   const { back, push } = useNav();
   const snapshot = useSocialSnapshot();
+  const repo = getSocialRepository();
   const friend = snapshot.friends.find((f) => f.id === id) ?? null;
 
   return (
@@ -91,9 +93,11 @@ export default function FriendProfileScreen({ id }: { id: string }) {
               <button className="btn primary social-action" onClick={() => push({ name: 'friendFarm', id: friend.id })}>
                 <Sprout size={16} /> {t('friends.visitFarm')}
               </button>
-              <button className="btn outline social-action" onClick={() => toast(t('friends.mockNote'), 'info')}>
-                <Trophy size={16} /> {t('friends.challengeInvite')}
-              </button>
+              {repo.isMock ? (
+                <button className="btn outline social-action" onClick={() => toast(t('friends.mockNote'), 'info')}>
+                  <Trophy size={16} /> {t('friends.challengeInvite')}
+                </button>
+              ) : null}
             </div>
           </>
         )}

@@ -1,12 +1,12 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { Activity, ChevronRight, Flame, Sprout, Trophy, UserPlus, Users } from 'lucide-react';
 import { useNav } from '../../app/navigation';
 import { useI18n } from '../../localization';
 import { EmptyState, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
 import { Avatar, MiniWeek, ProgressTrack, relativeTime } from './SocialBits';
-import { markSocialSeen } from './socialRepository';
-import { useSocialSnapshot } from './useSocialSnapshot';
+import { getSocialRepository, markSocialSeen, socialErrorMessageKey } from './socialRepository';
+import { refreshSocialSnapshot, useSocialSnapshot } from './useSocialSnapshot';
 import type { ActivityItem } from './types';
 
 function ActivityIcon({ kind }: { kind: ActivityItem['kind'] }) {
@@ -20,26 +20,36 @@ export default function FriendsScreen() {
   const { t, lang } = useI18n();
   const { back, push } = useNav();
   const snapshot = useSocialSnapshot();
-  const [extraJoined, setExtraJoined] = useState<Set<string>>(new Set());
+  const repo = getSocialRepository();
 
   useEffect(() => {
-    void markSocialSeen();
+    void markSocialSeen()
+      .catch(() => undefined)
+      .then(() => refreshSocialSnapshot());
   }, []);
 
   const buddyFriend = snapshot.friends.find((f) => f.id === snapshot.buddy?.friendId) ?? null;
-  const joined = new Set([
-    ...snapshot.challenges.filter((c) => c.joined).map((c) => c.id),
-    ...extraJoined,
-  ]);
+  const joined = new Set(snapshot.challenges.filter((c) => c.joined).map((c) => c.id));
 
   const preview = () => toast(t('friends.mockNote'), 'info');
-  const toggleJoin = (id: string) => {
-    setExtraJoined((current) => {
-      const next = new Set(current);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
+  const completeTogether = async () => {
+    try {
+      await repo.completeBuddyDay();
+      refreshSocialSnapshot();
+      toast(t(repo.isMock ? 'friends.mockNote' : 'friends.buddySaved'), repo.isMock ? 'info' : 'ok');
+    } catch (error) {
+      toast(t(socialErrorMessageKey(error)), 'err');
+    }
+  };
+  const toggleJoin = async (id: string) => {
+    const next = !joined.has(id);
+    try {
+      await repo.joinChallenge(id, next);
+      refreshSocialSnapshot();
+      if (!repo.isMock) toast(t(next ? 'friends.joinedSaved' : 'friends.leftChallenge'), 'ok');
+    } catch (error) {
+      toast(t(socialErrorMessageKey(error)), 'err');
+    }
   };
 
   return (
@@ -47,7 +57,7 @@ export default function FriendsScreen() {
       <TopBar title={t('friends.title')} icon={<Users size={19} />} onBack={back} />
       <div className="screen-body no-nav social-body">
         <p className="muted social-subtitle anim-in">{t('friends.subtitle')}</p>
-        <p className="muted-3 social-mock-note anim-in">{t('friends.mockNote')}</p>
+        {repo.isMock ? <p className="muted-3 social-mock-note anim-in">{t('friends.mockNote')}</p> : null}
 
         {/* Buddy Streak is the first and largest card. */}
         <div className="section-head">
@@ -80,7 +90,7 @@ export default function FriendsScreen() {
               />
             </div>
             <ProgressTrack value={snapshot.buddy.weeklyDone} max={snapshot.buddy.weeklyTarget} />
-            <button className="btn gradient block social-action" onClick={preview}>
+            <button className="btn gradient block social-action" onClick={() => void completeTogether()}>
               <Flame size={16} /> {snapshot.buddy.todayCompleted ? t('friends.joined') : t('friends.continueTogether')}
             </button>
           </section>
@@ -172,7 +182,7 @@ export default function FriendsScreen() {
                   <ProgressTrack value={challenge.progress} max={challenge.target} />
                   <button
                     className={`btn block social-action ${isJoined ? 'outline' : 'gradient'}`}
-                    onClick={() => (isJoined ? preview() : toggleJoin(challenge.id))}
+                    onClick={() => (isJoined && repo.isMock ? preview() : void toggleJoin(challenge.id))}
                   >
                     {isJoined ? t('friends.joined') : t('friends.join')}
                   </button>

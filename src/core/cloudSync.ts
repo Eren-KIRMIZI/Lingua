@@ -2,6 +2,7 @@ import { isBackupFile, type BackupFile } from './backup';
 import { isSupabaseConfigured } from './env';
 import {
   clearSupabaseLocalState,
+  deleteSocialData,
   deleteUserBackup,
   downloadUserBackup,
   getCurrentSession,
@@ -266,6 +267,7 @@ export type CloudDeleteProblem =
   | 'api-failed'
   | 'api-response-invalid'
   | 'supabase-unverified'
+  | 'social-unverified'
   | 'signout-failed';
 
 export interface CloudDeleteResult {
@@ -319,6 +321,9 @@ export async function deleteAllCloudData(): Promise<CloudDeleteResult> {
 
   if (!(await deleteUserBackup(session.user.id))) {
     problems.push('supabase-unverified');
+  }
+  if (!(await deleteSocialData(session.user.id))) {
+    problems.push('social-unverified');
   }
 
   try {

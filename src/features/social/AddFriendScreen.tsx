@@ -5,16 +5,19 @@ import { useI18n } from '../../localization';
 import { EmptyState, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
 import { Avatar } from './SocialBits';
-import { useSocialSnapshot } from './useSocialSnapshot';
+import { getSocialRepository, socialErrorMessageKey } from './socialRepository';
+import { refreshSocialSnapshot, useSocialSnapshot } from './useSocialSnapshot';
 import type { SocialInvitation } from './types';
 
 export default function AddFriendScreen() {
   const { t, lang } = useI18n();
   const { back } = useNav();
   const snapshot = useSocialSnapshot();
+  const repo = getSocialRepository();
   const [query, setQuery] = useState('');
   const [handled, setHandled] = useState<Set<string>>(new Set());
   const [sent, setSent] = useState<Set<string>>(new Set());
+  const [busy, setBusy] = useState(false);
 
   const visible = snapshot.invitations.filter(
     (invite) => !handled.has(invite.id) && invite.name.toLocaleLowerCase(lang === 'tr' ? 'tr-TR' : 'en-US').includes(query.trim().toLocaleLowerCase(lang === 'tr' ? 'tr-TR' : 'en-US')),
@@ -24,8 +27,37 @@ export default function AddFriendScreen() {
 
   const markHandled = (id: string) => setHandled((current) => new Set(current).add(id));
   const sendRequest = (id: string) => {
+    if (!repo.isMock) return;
     setSent((current) => new Set(current).add(id));
     toast(t('friends.mockNote'), 'info');
+  };
+  const respond = async (invite: SocialInvitation, accept: boolean) => {
+    try {
+      setBusy(true);
+      await repo.respondToRequest(invite.id, accept);
+      markHandled(invite.id);
+      refreshSocialSnapshot();
+      if (repo.isMock) toast(t('friends.mockNote'), 'info');
+    } catch (error) {
+      toast(t(socialErrorMessageKey(error)), 'err');
+    } finally {
+      setBusy(false);
+    }
+  };
+  const sendByCode = async () => {
+    const code = query.trim();
+    if (!code || busy) return;
+    try {
+      setBusy(true);
+      await repo.sendRequestByCode(code);
+      setQuery('');
+      refreshSocialSnapshot();
+      toast(t('friends.requestSent'), 'ok');
+    } catch (error) {
+      toast(t(socialErrorMessageKey(error)), 'err');
+    } finally {
+      setBusy(false);
+    }
   };
   const copyCode = () => {
     if (!navigator.clipboard) {
@@ -54,10 +86,10 @@ export default function AddFriendScreen() {
       </div>
       {invite.status === 'received' ? (
         <div className="invite-actions">
-          <button className="invite-action accept" onClick={() => markHandled(invite.id)} aria-label={`${t('friends.accept')} · ${invite.name}`}>
+          <button className="invite-action accept" onClick={() => void respond(invite, true)} disabled={busy} aria-label={`${t('friends.accept')} · ${invite.name}`}>
             <Check size={17} />
           </button>
-          <button className="invite-action" onClick={() => markHandled(invite.id)} aria-label={`${t('friends.decline')} · ${invite.name}`}>
+          <button className="invite-action" onClick={() => void respond(invite, false)} disabled={busy} aria-label={`${t('friends.decline')} · ${invite.name}`}>
             ×
           </button>
         </div>
@@ -74,7 +106,7 @@ export default function AddFriendScreen() {
       <TopBar title={t('friends.addTitle')} icon={<UserPlus size={19} />} onBack={back} />
       <div className="screen-body no-nav social-body">
         <p className="muted social-subtitle anim-in">{t('friends.addSubtitle')}</p>
-        <p className="muted-3 social-mock-note anim-in">{t('friends.mockNote')}</p>
+        {repo.isMock ? <p className="muted-3 social-mock-note anim-in">{t('friends.mockNote')}</p> : null}
 
         <label className="social-search">
           <Search size={17} />
@@ -92,6 +124,11 @@ export default function AddFriendScreen() {
           <button className="btn outline social-action" onClick={copyCode} disabled={!snapshot.inviteCode}>
             <Copy size={15} /> {t('friends.copyCode')}
           </button>
+          {query.trim() && !repo.isMock ? (
+            <button className="btn primary social-action" onClick={() => void sendByCode()} disabled={busy}>
+              <UserPlus size={15} /> {t('friends.sendByCode')}
+            </button>
+          ) : null}
         </section>
 
         <div className="section-head"><span className="section-title">{t('friends.pendingTitle')}</span></div>

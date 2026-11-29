@@ -32,6 +32,7 @@ const DELETE_PROBLEM_LABELS: Record<CloudDeleteProblem, { tr: string; en: string
   'api-failed': { tr: 'Sunucu yedeği silinemedi.', en: 'Server backup could not be deleted.' },
   'api-response-invalid': { tr: 'Sunucu silmeyi onaylamadı.', en: 'Server did not confirm deletion.' },
   'supabase-unverified': { tr: 'Supabase yedek satırının silindiği doğrulanamadı.', en: 'Supabase backup row could not be verified as deleted.' },
+  'social-unverified': { tr: 'Sosyal verilerin silindiği doğrulanamadı.', en: 'Social data could not be verified as deleted.' },
   'signout-failed': { tr: 'Yerel oturum kapatılamadı.', en: 'Local session could not be signed out.' },
 };
 
