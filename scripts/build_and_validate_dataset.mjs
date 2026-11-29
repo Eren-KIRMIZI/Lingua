@@ -15,6 +15,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
+import { foldEnglish, resolveSurfaceForm } from './lib/lookup_mirror.mjs';
 
 const __dir = dirname(fileURLToPath(import.meta.url));
 const root = join(__dir, '..');
@@ -59,69 +60,17 @@ const info = [];
 const err = (msg) => errors.push(msg);
 const warn = (msg) => warnings.push(msg);
 
-// Mirrors src/core/wordLookup.ts so reading focus words are checked against
-// the exact surface forms the app can resolve at runtime.
-const fold = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('en-US').trim();
-
-const READING_IRREGULAR = {
-  went: 'go', gone: 'go', goes: 'go', going: 'go',
-  came: 'come', saw: 'see', seen: 'see', ate: 'eat', eaten: 'eat',
-  wrote: 'write', written: 'write', took: 'take', taken: 'take',
-  made: 'make', ran: 'run', swam: 'swim', flew: 'fly',
-  bought: 'buy', brought: 'bring', caught: 'catch', taught: 'teach',
-  thought: 'think', said: 'say', told: 'tell', felt: 'feel',
-  found: 'find', gave: 'give', given: 'give', got: 'get', gotten: 'get',
-  had: 'have', has: 'have', was: 'be', were: 'be', is: 'be', are: 'be', am: 'be', been: 'be', being: 'be',
-  did: 'do', does: 'do', done: 'do',
-  children: 'child', men: 'man', women: 'woman', feet: 'foot', teeth: 'tooth', mice: 'mouse', people: 'person',
-  better: 'good', best: 'good', worse: 'bad', worst: 'bad', more: 'much', most: 'much', less: 'little', least: 'little',
-  its: 'it', theirs: 'they', ours: 'we', yours: 'you', himself: 'him', herself: 'her', themselves: 'them',
-};
-
-function hasDoubledFinalConsonant(stem) {
-  if (stem.length < 2) return false;
-  const last = stem.slice(-1);
-  return last === stem.slice(-2, -1) && /[^aeiou]/.test(last);
-}
-
-function naiveLemmas(token) {
-  const out = [];
-  if (token.length > 4 && token.endsWith('ies')) out.push(`${token.slice(0, -3)}y`);
-  if (token.length > 3 && token.endsWith('es')) out.push(token.slice(0, -2), token.slice(0, -1));
-  if (token.length > 2 && token.endsWith('s')) out.push(token.slice(0, -1));
-  if (token.length > 4 && token.endsWith('ing')) {
-    const stem = token.slice(0, -3);
-    out.push(stem, `${stem}e`);
-    if (hasDoubledFinalConsonant(stem)) out.push(stem.slice(0, -1));
-  }
-  if (token.length > 4 && token.endsWith('ed')) {
-    const stem = token.slice(0, -2);
-    out.push(stem, `${stem}e`);
-    if (hasDoubledFinalConsonant(stem)) out.push(stem.slice(0, -1));
-  }
-  if (token.length > 5 && token.endsWith('ly')) out.push(token.slice(0, -2));
-  return out;
-}
-
+// Shared generation-time mirror of src/core/wordLookup.ts. Keeping this in
+// one place prevents validator/runtime lookup drift.
 const vocabSurfaceForms = new Set();
 function addVocabForm(form) {
   if (typeof form !== 'string') return;
-  const key = fold(form);
+  const key = foldEnglish(form);
   if (key) vocabSurfaceForms.add(key);
 }
 
 function resolveFocusWord(raw) {
-  const token = fold(raw).replace(/[’']s$/, '');
-  if (!token || !/^[a-z]+$/.test(token)) return false;
-  if (vocabSurfaceForms.has(token)) return true;
-  const irregular = READING_IRREGULAR[token];
-  if (irregular && vocabSurfaceForms.has(irregular)) return true;
-  for (const lemma of naiveLemmas(token)) {
-    if (vocabSurfaceForms.has(lemma)) return true;
-    const mapped = READING_IRREGULAR[lemma];
-    if (mapped && vocabSurfaceForms.has(mapped)) return true;
-  }
-  return false;
+  return resolveSurfaceForm(raw, vocabSurfaceForms);
 }
 
 function readJson(relPath) {
@@ -174,7 +123,7 @@ for (const lk of LEVEL_KEYS) {
       g.noun?.plural, g.adjective?.comparative, g.adjective?.superlative,
     ]) addVocabForm(form);
     for (const rel of w.relatedWords ?? []) {
-      if (fold(rel) === fold(w.word)) addVocabForm(rel);
+      if (foldEnglish(rel) === foldEnglish(w.word)) addVocabForm(rel);
     }
 
     if (!w.word || typeof w.word !== 'string') err(`${loc}: missing "word"`);

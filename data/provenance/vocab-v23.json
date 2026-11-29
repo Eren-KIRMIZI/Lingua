@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "pack": "lingua-en-core-v23",
+  "note": "Üretim zamanı kaynak izi. Runtime bağımlılığı yoktur; kaynak dosyalar depoda tutulmaz. statuses: attributed | internal | unverified.",
+  "sources": [
+    {
+      "id": "cefr-backbone-round5",
+      "label": "CEFR-J v1.5 + Octanove C1/C2 v1.0 omurgası (5. tur)",
+      "match": { "anyTag": ["backbone-round5"] },
+      "license": "CEFR-J: research/commercial use with attribution; Octanove C1/C2: CC BY-SA 4.0",
+      "licenseStatus": "documented",
+      "method": "word|POS|CEFR yalnızca cefr-backbone-v1.json'den; definition/example/IPA üretim hattı",
+      "verification": "attributed"
+    },
+    {
+      "id": "cefr-backbone-round1",
+      "label": "CEFR omurgası + WordNet (1. tur)",
+      "match": { "anyTag": ["backbone-round1"] },
+      "license": "CEFR-J atıf; WordNet permissive license; çeviri üretim hattı",
+      "licenseStatus": "documented",
+      "method": "omurga başlıkları + WordNet tanımlar + makine çevirisi destekli Türkçe",
+      "verification": "attributed"
+    },
+    {
+      "id": "cefr-backbone-derived",
+      "label": "CEFR omurgasından türetilen çekirdek",
+      "match": { "anyTag": ["backbone-derived"] },
+      "license": "CEFR-J atıf; WordNet permissive license",
+      "licenseStatus": "documented",
+      "method": "omurga başlıkları + WordNet eş/zıt/türev verisi",
+      "verification": "attributed"
+    },
+    {
+      "id": "cefrj-reference",
+      "label": "CEFR-J Wordlist v1.5 referans etiketleri",
+      "match": { "anyTag": ["cefrj-1.5"] },
+      "license": "Research/commercial use with attribution",
+      "licenseStatus": "documented",
+      "method": "referans seviye etiketi; içerik Lingua üretim hattı",
+      "verification": "attributed"
+    },
+    {
+      "id": "octanove-reference",
+      "label": "Octanove Vocabulary Profile C1/C2 v1.0",
+      "match": { "anyTag": ["octanove-c1c2-1.0"] },
+      "license": "CC BY-SA 4.0",
+      "licenseStatus": "documented",
+      "method": "referans seviye etiketi; içerik Lingua üretim hattı",
+      "verification": "attributed"
+    },
+    {
+      "id": "oxford-lists",
+      "label": "Oxford 3000/5000 ve OPAL listeleri",
+      "match": { "anyTag": ["oxford3000", "oxford5000", "oxford-round1", "opal"] },
+      "license": "Yayımcı listesi; madde bazlı lisans doğrulanamadı",
+      "licenseStatus": "unverified",
+      "method": "başlık seçimi + wordfreq sıklık bandı + üretilmiş içerik",
+      "verification": "unverified"
+    },
+    {
+      "id": "local-pdf-lists",
+      "label": "Yerel PDF kelime listeleri (depo dışında)",
+      "match": { "anyTag": ["pdf-derived"] },
+      "license": "Kaynak PDF'lerin madde bazlı lisansı doğrulanamadı",
+      "licenseStatus": "unverified",
+      "method": "PDF başlıkları ve çeviriler düzenlendi; IPA/eşanlam WordNet ile üretildi",
+      "verification": "unverified"
+    },
+    {
+      "id": "frequency-generation",
+      "label": "wordfreq tabanlı sıklık turları + WordNet/CMUdict",
+      "match": { "anyTag": ["frequency-round2", "frequency-round3", "frequency-round3b", "frequency-round4"] },
+      "license": "wordfreq/WordNet açık kaynak; üretilen içerik madde bazlı doğrulanmadı",
+      "licenseStatus": "unverified",
+      "method": "sıklık sıralaması + WordNet tanım + CMUdict/eng_to_ipa IPA + makine çevirisi",
+      "verification": "unverified"
+    },
+    {
+      "id": "lingua-editorial-seed",
+      "label": "Lingua editörsel çekirdek girdiler",
+      "match": { "anyTag": ["foundation", "daily"] },
+      "license": "Lingua internal original content",
+      "licenseStatus": "internal",
+      "method": "elle yazılmış anlam/örnek/grammar",
+      "verification": "internal"
+    },
+    {
+      "id": "unclassified-v23",
+      "label": "Sınıflandırılmamış / kaynağı doğrulanamayan girdi",
+      "match": { "idPrefix": "en-" },
+      "license": "Bilinmiyor",
+      "licenseStatus": "unverified",
+      "method": "Bilinmiyor — kaynak eklenene kadar doğrulanmamış sayılır",
+      "verification": "unverified"
+    }
+  ],
+  "contentSources": {
+    "grammar": {
+      "id": "lingua-editorial-grammar",
+      "label": "Lingua grammar editorial",
+      "license": "Lingua internal original content",
+      "method": "elle yazılmış kural, örnek ve quiz içeriği",
+      "verification": "internal"
+    },
+    "speaking": {
+      "id": "lingua-editorial-speaking",
+      "label": "Lingua speaking editorial",
+      "license": "Lingua internal original content",
+      "method": "TTS, gölgeleme ve manuel tamamlama için yazılmış diyaloglar",
+      "verification": "internal"
+    },
+    "reading": {
+      "id": "lingua-editorial-reading",
+      "label": "Lingua reading editorial",
+      "license": "Lingua internal original content",
+      "method": "elle yazılmış dereceli metinler ve çeviriler",
+      "verification": "internal"
+    },
+    "mistakes": {
+      "id": "lingua-editorial-mistakes",
+      "label": "Lingua mistake book editorial",
+      "license": "Lingua internal original content",
+      "method": "tipik hata/corrective feedback kayıtları",
+      "verification": "internal"
+    }
+  },
+  "allowedVerification": ["attributed", "internal", "unverified"]
+}

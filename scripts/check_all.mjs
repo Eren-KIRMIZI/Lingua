@@ -1,0 +1,42 @@
+#!/usr/bin/env node
+/**
+ * Lingua unified reliability gate.
+ *
+ * Runs the same steps CI runs, in a deterministic order:
+ *   TypeScript → production build → schema validator → content references
+ *   → provenance → vocabulary quality audit → regression tests.
+ *
+ * Usage: node scripts/check_all.mjs
+ */
+import { spawnSync } from 'node:child_process';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const node = process.execPath;
+
+const steps = [
+  ['TypeScript', ['node_modules/typescript/bin/tsc', '-b']],
+  ['Production build', ['node_modules/vite/bin/vite.js', 'build']],
+  ['Dataset schema', ['scripts/build_and_validate_dataset.mjs']],
+  ['Content references', ['scripts/validate_content_references.mjs']],
+  ['Content provenance', ['scripts/validate_content_provenance.mjs']],
+  ['Vocabulary quality', ['scripts/audit_vocab_quality.mjs']],
+  ['Regression tests', ['scripts/run_tests.mjs']],
+];
+
+for (const [label, args] of steps) {
+  process.stdout.write(`\n── ${label} ─────────────────────────────\n`);
+  const result = spawnSync(node, args, { cwd: root, stdio: 'inherit' });
+  if (result.error) {
+    console.error(`✖ ${label}: ${result.error.message}`);
+    process.exit(1);
+  }
+  if (result.status !== 0) {
+    console.error(`✖ ${label} failed with exit code ${result.status}`);
+    process.exit(result.status ?? 1);
+  }
+  console.log(`✓ ${label}`);
+}
+
+console.log('\n✅ Lingua check completed successfully.\n');

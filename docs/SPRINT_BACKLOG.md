@@ -1,0 +1,77 @@
+# Lingua — uygulanabilir sprint backlog'u
+
+> Sıra: **doğruluk → öğrenme kalitesi → performans → yayın**.  
+> İlk sprintte yeni özellik yoktur. Sosyal öğrenme, güvenilirlik ve içerik doğrulaması tamamlandıktan sonra devreye girer.  
+> Mevcut CEFR etiketleri otomatik değiştirilmez; grammar veri setine dokunulmaz; alt navigasyon değişmez.
+
+## Sprint 0 — Temel güvenilirlik (P0 · 1 sprint)
+
+| # | İş | Tahmin | Dosya / modül | Kabul kriteri |
+|---|---|---:|---|---|
+| 0.1 | Tek doğrulama akışı: `tsc`, Vite build, dataset validator, içerik denetimi, testler | 0.5 gün | `package.json`, `scripts/check_all.mjs` | `npm run check` tek komutla hepsini çalıştırır; her adım çıktı ve hata kodu üretir |
+| 0.2 | `running/run`, `stopped/stop`, `children/child`, aynı yazılan farklı POS, tap-to-translate regresyon testleri | 0.5 gün | `src/core/wordLookup.ts`, `tests/wordLookup.test.ts` | 5 senaryo için testler geçer; tokenizasyon noktalama işaretlerini korur |
+| 0.3 | SRS planlama, tekrar listesi ve günlük ilerleme regresyon testleri | 0.5 gün | `src/core/srs.ts`, `src/core/selectors.ts`, `tests/srs.test.ts` | Rating 0–3, due/late/struggling ve recall hesabı sabit kalır |
+| 0.4 | Vocab/grammar/speaking/reading/mistakes çapraz referans + boş alan denetimi | 0.5 gün | `scripts/validate_content_references.mjs` | Okuma odak kelimeleri çözümlenir; grammar ID'leri ve koleksiyon wordId'leri mevcut; boş alan yoksa rapor temiz |
+| 0.5 | Paket yükleme hatalarının görünür olması; eksik parça varsa paket kurulmaması | 0.5 gün | `src/core/builtInPack.ts`, `tests/builtInPack.test.ts` | Index/shard hatasında kullanıcıya anlaşılır mesaj ve retry çıkar; kısmi paket `installedPacks` içine yazılmaz |
+| 0.6 | Yedek alma / geri yükleme ve paket güncellemesinde veri kaybı testleri | 0.5 gün | `src/core/store.ts`, `tests/store.regression.test.ts` | v22→v23 geçişinde SRS/favoriler/koleksiyon eşlemesi korunur; replace/merge senaryolarında eski ilerleme yok olmaz |
+| 0.7 | İçerik kaynak/lisans/üretim yöntemi manifesti ve doğrulanmamış içerik ayrımı | 0.5 gün | `data/provenance/`, `docs/CONTENT_PROVENANCE.md`, `scripts/validate_content_provenance.mjs` | 28.573 kelimenin tamamı bir kaynak kuralıyla eşleşir; doğrulanamayanlar `unverified` olarak raporlanır |
+
+**Bitti sayılma ölçütü:** `npm run check` temiz; veri yükleme hatası sessizce 0 kelimeye dönüşmüyor; mevcut kullanıcı ilerlemesi korunuyor.
+
+## Sprint 1 — İçerik kalitesi ve müfredat (P0 · 2 sprint)
+
+| # | İş | Tahmin | Dosya / modül | Kabul kriteri |
+|---|---|---:|---|---|
+| 1.1 | CEFR dağılımı ve seviye doğruluğu raporu; C2 yoğunluğu gözden geçirmesi | 1 gün | `scripts/analyze_curriculum_gaps.mjs`, `data/curriculum-alignment-report.md` | A1–B2 yolu dengeli; otomatik etiket değişimi yok; rapor yenilenmiş |
+| 1.2 | Provenance alanlarını üretim hattına bağlama; doğrulanamayan içerik için ayrı status | 1 gün | `docs/CONTENT_PROVENANCE.md`, validator | Her kayıt için kaynak/lisans/yöntem ya da açık `unverified` durumu var |
+| 1.3 | Grammar/Speaking için öğrenme hedefi ve iletişim işlevi alanları | 2 gün | `public/datasets/grammar/*`, `public/datasets/speaking/*`, validator | Ders sayısı değil, hedef + işlev bazında eksikler raporlanır; mevcut grammar içeriği korunur |
+| 1.4 | Reading referans temizliği ve eski etiket denetimi | 1 gün | `scripts/validate_content_references.mjs` | Tüm odak kelime/grammar referansları çözümlenir; bozuk etiket kalmaz |
+| 1.5 | Placement sonucunu 3 soruluk örneklem olarak sunma; güven aralığı/not | 1 gün | `src/core/placement.ts`, `src/features/learning/PlacementScreen.tsx` | Sonuç "ön tahmin" olarak etiketlenir; kesin seviye iddiası kaldırılır |
+
+## Sprint 2 — Öğrenme döngüsü (P1 · 2 sprint)
+
+| # | İş | Tahmin | Dosya / modül | Kabul kriteri |
+|---|---|---:|---|---|
+| 2.1 | Oturum sonrası "ne öğrendim / neyi tekrar etmeliyim" özeti | 2 gün | `src/features/learning/SessionScreen.tsx`, `src/core/selectors.ts` | Özet gerçek oturum verisinden üretilir; SRS bozulmaz |
+| 2.2 | Grammar/Reading ödüllerini doğru cevap ve öğrenme sonucuna bağlama | 1 gün | `src/core/store.ts`, ilgili ekranlar | Tamamlama tek başına ödül vermez; coin hareketi testlerle sabitlenir |
+| 2.3 | Speaking modülünü doğru tanımla: TTS, gölgeleme, manuel tamamlama | 0.5 gün | `src/features/learning/SpeakingScreen.tsx`, localization | Otomatik telaffuz puanı/idiası yok; metin + ses birlikte sunulur |
+| 2.4 | Yanlış cevaplardan kişisel tekrar listesi ve mini oturum | 1.5 gün | `src/features/learning/MistakesScreen.tsx`, `src/core/store.ts` | Hatalı kayıtlar tekrar listesine dönüşür; mevcut hata defteri korunur |
+| 2.5 | SRS, günlük hedef, coin ve istatistiklerin aynı olaya tutarlı tepkisi | 1 gün | `tests/store.regression.test.ts` | Tek review olayında 4 sistem tutarlı güncellenir |
+
+## Sprint 3 — Mobil performans ve çiftlik (P1 · 2 sprint)
+
+| # | İş | Tahmin | Dosya / modül | Kabul kriteri |
+|---|---|---:|---|---|
+| 3.1 | C2 verisi açılış süresi, bellek ve arama ölçümü | 1.5 gün | `scripts/`, `src/core/builtInPack.ts` | Ölçüm raporu var; gerekirse seviyeye göre parçalı yükleme |
+| 3.2 | Çiftlik açılış/FPS/bellek/düşük güç ölçümü | 2 gün | `src/features/farm/`, `android/` | Gerçek cihaz sonuçları kayıtlı; eşikler belirli |
+| 3.3 | `reduceMotion`, WebGL context kaybı ve sahne temizliği | 1.5 gün | `src/features/farm/LinguaFarm3D.tsx` | Animasyonlar kapanır; context kaybında geri dönüş çalışır |
+| 3.4 | GLB model/çarpışma/yerleşim sınırları | 2 gün | `farm3dModels.ts`, `farmModelRegistry.ts` | Ölçümden sonra, ayrı ve geri alınabilir değişiklik |
+
+## Sprint 4 — Sosyal öğrenme (P1 · 2 sprint)
+
+> Alt navigasyon **değişmez**: Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar.  
+> Giriş noktası Ana Sayfa sağ üstteki compact arkadaşlar ikonudur; Ana Sayfa'da yalnızca küçük Buddy Streak önizlemesi bulunur.
+
+| # | İş | Tahmin | Dosya / modül | Kabul kriteri |
+|---|---|---:|---|---|
+| 4.1 | Route + Ana Sayfa header ikonu + subtle indicator | 0.5 gün | `src/app/navigation.ts`, `src/app/App.tsx`, `src/features/home/HomeScreen.tsx` | Nav sekmesi eklenmez; ikon Arkadaşlar ekranını açar; indicator pending/activity için çalışır |
+| 4.2 | Arkadaşlar ekranı: Buddy Streak önce, ardından arkadaşlar/meydan okumalar/aktivite | 1.5 gün | `src/features/social/FriendsScreen.tsx`, `src/theme/styles/social.css` | İlk odak Buddy Streak; mobilde taşma yok; boş durumlar tamam |
+| 4.3 | Friend Profile, Add Friend, Farm Visit akışları | 1.5 gün | `src/features/social/` | Profil/istek/çiftlik gezintisi çalışır; özel bilgi gösterilmez |
+| 4.4 | Mock/production ayrımı ve Supabase hazırlığı | 0.5 gün | `src/features/social/socialRepository.ts`, `mockSocialData.ts` | Production verisi mock içinde değil; API key/secret yok; arayüz temiz |
+| 4.5 | Animasyon, `reduceMotion`, responsive ve güvenlik alanları | 1 gün | `social.css`, `app.css` | Kısa animasyonlar; 44px+ dokunma hedefi; safe-area; dark palette uyumu |
+
+## Sprint 5 — Yayın hazırlığı (P0 · beta öncesi)
+
+| # | İş | Tahmin | Dosya / modül | Kabul kriteri |
+|---|---|---:|---|---|
+| 5.1 | CI: `tsc`, build, veri doğrulama, testler | 1 gün | `.github/workflows/ci.yml`, `package.json` | Her PR'da `npm run check` çalışır |
+| 5.2 | Android release imzalama, sürüm ve güncelleme/geri dönüş | 2 gün | `android/`, `capacitor.config.ts` | İmzalı APK/AAB; sürüm artırımı ve rollback notu var |
+| 5.3 | `.env.example`, kurulum/yayın dokümanları, secret taraması | 0.5 gün | `.env.example`, `README.md`, `docs/` | Repoda secret yok; kurulum adımları doğru |
+| 5.4 | KVKK/gizlilik, veri silme ve dışa aktarma akışı | 1 gün | `src/features/settings/`, `docs/` | Silme ve export akışı uçtan uca test edilir |
+| 5.5 | Kapalı beta ve geri bildirim döngüsü | 1 gün | beta notları | Çökme/veri kaybı/öğrenme akışı sorunları öncelikli kapanır |
+
+## Notlar
+
+- YDS/YÖKDİL ana CEFR rotasına karıştırılmaz; temel sağlamlaştıktan sonra ayrı akademik kelime/okuma rotası olarak ele alınır.
+- Dinamik yazı boyutu, ekran okuyucu, renk körlüğü, altyazı/metin desteği ve çevrimdışı deneyim Sprint 2–4 içinde küçük iyileştirmeler olarak takip edilir; ana öğrenme akışını bozan büyük refactor yapılmaz.
+- Commit'ler yerel yapılır; push yalnızca açıkça istendiğinde.
