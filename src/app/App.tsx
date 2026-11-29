@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { Home, BookOpen, GraduationCap, Sprout, Settings as SettingsIcon } from 'lucide-react';
 import { useStore } from '../core/store';
@@ -32,6 +32,19 @@ import { syncWidgetSnapshot } from '../features/widgets/service';
 import { ensureBuiltInPackLoaded } from '../core/builtInPack';
 import { pingSupabaseKeepAlive } from '../core/supabase';
 import { flushPendingCloudBackup } from '../core/cloudSync';
+import { getStorageStatus, subscribeStorageStatus } from '../core/storageStatus';
+
+function StorageStatusBanner() {
+  const [status, setStatus] = useState(getStorageStatus);
+  useEffect(() => subscribeStorageStatus(setStatus), []);
+  if (status.ok) return null;
+  return (
+    <div className="storage-warning" role="alert">
+      <strong>Kayıt başarısız.</strong> Son değişiklikler bu cihaza yazılamadı; yedeği dışa aktarın.
+      <span> Saving failed. Export a backup before closing the app.</span>
+    </div>
+  );
+}
 
 function RouteView({ route }: { route: Route }) {
   switch (route.name) {
@@ -75,6 +88,9 @@ export default function App() {
     }
     void pingSupabaseKeepAlive();
     void flushPendingCloudBackup();
+    if (typeof navigator !== 'undefined' && navigator.storage?.persist) {
+      void navigator.storage.persist().catch(() => false);
+    }
   }, []);
 
   useEffect(() => {
@@ -149,6 +165,7 @@ export default function App() {
   if (!settings.onboarded) {
     return (
       <div className="app-frame">
+        <StorageStatusBanner />
         <Onboarding />
         <ToastHost />
       </div>
@@ -167,6 +184,7 @@ export default function App() {
 
   return (
     <div className="app-frame">
+      <StorageStatusBanner />
       {top ? <RouteView route={top} key={`${top.name}-${stack.length}`} /> : tabScreen}
       {!fullscreen ? (
         <nav className="bottomnav">

@@ -4,6 +4,7 @@ import type { SocialSnapshot } from './types';
 
 const EMPTY: SocialSnapshot = {
   buddy: null, friends: [], challenges: [], activities: [], invitations: [], inviteCode: '',
+  unreadCount: 0, lastSeenActivityAt: null,
 };
 
 /** Loads the current social snapshot through the repository boundary. */

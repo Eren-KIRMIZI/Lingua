@@ -145,3 +145,11 @@ export const startOfDay = (ts: number): number => {
   d.setHours(0, 0, 0, 0);
   return d.getTime();
 };
+
+/** Local calendar day (YYYY-MM-DD) for goal keys and backup filenames. */
+export const localDateKey = (ts: number): string => {
+  const d = new Date(ts);
+  const month = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${d.getFullYear()}-${month}-${day}`;
+};

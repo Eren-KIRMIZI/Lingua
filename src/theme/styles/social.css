@@ -52,10 +52,10 @@
 /* Home header icon + subtle signal */
 .social-btn {
   position: relative;
-  width: 2.4rem;
-  height: 2.4rem;
-  min-width: 2.4rem;
-  min-height: 2.4rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
   border-radius: 999px;
   background: var(--surface);
   border: 1px solid var(--border);

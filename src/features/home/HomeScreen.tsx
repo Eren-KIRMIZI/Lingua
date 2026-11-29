@@ -29,9 +29,7 @@ export default function HomeScreen() {
   const { push, setTab } = useNav();
   const social = useSocialSnapshot();
   const buddyFriend = social.friends.find((f) => f.id === social.buddy?.friendId) ?? null;
-  const hasSocialSignal =
-    social.invitations.some((i) => i.status === 'received') ||
-    social.activities.some((a) => a.minutesAgo < 60);
+  const hasSocialSignal = social.unreadCount > 0;
   const [goalModal, setGoalModal] = useState(false);
   const [goalDraft, setGoalDraft] = useState(settings.dailyGoal);
 
@@ -74,19 +72,23 @@ export default function HomeScreen() {
       <div className="screen-body">
         <div className="greet-row anim-in">
           <div className="greet-avatar"><GraduationCap size={24} /></div>
-          <div>
+          <div className="greet-copy">
             <div className="greet-date">{formatLocaleDate(now, lang)}</div>
             <div className="greet-title">{greeting}</div>
           </div>
           <div className="greet-actions">
-            <span className="streak-pill"><Flame size={14} /> {t('home.streakPill', { n: streak })}</span>
+            <span className="streak-pill" title={t('home.streakPill', { n: streak })} aria-label={t('home.streakPill', { n: streak })}>
+              <Flame size={14} />
+              <span className="streak-count" aria-hidden="true">{streak}</span>
+              <span className="streak-pill-text">{t('home.streakPill', { n: streak })}</span>
+            </span>
             <button
               className="social-btn"
               onClick={() => push({ name: 'friends' })}
-              aria-label={t('friends.open')}
+              aria-label={hasSocialSignal ? `${t('friends.open')} — ${social.unreadCount}` : t('friends.open')}
             >
               <Users size={17} />
-              {hasSocialSignal ? <span className="social-dot" /> : null}
+              {hasSocialSignal ? <span className="social-dot" aria-hidden="true" /> : null}
             </button>
             <button className="bell-btn" onClick={() => setTab('settings')} aria-label={t('settings.notifications')}>
               <Bell size={17} />

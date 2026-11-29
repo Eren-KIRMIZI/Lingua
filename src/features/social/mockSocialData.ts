@@ -187,4 +187,7 @@ export const MOCK_SOCIAL_SNAPSHOT: SocialSnapshot = {
     },
   ],
   inviteCode: 'LINGUA-7K2M',
+  // Overridden by mockSocialRepository with live read-state before it reaches UI.
+  unreadCount: 2,
+  lastSeenActivityAt: null,
 };

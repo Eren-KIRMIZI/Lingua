@@ -1,4 +1,5 @@
 import type { StateStorage } from 'zustand/middleware';
+import { reportStorageFailed, reportStorageSaved } from './storageStatus';
 
 const DB_NAME = 'lingua-studio-db';
 const STORE_NAME = 'kv';
@@ -75,15 +76,18 @@ export const idbStorage: StateStorage = {
     try {
       if (typeof indexedDB !== 'undefined') {
         await idbSet(name, value);
+        reportStorageSaved();
         return;
       }
     } catch {
-      // Fall back to localStorage below
+      // Fall back to localStorage below; the UI is warned if that also fails.
     }
     try {
       if (typeof localStorage !== 'undefined') localStorage.setItem(name, value);
+      reportStorageSaved();
     } catch {
-      // Ignore quota errors on fallback
+      reportStorageFailed('storage-full');
+      // Do not throw: Zustand persist would turn this into an unhandled rejection.
     }
   },
 

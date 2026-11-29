@@ -78,4 +78,7 @@ export interface SocialSnapshot {
   activities: ActivityItem[];
   invitations: SocialInvitation[];
   inviteCode: string;
+  /** Unseen invitations + activities since the Friends screen was last opened. */
+  unreadCount: number;
+  lastSeenActivityAt: number | null;
 }

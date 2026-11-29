@@ -1,4 +1,4 @@
-import type { BackupFile } from './store';
+import { isBackupFile, type BackupFile } from './backup';
 import { isSupabaseConfigured } from './env';
 import {
   clearSupabaseLocalState,
@@ -195,7 +195,7 @@ export async function pullCloudBackup(): Promise<{
         updatedAt?: string;
         payload?: BackupFile;
       };
-      if (data.payload?.app === 'lingua') {
+      if (isBackupFile(data.payload)) {
         return {
           backup: data.payload,
           source: data.source ?? 'supabase',
@@ -216,9 +216,9 @@ export async function pullCloudBackup(): Promise<{
         .select('payload, updated_at')
         .eq('user_id', session.user.id)
         .maybeSingle();
-      if (!error && data?.payload && (data.payload as BackupFile).app === 'lingua') {
+      if (!error && data && isBackupFile(data.payload)) {
         return {
-          backup: data.payload as BackupFile,
+          backup: data.payload,
           source: 'supabase',
           updatedAt: data.updated_at as string | undefined,
         };
@@ -231,8 +231,8 @@ export async function pullCloudBackup(): Promise<{
     try {
       const raw = await downloadUserBackup(session.user.id);
       if (raw) {
-        const parsed = JSON.parse(raw) as BackupFile;
-        if (parsed.app === 'lingua') {
+        const parsed: unknown = JSON.parse(raw);
+        if (isBackupFile(parsed)) {
           return { backup: parsed, source: 'supabase-storage' };
         }
       }
@@ -251,8 +251,8 @@ export async function flushPendingCloudBackup(): Promise<boolean> {
   try {
     const raw = localStorage.getItem(PENDING_BACKUP_KEY);
     if (!raw) return false;
-    const parsed = JSON.parse(raw) as BackupFile;
-    if (parsed.app !== 'lingua') return false;
+    const parsed: unknown = JSON.parse(raw);
+    if (!isBackupFile(parsed)) return false;
     const res = await pushCloudBackup(parsed);
     return res.ok;
   } catch {
@@ -260,46 +260,77 @@ export async function flushPendingCloudBackup(): Promise<boolean> {
   }
 }
 
+export type CloudDeleteProblem =
+  | 'local-queue'
+  | 'api-405'
+  | 'api-failed'
+  | 'api-response-invalid'
+  | 'supabase-unverified'
+  | 'signout-failed';
+
 export interface CloudDeleteResult {
   localCleared: boolean;
   remoteDeleted: boolean;
   hadAccount: boolean;
+  /** Stable codes for the UI to render; non-empty means a copy may remain. */
+  problems: CloudDeleteProblem[];
 }
 
 /**
  * Sprint 5.4: erases cloud-side and queued copies before the local store is
- * reset, so a later retry cannot resurrect deleted data. Best-effort: each
- * transport is isolated and the result is reported to the caller.
+ * reset, so a later retry cannot resurrect deleted data. Every transport is
+ * isolated, but a failed/non-2xx API response is no longer treated as success:
+ * the Redis mirror can only be cleared through `/api/backup`.
  */
 export async function deleteAllCloudData(): Promise<CloudDeleteResult> {
+  const problems: CloudDeleteProblem[] = [];
   let localCleared = true;
   try {
     localStorage.removeItem(PENDING_BACKUP_KEY);
     localStorage.removeItem(LAST_SYNC_KEY);
   } catch {
     localCleared = false;
+    problems.push('local-queue');
   }
   clearSupabaseLocalState();
 
   const session = await getCurrentSession();
-  let remoteDeleted = false;
-  if (session?.user?.id) {
-    try {
-      const res = await fetch('/api/backup', {
-        method: 'DELETE',
-        headers: { Authorization: `Bearer ${session.access_token}` },
-      });
-      if (res.ok) remoteDeleted = true;
-    } catch {
-      // Static / Capacitor build without a serverless API route.
-    }
-    if (await deleteUserBackup(session.user.id)) remoteDeleted = true;
-    try {
-      await signOut();
-    } catch {
-      // Local sign-out failure does not invalidate a successful remote delete.
-    }
+  if (!session?.user?.id) {
+    return { localCleared, remoteDeleted: true, hadAccount: false, problems };
   }
 
-  return { localCleared, remoteDeleted, hadAccount: Boolean(session?.user?.id) };
+  try {
+    const res = await fetch('/api/backup', {
+      method: 'DELETE',
+      headers: { Authorization: `Bearer ${session.access_token}` },
+    });
+    if (res.ok) {
+      const data = (await res.json().catch(() => ({}))) as { ok?: boolean };
+      if (data.ok === false) problems.push('api-response-invalid');
+    } else if (res.status === 405) {
+      problems.push('api-405');
+    } else if (res.status !== 404) {
+      // 404 means this build has no serverless route; there is no Redis mirror to clear.
+      problems.push('api-failed');
+    }
+  } catch {
+    // Offline / Capacitor build without a serverless route: direct Supabase cleanup still runs.
+  }
+
+  if (!(await deleteUserBackup(session.user.id))) {
+    problems.push('supabase-unverified');
+  }
+
+  try {
+    await signOut();
+  } catch {
+    problems.push('signout-failed');
+  }
+
+  return {
+    localCleared,
+    remoteDeleted: problems.length === 0,
+    hadAccount: true,
+    problems,
+  };
 }

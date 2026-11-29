@@ -70,31 +70,46 @@ export async function downloadUserBackup(userId: string): Promise<string | null>
   return await data.text();
 }
 
+/** Confirms the backup row is really gone, not just "0 rows mutated without error". */
+export async function verifyUserBackupDeleted(userId: string): Promise<boolean> {
+  const sb = getSupabaseClient();
+  if (!sb) return false;
+  try {
+    const { data, error } = await sb
+      .from('lingua_user_backups')
+      .select('user_id')
+      .eq('user_id', userId)
+      .maybeSingle();
+    return !error && !data;
+  } catch {
+    return false;
+  }
+}
+
 /**
  * Sprint 5.4: removes the user's cloud backup from both direct-Supabase
- * locations. A missing row/object is treated as success; network errors are
- * reported so the UI can tell the user a manual deletion may still be needed.
+ * locations. A missing row/object is treated as success, but a delete that
+ * returns no error is not enough: RLS can silently delete 0 rows, so the row
+ * is re-read and must be absent before this reports success.
  */
 export async function deleteUserBackup(userId: string): Promise<boolean> {
   const sb = getSupabaseClient();
   if (!sb) return false;
-  let deleted = false;
-  let failed = false;
+  let ok = true;
   try {
     const { error } = await sb.storage.from('lingua-backups').remove([`${userId}/backup-latest.json`]);
-    if (error) failed = true;
-    else deleted = true;
+    if (error) ok = false;
   } catch {
-    failed = true;
+    ok = false;
   }
   try {
     const { error } = await sb.from('lingua_user_backups').delete().eq('user_id', userId);
-    if (error) failed = true;
-    else deleted = true;
+    if (error) ok = false;
   } catch {
-    failed = true;
+    ok = false;
   }
-  return deleted && !failed;
+  if (!(await verifyUserBackupDeleted(userId))) ok = false;
+  return ok;
 }
 
 /**

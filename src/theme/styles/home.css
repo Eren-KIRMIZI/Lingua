@@ -17,6 +17,11 @@
   place-items: center;
 }
 
+.greet-copy {
+  flex: 1;
+  min-width: 0;
+}
+
 .greet-date {
   font-family: var(--font-mono);
   font-size: 0.66rem;
@@ -31,6 +36,9 @@
   font-size: 1.45rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .greet-actions {
@@ -52,12 +60,19 @@
   font-weight: 700;
   padding: 0.32rem 0.65rem;
   border-radius: 999px;
+  white-space: nowrap;
+}
+
+.streak-count {
+  display: none;
 }
 
 .bell-btn {
   position: relative;
-  width: 2.4rem;
-  height: 2.4rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
   border-radius: 999px;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -408,4 +423,38 @@
   margin-left: auto;
   width: 2.15rem;
   height: 2.15rem;
+}
+
+/* 320–360 px: keep the greeting readable and both icon targets >= 44 px. */
+@media (max-width: 360px) {
+  .greet-row {
+    gap: 0.5rem;
+  }
+
+  .greet-avatar {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .greet-title {
+    font-size: 1.15rem;
+  }
+
+  .greet-actions {
+    gap: 0.2rem;
+  }
+
+  .streak-pill {
+    padding: 0.32rem 0.45rem;
+    gap: 0.2rem;
+    font-size: 0.68rem;
+  }
+
+  .streak-pill-text {
+    display: none;
+  }
+
+  .streak-count {
+    display: inline;
+  }
 }

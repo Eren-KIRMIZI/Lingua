@@ -41,6 +41,6 @@ Her kural şunları içermek zorundadır: `label`, `license`, `licenseStatus`, `
 
 ## Önemli notlar
 
-- Mevcut 26.657 girdinin CEFR etiketleri otomatik değiştirilmemiştir; 5. turda eklenen 1.916 girdinin seviyesi yalnızca `data/reference/cefr-backbone-v1.json` kaynağından alınmıştır.
+- Mevcut 28.573 girdinin (`lingua-en-core-v23`) CEFR etiketleri otomatik değiştirilmemiştir; 5. turda eklenen 1.916 girdinin seviyesi yalnızca `data/reference/cefr-backbone-v1.json` kaynağından alınmıştır.
 - Kaynak kısıtları nedeniyle içerik yeniden dağıtıldığında Octanove C1/C2 satırlarının CC BY-SA 4.0 koşulu korunmalıdır.
 - Madde bazlı doğrulama yapılamayan içerikler `unverified` olarak işaretlenir; bu durum kullanıcıya gizlenmez ve yayın öncesi raporda görünür kalır.

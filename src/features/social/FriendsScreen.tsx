@@ -1,10 +1,11 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Activity, ChevronRight, Flame, Sprout, Trophy, UserPlus, Users } from 'lucide-react';
 import { useNav } from '../../app/navigation';
 import { useI18n } from '../../localization';
 import { EmptyState, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
 import { Avatar, MiniWeek, ProgressTrack, relativeTime } from './SocialBits';
+import { markSocialSeen } from './socialRepository';
 import { useSocialSnapshot } from './useSocialSnapshot';
 import type { ActivityItem } from './types';
 
@@ -20,6 +21,10 @@ export default function FriendsScreen() {
   const { back, push } = useNav();
   const snapshot = useSocialSnapshot();
   const [extraJoined, setExtraJoined] = useState<Set<string>>(new Set());
+
+  useEffect(() => {
+    void markSocialSeen();
+  }, []);
 
   const buddyFriend = snapshot.friends.find((f) => f.id === snapshot.buddy?.friendId) ?? null;
   const joined = new Set([

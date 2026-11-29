@@ -1,7 +1,9 @@
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
+import { BACKUP_VERSION, type BackupFile } from './backup';
 import {
-  Collection, MistakeEntry, Rating, ReviewLog, SessionRecord, Settings, StudyMode, Word, uid,
+  Collection, MistakeEntry, Rating, ReviewLog, SessionRecord, Settings, StudyMode, Word,
+  localDateKey, uid,
 } from './types';
 import { freshSrs, scheduleNext } from './srs';
 import { buildSeed } from './seed';
@@ -97,16 +99,22 @@ interface UndoBuffer {
   collections: Collection[];
 }
 
-export interface BackupFile {
-  app: 'lingua';
-  version: 1;
-  exportedAt: number;
-  words: Word[];
-  collections: Collection[];
-  reviewLogs: ReviewLog[];
-  sessions: SessionRecord[];
-  settings: Settings;
-  farm?: FarmState;
+export type { BackupFile } from './backup';
+
+/** Bump when the persisted state shape changes; old states go through migrate(). */
+export const PERSIST_VERSION = 1;
+
+/** Normalizes pre-versioned and partially written persisted state. */
+export function migratePersistedState(persisted: unknown, fromVersion: number): Partial<AppState> {
+  const p = (persisted ?? {}) as Partial<AppState>;
+  if (fromVersion >= PERSIST_VERSION) return p;
+  return {
+    ...p,
+    installedPacks: Array.isArray(p.installedPacks) ? p.installedPacks : [],
+    mistakes: Array.isArray(p.mistakes) && p.mistakes.length > 0 ? p.mistakes : DEFAULT_TURKISH_MISTAKES,
+    completedLessonIds: Array.isArray(p.completedLessonIds) ? p.completedLessonIds : [],
+    settings: { ...defaultSettings, ...(p.settings ?? {}) },
+  };
 }
 
 interface AppState {
@@ -243,7 +251,7 @@ export const useStore = create<AppState>()(
           });
 
           const nextLogs = [...s.reviewLogs, { id: uid(), wordId, ts: now, mode, rating, correct }];
-          const todayKey = new Date(now).toISOString().slice(0, 10);
+          const todayKey = localDateKey(now);
           let nextDailyBonusDate = s.farm.lastDailyGoalBonusDate;
           if (
             nextDailyBonusDate !== todayKey
@@ -500,27 +508,56 @@ export const useStore = create<AppState>()(
       exportBackup: () => {
         const s = get();
         return {
-          app: 'lingua', version: 1, exportedAt: Date.now(),
+          app: 'lingua', version: BACKUP_VERSION, exportedAt: Date.now(),
           words: s.words, collections: s.collections,
           reviewLogs: s.reviewLogs, sessions: s.sessions, settings: s.settings, farm: s.farm,
+          mistakes: s.mistakes, completedLessonIds: s.completedLessonIds,
+          installedPacks: s.installedPacks,
         };
       },
       importBackup: (b, mode) => {
+        const s = get();
+        const incoming = (b && typeof b === 'object' ? b : {}) as Partial<BackupFile>;
+        if (incoming.app !== 'lingua' || !Array.isArray(incoming.words)) return 0;
+
+        const words = incoming.words;
+        const collections = Array.isArray(incoming.collections) ? incoming.collections : [];
+        const reviewLogs = Array.isArray(incoming.reviewLogs) ? incoming.reviewLogs : [];
+        const sessions = Array.isArray(incoming.sessions) ? incoming.sessions : [];
+        const mistakes = Array.isArray(incoming.mistakes) ? incoming.mistakes : null;
+        const completedLessonIds = Array.isArray(incoming.completedLessonIds) ? incoming.completedLessonIds : null;
+        const installedPacks = Array.isArray(incoming.installedPacks) ? incoming.installedPacks : null;
+        const incomingFarm = incoming.farm as Partial<FarmState> | undefined;
+
         if (mode === 'replace') {
           set({
-            words: b.words, collections: b.collections,
-            reviewLogs: b.reviewLogs ?? [], sessions: b.sessions ?? [],
-            farm: b.farm ? { ...defaultFarmState, ...b.farm } : get().farm,
+            words, collections, reviewLogs, sessions,
+            settings: incoming.settings && typeof incoming.settings === 'object'
+              ? { ...defaultSettings, ...incoming.settings }
+              : s.settings,
+            farm: incomingFarm
+              ? {
+                  ...defaultFarmState,
+                  ...incomingFarm,
+                  items: Array.isArray(incomingFarm.items)
+                    ? incomingFarm.items
+                    : defaultFarmState.items.map((it) => ({ ...it })),
+                }
+              : { ...defaultFarmState, items: defaultFarmState.items.map((it) => ({ ...it })) },
+            mistakes: mistakes ?? DEFAULT_TURKISH_MISTAKES,
+            completedLessonIds: completedLessonIds ?? [],
+            installedPacks: installedPacks ?? [],
             sampleData: false,
+            undoBuffer: null,
           });
-          return b.words.length;
+          return words.length;
         }
-        const s = get();
+
         const existing = new Set(s.words.map((w) => w.id));
-        const newWords = b.words.filter((w) => !existing.has(w.id));
+        const newWords = words.filter((w) => !existing.has(w.id));
         const existingColsMap = new Map(s.collections.map((c) => [c.id, c]));
         const mergedCols = [...s.collections];
-        for (const c of b.collections ?? []) {
+        for (const c of collections) {
           const ex = existingColsMap.get(c.id);
           if (ex) {
             const idx = mergedCols.findIndex((x) => x.id === c.id);
@@ -530,19 +567,33 @@ export const useStore = create<AppState>()(
           }
         }
         const existingLogs = new Set(s.reviewLogs.map((l) => l.id));
+        const existingMistakes = new Set(s.mistakes.map((m) => m.id));
         set({
           words: [...newWords, ...s.words],
           collections: mergedCols,
-          reviewLogs: [...s.reviewLogs, ...(b.reviewLogs ?? []).filter((l) => !existingLogs.has(l.id))],
-          sessions: [...(b.sessions ?? []), ...s.sessions],
-          farm: b.farm && b.farm.totalEarned > s.farm.totalEarned ? { ...defaultFarmState, ...b.farm } : s.farm,
+          reviewLogs: [...s.reviewLogs, ...reviewLogs.filter((l) => !existingLogs.has(l.id))],
+          sessions: [...sessions, ...s.sessions],
+          farm: incomingFarm && (incomingFarm.totalEarned ?? 0) > s.farm.totalEarned
+            ? { ...defaultFarmState, ...incomingFarm }
+            : s.farm,
+          mistakes: mistakes
+            ? [...s.mistakes, ...mistakes.filter((m) => !existingMistakes.has(m.id))]
+            : s.mistakes,
+          completedLessonIds: completedLessonIds
+            ? [...new Set([...s.completedLessonIds, ...completedLessonIds])]
+            : s.completedLessonIds,
+          installedPacks: installedPacks
+            ? [...new Set([...s.installedPacks, ...installedPacks])]
+            : s.installedPacks,
         });
         return newWords.length;
       },
     }),
     {
       name: 'lingua-studio-v1',
+      version: PERSIST_VERSION,
       storage: createJSONStorage(() => idbStorage),
+      migrate: migratePersistedState,
       merge: (persisted, current) => {
         const p = (persisted ?? {}) as Partial<AppState>;
         const learnedCount = Array.isArray(p.words) ? p.words.filter((w) => w.srs?.state === 'learned').length : 0;

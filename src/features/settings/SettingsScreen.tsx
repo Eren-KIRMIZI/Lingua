@@ -6,15 +6,16 @@ import {
   RefreshCw, CheckCircle2, AlertCircle, MonitorSmartphone, BarChart3, Flame,
 } from 'lucide-react';
 import { Capacitor } from '@capacitor/core';
-import { useStore, BackupFile } from '../../core/store';
+import { useStore } from '../../core/store';
+import { isBackupFile, type BackupFile } from '../../core/backup';
 import { useNav } from '../../app/navigation';
 import { computeStreak } from '../../core/selectors';
 import { useI18n } from '../../localization';
-import { Settings, TtsAccent, UiLang, WidgetConfig, uid } from '../../core/types';
+import { Settings, TtsAccent, UiLang, WidgetConfig, localDateKey, uid } from '../../core/types';
 import { TopBar, Switch, Stepper, Modal, ConfirmModal } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
 import { downloadJson, downloadCsv } from '../backup/exporters';
-import { deleteAllCloudData } from '../../core/cloudSync';
+import { deleteAllCloudData, type CloudDeleteProblem } from '../../core/cloudSync';
 import { enableNotifications, sendTestNotification, syncNotificationSchedule } from '../notifications/service';
 import { speakEnglish } from '../../core/audio';
 import WidgetPreview from '../widgets/WidgetPreview';
@@ -24,6 +25,15 @@ import {
   APP_VERSION, ReleaseInfo, UpdatePhase, fetchLatestRelease, isNewer, resolveRelease,
   downloadAndInstall, retryInstall, formatBytes,
 } from '../updater/service';
+
+const DELETE_PROBLEM_LABELS: Record<CloudDeleteProblem, { tr: string; en: string }> = {
+  'local-queue': { tr: 'Yerli yeniden deneme kuyruğu temizlenemedi.', en: 'Local retry queue could not be cleared.' },
+  'api-405': { tr: 'Sunucu silme isteğini desteklemiyor (405); Redis kopyası doğrulanamadı.', en: 'Server rejected DELETE (405); the Redis copy could not be verified.' },
+  'api-failed': { tr: 'Sunucu yedeği silinemedi.', en: 'Server backup could not be deleted.' },
+  'api-response-invalid': { tr: 'Sunucu silmeyi onaylamadı.', en: 'Server did not confirm deletion.' },
+  'supabase-unverified': { tr: 'Supabase yedek satırının silindiği doğrulanamadı.', en: 'Supabase backup row could not be verified as deleted.' },
+  'signout-failed': { tr: 'Yerel oturum kapatılamadı.', en: 'Local session could not be signed out.' },
+};
 
 const PALETTES: { id: string; color: string; label: string }[] = [
   { id: 'lingua', color: '#18231F', label: 'Forest Ink' },
@@ -121,8 +131,8 @@ export default function SettingsScreen() {
   const handleImportFile = async (file: File) => {
     try {
       const text = await file.text();
-      const data = JSON.parse(text) as BackupFile;
-      if (data.app !== 'lingua' || data.version !== 1 || !Array.isArray(data.words)) {
+      const data: unknown = JSON.parse(text);
+      if (!isBackupFile(data)) {
         toast(t('settings.importInvalid'), 'err');
         return;
       }
@@ -149,10 +159,13 @@ export default function SettingsScreen() {
     } else if (cloud.remoteDeleted) {
       toast(lang === 'tr' ? 'Yerel ve bulut verilerin silindi.' : 'Local and cloud data deleted.');
     } else {
+      const detail = cloud.problems
+        .map((p) => lang === 'tr' ? DELETE_PROBLEM_LABELS[p].tr : DELETE_PROBLEM_LABELS[p].en)
+        .join(' ');
       toast(
         lang === 'tr'
-          ? 'Yerel veriler silindi; bulut yedeği silinemedi. Bulut hesabından manuel kontrol et.'
-          : 'Local data deleted; cloud backup could not be removed. Check your cloud account manually.',
+          ? `Yerel veriler silindi; bulut verileri tam doğrulanamadı. ${detail}`
+          : `Local data deleted; cloud deletion could not be fully verified. ${detail}`,
         'err',
       );
     }
@@ -659,7 +672,7 @@ export default function SettingsScreen() {
         <div className="settings-group">
           <div className="settings-group-title">{t('settings.data')}</div>
           <div className="card settings-card">
-            <button className="setting-row" onClick={() => { downloadJson(exportBackup(), `lingua-backup-${new Date().toISOString().slice(0, 10)}.json`); toast(t('settings.backupDone')); }}>
+            <button className="setting-row" onClick={() => { downloadJson(exportBackup(), `lingua-backup-${localDateKey(Date.now())}.json`); toast(t('settings.backupDone')); }}>
               <span className="setting-icon" style={{ background: 'var(--green-tint)', color: 'var(--green)' }}><Download size={16} /></span>
               <span className="setting-label">{t('settings.exportJson')}</span>
               <ChevronRight size={16} style={{ color: 'var(--text-3)' }} />

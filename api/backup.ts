@@ -1,12 +1,15 @@
 /**
- * Serverless Backup & Fallback Endpoint (Supabase Primary + Upstash Redis Fallback)
+ * Serverless Backup & Fallback Endpoint (Supabase Primary + Upstash Redis Mirror)
  *
  * SECURITY:
- * - Reads secrets strictly from process.env (never VITE_ prefixed, never bundled in client).
- * - Verifies caller identity via Supabase JWT Bearer token before reading or writing user data.
+ * - Reads secrets strictly from process.env (never VITE_ prefixed in client bundles).
+ * - Supabase data operations use an anon, user-scoped client: the caller's JWT is
+ *   forwarded so RLS (including the DELETE policy) is enforced in the database.
+ * - Redis is used only as a short-lived mirror / fallback queue and is cleared
+ *   on DELETE so "erase all data" is not contradicted by a hidden second copy.
  */
-import { createClient } from '@supabase/supabase-js';
-import { Redis } from '@upstash/redis';
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import { getServerRedis } from './_lib/redis';
 
 interface ReqLike {
   method?: string;
@@ -20,24 +23,14 @@ interface ResLike {
   setHeader: (name: string, val: string) => void;
 }
 
+interface AuthenticatedUser {
+  id: string;
+  token: string;
+}
+
 const REDIS_BACKUP_TTL_SEC = 60 * 60 * 24 * 30; // 30 days
-
-function getRedis(): Redis | null {
-  const url = process.env.UPSTASH_REDIS_REST_URL?.trim();
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN?.trim();
-  if (!url || !token) return null;
-  return new Redis({ url, token });
-}
-
-function getSupabaseAdmin() {
-  const url = (process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || '').trim();
-  const serviceKey = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim();
-  const anonKey = (process.env.VITE_SUPABASE_ANON_KEY || '').trim();
-  if (!url || (!serviceKey && !anonKey)) return null;
-  return createClient(url, serviceKey || anonKey, {
-    auth: { persistSession: false, autoRefreshToken: false },
-  });
-}
+const MAX_BACKUP_BODY_BYTES = 4 * 1024 * 1024;
+const SUPPORTED_BACKUP_VERSIONS = new Set([1, 2]);
 
 function readHeader(req: ReqLike, name: string): string {
   const raw = req.headers[name.toLowerCase()] ?? req.headers[name];
@@ -45,59 +38,140 @@ function readHeader(req: ReqLike, name: string): string {
   return raw ?? '';
 }
 
-async function authenticateUser(req: ReqLike): Promise<string | null> {
+function supabaseUrl(): string {
+  return (process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || '').trim();
+}
+
+/** Anon key is public by design; prefer the server-only alias when available. */
+function anonKey(): string {
+  return (process.env.SUPABASE_ANON_KEY || process.env.VITE_SUPABASE_ANON_KEY || '').trim();
+}
+
+function getAnonClient(): SupabaseClient | null {
+  const url = supabaseUrl();
+  const key = anonKey();
+  if (!url || !key) return null;
+  return createClient(url, key, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+  });
+}
+
+/** Every data query is made with the caller's JWT so RLS cannot be bypassed. */
+function getUserClient(token: string): SupabaseClient | null {
+  const url = supabaseUrl();
+  const key = anonKey();
+  if (!url || !key || !token) return null;
+  return createClient(url, key, {
+    global: { headers: { Authorization: `Bearer ${token}` } },
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+  });
+}
+
+async function authenticateUser(req: ReqLike): Promise<AuthenticatedUser | null> {
   const auth = readHeader(req, 'authorization');
   if (!auth.startsWith('Bearer ')) return null;
   const token = auth.slice(7).trim();
   if (!token) return null;
 
-  const sb = getSupabaseAdmin();
+  const sb = getAnonClient();
   if (!sb) return null;
   const { data, error } = await sb.auth.getUser(token);
   if (error || !data.user) return null;
-  return data.user.id;
+  return { id: data.user.id, token };
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+}
+
+function isValidBackupPayload(value: unknown): boolean {
+  if (!isRecord(value)) return false;
+  return value.app === 'lingua'
+    && typeof value.version === 'number'
+    && SUPPORTED_BACKUP_VERSIONS.has(value.version)
+    && Array.isArray(value.words)
+    && Array.isArray(value.collections)
+    && Array.isArray(value.reviewLogs)
+    && Array.isArray(value.sessions)
+    && isRecord(value.settings);
+}
+
+function parseBackupRequest(req: ReqLike): { payload?: Record<string, unknown>; status?: number; error?: string } {
+  let raw: string;
+  if (typeof req.body === 'string') raw = req.body;
+  else if (isRecord(req.body)) raw = JSON.stringify(req.body);
+  else return { status: 400, error: 'Invalid backup payload' };
+
+  if (new TextEncoder().encode(raw).length > MAX_BACKUP_BODY_BYTES) {
+    return { status: 413, error: 'Backup payload too large' };
+  }
+
+  let body: unknown;
+  try {
+    body = JSON.parse(raw);
+  } catch {
+    return { status: 400, error: 'Malformed JSON body' };
+  }
+
+  const payload = isRecord(body) ? body.payload : null;
+  if (!isValidBackupPayload(payload)) {
+    return { status: 400, error: 'Invalid backup payload' };
+  }
+  return { payload: payload as Record<string, unknown> };
 }
 
 export default async function handler(req: ReqLike, res: ResLike) {
   res.setHeader('Cache-Control', 'no-store');
 
-  const userId = await authenticateUser(req);
-  if (!userId) {
+  const method = (req.method ?? 'GET').toUpperCase();
+  if (method !== 'GET' && method !== 'POST' && method !== 'DELETE') {
+    return res.status(405).json({ error: 'Method not allowed' });
+  }
+  if (!supabaseUrl() || !anonKey()) {
+    return res.status(503).json({ error: 'Supabase is not configured' });
+  }
+
+  const auth = await authenticateUser(req);
+  if (!auth) {
     return res.status(401).json({ error: 'Unauthorized' });
   }
 
-  const redis = getRedis();
-  const sb = getSupabaseAdmin();
+  const sb = getUserClient(auth.token);
+  if (!sb) {
+    return res.status(503).json({ error: 'Could not create a user-scoped Supabase client' });
+  }
+
+  const redis = getServerRedis();
+  const userId = auth.id;
   const redisKey = `lingua:backup:${userId}`;
   const fallbackQueueKey = 'lingua:fallback:pending';
+  const storagePath = `${userId}/backup-latest.json`;
 
-  if (req.method === 'GET') {
-    // 1. Try Supabase Primary
-    if (sb) {
-      try {
-        const { data, error } = await sb
-          .from('lingua_user_backups')
-          .select('payload, updated_at')
-          .eq('user_id', userId)
-          .maybeSingle();
+  if (method === 'GET') {
+    // 1. Try Supabase Primary (RLS-scoped to the authenticated user)
+    try {
+      const { data, error } = await sb
+        .from('lingua_user_backups')
+        .select('payload, updated_at')
+        .eq('user_id', userId)
+        .maybeSingle();
 
-        if (!error && data?.payload) {
-          return res.status(200).json({
-            source: 'supabase',
-            updatedAt: data.updated_at,
-            payload: data.payload,
-          });
-        }
-      } catch {
-        // Fall through to Upstash Redis fallback
+      if (!error && data?.payload) {
+        return res.status(200).json({
+          source: 'supabase',
+          updatedAt: data.updated_at,
+          payload: data.payload,
+        });
       }
+    } catch {
+      // Fall through to the Redis fallback below.
     }
 
-    // 2. Fallback: Upstash Redis Hot Cache / Disaster Recovery Snapshot
+    // 2. Fallback: Upstash Redis hot cache / disaster-recovery snapshot
     if (redis) {
       try {
         const cached = await redis.get<{ payload: unknown; updatedAt: string }>(redisKey);
-        if (cached?.payload) {
+        if (cached?.payload && isValidBackupPayload(cached.payload)) {
           return res.status(200).json({
             source: 'upstash-redis',
             fallback: true,
@@ -106,47 +180,41 @@ export default async function handler(req: ReqLike, res: ResLike) {
           });
         }
       } catch {
-        // Both unreachable
+        // Both backends unreachable.
       }
     }
 
     return res.status(404).json({ error: 'No cloud backup found' });
   }
 
-  if (req.method === 'POST') {
-    const body = typeof req.body === 'string' ? JSON.parse(req.body) : req.body;
-    const payload = (body as { payload?: unknown })?.payload;
-    if (!payload || typeof payload !== 'object') {
-      return res.status(400).json({ error: 'Invalid backup payload' });
-    }
+  if (method === 'POST') {
+    const parsed = parseBackupRequest(req);
+    if (parsed.status) return res.status(parsed.status).json({ error: parsed.error });
+    const payload = parsed.payload!;
 
-    const wordsCount = Array.isArray((payload as { words?: unknown[] }).words)
-      ? (payload as { words: unknown[] }).words.length
-      : 0;
+    const wordsCount = Array.isArray(payload.words) ? payload.words.length : 0;
     const updatedAt = new Date().toISOString();
 
     let supabaseOk = false;
     let redisOk = false;
 
     // 1. Write to Supabase Primary
-    if (sb) {
-      try {
-        const { error } = await sb.from('lingua_user_backups').upsert(
-          {
-            user_id: userId,
-            payload,
-            words_count: wordsCount,
-            updated_at: updatedAt,
-          },
-          { onConflict: 'user_id' },
-        );
-        supabaseOk = !error;
-      } catch {
-        supabaseOk = false;
-      }
+    try {
+      const { error } = await sb.from('lingua_user_backups').upsert(
+        {
+          user_id: userId,
+          payload,
+          words_count: wordsCount,
+          updated_at: updatedAt,
+        },
+        { onConflict: 'user_id' },
+      );
+      supabaseOk = !error;
+    } catch {
+      supabaseOk = false;
     }
 
-    // 2. Mirror / Emergency Fallback to Upstash Redis
+    // 2. Mirror / emergency fallback to Upstash Redis
     if (redis) {
       try {
         await redis.set(
@@ -154,11 +222,8 @@ export default async function handler(req: ReqLike, res: ResLike) {
           { payload, updatedAt, wordsCount, needsSupabaseSync: !supabaseOk },
           { ex: REDIS_BACKUP_TTL_SEC },
         );
-        if (!supabaseOk) {
-          await redis.sadd(fallbackQueueKey, userId);
-        } else {
-          await redis.srem(fallbackQueueKey, userId);
-        }
+        if (!supabaseOk) await redis.sadd(fallbackQueueKey, userId);
+        else await redis.srem(fallbackQueueKey, userId);
         redisOk = true;
       } catch {
         redisOk = false;
@@ -178,5 +243,55 @@ export default async function handler(req: ReqLike, res: ResLike) {
     });
   }
 
-  return res.status(405).json({ error: 'Method not allowed' });
+  // method === 'DELETE': remove every cloud-side copy before the local store is reset.
+  let supabaseDeleted = false;
+  let storageRemoved = false;
+  try {
+    const { error } = await sb.from('lingua_user_backups').delete().eq('user_id', userId);
+    if (!error) {
+      // A missing RLS DELETE policy returns success while deleting 0 rows.
+      // Verify the row is actually gone instead of trusting the mutation result.
+      const { data, error: verifyError } = await sb
+        .from('lingua_user_backups')
+        .select('user_id')
+        .eq('user_id', userId)
+        .maybeSingle();
+      supabaseDeleted = !verifyError && !data;
+    }
+  } catch {
+    supabaseDeleted = false;
+  }
+
+  try {
+    const { error } = await sb.storage.from('lingua-backups').remove([storagePath]);
+    storageRemoved = !error;
+  } catch {
+    storageRemoved = false;
+  }
+
+  let redisDeleted = true;
+  if (redis) {
+    try {
+      await redis.del(redisKey);
+      await redis.srem(fallbackQueueKey, userId);
+    } catch {
+      redisDeleted = false;
+    }
+  }
+
+  if (!supabaseDeleted || !storageRemoved || !redisDeleted) {
+    return res.status(503).json({
+      error: 'Cloud deletion could not be verified',
+      supabaseDeleted,
+      storageRemoved,
+      redisDeleted,
+    });
+  }
+
+  return res.status(200).json({
+    ok: true,
+    supabaseDeleted,
+    storageRemoved,
+    redisDeleted,
+  });
 }

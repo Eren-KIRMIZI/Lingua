@@ -28,7 +28,7 @@ node node_modules/vite/bin/vite.js build
 `.env.example` dosyasını `.env.local` olarak kopyalayıp değerleri doldurun.
 
 - `VITE_` ile başlayan değerler istemciye dahil olur; yalnızca herkese açık Supabase anahtarı gibi güvenli değerler kullanın.
-- `SUPABASE_SERVICE_ROLE_KEY`, `UPSTASH_REDIS_REST_TOKEN` ve `PING_SECRET` gibi sunucu sırlarını asla `VITE_` ile prefixlemeyin ve depoya eklemeyin.
+- `SUPABASE_SERVICE_ROLE_KEY`, `UPSTASH_REDIS_REST_TOKEN` ve `PING_SECRET` gibi sunucu sırlarını asla `VITE_` ile prefixlemeyin ve depoya eklemeyin. `/api/backup` artık `SUPABASE_ANON_KEY` + kullanıcı JWT’siyle RLS kapsamında çalışır; service role yalnızca eski keep-alive işleri için gerekebilir.
 - `.env`, `.env.*` ve özel anahtar dosyaları `.gitignore` tarafından hariç tutulur.
 
 ## Veri setleri
@@ -78,12 +78,13 @@ node --expose-gc scripts/benchmark_vocab_load.mjs
 
 - Uygulama çevrimdışı çalışır; veriler cihazda tutulur. Supabase yalnızca `.env.local` içinde public anon anahtarlarla yapılandırıldığında bulut yedekleme açılır.
 - **Ayarlar → Veri** bölümünden JSON yedek dışa aktarılabilir, JSON yedek birleştirme/değiştirme ile içe aktarılabilir ve kelime listesi CSV olarak indirilebilir.
-- **Tüm verileri sil** işlemi yerel verileri (kelime, koleksiyon, günlük, oturum, hata defteri, ders ilerlemesi, çiftlik, widget/settings) sıfırlar; bekleyen bulut kuyruğunu temizler ve hesap bağlıysa bulut yedeğini silip oturumu kapatır. Bulut silme başarısız olursa kullanıcı açıkça uyarılır.
+- JSON yedek `version: 2` üretir; hata defteri, tamamlanan dersler ve yüklü paketleri de içerir. `version: 1` yedekler geriye uyumlu olarak okunur.
+- **Tüm verileri sil** işlemi yerel verileri (kelime, koleksiyon, günlük, oturum, hata defteri, ders ilerlemesi, çiftlik, widget/settings) sıfırlar; bekleyen bulut kuyruğunu temizler ve hesap bağlıysa Supabase satırını, Storage dosyasını ve Redis aynasını siler. DELETE yanıtı doğrulanır; `405` dahil her başarısızlık kullanıcıya gösterilir. `supabase/schema.sql` içindeki delete politikası olmadan satır sessizce silinmez.
 - Depoda secret bulunup bulunmadığı `npm run scan:secrets` ile denetlenir; rapor `data/secret-scan-report.json` içindedir. `.env.example` yalnızca boş şablon değerleri içerir.
 
 ## Sosyal öğrenme önizlemesi
 
-Ana Sayfa sağ üstteki compact arkadaşlar ikonu Arkadaşlar ekranını açar; alt navigasyon değişmez. Buddy Streak, arkadaşlar, haftalık meydan okumalar, aktivite akışı, arkadaş profili ve çiftlik ziyareti akışları `mockSocialData` üzerinden çalışır. Katıl/isteği kabul et/davet gönder işlemleri yalnızca yerel UI önizlemesidir ve açıkça işaretlenir. Production geçişi için `src/features/social/socialRepository.ts` arayüzünü gerçek bir backend adaptörüyle değiştirmek yeterlidir; API key/secret depoya eklenmez.
+Ana Sayfa sağ üstteki compact arkadaşlar ikonu Arkadaşlar ekranını açar; alt navigasyon değişmez. Buddy Streak, arkadaşlar, haftalık meydan okumalar, aktivite akışı, arkadaş profili ve çiftlik ziyareti akışları `mockSocialData` üzerinden çalışır. Bildirim noktası `unreadCount` kullanır; Arkadaşlar ekranı açıldığında okundu olarak işaretlenir. Katıl/isteği kabul et/davet gönder işlemleri yalnızca yerel UI önizlemesidir ve açıkça işaretlenir. Bu ekranlar tasarım önizlemesidir; production geçişinde `socialRepository.ts` adaptörünün yanı sıra yazma işlemleri de repository/API katmanına taşınmalı, sosyal tablolar ve RLS ayrı bir sprintte kurulmalıdır. API key/secret depoya eklenmez.
 
 ## İçerik durumu
 

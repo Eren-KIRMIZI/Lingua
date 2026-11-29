@@ -31,6 +31,13 @@ create policy "Users can update own backup"
   using (auth.uid() = user_id)
   with check (auth.uid() = user_id);
 
+-- Required for "delete all my data": without this policy RLS silently deletes 0 rows.
+drop policy if exists "Users can delete own backup" on public.lingua_user_backups;
+create policy "Users can delete own backup"
+  on public.lingua_user_backups
+  for delete
+  using (auth.uid() = user_id);
+
 -- 2. Lightweight Keep-Alive Ping Table (Prevents Free-Tier Pause)
 create table if not exists public.keepalive_ping (
   id integer primary key default 1,

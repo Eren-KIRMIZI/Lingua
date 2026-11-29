@@ -78,6 +78,24 @@
 
 **Sprint 5 uygulama notu:** 5.1 için `.github/workflows/ci.yml` her push/PR’da `npm run check` çalıştırır; akış secret taramasını da içerir. 5.3 için `.env.example` ve README zaten vardı; `scripts/scan_secrets.mjs` git-tracked dosyaları tarar, bulguda hata kodu verir ve `data/secret-scan-report.json` üretir (mevcut taramada 0 bulgu). 5.4 için `resetAll` artık tüm kullanıcı verisi dilimlerini siler; `deleteAllCloudData()` bekleyen kuyruğu, Supabase Storage/DB yedeğini ve oturumu temizler, başarısızlık kullanıcıya açıkça bildirilir. 5.2 için `docs/ANDROID_SIGNING_CHECKLIST.md` eklendi; `android/app/build.gradle` release yapısını `signingConfigs.release` kullanacak şekilde bağladı ve eksik keystore değerlerinde yalnızca release görevlerini fail-fast ediyor. Gerçek keystore + cihaz bekleniyor. 5.5 için `docs/BETA_FEEDBACK_TEMPLATE.md` hazır: katılımcı kodu, sürüm/cihaz kimliği, P0–P3 öncelikleri, doğruluk/sosyal/çiftlik/veri-silme kontrol akışları ve 7 günlük döngü tanımlı; katılımcı listesi ve build bağlantısı bekleniyor. Push yapılmadı.
 
+## Sprint 6 — kritik audit zinciri (P0/P1 · beta öncesi)
+
+| # | İş | Durum | Kabul kriteri |
+|---|
+|---|---|---|---|
+| 6.1 | `lingua_user_backups` RLS delete politikası + satır doğrulaması | Yapıldı | `schema.sql` delete politikası var; `deleteUserBackup` silsonrası `select` ile satırın yokluğunu doğruluyor |
+| 6.2 | `DELETE /api/backup` + Redis/Storage temizliği | Yapıldı | User-scoped anon JWT ile RLS uygulanıyor; DB/Storage/Redis aynası ve `lingua:fallback:pending` temizleniyor; doğrulama başarısızsa 503 |
+| 6.3 | `deleteAllCloudData` 405’i sessiz geçmesin | Yapıldı | 405 ve diğer non-2xx durumları kararlı hata kodu olarak UI’ya taşınıyor; 404 yalnızca serverless route’u olmayan Capacitor derlemesi için kabul ediliyor |
+| 6.4 | Yedek `version: 2` + eksik alanlar | Yapıldı | `mistakes`, `completedLessonIds`, `installedPacks` eklendi; v1 geriye uyumlu; import şema doğrulaması var |
+| 6.5 | API sertleştirmesi (ilk tur) | Yapıldı | 4 MB gövde limiti, JSON try/catch, backup şeması doğrulaması, service role yerine kullanıcı JWT’si |
+| 6.6 | Yerel gün anahtarı, persist `version`/`migrate`, görünür kayıt hatası, ErrorBoundary | Yapıldı | `localDateKey` TZ testleri; persist v1 migrasyonu; IDB/localStorage yazma hatası banner; lokal hata günlüğü + kurtarma exportu |
+| 6.7 | Bildirim noktası okundu state’i + 320–360px header | Yapıldı | `unreadCount`; Arkadaşlar açılınca `markSeen`; ikonlar 44px+, streak kompakt |
+| 6.8 | targetSdk 36, CI Android job, API rate limit, CSP/auth/CI/KVKK | Bekliyor | Gerçek cihaz/Play/keystore ve altyapı kararları gerekiyor |
+| 6.9 | `words` alanını persist’ten çıkarma / debounce | Bekliyor | Düşük cihaz ölçümü sonrası; backup boyutunu da küçültecek |
+| 6.10 | Gerçek sosyal backend ve yazma işlemleri | Bekliyor | Ayrı sprint; mock yalnızca tasarım önizlemesi |
+
+**Doğrulama:** `node scripts/check_all.mjs` temiz; 38 test geçti. Yeni testler silme zincirini (405/401), yedek v1/v2 uyumluluğunu, yerel gece yarısı sınırını ve bildirim okundu durumunu kapsıyor.
+
 ## Notlar
 
 - YDS/YÖKDİL ana CEFR rotasına karıştırılmaz; temel sağlamlaştıktan sonra ayrı akademik kelime/okuma rotası olarak ele alınır.
