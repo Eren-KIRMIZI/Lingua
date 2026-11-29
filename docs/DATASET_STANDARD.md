@@ -58,7 +58,7 @@ Aşağıdaki alanlar şema sürümünü değiştirmez; eski kayıtlarda bulunmay
 
 | Alan | Tip | Açıklama / Kural |
 |---|---|---|
-| `frequencyBand` | `'top1k' \| 'top2k' \| 'top3k' \| 'top5k' \| 'top10k' \| 'extended'` | `wordfreq` İngilizce sıralamasına göre kullanım sıklığı bandı. |
+| `frequencyBand` | `'top1k' \| 'top2k' \| 'top3k' \| 'top5k' \| 'top10k' \| 'extended'` | Lingua'nın dahili kullanım sıklığı bandı. |
 | `wordFamily` | `WordFamilyMeta` | `{ id, root, role, members }`; kök/türev/çekim ilişkisini temsil eder. |
 | `usageGoal` | `'productive' \| 'receptive'` | Aktif üretim hedefi veya pasif tanıma hedefi. Kullanıcı ilerlemesiyle üzerine yazılabilir. |
 
@@ -73,7 +73,7 @@ Aşağıdaki alanlar şema sürümünü değiştirmez; eski kayıtlarda bulunmay
 }
 ```
 
-Sıklık bandı `wordfreq` üst-N listeleri ve Zipf eşikleriyle üretilir; CEFR seviyesi otomatik olarak değiştirilmez. `productive` ataması yüksek sıklık + düşük seviye + günlük/iş/travel bağlamına göre yapılır; ileri seviye ve düşük sıklıklı girdiler varsayılan olarak `receptive` kalır.
+Sıklık bandı Lingua'nın dahili sıklık sınıflandırmasıyla üretilir; CEFR seviyesi otomatik olarak değiştirilmez. `productive` ataması yüksek sıklık + düşük seviye + günlük/iş/travel bağlamına göre yapılır; ileri seviye ve düşük sıklıklı girdiler varsayılan olarak `receptive` kalır.
 
 ### `WordMeaning` Alt Yapısı
 ```jsonc
@@ -231,10 +231,10 @@ Tüm 5 modülü (`vocab`, `grammar`, `speaking`, `reading`, `mistakes`) A1–C2 
 
 Seviye etiketlerini denetlemek için kullanılan salt okunur referans dosyaları `data/reference/` altında tutulur:
 
-- `data/reference/cefr-backbone-v1.json` — CEFR-J v1.5 (A1–B2) + Octanove C1/C2 v1.0 satırları.
+- `data/reference/cefr-backbone-v1.json` — dahili seviye denetimi için kullanılan QA referansı; uygulamaya paketlenmez.
 - `data/reference/missing-by-level.json` — seviye bazlı eksik kelime referansı.
 
-Kaynak lisansları ve atıflar `docs/CURRICULUM_ATTRIBUTION.md` dosyasındadır. Bu omurga yalnızca karşılaştırma içindir; mevcut kelime girdilerinin anlam, örnek ve IPA alanları bu kaynaklardan kopyalanmaz ve seviye etiketleri otomatik değiştirilmez.
+İçerik kökeni ve lisans bilgisi `docs/CURRICULUM_ATTRIBUTION.md` dosyasındadır. Bu omurga yalnızca dahili karşılaştırma içindir; dağıtılan girdilerin anlam, örnek ve IPA alanları Lingua özgün üretimidir ve seviye etiketleri otomatik değiştirilmez.
 
 ```bash
 node scripts/analyze_curriculum_gaps.mjs

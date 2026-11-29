@@ -44,7 +44,7 @@ cd android
 
 ## 3. ZIP ile paylaşım
 
-Kaynak PDF’ler, Oxford/OPAL listeleri ve diğer yerel üretim dosyaları `kullan/` altındadır ve `.gitignore` ile depo dışındadır. Elle zip oluştururken bu klasör **kesinlikle dahil edilmemelidir**.
+Dağıtılan içerik tamamen depoda üretilir; dış kaynak dosyası gerekmez. Yine de yerel geliştirme artefaktları `kullan/` altında tutuluyorsa `.gitignore` ile depo dışındadır; elle zip oluştururken bu klasör **kesinlikle dahil edilmemelidir**.
 
 Güvenli yol, izlenen dosyalardan üretmektir:
 

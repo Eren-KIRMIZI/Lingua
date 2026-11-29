@@ -21,9 +21,53 @@
   },
   "summary": {
     "duplicate_word": 1091,
-    "duplicate_word_pos": 1091
+    "duplicate_word_pos": 1091,
+    "collocation_junk": 3,
+    "meaning_bad_turkish": 3,
+    "definition_related": 1
   },
   "samples": {
+    "collocation_junk": [
+      [
+        "en-a2-ex-14",
+        "example",
+        "common example"
+      ],
+      [
+        "en-pdf-737",
+        "enough",
+        "quite enough"
+      ],
+      [
+        "en-r5-00211",
+        "appearance",
+        "common appearance"
+      ]
+    ],
+    "meaning_bad_turkish": [
+      [
+        "en-r1-0413",
+        "eco",
+        "ekoloji ile ilgili"
+      ],
+      [
+        "en-r4-11426",
+        "symphonic",
+        "Bir senfoni ile ilgili"
+      ],
+      [
+        "en-r4-11895",
+        "tracheal",
+        "trakea ile ilgili"
+      ]
+    ],
+    "definition_related": [
+      [
+        "en-r5-01117",
+        "concerning",
+        "concerning — an English preposition in the everyday vocabulary; Turkish: ile ilgili olmak."
+      ]
+    ],
     "duplicate_word": [
       [
         "engineer",

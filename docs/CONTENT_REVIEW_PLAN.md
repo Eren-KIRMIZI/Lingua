@@ -4,7 +4,7 @@
 
 `data/curriculum-alignment-report.md` 583 P0 satırı raporluyor; ancak `data/curriculum-alignment.json` içindeki detay dizileri 500 öğeyle sınırlıdır. Bu nedenle tam kuyruk `scripts/export_content_review_queue.mjs` ile yeniden üretilir. Bu betik **salt okunur**; kaynak veri dosyalarını, CEFR etiketlerini, grammar veri setini veya raporları değiştirmez.
 
-Bu plan yalnızca A1/A2 ile ilişkili seviye uyuşmazlıklarını kapsar. 22.194 `unverified` provenance kaydı ve grammar/speaking hedef-iletişim alanı eksikleri ayrı iş kalemleridir. Mevcut etiketler otomatik değiştirilmez; her değişiklik ayrı, insan onaylı bir içerik PR’ı ile yapılır.
+Bu plan yalnızca A1/A2 ile ilişkili seviye uyuşmazlıklarını kapsar. Tüm içerik `lingua-original-v24` kuralı altında `internal` olduğundan provenance kaynaklı bir inceleme kalemi yoktur; grammar/speaking hedef-iletişim alanı eksikleri ayrı iş kalemleridir. Mevcut etiketler otomatik değiştirilmez; her değişiklik ayrı, insan onaylı bir içerik PR’ı ile yapılır.
 
 ## Kuyruğu üretme
 
@@ -27,7 +27,7 @@ priority,headword,pos,currentLevel,backboneLevel,source,occurrences,decision,rev
 - `occurrences`: aynı `headword|POS|seviye|seviye|kaynak` imzasının kaç satırda tekrarlandığı.
 - `decision`, `reviewer`, `notes`: manuel doldurulur; exporter bunları boş bırakır.
 
-Kaynak atıfları ve lisans notları `docs/CURRICULUM_ATTRIBUTION.md` içindedir. CEFR-J v1.5 ve Octanove C1/C2 etiketleri referanstır; Lingua’nın kendi anlam/örnek içeriği bu kaynaklardan kopyalanmaz.
+Kaynak ve lisans notları `docs/CURRICULUM_ATTRIBUTION.md` içindedir. `backboneLevel` yalnızca dahili QA referansından gelir; dağıtılan anlam/örnek içeriğinin tamamı Lingua özgün yazımıdır.
 
 ## Karar seçenekleri
 
@@ -62,4 +62,4 @@ Geçersiz veya boş bir `decision` kabul edilmez. `change` ve `ambiguous` satır
 - Canlı Supabase şeması/RLS doğrulaması (Sprint 7.5).
 - KVKK metninin hukuki onayı ve veri sorumlusu iletişim bilgileri.
 - Gerçek Android cihaz/keystore/Play doğrulaması.
-- 22.194 `unverified` provenance kaydı ve 78 grammar/speaking hedef-iletişim alanı eksikliği; bunlar grammar verisi değiştirilmeden ayrı rapor/plan gerektirir.
+- 78 grammar/speaking hedef-iletişim alanı eksikliği; grammar verisi değiştirilmeden ayrı rapor/plan gerektirir.

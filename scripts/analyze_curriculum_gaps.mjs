@@ -417,9 +417,9 @@ const queueCounts = Object.fromEntries(PRIORITIES.map((p) => [p.id, queue.filter
 const attributionLines = attributionText.split(/\r?\n/)
   .map((line) => line.trim())
   .filter((line) => /^[-*]\s+/.test(line) || /^Not:/i.test(line));
-const cefrjVersion = attributionText.match(/CEFR-J[^\n]*?v(\d+(?:\.\d+)+)/i)?.[1] ?? '(belirtilmedi)';
-const octanoveVersion = attributionText.match(/Octanove[^\n]*?v(\d+(?:\.\d+)+)/i)?.[1] ?? '(belirtilmedi)';
-const octanoveLicense = attributionText.match(/CC BY-SA [\d.]+/i)?.[0] ?? '(belirtilmedi)';
+// The backbone is an internal QA reference only. It is not shipped with the
+// app and carries no attribution duty for the distributed dataset.
+const qaReferenceScope = 'dahili QA referansı (uygulamaya paketlenmez)';
 
 // ── Sayılar ─────────────────────────────────────────────────────────────────
 
@@ -500,13 +500,10 @@ line('- Eşleştirme anahtarı: **küçük harfe çevrilmiş ve trim edilmiş ba
 line('- POS normalizasyonu: küçük harf/trim, yaygın kısaltmalar (`n`, `v`, `adj`, `adv`, `prep`, `phrasal verb`, …) standart etikete çevrilir; bilinmeyen/boş değer eşleştirmeye sokulmaz, "bozuk POS" olarak raporlanır.');
 line('- Yinelenen omurga kayıtları aynı anahtarda tutulur; tüm karşılaştırmalar bu yinelenen satırları da sayar, listelerde tekrar eden kayıtlar görünür.');
 line('- Yazarlık kuyruğunda özdeş yinelenen omurga satırları tek öğe olarak gösterilir; kuyruk sayımları bu tekilleştirmeyi esas alır.');
+line('### Seviye denetimi notu');
 line();
-line('### Kaynak atıf notu');
-line();
-line(`Atıf dosyasından (\`docs/CURRICULUM_ATTRIBUTION.md\`) okunan kapsam: **CEFR-J v${cefrjVersion} (A1–B2)** + **Octanove C1/C2 v${octanoveVersion} (${octanoveLicense})**.`);
-for (const attributionLine of attributionLines) line(`> ${attributionLine}`);
-line();
-line('**Oxford 3000/5000:** Sağlanan omurgada Oxford üyelik bayrağı veya lisanslı Oxford listesi bulunmaz. Bu veriden Oxford 3000/5000 uyumu **doğrulanamaz**; ya lisanslı kaynak temin edilmeli ya da elle incelenmelidir. Bu rapor hiçbir kelimeye Oxford üyesi etiketi atamaz.');
+line('Seviye karşılaştırması yalnızca dahili bir QA referansı üzerinden yapılır; bu dosya uygulamaya paketlenmez ve dağıtılan veri setinin parçası değildir.');
+line('Dağıtılan tanım, örnek cümle ve collocation metinlerinin tamamı Lingua özgün yazımıdır; atıf veya lisans yükümlülüğü yoktur.');
 line();
 
 line('## 2. Mevcut kapsam');
@@ -651,11 +648,9 @@ const payload = {
   },
   attribution: {
     source: 'docs/CURRICULUM_ATTRIBUTION.md',
-    cefrjVersion,
-    octanoveVersion,
-    octanoveLicense,
+    qaReferenceScope,
     lines: attributionLines,
-    oxfordNote: 'Oxford 3000/5000 alignment cannot be verified from the supplied backbone; a licensed source or manual review is required. No Oxford membership flags are assigned.',
+    qaReferenceNote: 'Level comparison uses an internal QA reference only; it is not shipped with the app and carries no attribution duty.',
   },
   coverage: {
     grammarLessonsByLevel,

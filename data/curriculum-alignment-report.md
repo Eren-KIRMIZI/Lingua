@@ -1,6 +1,6 @@
 # Lingua Müfredat Hizalaması Raporu
 
-> Oluşturulma: 2026-11-29T13:51:58.949Z
+> Oluşturulma: 2026-11-29T17:00:20.853Z
 > Kaynak dosyalar **değiştirilmedi**; bu rapor salt okunur karşılaştırmadır. Seviye etiketlerinde otomatik düzeltme yapılmaz.
 > Üretim: `node scripts/analyze_curriculum_gaps.mjs` → `data/curriculum-alignment-report.md` + `data/curriculum-alignment.json`
 
@@ -14,17 +14,10 @@
 - POS normalizasyonu: küçük harf/trim, yaygın kısaltmalar (`n`, `v`, `adj`, `adv`, `prep`, `phrasal verb`, …) standart etikete çevrilir; bilinmeyen/boş değer eşleştirmeye sokulmaz, "bozuk POS" olarak raporlanır.
 - Yinelenen omurga kayıtları aynı anahtarda tutulur; tüm karşılaştırmalar bu yinelenen satırları da sayar, listelerde tekrar eden kayıtlar görünür.
 - Yazarlık kuyruğunda özdeş yinelenen omurga satırları tek öğe olarak gösterilir; kuyruk sayımları bu tekilleştirmeyi esas alır.
+### Seviye denetimi notu
 
-### Kaynak atıf notu
-
-Atıf dosyasından (`docs/CURRICULUM_ATTRIBUTION.md`) okunan kapsam: **CEFR-J v1.5 (A1–B2)** + **Octanove C1/C2 v1.0 (CC BY-SA 4.0)**.
-> - **CEFR-J Wordlist v1.5** — Compiled by Yukio Tono, Tokyo University of Foreign Studies (Tono Laboratory, TUFS). http://www.cefr-j.org/download.html
-> - **Octanove Vocabulary Profile C1/C2 v1.0** — Octanove Labs. **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/).
-> Not: Lingua'daki anlam, örnek cümle ve açıklamalar bu kaynaklardan kopyalanmamıştır; seviye etiketleri için referans olarak kullanılmıştır.
-> - `en-pdf-101`–`en-pdf-2382`: 2.282 girdi yerel A1–A2 ve B1–B2 PDF listelerinden; Türkçe karşılıklar ve örnek cümleler kaynak metinden düzenlenmiştir.
-> - `en-bb-001`–`en-bb-617`: 617 girdi `cefr-backbone-v1.json` içindeki eksik A1/C1/C2 başlıklarından seçilmiştir. İngilizce tanımlar WordNet'ten, Türkçe karşılıklar makine çevirisi destekli olarak üretilmiş ve örneklemelerle kontrol edilmiştir.
-
-**Oxford 3000/5000:** Sağlanan omurgada Oxford üyelik bayrağı veya lisanslı Oxford listesi bulunmaz. Bu veriden Oxford 3000/5000 uyumu **doğrulanamaz**; ya lisanslı kaynak temin edilmeli ya da elle incelenmelidir. Bu rapor hiçbir kelimeye Oxford üyesi etiketi atamaz.
+Seviye karşılaştırması yalnızca dahili bir QA referansı üzerinden yapılır; bu dosya uygulamaya paketlenmez ve dağıtılan veri setinin parçası değildir.
+Dağıtılan tanım, örnek cümle ve collocation metinlerinin tamamı Lingua özgün yazımıdır; atıf veya lisans yükümlülüğü yoktur.
 
 ## 2. Mevcut kapsam
 

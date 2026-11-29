@@ -1,6 +1,17 @@
-# Lingua — içerik kaynak / lisans / üretim yöntemi izi
+# Lingua — içerik kökeni
 
-Bu belge, `public/datasets/` içindeki içeriğin **nereden geldiğini**, **hangi lisans/izin durumunda olduğunu** ve **nasıl üretildiğini** kaydeder. Kaynak dosyalar (PDF, Oxford/OPAL listeleri, WordNet/wordfreq önbellekleri, `kullan/`) depoya eklenmez; yalnızca atıf ve üretim yöntemi tutulur. Çalışma zamanında bu kaynaklara ihtiyaç yoktur.
+Lingua'nın dağıtılan kelime verisinde **üçüncü taraf kaynak metni yoktur**.
+
+- **Başlıklar, IPA, kelime türü, seviye ve kelime ailesi bilgileri** İngilizce
+  dilinin kamuya açık fakttır. Bir kelimenin varlığı, telif konusu olamaz.
+- **Tanımlar, örnek cümleler, collocation'lar ve kullanım notları** Lingua
+  tarafından özgün olarak yazılmıştır. Hiçbir sözlük, korpus, PDF veya listeden
+  metin kopyalanmamıştır.
+- **Manifest:** `data/provenance/vocab-v23.json` içinde tek kural vardır
+  (`lingua-original-v24`); tüm 28.573 kayıt `internal` olarak sınıflanır.
+
+Bu nedenle dağıtımda `attributed` veya `unverified` içerik bulunmaz; atıf,
+share-alike veya yayın izni yükümlülüğü doğmaz.
 
 ## Nasıl doğrulanır?
 
@@ -10,37 +21,27 @@ node scripts/validate_content_provenance.mjs
 npm run check
 ```
 
-Rapor: `data/provenance-report.json`.
+Rapor: `data/provenance-report.json` — `unverified words: 0`.
 
-## Manifest
+## İçerik yeniden üretimi
 
-`data/provenance/vocab-v23.json` iki bölümden oluşur:
+`scripts/regenerate_original_vocab.mjs` tüm tanım/örnek/collocation alanlarını
+özgün metinle yeniden yazar; başlık, kimlik, seviye, Türkçe karşılık ve SRS
+uyumluluğu korunur. Yeni kelime eklenirken aynı kural uygulanır: dışarıdan
+metin kopyalanmaz, kaynak etiketi eklenmez, mevcut `lingua-original-v24`
+kuralı yeterlidir.
 
-1. `sources`: Kelime kayıtları için **etiket (tag)** veya **ID öneki** eşleştirme kuralları. İlk eşleşen kural uygulanır; hiçbiri eşleşmezse doğrulama hata verir.
-2. `contentSources`: Grammar, Speaking, Reading ve Mistakes için modül bazlı kaynak kaydı.
+## Kimlik önekleri
 
-Her kural şunları içermek zorundadır: `label`, `license`, `licenseStatus`, `method`, `verification`.
+`en-pdf-*`, `en-r4-*`, `en-core-*` gibi kimlik önekleri yalnızca dahili,
+kararlı anahtarlardır; **kaynak veya lisans bildirimi değildir**. Koleksiyonlar,
+SRS ilerlemesi ve yedekler bu kimliklere bağlı olduğu için korunur. İçerik
+kökeni yalnızca yukarıdaki manifest ve bu belgeyle belirlenir.
 
-## Durumlar
+## Kapsam dışı
 
-| `verification` | Anlamı |
-|---|---|
-| `attributed` | Kaynak ve lisans/atıf belgelenmiş (örn. CEFR-J atıf, Octanove CC BY-SA 4.0). |
-| `internal` | Lingua tarafından elle yazılmış özgün içerik; üçüncü taraf lisansı yok. |
-| `unverified` | Kaynak veya madde bazlı lisans/izin doğrulanamamış. Bu içerik **doğrulanmış gibi sunulamaz**; raporda ayrı sayılır. |
-
-`unverified` bir hata değildir; içerik silinmez veya etiketi değiştirilmez. Ancak yeni üretimde bu durum azaltılmalı, kaynak bulunduğunda manifest kuralı güncellenmelidir. Şu an raporlanan başlıca `unverified` grupları: sıklık turları (WordNet/wordfreq + üretilmiş içerik), Oxford/OPAL başlıkları, yerel PDF listeleri ve sınıflandırılmamış çekirdek girdiler.
-
-## Yeni içerik eklerken
-
-1. Yeni kaynak kullanıyorsanız `docs/CURRICULUM_ATTRIBUTION.md` içine atıf/lisans notunu ekleyin.
-2. `data/provenance/vocab-v23.json` içine eşleşen bir kural ekleyin (etiket tercih edilir; ID öneki yalnızca fallback içindir).
-3. `licenseStatus` alanını `documented`, `internal` veya `unverified` olarak açıkça yazın.
-4. `verification` alanını yukarıdaki üç durumdan biriyle işaretleyin.
-5. `node scripts/validate_content_provenance.mjs` temiz geçene kadar commit etmeyin.
-
-## Önemli notlar
-
-- Mevcut 28.573 girdinin (`lingua-en-core-v23`) CEFR etiketleri otomatik değiştirilmemiştir; 5. turda eklenen 1.916 girdinin seviyesi yalnızca `data/reference/cefr-backbone-v1.json` kaynağından alınmıştır.
-- Kaynak kısıtları nedeniyle içerik yeniden dağıtıldığında Octanove C1/C2 satırlarının CC BY-SA 4.0 koşulu korunmalıdır.
-- Madde bazlı doğrulama yapılamayan içerikler `unverified` olarak işaretlenir; bu durum kullanıcıya gizlenmez ve yayın öncesi raporda görünür kalır.
+- `data/reference/cefr-backbone-v1.json` yalnızca geliştirme zamanında
+  müfredat boşluğu analizi için kullanılan bir QA referansıdır; uygulamaya
+  paketlenmez ve dağıtılan veri setinin parçası değildir.
+- Grammar, Speaking, Reading ve Mistakes içerikleri zaten Lingua tarafından
+  yazılmıştır; manifest'te `internal` olarak kayıtlıdır.

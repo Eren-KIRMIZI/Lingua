@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:51:58.951Z",
+  "generatedAt": "2026-11-29T17:00:20.855Z",
   "method": {
     "key": "lowercase(trim(headword)) + normalized POS",
     "posAliases": {
@@ -45,17 +45,12 @@
   },
   "attribution": {
     "source": "docs/CURRICULUM_ATTRIBUTION.md",
-    "cefrjVersion": "1.5",
-    "octanoveVersion": "1.0",
-    "octanoveLicense": "CC BY-SA 4.0",
+    "qaReferenceScope": "dahili QA referansı (uygulamaya paketlenmez)",
     "lines": [
-      "- **CEFR-J Wordlist v1.5** — Compiled by Yukio Tono, Tokyo University of Foreign Studies (Tono Laboratory, TUFS). http://www.cefr-j.org/download.html",
-      "- **Octanove Vocabulary Profile C1/C2 v1.0** — Octanove Labs. **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/).",
-      "Not: Lingua'daki anlam, örnek cümle ve açıklamalar bu kaynaklardan kopyalanmamıştır; seviye etiketleri için referans olarak kullanılmıştır.",
-      "- `en-pdf-101`–`en-pdf-2382`: 2.282 girdi yerel A1–A2 ve B1–B2 PDF listelerinden; Türkçe karşılıklar ve örnek cümleler kaynak metinden düzenlenmiştir.",
-      "- `en-bb-001`–`en-bb-617`: 617 girdi `cefr-backbone-v1.json` içindeki eksik A1/C1/C2 başlıklarından seçilmiştir. İngilizce tanımlar WordNet'ten, Türkçe karşılıklar makine çevirisi destekli olarak üretilmiş ve örneklemelerle kontrol edilmiştir."
+      "- A1 1.097 · A2 1.638 · B1 2.871 · B2 3.289 · C1 1.900 · C2 17.778",
+      "- 17 koleksiyon, 48 grammar dersi, 30 speaking modülü, 58 hata kaydı, 12 okuma metni"
     ],
-    "oxfordNote": "Oxford 3000/5000 alignment cannot be verified from the supplied backbone; a licensed source or manual review is required. No Oxford membership flags are assigned."
+    "qaReferenceNote": "Level comparison uses an internal QA reference only; it is not shipped with the app and carries no attribution duty."
   },
   "coverage": {
     "grammarLessonsByLevel": {

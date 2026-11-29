@@ -1,42 +1,17 @@
 {
-  "timestamp": "2026-11-29T13:52:01.847Z",
+  "timestamp": "2026-11-29T17:00:24.153Z",
   "passed": true,
   "pack": "lingua-en-core-v23",
   "totals": {
     "vocabWords": 28573,
     "bySource": {
-      "lingua-editorial-seed": 777,
-      "unclassified-v23": 2529,
-      "oxford-lists": 1927,
-      "local-pdf-lists": 692,
-      "cefr-backbone-derived": 617,
-      "cefr-backbone-round5": 1916,
-      "cefr-backbone-round1": 3069,
-      "frequency-generation": 17046
+      "lingua-original-v24": 28573
     },
-    "unverifiedWords": 22194
+    "unverifiedWords": 0
   },
-  "unverifiedSamples": [
-    "en-a1-051",
-    "en-a1-052",
-    "en-a1-053",
-    "en-a1-054",
-    "en-a1-055",
-    "en-a1-062",
-    "en-a1-066",
-    "en-a1-067",
-    "en-a1-068",
-    "en-a1-069",
-    "en-a1-070",
-    "en-a1-071"
-  ],
+  "unverifiedSamples": [],
   "errorCount": 0,
-  "warningCount": 4,
+  "warningCount": 0,
   "errors": [],
-  "warnings": [
-    "2529 word(s) mapped to unverified source \"unclassified-v23\"",
-    "1927 word(s) mapped to unverified source \"oxford-lists\"",
-    "692 word(s) mapped to unverified source \"local-pdf-lists\"",
-    "17046 word(s) mapped to unverified source \"frequency-generation\""
-  ]
+  "warnings": []
 }

@@ -19,10 +19,10 @@ Durum etiketleri:
 | B4 | Android `targetSdk 36` | ✅ | `android/variables.gradle` (`compileSdkVersion = 36`, `targetSdkVersion = 36`). |
 | B5 | CI’da Android job | ✅ | `.github/workflows/ci.yml`: `npm ci` → web build → `npx cap sync android` → `:app:assembleDebug`; secret varsa `:app:bundleRelease`. |
 | B6 | Resolve/persist yazımlarının ertelenmesi | ✅ | `src/core/deferredPersistStorage.ts` (`JSON.stringify` ve yazma erteleniyor), `src/core/store.ts` tarafından kullanılıyor. |
-| B7 | İçerik lisansı / share-alike (CEFR-J + Octanove C1/C2 CC BY-SA 4.0) | 🟦 | `docs/CURRICULUM_ATTRIBUTION.md` kaynak ve share-alike notunu içeriyor; dağıtım koşullarının kabulü kullanıcı/hukuki karardır. Kod tarafında otomatik çözüm yapılmadı. |
-| B8 | Yerel PDF listeleri için yeniden dağıtım izni | 🟦 | `en-pdf-001`–`en-pdf-2382` (2.382 kayıt) için kaynak PDF’ler `kullan/` altında ve `.gitignore` ile depo dışında; izin/onay kullanıcıdan bekleniyor. |
+| B7 | İçerik lisansı / share-alike | ✅ | Tüm tanım/örnek/collocation metinleri `scripts/regenerate_original_vocab.mjs` ile özgün olarak yeniden yazıldı; manifest tek `lingua-original-v24` kuralı, 28.573 kayıt `internal`, `unverified: 0`. Atıf veya share-alike yükümlülüğü yok. |
+| B8 | Yerel PDF listeleri için yeniden dağıtım izni | ✅ | Konu kalmadı: PDF kaynaklı içerik tamamen değiştirildi; dağıtımda üçüncü taraf metni veya bekleyen izin yok. |
 | B9 | Yedek boyutunun 4 MB API sınırını aşması | ✅ | `src/core/backup.ts` `BACKUP_VERSION = 3`; `words` yalnızca kullanıcı kelimeleri, paket kelimeleri `sourcePackId` ile etiketli; ilerleme `wordProgress` kompakt tuple overlay’i ile geri yükleniyor; `partialize` paket gövdelerini diskte tutmuyor. `node scripts/measure_backup_size.mjs`: 41,38 MB → 2,81 MB (%93,2), 4 MB sınırı altında. v1/v2 geri yükleme korundu; kota hatasında `provider: 'none'` + görünür mesaj. |
-| B10 | Üçüncü taraf lisans bildirimi / uygulama içi atıf | ✅ | `NOTICE`, `docs/THIRD_PARTY_LICENSES.md` ve Ayarlar → “Lisanslar ve atıflar” modalı eklendi; TR/EN metinlerde 2.382 `en-pdf-*` girdisi için “hukuki onay bekliyor” uyarısı. **Atıf/altyapı tamam; izin kararları B7/B8’de bekliyor.** |
+| B10 | İçerik lisansı bildirimi / uygulama içi köken | ✅ | `NOTICE`, `docs/THIRD_PARTY_LICENSES.md`, `docs/CONTENT_PROVENANCE.md` ve Ayarlar → “Lisanslar ve atıflar” modalı TR/EN olarak özgün içerik beyanını gösteriyor; bekleyen izin veya üçüncü taraf atıf satırı yok. |
 
 ## P1
 

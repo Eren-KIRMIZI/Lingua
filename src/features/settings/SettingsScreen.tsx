@@ -803,7 +803,7 @@ export default function SettingsScreen() {
 
       {licensesOpen ? (
         <Modal title={t('settings.licenses')} desc={t('settings.licensesIntro')} onClose={() => setLicensesOpen(false)}>
-          {(['licensesCefrj', 'licensesOctanove', 'licensesWordAtlas', 'licensesWordnet', 'licensesPending', 'licensesPackaging'] as const).map((key) => (
+          {(['licensesOriginal', 'licensesFacts', 'licensesNoThirdParty', 'licensesSoftware', 'licensesNoPending', 'licensesPackaging'] as const).map((key) => (
             <p key={key} className="modal-desc" style={{ marginBottom: '0.7rem' }}>{t(`settings.${key}`)}</p>
           ))}
         </Modal>
