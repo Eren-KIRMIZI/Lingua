@@ -75,7 +75,11 @@
           "answerIndex": 2,
           "explanationTr": "Gönderdiğin belirli bir bilgiden bahsedildiği için “The” kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Belirli ve belirsiz tekil isimleri a/an/the ya da artikelsiz kullanarak doğru tanıtabilir.",
+      "learningObjectiveEn": "Introduce singular nouns with a/an/the or no article, and explain the choice.",
+      "communicativeFunctionTr": "Yeni bir şeyden ilk kez ve sonra tekrar bahsetme.",
+      "communicativeFunctionEn": "Mention something for the first time and refer back to it."
     },
     {
       "id": "gram-tenses-a1-present",
@@ -151,7 +155,11 @@
           "answerIndex": 1,
           "explanationTr": "“like” durum fiilidir ve 3. tekil şahıs olumsuzda “doesn’t like” olur."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Rutinler ile şu an olan eylemleri Present Simple ve Present Continuous ile ayırt edebilir.",
+      "learningObjectiveEn": "Distinguish routines from actions happening now using Present Simple and Continuous.",
+      "communicativeFunctionTr": "Günlük alışkanlıkları ve anlık durumu anlatma.",
+      "communicativeFunctionEn": "Describe habits and what is happening at the moment."
     },
     {
       "id": "gram-tobe-a1",
@@ -235,7 +243,11 @@
           "answerIndex": 2,
           "explanationTr": "'We' → 'are'; olumsuzda 'are not / aren't'."
         }
-      ]
+      ],
+      "learningObjectiveTr": "am/is/are ile olumlu, olumsuz ve soru cümleleri kurabilir.",
+      "learningObjectiveEn": "Form affirmative, negative and question sentences with am/is/are.",
+      "communicativeFunctionTr": "Kendini tanıtma ve basit durum bildirme.",
+      "communicativeFunctionEn": "Introduce yourself and state simple facts."
     },
     {
       "id": "gram-pronouns-a1",
@@ -319,7 +331,11 @@
           "answerIndex": 1,
           "explanationTr": "İsimden sonra tek başına kullanılan iyelik zamiri 'mine' gerekir."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Özne, nesne ve iyelik zamirlerini cümlede doğru yerde kullanabilir.",
+      "learningObjectiveEn": "Use subject, object and possessive pronouns correctly in sentences.",
+      "communicativeFunctionTr": "Kişileri ve eşyaları tekrar etmeden işaret etme.",
+      "communicativeFunctionEn": "Refer to people and things without repeating their names."
     },
     {
       "id": "gram-there-is-a1",
@@ -398,7 +414,11 @@
           "answerIndex": 1,
           "explanationTr": "Çanta içi → 'in my bag'; cep içi → 'in the pocket'."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Bir yerin varlığını ve konumunu There is/are ve temel edatlarla tarif edebilir.",
+      "learningObjectiveEn": "Describe existence and location with There is/are and basic place prepositions.",
+      "communicativeFunctionTr": "Bir mekânda ne olduğunu tarif etme.",
+      "communicativeFunctionEn": "Say what exists in a place and where it is."
     },
     {
       "id": "gram-modals-a1-can",
@@ -475,7 +495,11 @@
           "answerIndex": 2,
           "explanationTr": "Kibar rica cümleleri \"Can you + V1...?\" ile kurulur."
         }
-      ]
+      ],
+      "learningObjectiveTr": "can ve can’t ile yetenek ve nazik rica cümleleri kurabilir.",
+      "learningObjectiveEn": "Express ability and make polite requests with can and can’t.",
+      "communicativeFunctionTr": "Yetenek bildirme ve yardım isteme.",
+      "communicativeFunctionEn": "Say what you can do and ask for something politely."
     },
     {
       "id": "gram-prep-a1-time-place",
@@ -552,7 +576,11 @@
           "answerIndex": 0,
           "explanationTr": "Sandalyenin üstü (yüzey) \"on\", mutfağın içi (kapalı oda) \"in\" alır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Zaman ve yer bildiren in/on/at edatlarını doğru seçebilir.",
+      "learningObjectiveEn": "Choose in, on and at correctly for time and place expressions.",
+      "communicativeFunctionTr": "Zaman ve konum bilgisi verme.",
+      "communicativeFunctionEn": "Give time and location details clearly."
     },
     {
       "id": "gram-sentence-a1-wh",
@@ -629,7 +657,11 @@
           "answerIndex": 0,
           "explanationTr": "Olumsuz emir cümleleri \"Don’t + V1\" ile kurulur."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Wh- soruları ve basit emir cümleleriyle günlük bilgi isteyebilir.",
+      "learningObjectiveEn": "Ask everyday questions with Wh-words and give simple instructions.",
+      "communicativeFunctionTr": "Bilgi sorma ve kısaca yönlendirme.",
+      "communicativeFunctionEn": "Ask for information and give short directions."
     }
   ]
 }

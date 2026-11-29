@@ -4,8 +4,8 @@
  *
  * Complements scripts/build_and_validate_dataset.mjs (strict JSON schema):
  * this script checks that educational references actually resolve and that
- * no authored field is blank. Sprint 1 content fields (learning objective,
- * communicative function) are reported as warnings until they are authored.
+ * no authored field is blank. The four curriculum objective fields are now
+ * mandatory on every grammar and speaking lesson.
  *
  * Usage: node scripts/validate_content_references.mjs
  * Report: data/content-reference-report.json
@@ -18,6 +18,12 @@ import { foldEnglish, resolveSurfaceForm, surfaceFormsFor } from './lib/lookup_m
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const datasetsDir = join(root, 'public', 'datasets');
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+const OBJECTIVE_FIELDS = [
+  'learningObjectiveTr',
+  'learningObjectiveEn',
+  'communicativeFunctionTr',
+  'communicativeFunctionEn',
+];
 const READING_TOPICS = new Set([
   'daily life', 'travel', 'food', 'community', 'environment',
   'work', 'psychology', 'academic', 'literature', 'technology',
@@ -121,8 +127,7 @@ for (const { item: l, loc } of loadShards('grammar', 'lessons')) {
       err(`${loc}.wordConnections[${i}] "${w}" cannot be resolved to vocabulary words`);
     }
   });
-  if (blank(l.learningObjectiveTr)) warn(`${loc}: missing learningObjectiveTr (Sprint 1 content field)`);
-  if (blank(l.communicativeFunctionTr)) warn(`${loc}: missing communicativeFunctionTr (Sprint 1 content field)`);
+  for (const field of OBJECTIVE_FIELDS) assertText(l[field], `${loc}.${field}`);
 }
 stats.grammarLessons = grammarIds.size;
 
@@ -142,8 +147,7 @@ for (const { item: l, loc } of loadShards('speaking', 'lessons')) {
   (l.dialogue ?? []).forEach((d, i) => {
     for (const field of ['en', 'tr']) assertText(d?.[field], `${loc}.dialogue[${i}].${field}`);
   });
-  if (blank(l.learningObjectiveTr)) warn(`${loc}: missing learningObjectiveTr (Sprint 1 content field)`);
-  if (blank(l.communicativeFunctionTr)) warn(`${loc}: missing communicativeFunctionTr (Sprint 1 content field)`);
+  for (const field of OBJECTIVE_FIELDS) assertText(l[field], `${loc}.${field}`);
 }
 stats.speakingLessons = speakingIds.size;
 

@@ -75,7 +75,11 @@
           "answerIndex": 0,
           "explanationTr": "Önceki eylemi tamamlama vurgusu için Perfect Participle (Having + V3) kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Devrik yapı, vurgu cümlesi ve ortaç cümleciklerini akademik üslupta kullanabilir.",
+      "learningObjectiveEn": "Use inversion, clefts and participle clauses in formal academic prose.",
+      "communicativeFunctionTr": "İleri düzey vurgu ve akış yaratma.",
+      "communicativeFunctionEn": "Create emphasis and cohesion in advanced texts."
     },
     {
       "id": "gram-subjunctive-c1",
@@ -153,7 +157,11 @@
           "answerIndex": 1,
           "explanationTr": "Subjunctive: 'requires that + Subject + be + V3'."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Mandative subjunctive ve devrik koşulları resmî bağlamda doğru kurabilir.",
+      "learningObjectiveEn": "Form mandative subjunctives and inverted conditionals in formal contexts.",
+      "communicativeFunctionTr": "Talep, öneri ve varsayım bildirme.",
+      "communicativeFunctionEn": "State demands, recommendations and unreal conditions formally."
     },
     {
       "id": "gram-discourse-c1",
@@ -230,7 +238,11 @@
           "answerIndex": 1,
           "explanationTr": "'Hardly / Scarcely ... WHEN' sabit eşleşmedir."
         }
-      ]
+      ],
+      "learningObjectiveTr": "albeit/notwithstanding/insofar as gibi bağlaçlarla ödün ve sınır ifade edebilir.",
+      "learningObjectiveEn": "Express concession and scope with advanced discourse connectors.",
+      "communicativeFunctionTr": "Karşı görüşü kabul edip sınır çizme.",
+      "communicativeFunctionEn": "Concede a point while defining its limits."
     },
     {
       "id": "gram-nominal-c1",
@@ -307,7 +319,11 @@
           "answerIndex": 1,
           "explanationTr": "“... yapan şey” anlamında özne isim cümleciği “What” ile kurulur."
         }
-      ]
+      ],
+      "learningObjectiveTr": "İsim cümlecikleri, extraposition ve wh-ever yapılarını esnek biçimde kullanabilir.",
+      "learningObjectiveEn": "Use nominal clauses, extraposition and wh-ever structures flexibly.",
+      "communicativeFunctionTr": "Soyut özne ve odak oluşturma.",
+      "communicativeFunctionEn": "Frame abstract subjects and focal points in argumentation."
     },
     {
       "id": "gram-passive-c1",
@@ -384,7 +400,11 @@
           "answerIndex": 2,
           "explanationTr": "Aşı doğrulanan taraf olduğu için edilgen participle “Having been validated” gerekir."
         }
-      ]
+      ],
+      "learningObjectiveTr": "İleri edilgen aktarım yapılarıyla kaynak belirtmeden iddia sunabilir.",
+      "learningObjectiveEn": "Present attributed claims with advanced passive reporting structures.",
+      "communicativeFunctionTr": "Genel kabul ve uzman görüşü aktarma.",
+      "communicativeFunctionEn": "Report general belief and expert claims impersonally."
     },
     {
       "id": "gram-modals-c1",
@@ -461,7 +481,11 @@
           "answerIndex": 2,
           "explanationTr": "Kanıta dayalı güçlü olumlu geçmiş çıkarımı “must have + V3” ile yapılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Modal nüansları, geçmiş çıkarım ve yumuşatma ile kesinlik derecesini ayarlayabilir.",
+      "learningObjectiveEn": "Adjust certainty with modal nuance, past deduction and hedging.",
+      "communicativeFunctionTr": "İddia gücünü ayarlama ve ihtiyatlı konuşma.",
+      "communicativeFunctionEn": "Calibrate claims and speak with appropriate caution."
     }
   ]
 }

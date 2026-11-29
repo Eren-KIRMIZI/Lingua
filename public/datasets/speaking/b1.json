@@ -90,7 +90,11 @@
           "sampleAnswerEn": "Could you let me know which documents are required to open an account and how long the verification takes?",
           "sampleAnswerTr": "Hesap açmak için hangi belgelerin gerektiğini ve doğrulamanın ne kadar sürdüğünü söyleyebilir misiniz?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Doktor randevusu alabilir ve resmî kurumda ihtiyacını açıklayabilir.",
+      "learningObjectiveEn": "Book a doctor’s appointment and explain your need at an official office.",
+      "communicativeFunctionTr": "Resmî ve sağlık görüşmelerini yürütme.",
+      "communicativeFunctionEn": "Manage appointments and official interactions."
     },
     {
       "id": "spk-work-b1",
@@ -181,7 +185,11 @@
           "sampleAnswerEn": "Could you walk me through how the team handles code reviews and releases on a typical sprint?",
           "sampleAnswerTr": "Ekibin tipik bir sprintte kod incelemelerini ve yayınları nasıl yönettiğini kısaca anlatabilir misiniz?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "İş görüşmesinde deneyimini STAR yöntemiyle örnekleyerek anlatabilir.",
+      "learningObjectiveEn": "Present experience in an interview using STAR-style examples.",
+      "communicativeFunctionTr": "Yetkinlikleri örnekle sunma.",
+      "communicativeFunctionEn": "Demonstrate competence with concrete examples."
     },
     {
       "id": "spk-meetings-b1",
@@ -272,7 +280,11 @@
           "sampleAnswerEn": "From my point of view, we should stick with our current tool for now because switching takes time and the team is already familiar with it.",
           "sampleAnswerTr": "Benim bakış açıma göre şimdilik mevcut aracımızda kalmalıyız çünkü geçiş yapmak zaman alır ve ekip buna zaten aşina."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Toplantıda fikrini söyleyebilir ve kibar biçimde karşı çıkabilir.",
+      "learningObjectiveEn": "Share an opinion in a meeting and disagree politely.",
+      "communicativeFunctionTr": "Görüş alışverişi yapma.",
+      "communicativeFunctionEn": "Exchange views without causing friction."
     },
     {
       "id": "spk-problem-solving-b1",
@@ -363,7 +375,11 @@
           "sampleAnswerEn": "Hello, my delivery arrived today, but one item is missing and another seems to be the wrong size. Could you let me know how to exchange it?",
           "sampleAnswerTr": "Merhaba, siparişim bugün ulaştı ancak bir ürün eksik ve diğeri de yanlış beden gibi görünüyor. Nasıl değiştirebileceğimi söyleyebilir misiniz?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Bir sorunu tarif edebilir ve yardım ya da çözüm isteyebilir.",
+      "learningObjectiveEn": "Describe a problem and ask for practical help or a solution.",
+      "communicativeFunctionTr": "Sorun bildirme ve destek isteme.",
+      "communicativeFunctionEn": "Report an issue and request assistance."
     },
     {
       "id": "spk-opinion-b1",
@@ -454,7 +470,11 @@
           "sampleAnswerEn": "I understand why videos feel convenient, yet I would argue that reading builds deeper vocabulary and patience over time.",
           "sampleAnswerTr": "Videoların neden pratik hissettirdiğini anlıyorum; yine de okumanın zamanla daha derin kelime dağarcığı ve sabır geliştirdiğini savunurum."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Görüşünü gerekçesiyle savunabilir ve farklı görüşe nazikçe yanıt verebilir.",
+      "learningObjectiveEn": "Defend an opinion with reasons and respond to a different view politely.",
+      "communicativeFunctionTr": "Görüş savunma ve tartışmaya katılma.",
+      "communicativeFunctionEn": "Justify your position in a discussion."
     },
     {
       "id": "spk-narrating-b1",
@@ -545,7 +565,11 @@
           "sampleAnswerEn": "At first I felt quite anxious because the interviewer asked unexpected questions. Eventually, I slowed down, took a breath, and gave concrete examples from my past work.",
           "sampleAnswerTr": "Başlangıçta görüşmeci beklenmedik sorular sorduğu için oldukça kaygılı hissettim. Sonunda yavaşladım, nefes aldım ve geçmiş işimden somut örnekler verdim."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Geçmiş bir olayı zaman sırası ve beklenmedik dönüşlerle anlatabilir.",
+      "learningObjectiveEn": "Narrate a past event with clear sequence and an unexpected turn.",
+      "communicativeFunctionTr": "Hikâye anlatma ve akış kurma.",
+      "communicativeFunctionEn": "Tell a story that holds the listener’s attention."
     }
   ]
 }

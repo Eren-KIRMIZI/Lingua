@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-11-29T17:22:18.585Z",
+  "paths": {
+    "A1": 1097,
+    "A2": 1638,
+    "B1": 2871,
+    "B2": 3289,
+    "C1": 5200,
+    "C2": 7500
+  },
+  "promotedToC1": 3300,
+  "archive": 6978,
+  "c2c1Ratio": 1.442,
+  "lessons": 78,
+  "objectiveFieldsChecked": 312,
+  "errors": [],
+  "warnings": [
+    "grammar/B1: 10 lessons, target 14 ±2",
+    "grammar/B2: 10 lessons, target 15 ±2",
+    "grammar/C1: 6 lessons, target 12 ±2",
+    "grammar/C2: 4 lessons, target 10 ±2",
+    "speaking/B1: 6 lessons, target 9 ±2",
+    "speaking/B2: 6 lessons, target 9 ±2",
+    "speaking/C1: 4 lessons, target 7 ±2",
+    "speaking/C2: 3 lessons, target 6 ±2",
+    "reading/A1: 2 items, target 4 ±1",
+    "reading/A2: 2 items, target 4 ±1",
+    "reading/B1: 2 items, target 5 ±1",
+    "reading/B2: 2 items, target 5 ±1",
+    "reading/C1: 2 items, target 5 ±1",
+    "reading/C2: 2 items, target 4 ±1",
+    "mistakes/B2: 10 items, target 12 ±1",
+    "mistakes/C1: 8 items, target 10 ±1",
+    "mistakes/C2: 6 items, target 8 ±1"
+  ]
+}

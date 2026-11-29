@@ -75,7 +75,11 @@
           "answerIndex": 1,
           "explanationTr": "“equipment” sayılamayan isim olduğu için miktar sorusunda “much” kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Sayılabilir ve sayılamayan isimleri çokluk ve miktar ifadeleriyle doğru kullanabilir.",
+      "learningObjectiveEn": "Use countable and uncountable nouns with correct plurals and quantities.",
+      "communicativeFunctionTr": "Miktar ve adet bildirme.",
+      "communicativeFunctionEn": "Talk about quantities and counts."
     },
     {
       "id": "gram-pronouns-a2",
@@ -150,7 +154,11 @@
           "answerIndex": 1,
           "explanationTr": "“traffic” sayılamayan bir isimdir ve olumsuz cümlede “much” ile kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "some/any/much/many/a few/a little ile miktarı doğru ifade edebilir.",
+      "learningObjectiveEn": "Express quantity with some, any, much, many, a few and a little.",
+      "communicativeFunctionTr": "Miktar sorma ve az veya çok olduğunu belirtme.",
+      "communicativeFunctionEn": "Ask about and describe amounts."
     },
     {
       "id": "gram-tenses-a2-past",
@@ -225,7 +233,11 @@
           "answerIndex": 1,
           "explanationTr": "Geçmiş zaman olumsuz cümlesinde “didn’t + V1” (didn’t send) yapısı kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Tamamlanmış geçmiş olaylarla o sırada süren olayları ayırt edebilir.",
+      "learningObjectiveEn": "Distinguish finished past events from ongoing ones in the past.",
+      "communicativeFunctionTr": "Geçmişte olanları ve o an devam edenleri anlatma.",
+      "communicativeFunctionEn": "Narrate completed events and background actions."
     },
     {
       "id": "gram-adj-adv-a2",
@@ -303,7 +315,11 @@
           "answerIndex": 1,
           "explanationTr": "Duyguyu yaşayan kişiler (Everyone) için -ed sıfatı (impressed) kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Sıfat ve zarf farkını karşılaştırma yapılarında doğru uygulayabilir.",
+      "learningObjectiveEn": "Use adjectives and adverbs correctly, including basic comparisons.",
+      "communicativeFunctionTr": "Nitelik ve karşılaştırma bildirme.",
+      "communicativeFunctionEn": "Describe qualities and compare people or things."
     },
     {
       "id": "gram-prep-a2",
@@ -379,7 +395,11 @@
           "answerIndex": 1,
           "explanationTr": "“responsible for” ve ekip içinde bulunma anlamında “in our team” kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "in/on/at ve fiile bağlı edatları yaygın bağlamlarda doğru seçebilir.",
+      "learningObjectiveEn": "Choose in, on, at and common dependent prepositions in context.",
+      "communicativeFunctionTr": "Zaman, yer ve kelime ilişkisi bildirme.",
+      "communicativeFunctionEn": "Express time, place and connections between words."
     },
     {
       "id": "gram-tenses-a2-future",
@@ -456,7 +476,11 @@
           "answerIndex": 1,
           "explanationTr": "Boya zaten alınmış; yani önceden yapılmış bir plan var -> \"are going to\"."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Will ve be going to arasında plan, niyet ve tahmin ayrımı yapabilir.",
+      "learningObjectiveEn": "Choose between will and be going to for plans, intentions and predictions.",
+      "communicativeFunctionTr": "Gelecek plan ve tahminlerini paylaşma.",
+      "communicativeFunctionEn": "Share future plans and predictions."
     },
     {
       "id": "gram-tenses-a2-prescont-future",
@@ -533,7 +557,11 @@
           "answerIndex": 2,
           "explanationTr": "Doğa olayları planlanamadığı için Present Continuous gelecek zaman olarak kullanılmaz."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Kesinleşmiş gelecek planlarını Present Continuous ile ifade edebilir.",
+      "learningObjectiveEn": "Express fixed future arrangements with Present Continuous.",
+      "communicativeFunctionTr": "Kesin tarihli planları bildirme.",
+      "communicativeFunctionEn": "State arrangements that are already fixed."
     },
     {
       "id": "gram-modals-a2-obligation",
@@ -610,7 +638,11 @@
           "answerIndex": 1,
           "explanationTr": "Kanunen yasak olan durumlarda \"mustn’t\" kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "must, have to ve should ile zorunluluk ve tavsiye bildirebilir.",
+      "learningObjectiveEn": "Express obligation and advice with must, have to and should.",
+      "communicativeFunctionTr": "Kural bildirme ve öneri verme.",
+      "communicativeFunctionEn": "State rules and give recommendations."
     },
     {
       "id": "gram-tenses-a2-presperf",
@@ -687,7 +719,11 @@
           "answerIndex": 3,
           "explanationTr": "Soru cümlesinin sonunda \"henüz / şimdiye kadar\" anlamında \"yet\" kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "ever/never/just/already/yet ile deneyim ve yakın geçmişi anlatabilir.",
+      "learningObjectiveEn": "Describe experiences and recent past with ever, never, just, already and yet.",
+      "communicativeFunctionTr": "Deneyim bildirme ve sonuç sorgulama.",
+      "communicativeFunctionEn": "Talk about life experience and recent results."
     },
     {
       "id": "gram-cond-a2-first",
@@ -764,7 +800,11 @@
           "answerIndex": 0,
           "explanationTr": "\"unless\" = \"-mezse / -madıkça\" (hemen çıkmazsak yetişemeyeceğiz)."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Gerçek koşullarda zero ve first conditional cümleleri kurabilir.",
+      "learningObjectiveEn": "Form zero and first conditional sentences for real situations.",
+      "communicativeFunctionTr": "Koşul ve sonuç ilişkisi kurma.",
+      "communicativeFunctionEn": "Link conditions to likely results."
     }
   ]
 }

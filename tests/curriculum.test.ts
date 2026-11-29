@@ -1,0 +1,96 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const root = process.cwd();
+const LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'] as const;
+const EXPECTED_PATHS: Record<string, number> = {
+  a1: 1097, a2: 1638, b1: 2871, b2: 3289, c1: 5200, c2: 7500,
+};
+
+function readJson<T>(relativePath: string): T {
+  return JSON.parse(readFileSync(join(root, relativePath), 'utf8')) as T;
+}
+
+type Word = { id: string; level: string; word: string };
+type VocabShard = { words: Word[] };
+type Collection = { id: string; kind?: string; level?: string; wordIds: string[] };
+type VocabIndex = { collections: Collection[] };
+type Lesson = Record<string, unknown> & { id: string };
+type LessonShard = { lessons: Lesson[] };
+
+const index = readJson<VocabIndex>('public/datasets/vocab/index.json');
+const words = LEVELS.flatMap((level) => readJson<VocabShard>(`public/datasets/vocab/${level}.json`).words);
+const byId = new Map(words.map((w) => [w.id, w]));
+const paths = new Map(
+  LEVELS.map((level) => {
+    const collection = index.collections.find((c) => c.id === `col-en-path-${level}`);
+    assert.ok(collection, `missing curriculum path ${level}`);
+    return [level, collection] as const;
+  }),
+);
+const allPathIds = new Set<string>();
+for (const level of LEVELS) {
+  for (const id of paths.get(level)!.wordIds) allPathIds.add(id);
+}
+
+test('curriculum paths have the approved balanced counts', () => {
+  for (const level of LEVELS) {
+    assert.equal(paths.get(level)?.wordIds.length, EXPECTED_PATHS[level], `${level} path count`);
+    assert.equal(paths.get(level)?.kind, 'curriculum');
+    assert.equal(paths.get(level)?.level, level.toUpperCase());
+  }
+  const ratio = EXPECTED_PATHS.c2 / EXPECTED_PATHS.c1;
+  assert.ok(ratio <= 1.6, `C2/C1 ratio ${ratio} must stay <= 1.6`);
+  assert.ok(EXPECTED_PATHS.a1 < EXPECTED_PATHS.a2);
+  assert.ok(EXPECTED_PATHS.a2 < EXPECTED_PATHS.b1);
+  assert.ok(EXPECTED_PATHS.b1 < EXPECTED_PATHS.b2);
+  assert.ok(EXPECTED_PATHS.b2 < EXPECTED_PATHS.c1);
+  assert.ok(EXPECTED_PATHS.c1 < EXPECTED_PATHS.c2);
+});
+
+test('no word appears in two curriculum paths and every id resolves', () => {
+  const seen = new Set<string>();
+  for (const level of LEVELS) {
+    for (const id of paths.get(level)!.wordIds) {
+      assert.ok(byId.has(id), `${level} path has unknown id ${id}`);
+      assert.ok(!seen.has(id), `${id} appears in more than one path`);
+      seen.add(id);
+    }
+  }
+  assert.equal(seen.size, Object.values(EXPECTED_PATHS).reduce((a, b) => a + b, 0));
+});
+
+test('C1 promotion and C2 archive follow the approved rule without relabelling', () => {
+  const c1 = paths.get('c1')!.wordIds;
+  const promoted = c1.filter((id) => byId.get(id)?.level === 'C2');
+  assert.equal(promoted.length, 3300);
+  assert.ok(promoted.every((id) => id.startsWith('en-r4-')));
+  const archived = words.filter((w) => w.level === 'C2' && !allPathIds.has(w.id));
+  assert.equal(archived.length, 6978);
+  const promotedSet = new Set(promoted);
+  assert.ok(paths.get('c2')!.wordIds.every((id) => byId.get(id)?.level === 'C2' && !promotedSet.has(id)));
+});
+
+test('all grammar and speaking lessons carry the four objective fields', () => {
+  const fields = [
+    'learningObjectiveTr', 'learningObjectiveEn',
+    'communicativeFunctionTr', 'communicativeFunctionEn',
+  ];
+  let lessons = 0;
+  for (const module of ['grammar', 'speaking']) {
+    for (const level of LEVELS) {
+      const shard = readJson<LessonShard>(`public/datasets/${module}/${level}.json`);
+      for (const lesson of shard.lessons) {
+        lessons += 1;
+        for (const field of fields) {
+          assert.equal(typeof lesson[field], 'string', `${lesson.id}.${field} must be a string`);
+          assert.ok((lesson[field] as string).trim().length > 0, `${lesson.id}.${field} must be non-empty`);
+        }
+      }
+    }
+  }
+  assert.equal(lessons, 78);
+  assert.equal(lessons * fields.length, 312);
+});

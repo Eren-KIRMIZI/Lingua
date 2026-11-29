@@ -90,7 +90,11 @@
           "sampleAnswerEn": "By and large, speed gives us an edge; that said, sacrificing architectural integrity would exacerbate maintenance costs down the line.",
           "sampleAnswerTr": "Genel olarak hız bize avantaj sağlıyor; bununla birlikte mimari bütünlükten ödün vermek ileride bakım maliyetlerini ağırlaştıracaktır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Diplomasi, ince vurgu ve ironik anlamı bağlama uygun kullanabilir.",
+      "learningObjectiveEn": "Use diplomacy, subtle emphasis and irony appropriately in high-stakes talk.",
+      "communicativeFunctionTr": "İma ve diplomasi ile anlam yönetme.",
+      "communicativeFunctionEn": "Manage meaning through implication and restraint."
     },
     {
       "id": "spk-debate-c2",
@@ -182,7 +186,11 @@
           "sampleAnswerEn": "While the survey highlights an interesting pattern, I would take a single self-reported sample with a grain of salt until longitudinal usage data corroborates the findings.",
           "sampleAnswerTr": "Anket ilginç bir örüntüye işaret etse de, uzun vadeli kullanım verileri bulguları doğrulayana kadar tek bir öz-bildirim örneğine ihtiyatla yaklaşırdım."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Bir argümanı yeniden çerçevelendirip epistemik hassasiyetle tartışabilir.",
+      "learningObjectiveEn": "Reframe an argument and discuss it with epistemic precision.",
+      "communicativeFunctionTr": "Çerçeve değiştirme ve kesinlik derecesi bildirme.",
+      "communicativeFunctionEn": "Reframe debate and signal degrees of certainty."
     },
     {
       "id": "spk-work-c2",
@@ -273,7 +281,11 @@
           "sampleAnswerEn": "Let us refrain from apportioning blame prematurely and focus instead on isolating the telemetry gap.",
           "sampleAnswerTr": "Erkenden suç paylaştırmaktan kaçınalım ve bunun yerine telemetri boşluğunu tespit etmeye odaklanalım."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Kriz brifingi verip ölçülü ifade ve ikna edici itidalle yönlendirme yapabilir.",
+      "learningObjectiveEn": "Deliver crisis briefings with understatement and persuasive restraint.",
+      "communicativeFunctionTr": "Kriz iletişimi ve ölçülü ikna.",
+      "communicativeFunctionEn": "Guide others through a crisis with calm precision."
     }
   ]
 }

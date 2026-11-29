@@ -75,7 +75,11 @@
           "answerIndex": 1,
           "explanationTr": "“Were + S + to V1” gelecek/hayalî koşulun devrik C2 kalıbıdır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Subjunctive, ellipsis ve fronting yapılarını retorik hassasiyetle kullanabilir.",
+      "learningObjectiveEn": "Employ subjunctive, ellipsis and fronting for rhetorical precision.",
+      "communicativeFunctionTr": "Üslupsal yoğunluk ve vurgu yaratma.",
+      "communicativeFunctionEn": "Create stylistic density and controlled emphasis."
     },
     {
       "id": "gram-hedging-c2",
@@ -152,7 +156,11 @@
           "answerIndex": 1,
           "explanationTr": "'qualified approval' = koşullu/kayıtlı onay (C2'de 'qualified' burada 'sınırlı/şartlı' anlamındadır)."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Hedging, litotes ve üslup kaydırmasıyla anlamı incelikle sınırlandırabilir.",
+      "learningObjectiveEn": "Use hedging, litotes and register shifts to qualify meaning subtly.",
+      "communicativeFunctionTr": "Ölçülü ifade ve ima yoluyla anlam verme.",
+      "communicativeFunctionEn": "Convey meaning through restraint and implication."
     },
     {
       "id": "gram-fronting-so-such-c2",
@@ -229,7 +237,11 @@
           "answerIndex": 2,
           "explanationTr": "Edat + ilgi zamiri (Pied-Piping) kalıbında “that” değil “which” kullanılır: “upon which”."
         }
-      ]
+      ],
+      "learningObjectiveTr": "So/such devriki, pied-piping ve üslupsal öne çekmeyi resmî metinde kullanabilir.",
+      "learningObjectiveEn": "Apply so/such inversion, pied-piping and stylistic fronting in formal text.",
+      "communicativeFunctionTr": "Resmî anlatımda ritim ve vurgu kurma.",
+      "communicativeFunctionEn": "Shape rhythm and emphasis in high-register writing."
     },
     {
       "id": "gram-nominalisation-c2",
@@ -306,7 +318,11 @@
           "answerIndex": 1,
           "explanationTr": "İsim (“calibration”) öncesi niteleyici daima sıfat (“meticulous”) olmalıdır, zarf değil."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Adlaştırma ve dilbilgisel metaforla akademik metni yoğunlaştırabilir.",
+      "learningObjectiveEn": "Condense academic writing through nominalisation and grammatical metaphor.",
+      "communicativeFunctionTr": "Akademik yoğunluk ve nesnellik kazandırma.",
+      "communicativeFunctionEn": "Achieve academic density and objectivity in prose."
     }
   ]
 }

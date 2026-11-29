@@ -90,7 +90,11 @@
           "sampleAnswerEn": "Just to recap before we wrap up: we agreed to prioritize bug fixes this week and revisit the redesign on Monday.",
           "sampleAnswerTr": "Bitirmeden önce kısaca özetlemek gerekirse: bu hafta hata düzeltmelerine öncelik verip pazartesi günü yeniden tasarımı ele almaya karar verdik."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Toplantıda görüş belirtip uzlaşma sağlayan değişiklik önerileri sunabilir.",
+      "learningObjectiveEn": "State views in a meeting and propose changes that build agreement.",
+      "communicativeFunctionTr": "Uzlaşma arayan tartışma yürütme.",
+      "communicativeFunctionEn": "Keep a discussion constructive and solution-focused."
     },
     {
       "id": "spk-tech-b2",
@@ -181,7 +185,11 @@
           "sampleAnswerEn": "Thanks for the clean PR! One minor suggestion: could we extract this repeated logic into a shared helper so it is easier to test?",
           "sampleAnswerTr": "Temiz PR için teşekkürler! Küçük bir öneri: test etmesi daha kolay olsun diye bu tekrarlanan mantığı ortak bir yardımcı fonksiyona çıkarabilir miyiz?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Teknik tercihleri, ödünleşimleri ve kod incelemesi yorumlarını açıklayabilir.",
+      "learningObjectiveEn": "Explain technical choices, trade-offs and code review comments.",
+      "communicativeFunctionTr": "Teknik kararları gerekçelendirme.",
+      "communicativeFunctionEn": "Justify technical decisions to colleagues."
     },
     {
       "id": "spk-work-b2",
@@ -273,7 +281,11 @@
           "sampleAnswerEn": "To clarify, we ran into an unexpected migration issue, which consequently pushed testing back by one day. Provided that today's checks pass, we remain on track for Monday.",
           "sampleAnswerTr": "Netleştirmek gerekirse beklenmedik bir taşıma sorunuyla karşılaştık ve bu da testleri bir gün geriye attı. Bugünkü kontrollerin geçmesi şartıyla Pazartesi için takvimdeyiz."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Proje durumu ve kapsam değişikliğini net biçimde aktarıp müzakere edebilir.",
+      "learningObjectiveEn": "Report project status and negotiate scope changes clearly.",
+      "communicativeFunctionTr": "İş güncellemesi ve müzakere.",
+      "communicativeFunctionEn": "Update stakeholders and negotiate scope."
     },
     {
       "id": "spk-negotiation-b2",
@@ -364,7 +376,11 @@
           "sampleAnswerEn": "I love those extra ideas, though adding three screens this week would compromise testing quality on Friday's release. Let's deliver the core flow reliably now and schedule those additions for phase two.",
           "sampleAnswerTr": "O ekstra fikirler harika; ancak bu hafta üç ekran eklemek Cuma çıkışındaki test kalitesini riske atar. Şimdi çekirdek akışı güvenle teslim edelim ve bu eklemeleri ikinci aşamaya planlayalım."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Teslim tarihi, kapsam ve ücret konularında sakin biçimde pazarlık yapabilir.",
+      "learningObjectiveEn": "Negotiate deadlines, scope and fees calmly and professionally.",
+      "communicativeFunctionTr": "Karşılıklı kabul edilebilir koşullar kurma.",
+      "communicativeFunctionEn": "Reach mutually acceptable terms."
     },
     {
       "id": "spk-presentation-b2",
@@ -455,7 +471,11 @@
           "sampleAnswerEn": "That's a really sharp point. I want to avoid guessing rough figures on the spot, so let me verify the exact seasonal numbers after this call and share a brief summary before five.",
           "sampleAnswerTr": "Gerçekten keskin bir nokta. Burada tahmini rakamlar uydurmaktan kaçınmak istiyorum; bu yüzden görüşmeden sonra kesin mevsimlik rakamları doğrulayıp saat beşten önce kısa bir özet paylaşayım."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Sunumunu yapılandırabilir ve gelen soruları düzenli yanıtlayabilir.",
+      "learningObjectiveEn": "Structure a presentation and handle audience questions coherently.",
+      "communicativeFunctionTr": "Bilgi sunma ve soru yönetme.",
+      "communicativeFunctionEn": "Present information and manage Q&A."
     },
     {
       "id": "spk-debate-b2",
@@ -546,7 +566,11 @@
           "sampleAnswerEn": "To a large extent, theory lectures work well online because learners can pause and replay complex explanations. However, laboratory teamwork and live seminar debates still belong in shared physical rooms, making a hybrid model ideal.",
           "sampleAnswerTr": "Büyük ölçüde teori dersleri öğrenciler karmaşık açıklamaları durdurup tekrar izleyebildiği için çevrimiçinde iyi işler. Ancak laboratuvar ekip çalışması ve canlı seminer tartışmaları hâlâ ortak fiziksel odalara aittir; bu da hibrit modeli ideal kılar."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Artıları eksileri tartıp karşı argümanı ölçülü biçimde yanıtlayabilir.",
+      "learningObjectiveEn": "Weigh trade-offs and answer counterarguments without overstating.",
+      "communicativeFunctionTr": "Argüman değerlendirme ve yanıtlama.",
+      "communicativeFunctionEn": "Evaluate arguments and respond fairly."
     }
   ]
 }

@@ -94,6 +94,12 @@ export default function GrammarScreen({
             <p className="muted" style={{ fontSize: '0.84rem', marginTop: '0.45rem', lineHeight: 1.55 }}>
               {activeLesson.summaryTr}
             </p>
+            <div style={{ marginTop: '0.7rem' }}>
+              <div className="detail-section-title">Kazanım</div>
+              <p className="muted" style={{ fontSize: '0.82rem', lineHeight: 1.5 }}>{activeLesson.learningObjectiveTr}</p>
+              <div className="detail-section-title" style={{ marginTop: '0.45rem' }}>İletişim işlevi</div>
+              <p className="muted" style={{ fontSize: '0.82rem', lineHeight: 1.5 }}>{activeLesson.communicativeFunctionTr}</p>
+            </div>
             <div className="grammar-formula-box">{activeLesson.formula}</div>
           </div>
 

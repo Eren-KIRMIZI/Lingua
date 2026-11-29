@@ -24,6 +24,7 @@ const steps = [
   ['Content provenance', ['scripts/validate_content_provenance.mjs']],
   ['Curriculum alignment', ['scripts/analyze_curriculum_gaps.mjs']],
   ['Objective/function gaps', ['scripts/audit_learning_objectives.mjs']],
+  ['Curriculum', ['scripts/validate_curriculum.mjs']],
   ['Vocabulary quality', ['scripts/audit_vocab_quality.mjs']],
   ['Secret scan', ['scripts/scan_secrets.mjs']],
   ['Regression tests', ['scripts/run_tests.mjs']],

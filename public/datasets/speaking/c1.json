@@ -90,7 +90,11 @@
           "sampleAnswerEn": "To put it concisely, while the upfront engineering effort is nontrivial, the long-term maintainability gains far outweigh the short-term costs.",
           "sampleAnswerTr": "Özlü ifade etmek gerekirse, başlangıçtaki mühendislik emeği azımsanacak gibi olmasa da uzun vadeli sürdürülebilirlik kazanımları kısa vadeli maliyetlerden açıkça ağır basmaktadır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Yumuşatma ve nüans kullanarak akıcı, ikna edici ve ölçülü konuşabilir.",
+      "learningObjectiveEn": "Speak with fluency, nuance and persuasive hedging in senior contexts.",
+      "communicativeFunctionTr": "Üst düzey akıcılık ve ikna.",
+      "communicativeFunctionEn": "Persuade with controlled nuance."
     },
     {
       "id": "spk-tech-c1",
@@ -182,7 +186,11 @@
           "sampleAnswerEn": "The issue inadvertently crept in due to a gap in schema validation. Going forward, I propose that every update pass stringent automated checks before deployment so we alleviate this risk permanently.",
           "sampleAnswerTr": "Sorun, şema doğrulamasındaki bir boşluk nedeniyle farkında olmadan içeri sızdı. İleriye dönük olarak, bu riski kalıcı biçimde hafifletmek için her güncellemenin yayından önce sıkı otomatik kontrollerden geçmesini öneriyorum."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Mimari ödünleşimleri, olay analizini ve stratejik itirazı net ifade edebilir.",
+      "learningObjectiveEn": "Explain architecture trade-offs, post-mortems and strategic pushback.",
+      "communicativeFunctionTr": "Teknik strateji tartışması yürütme.",
+      "communicativeFunctionEn": "Challenge technical strategy constructively."
     },
     {
       "id": "spk-debate-c1",
@@ -273,7 +281,11 @@
           "sampleAnswerEn": "To play devil’s advocate for a moment, what contingency do we have if our primary cloud supplier raises prices by twenty percent?",
           "sampleAnswerTr": "Bir anlığına şeytanın avukatlığını yaparsak, birincil bulut sağlayıcımız fiyatları yüzde yirmi artırırsa nasıl bir acil durum planımız var?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Varsayımları sorgulayarak akademik ve politika tartışmasına katılabilir.",
+      "learningObjectiveEn": "Challenge assumptions gracefully in academic and policy debates.",
+      "communicativeFunctionTr": "Varsayım sorgulama ve tartışma yönetme.",
+      "communicativeFunctionEn": "Question premises and steer a high-level debate."
     },
     {
       "id": "spk-work-c1",
@@ -364,7 +376,11 @@
           "sampleAnswerEn": "Let me summarise these revised priorities in writing right after our call so stakeholders have complete clarity.",
           "sampleAnswerTr": "Görüşmemizin hemen ardından bu güncellenmiş öncelikleri yazılı olarak özetleyeyim ki tüm paydaşlar tam netliğe sahip olsun."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Yüksek riskli müzakerede kapsamı koruyabilir ve durumu üst birime taşıyabilir.",
+      "learningObjectiveEn": "Protect scope in high-stakes negotiation and escalate issues professionally.",
+      "communicativeFunctionTr": "Kapsam koruma ve eskalasyon.",
+      "communicativeFunctionEn": "Hold your position and escalate when needed."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T17:00:20.980Z",
+  "generatedAt": "2026-11-29T17:22:18.058Z",
   "method": {
     "readOnly": true,
     "fields": [
@@ -13,9 +13,9 @@
   },
   "totals": {
     "lessons": 78,
-    "lessonsWithMissingFields": 78,
+    "lessonsWithMissingFields": 0,
     "fieldChecks": 312,
-    "missingFieldChecks": 312
+    "missingFieldChecks": 0
   },
   "modules": [
     {
@@ -23,20 +23,20 @@
       "totalLessons": 48,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 0,
-          "missing": 48
+          "present": 48,
+          "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 0,
-          "missing": 48
+          "present": 48,
+          "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 0,
-          "missing": 48
+          "present": 48,
+          "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 0,
-          "missing": 48
+          "present": 48,
+          "missing": 0
         }
       },
       "groups": [
@@ -45,10 +45,10 @@
           "category": "modals",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -56,10 +56,10 @@
           "category": "nounsArticles",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -67,10 +67,10 @@
           "category": "prepositions",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -78,10 +78,10 @@
           "category": "pronounsDeterminers",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -89,10 +89,10 @@
           "category": "sentenceForms",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -100,10 +100,10 @@
           "category": "tenses",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -111,10 +111,10 @@
           "category": "verbsAuxiliaries",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -122,10 +122,10 @@
           "category": "adjectivesAdverbs",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -133,10 +133,10 @@
           "category": "conditionals",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -144,10 +144,10 @@
           "category": "modals",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -155,10 +155,10 @@
           "category": "nounsArticles",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -166,10 +166,10 @@
           "category": "prepositions",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -177,10 +177,10 @@
           "category": "pronounsDeterminers",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -188,10 +188,10 @@
           "category": "tenses",
           "lessons": 4,
           "missingByField": {
-            "learningObjectiveTr": 4,
-            "learningObjectiveEn": 4,
-            "communicativeFunctionTr": 4,
-            "communicativeFunctionEn": 4
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -199,10 +199,10 @@
           "category": "complexStructures",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -210,10 +210,10 @@
           "category": "conditionals",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -221,10 +221,10 @@
           "category": "modals",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -232,10 +232,10 @@
           "category": "passiveCausative",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -243,10 +243,10 @@
           "category": "prepositions",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -254,10 +254,10 @@
           "category": "reportedSpeech",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -265,10 +265,10 @@
           "category": "sentenceForms",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -276,10 +276,10 @@
           "category": "tenses",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -287,10 +287,10 @@
           "category": "verbsAuxiliaries",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -298,10 +298,10 @@
           "category": "complexStructures",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -309,10 +309,10 @@
           "category": "conditionals",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -320,10 +320,10 @@
           "category": "modals",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -331,10 +331,10 @@
           "category": "passiveCausative",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -342,10 +342,10 @@
           "category": "reportedSpeech",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -353,10 +353,10 @@
           "category": "sentenceForms",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -364,10 +364,10 @@
           "category": "tenses",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -375,10 +375,10 @@
           "category": "complexStructures",
           "lessons": 4,
           "missingByField": {
-            "learningObjectiveTr": 4,
-            "learningObjectiveEn": 4,
-            "communicativeFunctionTr": 4,
-            "communicativeFunctionEn": 4
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -386,10 +386,10 @@
           "category": "modals",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -397,10 +397,10 @@
           "category": "passiveCausative",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -408,10 +408,10 @@
           "category": "complexStructures",
           "lessons": 3,
           "missingByField": {
-            "learningObjectiveTr": 3,
-            "learningObjectiveEn": 3,
-            "communicativeFunctionTr": 3,
-            "communicativeFunctionEn": 3
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -419,83 +419,34 @@
           "category": "nounsArticles",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         }
       ],
-      "missingLessonIds": [
-        "gram-nouns-a1",
-        "gram-tenses-a1-present",
-        "gram-tobe-a1",
-        "gram-pronouns-a1",
-        "gram-there-is-a1",
-        "gram-modals-a1-can",
-        "gram-prep-a1-time-place",
-        "gram-sentence-a1-wh",
-        "gram-nouns-a2",
-        "gram-pronouns-a2",
-        "gram-tenses-a2-past",
-        "gram-adj-adv-a2",
-        "gram-prep-a2",
-        "gram-tenses-a2-future",
-        "gram-tenses-a2-prescont-future",
-        "gram-modals-a2-obligation",
-        "gram-tenses-a2-presperf",
-        "gram-cond-a2-first",
-        "gram-verbs-b1",
-        "gram-tenses-b1-perfect",
-        "gram-modals-b1",
-        "gram-questions-b1",
-        "gram-passive-b1-b2",
-        "gram-used-to-b1",
-        "gram-relative-b1",
-        "gram-reported-b1",
-        "gram-cond-b1-second",
-        "gram-prepositions-b1",
-        "gram-tenses-b2-past-perfect",
-        "gram-modals-b2-past",
-        "gram-conditionals-b1-b2",
-        "gram-reported-b2",
-        "gram-complex-b2-relative",
-        "gram-participle-b2",
-        "gram-cond-b2-third-mixed",
-        "gram-wish-b2",
-        "gram-causative-b2",
-        "gram-cleft-emphasis-b2",
-        "gram-complex-c1-inversion",
-        "gram-subjunctive-c1",
-        "gram-discourse-c1",
-        "gram-nominal-c1",
-        "gram-passive-c1",
-        "gram-modals-c1",
-        "gram-complex-c2-nuance",
-        "gram-hedging-c2",
-        "gram-fronting-so-such-c2",
-        "gram-nominalisation-c2"
-      ]
+      "missingLessonIds": []
     },
     {
       "id": "speaking",
       "totalLessons": 30,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 0,
-          "missing": 30
+          "present": 30,
+          "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 0,
-          "missing": 30
+          "present": 30,
+          "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 0,
-          "missing": 30
+          "present": 30,
+          "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 0,
-          "missing": 30
+          "present": 30,
+          "missing": 0
         }
       },
       "groups": [
@@ -504,10 +455,10 @@
           "category": "dailySituations",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -515,10 +466,10 @@
           "category": "introductions",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -526,10 +477,10 @@
           "category": "travelHousing",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -537,10 +488,10 @@
           "category": "dailySituations",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -548,10 +499,10 @@
           "category": "healthOfficial",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -559,10 +510,10 @@
           "category": "travelHousing",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -570,10 +521,10 @@
           "category": "workInterviews",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -581,10 +532,10 @@
           "category": "dailySituations",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -592,10 +543,10 @@
           "category": "healthOfficial",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -603,10 +554,10 @@
           "category": "meetingsDebate",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -614,10 +565,10 @@
           "category": "workInterviews",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -625,10 +576,10 @@
           "category": "meetingsDebate",
           "lessons": 3,
           "missingByField": {
-            "learningObjectiveTr": 3,
-            "learningObjectiveEn": 3,
-            "communicativeFunctionTr": 3,
-            "communicativeFunctionEn": 3
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -636,10 +587,10 @@
           "category": "techEngineering",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -647,10 +598,10 @@
           "category": "workInterviews",
           "lessons": 2,
           "missingByField": {
-            "learningObjectiveTr": 2,
-            "learningObjectiveEn": 2,
-            "communicativeFunctionTr": 2,
-            "communicativeFunctionEn": 2
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -658,10 +609,10 @@
           "category": "fluencyPronunciation",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -669,10 +620,10 @@
           "category": "meetingsDebate",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -680,10 +631,10 @@
           "category": "techEngineering",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -691,10 +642,10 @@
           "category": "workInterviews",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -702,10 +653,10 @@
           "category": "fluencyPronunciation",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -713,10 +664,10 @@
           "category": "meetingsDebate",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         },
         {
@@ -724,45 +675,14 @@
           "category": "workInterviews",
           "lessons": 1,
           "missingByField": {
-            "learningObjectiveTr": 1,
-            "learningObjectiveEn": 1,
-            "communicativeFunctionTr": 1,
-            "communicativeFunctionEn": 1
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
           }
         }
       ],
-      "missingLessonIds": [
-        "spk-intro-a1",
-        "spk-daily-cafe-a1",
-        "spk-directions-a1",
-        "spk-shopping-a1",
-        "spk-hotel-a1",
-        "spk-daily-a2",
-        "spk-travel-a2",
-        "spk-health-a2",
-        "spk-invitations-a2",
-        "spk-airport-a2",
-        "spk-work-routine-a2",
-        "spk-health-b1",
-        "spk-work-b1",
-        "spk-meetings-b1",
-        "spk-problem-solving-b1",
-        "spk-opinion-b1",
-        "spk-narrating-b1",
-        "spk-meetings-b2",
-        "spk-tech-b2",
-        "spk-work-b2",
-        "spk-negotiation-b2",
-        "spk-presentation-b2",
-        "spk-debate-b2",
-        "spk-fluency-c1",
-        "spk-tech-c1",
-        "spk-debate-c1",
-        "spk-work-c1",
-        "spk-fluency-c2",
-        "spk-debate-c2",
-        "spk-work-c2"
-      ]
+      "missingLessonIds": []
     }
   ]
 }

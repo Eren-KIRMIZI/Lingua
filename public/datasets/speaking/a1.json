@@ -90,7 +90,11 @@
           "sampleAnswerEn": "How long have you lived in this neighborhood, and what do you do for a living?",
           "sampleAnswerTr": "Bu mahallede ne zamandır yaşıyorsun ve ne iş yapıyorsun?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Adını, geldiği yeri ve işini 2–3 cümleyle tanıtabilir.",
+      "learningObjectiveEn": "Introduce yourself with your name, origin and job in short turns.",
+      "communicativeFunctionTr": "Sohbet başlatma ve kendini tanıtma.",
+      "communicativeFunctionEn": "Open a conversation and introduce yourself."
     },
     {
       "id": "spk-daily-cafe-a1",
@@ -181,7 +185,11 @@
           "sampleAnswerEn": "Excuse me, could we have the bill, please? Can we pay by card?",
           "sampleAnswerTr": "Afedersiniz, hesabı alabilir miyiz, lütfen? Kartla ödeyebilir miyiz?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Kafede sipariş verebilir, fiyat ve ödeme hakkında kısa sorular sorabilir.",
+      "learningObjectiveEn": "Order food and ask short questions about price and payment.",
+      "communicativeFunctionTr": "Sipariş verme ve ödeme sorma.",
+      "communicativeFunctionEn": "Place an order and handle payment."
     },
     {
       "id": "spk-directions-a1",
@@ -272,7 +280,11 @@
           "sampleAnswerEn": "How long does it take on foot? Thank you very much for your help.",
           "sampleAnswerTr": "Yürüyerek ne kadar sürer? Yardımınız için çok teşekkür ederim."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Yol tarifi sorabilir ve basit yönlendirmeleri anlayabilir.",
+      "learningObjectiveEn": "Ask for directions and follow simple route instructions.",
+      "communicativeFunctionTr": "Yer bulma ve ulaşım sorma.",
+      "communicativeFunctionEn": "Find your way and ask about transport."
     },
     {
       "id": "spk-shopping-a1",
@@ -363,7 +375,11 @@
           "sampleAnswerEn": "Can I try it on? Great, it fits well. I will pay by card, please.",
           "sampleAnswerTr": "Deneyebilir miyim? Harika, tam oldu. Kartla ödeyeceğim lütfen."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Beden, renk ve fiyat sorarak kısa alışveriş diyaloğu yürütebilir.",
+      "learningObjectiveEn": "Ask about size, colour and price in a short shopping exchange.",
+      "communicativeFunctionTr": "Alışverişte ihtiyaç belirtme.",
+      "communicativeFunctionEn": "State what you want while shopping."
     },
     {
       "id": "spk-hotel-a1",
@@ -454,7 +470,11 @@
           "sampleAnswerEn": "What time is check-out tomorrow, and can I leave my bag here after that?",
           "sampleAnswerTr": "Yarın çıkış saat kaçta ve sonrasında çantamı burada bırakabilir miyim?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Otele girişte rezervasyonunu ve oda tercihini kısaca ifade edebilir.",
+      "learningObjectiveEn": "Check in at a hotel and state your reservation and room preference.",
+      "communicativeFunctionTr": "Konaklama işlemlerini başlatma.",
+      "communicativeFunctionEn": "Handle a simple hotel check-in."
     }
   ]
 }

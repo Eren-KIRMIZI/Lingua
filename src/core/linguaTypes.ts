@@ -224,6 +224,10 @@ export interface GrammarLesson {
   examples: GrammarExample[];
   commonMistakes: GrammarMistake[];
   wordConnections?: string[];
+  learningObjectiveTr: string;
+  learningObjectiveEn: string;
+  communicativeFunctionTr: string;
+  communicativeFunctionEn: string;
   quiz: GrammarQuizItem[];
 }
 
@@ -260,6 +264,10 @@ export interface SpeakingLesson {
   title: string;
   titleTr: string;
   contextTr: string;
+  learningObjectiveTr: string;
+  learningObjectiveEn: string;
+  communicativeFunctionTr: string;
+  communicativeFunctionEn: string;
   keyPhrases: SpeakingPhrase[];
   dialogue: DialogueTurn[];
   pronunciationFocus?: {

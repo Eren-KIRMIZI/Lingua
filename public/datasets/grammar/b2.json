@@ -74,7 +74,11 @@
           "answerIndex": 1,
           "explanationTr": "Şimdiki somut kanıta (kara bulutlar) dayalı yakın gelecek tahmini için “be going to” kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Past Perfect ile olayların kronolojisini ve gelecek yapılarını netleştirebilir.",
+      "learningObjectiveEn": "Clarify event sequences with Past Perfect and use advanced future forms.",
+      "communicativeFunctionTr": "Geçmiş olayların sırasını açıklama.",
+      "communicativeFunctionEn": "Explain which past event happened first."
     },
     {
       "id": "gram-modals-b2-past",
@@ -150,7 +154,11 @@
           "answerIndex": 1,
           "explanationTr": "Yapılmış bir hatadan duyulan pişmanlık “shouldn’t have + V3” ile anlatılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "should have/must have/could have ile pişmanlık ve geçmiş çıkarımı ifade edebilir.",
+      "learningObjectiveEn": "Express regret and deductive reasoning about the past with modal perfects.",
+      "communicativeFunctionTr": "Pişmanlık ve geçmişe dönük tahmin bildirme.",
+      "communicativeFunctionEn": "Comment on past choices and infer what happened."
     },
     {
       "id": "gram-conditionals-b1-b2",
@@ -227,7 +235,11 @@
           "answerIndex": 1,
           "explanationTr": "Gerçekleşmesi mümkün gelecek koşulunda (Type 1) “if” içinde Present Simple (is) kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Tüm koşul tiplerini ve karışık yapıları bağlama uygun seçebilir.",
+      "learningObjectiveEn": "Select zero, first, second, third and mixed conditionals by context.",
+      "communicativeFunctionTr": "Farklı koşul ve sonuç ilişkileri kurma.",
+      "communicativeFunctionEn": "Express real, unreal and mixed condition-result links."
     },
     {
       "id": "gram-reported-b2",
@@ -303,7 +315,11 @@
           "answerIndex": 1,
           "explanationTr": "Olumsuz emir/uyarı aktarırken “warn someone not to + V1” kalıbı kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Aktarım fiilleriyle dolaylı anlatımı üsluba uygun biçimde aktarabilir.",
+      "learningObjectiveEn": "Report speech with reporting verbs and appropriate style.",
+      "communicativeFunctionTr": "Görüş ve iddiaları kaynak göstererek aktarma.",
+      "communicativeFunctionEn": "Attribute claims and opinions in discussion."
     },
     {
       "id": "gram-complex-b2-relative",
@@ -378,7 +394,11 @@
           "answerIndex": 1,
           "explanationTr": "“of / with / to” gibi edatlardan hemen sonra kişiler için “who” değil “whom” kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Tanımlayıcı ve tanımsız ilgi cümleciklerini ayırt ederek kullanabilir.",
+      "learningObjectiveEn": "Distinguish defining from non-defining relative clauses in use.",
+      "communicativeFunctionTr": "Ek bilgi ile tanımlama yapma.",
+      "communicativeFunctionEn": "Add defining and non-essential information smoothly."
     },
     {
       "id": "gram-participle-b2",
@@ -460,7 +480,11 @@
           "answerIndex": 2,
           "explanationTr": "Boşluktan sonra '-ing' ('having') geldiği için edat olan 'Despite' gerekir."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Ortaç cümlecikleri ve zıtlık bağlaçlarıyla anlatımı sıkıştırabilir.",
+      "learningObjectiveEn": "Use participle clauses and contrast connectors to compress writing.",
+      "communicativeFunctionTr": "Zaman ve zıtlık ilişkilerini kısa ifade etme.",
+      "communicativeFunctionEn": "Pack timing and contrast into concise sentences."
     },
     {
       "id": "gram-cond-b2-third-mixed",
@@ -538,7 +562,11 @@
           "answerIndex": 1,
           "explanationTr": "3. Tip devrik koşul cümlesinde \"If we had spotted\" yerine \"Had we spotted\" kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Geçmiş pişmanlıkları ve bunların şimdiki sonuçlarını karma koşullarla anlatabilir.",
+      "learningObjectiveEn": "Express past regrets and their present results with third and mixed conditionals.",
+      "communicativeFunctionTr": "Pişmanlık ile bugünkü durum arasında bağ kurma.",
+      "communicativeFunctionEn": "Link a past regret to a present consequence."
     },
     {
       "id": "gram-wish-b2",
@@ -616,7 +644,11 @@
           "answerIndex": 1,
           "explanationTr": "Başkalarının rahatsız edici bir alışkanlığını değiştirmesini dilerken \"wish + someone + would\" seçilir."
         }
-      ]
+      ],
+      "learningObjectiveTr": "wish/if only/would rather ile istek ve pişmanlıkları ifade edebilir.",
+      "learningObjectiveEn": "Express wishes, regrets and preferences with wish, if only and would rather.",
+      "communicativeFunctionTr": "Keşke ve tercih bildirme.",
+      "communicativeFunctionEn": "Voice wishes and preferences tactfully."
     },
     {
       "id": "gram-causative-b2",
@@ -694,7 +726,11 @@
           "answerIndex": 1,
           "explanationTr": "\"get + someone + TO + V1\" yapısında mastar \"to\" zorunludur."
         }
-      ]
+      ],
+      "learningObjectiveTr": "have/get something done ve make/let yapılarını doğru özneyle kullanabilir.",
+      "learningObjectiveEn": "Use have/get something done and make/let constructions accurately.",
+      "communicativeFunctionTr": "Bir işi başkasına yaptırma ve izin verme.",
+      "communicativeFunctionEn": "Talk about services arranged for you and permission given."
     },
     {
       "id": "gram-cleft-emphasis-b2",
@@ -772,7 +808,11 @@
           "answerIndex": 2,
           "explanationTr": "\"It was [X] that...\" vurgulu cümle kalıbında cansız kavramlar için \"that\" kullanılır."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Cleft yapılarla cümlede vurgulamak istediği öğeyi öne çıkarabilir.",
+      "learningObjectiveEn": "Highlight the focused element of a message with cleft sentences.",
+      "communicativeFunctionTr": "Vurgu ve odak yaratma.",
+      "communicativeFunctionEn": "Shift emphasis to the information that matters most."
     }
   ]
 }

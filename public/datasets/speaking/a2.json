@@ -90,7 +90,11 @@
           "sampleAnswerEn": "Excuse me, could we get the bill and split it by card, please?",
           "sampleAnswerTr": "Afedersiniz, hesabı alıp kartla ayrı ayrı ödeyebilir miyiz lütfen?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Restoran ve alışverişte nazik istek ve iade cümleleri kurabilir.",
+      "learningObjectiveEn": "Make polite requests and returns in restaurants and shops.",
+      "communicativeFunctionTr": "Nazik istek ve şikâyet iletme.",
+      "communicativeFunctionEn": "Request changes politely and report a problem."
     },
     {
       "id": "spk-travel-a2",
@@ -181,7 +185,11 @@
           "sampleAnswerEn": "Hi, I have a reservation under my name. Is early check-in available, and what time is breakfast served?",
           "sampleAnswerTr": "Merhaba, adıma bir rezervasyon var. Erken giriş mümkün mü ve kahvaltı saat kaçta veriliyor?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Otel ve daire kiralama görüşmesinde temel koşulları sorabilir.",
+      "learningObjectiveEn": "Ask about basic terms when arranging a hotel or rental apartment.",
+      "communicativeFunctionTr": "Seyahat düzenlemesi yapma.",
+      "communicativeFunctionEn": "Arrange travel and accommodation details."
     },
     {
       "id": "spk-health-a2",
@@ -273,7 +281,11 @@
           "sampleAnswerEn": "Hello, I would like to make an appointment for tomorrow if possible. I prefer a morning slot.",
           "sampleAnswerTr": "Merhaba, mümkünse yarın için randevu almak istiyorum. Sabah saatlerini tercih ederim."
         }
-      ]
+      ],
+      "learningObjectiveTr": "Eczane ve klinikte belirti tarif edip temel sorular sorabilir.",
+      "learningObjectiveEn": "Describe symptoms and ask basic questions at a pharmacy or clinic.",
+      "communicativeFunctionTr": "Sağlık sorunu bildirme.",
+      "communicativeFunctionEn": "Explain a health issue to a professional."
     },
     {
       "id": "spk-invitations-a2",
@@ -364,7 +376,11 @@
           "sampleAnswerEn": "I would love to come, but I’m afraid I have to finish a report tonight. How about Friday instead?",
           "sampleAnswerTr": "Gelmeyi çok isterdim ama korkarım bu akşam bir raporu bitirmem gerekiyor. Onun yerine cumaya ne dersin?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Davet edebilir, kabul edebilir ve kibarca reddedebilir.",
+      "learningObjectiveEn": "Invite someone, accept and decline politely with a reason.",
+      "communicativeFunctionTr": "Sosyal plan yapma ve yanıtlama.",
+      "communicativeFunctionEn": "Make and respond to social plans."
     },
     {
       "id": "spk-airport-a2",
@@ -455,7 +471,11 @@
           "sampleAnswerEn": "Excuse me, which way is gate fourteen after passport control?",
           "sampleAnswerTr": "Afedersiniz, pasaport kontrolünden sonra 14 numaralı kapı ne tarafta?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "Havalimanında check-in, bagaj ve kapı bilgisi alabilir.",
+      "learningObjectiveEn": "Handle check-in, luggage and gate information at the airport.",
+      "communicativeFunctionTr": "Seyahat sürecinde bilgi alma.",
+      "communicativeFunctionEn": "Get the information needed before boarding."
     },
     {
       "id": "spk-work-routine-a2",
@@ -546,7 +566,11 @@
           "sampleAnswerEn": "Do you enjoy your new job, and what are your normal working hours?",
           "sampleAnswerTr": "Yeni işinden memnun musun ve normal çalışma saatlerin nasıl?"
         }
-      ]
+      ],
+      "learningObjectiveTr": "İşini ve günlük çalışma düzenini anlaşılır cümlelerle anlatabilir.",
+      "learningObjectiveEn": "Describe your job and daily routine in clear simple sentences.",
+      "communicativeFunctionTr": "Meslek ve rutin hakkında konuşma.",
+      "communicativeFunctionEn": "Talk about work and daily routine."
     }
   ]
 }
