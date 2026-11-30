@@ -19,7 +19,13 @@ import {
   isItemUnlocked,
 } from './farmCatalog';
 import { FarmItemSvg } from './FarmArtwork';
-import { createFarmEnvironment, FARM_AMBIENCE_PRESETS, type FarmEnvironment } from './farmEnvironment';
+import {
+  createFarmEnvironment,
+  FARM_AMBIENCE_PRESETS,
+  FARM_POND_CENTER,
+  FARM_POND_WATER_RADIUS,
+  type FarmEnvironment,
+} from './farmEnvironment';
 import {
   createFarmModel3D,
   disposeFarmModel,
@@ -29,7 +35,7 @@ import {
 } from './farm3dModels';
 import { cloneFarmGLBModel, disposeFarmGLBCache, loadFarmGLBModels } from './farmModelRegistry';
 
-const WORLD_SPAN = 34; // -17 .. +17 meters on X and Z
+const WORLD_SPAN = 26; // -13 .. +13 meters on X and Z
 
 const AMBIENCE_OPTIONS: { id: FarmAmbience; icon: typeof Sun; labelTr: string; labelEn: string }[] = [
   { id: 'morning', icon: Sunrise, labelTr: 'Sabah', labelEn: 'Dawn' },
@@ -48,7 +54,26 @@ interface RoamBrain {
   pauseUntil: number;
 }
 
-/** Every animated placement detail lives here so the render loop stays tiny. */
+function getDefaultCameraPose(aspect: number) {
+  const isPortrait = aspect < 0.85;
+  return {
+    fov: isPortrait ? 44 : 38,
+    pos: new THREE.Vector3(isPortrait ? 9.8 : 9.4, isPortrait ? 10.2 : 9.6, isPortrait ? 12.6 : 11.8),
+    target: new THREE.Vector3(-0.4, 0.55, 0.0),
+  };
+}
+
+function isBlockedForPlacement(wx: number, wz: number, itemId: string): 'pond' | 'cottage' | null {
+  if (itemId !== 'duck' && Math.hypot(wx - FARM_POND_CENTER.x, wz - FARM_POND_CENTER.y) < FARM_POND_WATER_RADIUS + 0.35) {
+    return 'pond';
+  }
+  if (itemId !== 'starter_cottage' && Math.abs(wx) < 1.65 && Math.abs(wz) < 1.55) {
+    return 'cottage';
+  }
+  return null;
+}
+
+/** Every animated placement detail lives here so the render loop stays compact. */
 function animatePlacedModel(
   group: THREE.Group,
   uid: string,
@@ -68,7 +93,7 @@ function animatePlacedModel(
     group.userData.spinTarget.rotation.z = tSec * 0.7;
   }
   if (group.userData.swayTarget instanceof THREE.Object3D) {
-    group.userData.swayTarget.rotation.z = Math.sin(tSec * 1.4 + baseX) * 0.045;
+    group.userData.swayTarget.rotation.z = Math.sin(tSec * 1.4 + baseX) * 0.04;
   }
 
   const smoke = group.userData.smokePuffs as THREE.Mesh[] | undefined;
@@ -76,21 +101,21 @@ function animatePlacedModel(
     smoke.forEach((puff, i) => {
       const phase = ((tSec * 0.16 + (puff.userData.smokePhase as number)) % 1 + 1) % 1;
       puff.position.set(
-        (puff.userData.smokeBaseX ??= puff.position.x) + Math.sin(tSec * 0.7 + i) * 0.12,
-        (puff.userData.smokeBaseY as number) + phase * 1.15,
+        (puff.userData.smokeBaseX ??= puff.position.x) + Math.sin(tSec * 0.7 + i) * 0.11,
+        (puff.userData.smokeBaseY as number) + phase * 1.1,
         puff.userData.smokeBaseZ ?? puff.position.z,
       );
-      puff.scale.setScalar(0.55 + phase * 1.5);
-      puff.visible = phase < 0.9 && !night;
+      puff.scale.setScalar(0.55 + phase * 1.4);
+      puff.visible = phase < 0.9;
     });
   }
 
   const waterSurfaces = group.userData.waterSurfaces as THREE.Mesh[] | undefined;
   if (waterSurfaces) {
-    for (const surface of waterSurfaces) surface.scale.y = 1 + Math.sin(tSec * 1.9 + baseX) * 0.14;
+    for (const surface of waterSurfaces) surface.scale.y = 1 + Math.sin(tSec * 1.9 + baseX) * 0.12;
   }
   if (group.userData.waterJet instanceof THREE.Object3D) {
-    group.userData.waterJet.scale.y = 0.8 + Math.sin(tSec * 3.2) * 0.22;
+    group.userData.waterJet.scale.y = 0.8 + Math.sin(tSec * 3.2) * 0.2;
   }
 
   let moving = false;
@@ -105,13 +130,20 @@ function animatePlacedModel(
       const distZ = brain.tz - brain.dz;
       const dist = Math.hypot(distX, distZ);
       if (dist < 0.08) {
-        const a = Math.random() * Math.PI * 2;
-        const r = 0.5 + Math.random() * 1.3;
-        brain.tx = Math.cos(a) * r;
-        brain.tz = Math.sin(a) * r;
+        for (let tries = 0; tries < 5; tries++) {
+          const a = Math.random() * Math.PI * 2;
+          const r = 0.45 + Math.random() * 1.15;
+          const nx = Math.cos(a) * r;
+          const nz = Math.sin(a) * r;
+          if (!isBlockedForPlacement(baseX + nx, baseZ + nz, itemId)) {
+            brain.tx = nx;
+            brain.tz = nz;
+            break;
+          }
+        }
         brain.pauseUntil = now + (night ? 6000 : 1800) + Math.random() * (night ? 5000 : 3200);
       } else {
-        const speed = night ? 0.28 : itemId === 'dog' ? 1.05 : itemId === 'horse' ? 0.8 : 0.62;
+        const speed = night ? 0.25 : itemId === 'dog' ? 1.0 : itemId === 'horse' ? 0.78 : 0.58;
         const step = Math.min(dist, speed * dt);
         brain.dx += (distX / dist) * step;
         brain.dz += (distZ / dist) * step;
@@ -127,8 +159,6 @@ function animatePlacedModel(
     group.rotation.y = baseRotY;
   }
 
-  // Frozen time keeps every time-based animation above at t=0. Return roaming
-  // animals to their authored spot so a reduced-motion toggle looks intentional.
   if (frozen && ROAMING_IDS.has(itemId)) {
     group.position.set(baseX, 0, baseZ);
     group.rotation.y = baseRotY;
@@ -138,7 +168,7 @@ function animatePlacedModel(
   const heads = (group.userData.heads as THREE.Object3D[] | undefined)
     ?? (group.userData.head ? [group.userData.head as THREE.Object3D] : []);
   for (const head of heads) {
-    if (night && !moving) head.rotation.x = 0.72 + Math.sin(tSec * 1.3 + baseZ) * 0.04;
+    if (night && !moving) head.rotation.x = 0.7 + Math.sin(tSec * 1.3 + baseZ) * 0.04;
     else if (behavior === 'peck') head.rotation.x = Math.max(0, Math.sin(tSec * 3.4 + baseZ) * 0.65);
     else if (behavior === 'graze') head.rotation.x = Math.max(0, Math.sin(tSec * 1.1 + baseZ) * 0.42);
     else head.rotation.x = Math.max(0, Math.sin(tSec * 1.1 + baseZ) * 0.16);
@@ -170,8 +200,8 @@ function worldToPct(wx: number, wz: number): [number, number] {
 }
 
 /**
- * Generates a crisp procedural countryside texture (meadow grass, organic dirt trails,
- * lake bed, and clover variation) once at mount for zero runtime overhead.
+ * Generates a warm, sunlit countryside texture (meadow grass, clover patches,
+ * cottage courtyard pavers, dirt paths, garden soil bed, and aligned pond bank).
  */
 function buildGroundTexture(): THREE.CanvasTexture {
   const S = 1024;
@@ -180,102 +210,120 @@ function buildGroundTexture(): THREE.CanvasTexture {
   c.height = S;
   const ctx = c.getContext('2d')!;
 
-  // === Base grass gradient ===
-  const baseGrad = ctx.createRadialGradient(S / 2, S / 2, 20, S / 2, S / 2, S * 0.72);
-  baseGrad.addColorStop(0, '#7ec94f');
-  baseGrad.addColorStop(0.5, '#62b041');
-  baseGrad.addColorStop(1, '#4a8f30');
+  const worldToPx = (wx: number, wz: number): [number, number] => [
+    (0.5 + wx / WORLD_SPAN) * S,
+    (0.5 + wz / WORLD_SPAN) * S,
+  ];
+
+  // 1. Sunlit spring meadow gradient
+  const baseGrad = ctx.createRadialGradient(S * 0.5, S * 0.5, 24, S * 0.5, S * 0.5, S * 0.72);
+  baseGrad.addColorStop(0, '#85d24d');
+  baseGrad.addColorStop(0.52, '#69b83d');
+  baseGrad.addColorStop(1, '#4f922e');
   ctx.fillStyle = baseGrad;
   ctx.fillRect(0, 0, S, S);
 
-  // === Organic grass variation blobs ===
-  for (let i = 0; i < 72; i++) {
+  // 2. Organic meadow variation patches
+  for (let i = 0; i < 84; i++) {
     const x = (i * 193 + 47) % S;
     const y = (i * 257 + 91) % S;
-    const r = 28 + (i % 7) * 22;
-    const alpha = 0.12 + (i % 4) * 0.05;
+    const r = 24 + (i % 7) * 20;
+    const alpha = 0.1 + (i % 4) * 0.04;
     ctx.fillStyle = i % 3 === 0
-      ? `rgba(148, 210, 90, ${alpha})`
+      ? `rgba(162, 224, 96, ${alpha})`
       : i % 3 === 1
-        ? `rgba(55, 100, 35, ${alpha})`
-        : `rgba(100, 170, 60, ${alpha * 0.7})`;
+        ? `rgba(54, 108, 32, ${alpha})`
+        : `rgba(116, 186, 66, ${alpha * 0.8})`;
     ctx.beginPath();
     ctx.arc(x, y, r, 0, Math.PI * 2);
     ctx.fill();
   }
 
-  // === Wide organic dirt paths from center ===
-  const trail = (pts: [number, number][], w: number, opacity = 0.75) => {
+  // 3. Cozy cottage stone & warm earth yard pad around (0, 0)
+  const [cx, cy] = worldToPx(0, 0.2);
+  const yardGrad = ctx.createRadialGradient(cx, cy, 18, cx, cy, 145);
+  yardGrad.addColorStop(0, 'rgba(206, 174, 120, 0.86)');
+  yardGrad.addColorStop(0.55, 'rgba(182, 152, 98, 0.45)');
+  yardGrad.addColorStop(1, 'rgba(130, 185, 76, 0)');
+  ctx.fillStyle = yardGrad;
+  ctx.beginPath();
+  ctx.arc(cx, cy, 145, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Subtle tilled soil patch under right-side kitchen garden (x = 5.45, z = 0.45)
+  const [gx, gy] = worldToPx(5.45, 0.45);
+  ctx.fillStyle = 'rgba(104, 68, 34, 0.45)';
+  ctx.beginPath();
+  ctx.roundRect(gx - 78, gy - 98, 156, 210, 18);
+  ctx.fill();
+
+  // 4. Winding warm sandy-dirt farm roads
+  const trail = (pts: [number, number][], w: number, opacity = 0.88) => {
     ctx.save();
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
-    // Shadow outline
-    ctx.strokeStyle = `rgba(80, 55, 20, ${opacity * 0.35})`;
-    ctx.lineWidth = w + 16;
+    ctx.strokeStyle = `rgba(128, 92, 46, ${opacity * 0.42})`;
+    ctx.lineWidth = w + 14;
     ctx.beginPath();
     ctx.moveTo(pts[0][0], pts[0][1]);
     for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i][0], pts[i][1]);
     ctx.stroke();
-    // Main dirt path
-    ctx.strokeStyle = `rgba(192, 155, 90, ${opacity})`;
+
+    ctx.strokeStyle = `rgba(214, 176, 114, ${opacity})`;
     ctx.lineWidth = w;
     ctx.stroke();
-    // Lighter center highlight
-    ctx.strokeStyle = `rgba(220, 185, 125, ${opacity * 0.5})`;
-    ctx.lineWidth = w * 0.4;
+
+    ctx.strokeStyle = `rgba(235, 204, 148, ${opacity * 0.55})`;
+    ctx.lineWidth = w * 0.42;
     ctx.stroke();
     ctx.restore();
   };
 
-  // Main path: bottom-center → center → upper-right corner
-  trail([[S / 2, S], [S / 2 + 10, S * 0.68], [S / 2 + 15, S * 0.5], [S * 0.72, S * 0.36], [S, S * 0.26]], 38);
-  // Branch left toward lake area
-  trail([[S / 2 + 15, S * 0.5], [S * 0.3, S * 0.36], [S * 0.14, S * 0.26]], 28);
-  // Short cross-path
-  trail([[S * 0.5, S * 0.5], [S * 0.56, S * 0.62], [S * 0.68, S * 0.65]], 22);
+  // Main road: front farm entrance -> cottage gate -> cottage front yard
+  trail([worldToPx(0, 11.5), worldToPx(0.2, 7.2), worldToPx(0, 3.4), worldToPx(0, 1.3)], 44);
+  // Branch right toward crop beds & side pasture
+  trail([worldToPx(0, 3.0), worldToPx(2.8, 3.2), worldToPx(4.8, 1.9), worldToPx(7.4, 2.2)], 28);
+  // Branch left toward pond fishing pier
+  trail([worldToPx(-0.4, 2.6), worldToPx(-2.6, 0.8), worldToPx(-3.4, -1.6)], 26);
 
-  // === Lake area (top-left) ===
-  // Sand shore
-  const lakeX = S * 0.09;
-  const lakeY = S * 0.09;
-  const shoreGrad = ctx.createRadialGradient(lakeX, lakeY, 50, lakeX, lakeY, 220);
-  shoreGrad.addColorStop(0, 'rgba(30, 110, 150, 0.9)');
-  shoreGrad.addColorStop(0.65, 'rgba(30, 110, 150, 0.6)');
-  shoreGrad.addColorStop(0.8, 'rgba(205, 175, 115, 0.9)');
-  shoreGrad.addColorStop(1, 'rgba(205, 175, 115, 0)');
+  // 5. Pond sandy shoreline aligned 1:1 with FARM_POND_CENTER (-5.0, -3.2)
+  const [lakeX, lakeY] = worldToPx(FARM_POND_CENTER.x, FARM_POND_CENTER.y);
+  const shoreRadiusPx = (FARM_POND_WATER_RADIUS + 1.2) / WORLD_SPAN * S;
+  const shoreGrad = ctx.createRadialGradient(lakeX, lakeY, shoreRadiusPx * 0.45, lakeX, lakeY, shoreRadiusPx);
+  shoreGrad.addColorStop(0, 'rgba(32, 120, 160, 0.92)');
+  shoreGrad.addColorStop(0.58, 'rgba(212, 181, 130, 0.95)');
+  shoreGrad.addColorStop(0.84, 'rgba(182, 155, 102, 0.65)');
+  shoreGrad.addColorStop(1, 'rgba(182, 155, 102, 0)');
   ctx.fillStyle = shoreGrad;
   ctx.beginPath();
-  ctx.arc(lakeX, lakeY, 220, 0, Math.PI * 2);
+  ctx.arc(lakeX, lakeY, shoreRadiusPx, 0, Math.PI * 2);
   ctx.fill();
 
-  // === Wildflowers & grass tufts ===
-  for (let i = 0; i < 900; i++) {
+  // 6. Scattered meadow daisies & clover tufts
+  for (let i = 0; i < 820; i++) {
     const x = (i * 317 + 19) % S;
     const y = (i * 443 + 53) % S;
-    if (Math.hypot(x - lakeX, y - lakeY) < 155) continue;
-    if (i % 11 === 0) {
-      // Yellow wildflower
-      ctx.fillStyle = 'rgba(255, 240, 80, 0.72)';
+    if (Math.hypot(x - lakeX, y - lakeY) < shoreRadiusPx * 0.95) continue;
+    if (i % 13 === 0) {
+      ctx.fillStyle = 'rgba(255, 244, 110, 0.78)';
       ctx.beginPath();
-      ctx.arc(x, y, 2.5, 0, Math.PI * 2);
+      ctx.arc(x, y, 2.4, 0, Math.PI * 2);
       ctx.fill();
-    } else if (i % 17 === 0) {
-      // Pink flower
-      ctx.fillStyle = 'rgba(255, 160, 200, 0.65)';
+    } else if (i % 19 === 0) {
+      ctx.fillStyle = 'rgba(255, 180, 210, 0.72)';
       ctx.beginPath();
       ctx.arc(x, y, 2.2, 0, Math.PI * 2);
       ctx.fill();
     } else if (i % 5 === 0) {
-      // Dark grass tuft
-      ctx.fillStyle = 'rgba(38, 72, 25, 0.22)';
+      ctx.fillStyle = 'rgba(40, 82, 24, 0.18)';
       ctx.fillRect(x, y, 2, i % 3 === 0 ? 5 : 3);
     }
   }
 
-  // === Subtle shadow vignette at edges ===
-  const vignette = ctx.createRadialGradient(S / 2, S / 2, S * 0.3, S / 2, S / 2, S * 0.72);
+  // Soft edge vignette
+  const vignette = ctx.createRadialGradient(S / 2, S / 2, S * 0.34, S / 2, S / 2, S * 0.72);
   vignette.addColorStop(0, 'rgba(0,0,0,0)');
-  vignette.addColorStop(1, 'rgba(0,0,0,0.18)');
+  vignette.addColorStop(1, 'rgba(22,48,18,0.22)');
   ctx.fillStyle = vignette;
   ctx.fillRect(0, 0, S, S);
 
@@ -322,7 +370,6 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
   const roamRef = useRef<Map<string, RoamBrain>>(new Map());
   const farmItemsRef = useRef(farm.items);
   const pointerDownPos = useRef<{ x: number; y: number } | null>(null);
-  // The scene is created once; refs carry live UI state into the stable loop.
   const reduceMotionRef = useRef(settings.reduceMotion);
   const contextLostRef = useRef(false);
   const frameStatsRef = useRef({ fps: 0 });
@@ -341,6 +388,8 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     () => getUnlockedFarmTier(words, settings.currentLevel),
     [words, settings.currentLevel],
   );
+  const tierLevelRef = useRef(tier.level);
+  tierLevelRef.current = tier.level;
 
   const stats = useMemo(() => {
     let prosperity = 0;
@@ -375,10 +424,10 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
 
     const w = Math.max(container.clientWidth, 300);
     const h = Math.max(container.clientHeight, 300);
+    const pose = getDefaultCameraPose(w / h);
 
-    // Isometric-style camera: FOV 38°, positioned for a top-down farm view
-    const camera = new THREE.PerspectiveCamera(38, w / h, 0.5, 200);
-    camera.position.set(0, 16, 20);
+    const camera = new THREE.PerspectiveCamera(pose.fov, w / h, 0.5, 180);
+    camera.position.copy(pose.pos);
     cameraRef.current = camera;
 
     const renderer = new THREE.WebGLRenderer({
@@ -390,7 +439,7 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     renderer.shadowMap.enabled = !lowEnd;
     renderer.shadowMap.type = THREE.PCFShadowMap;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.05;
+    renderer.toneMappingExposure = 1.0;
     rendererRef.current = renderer;
     container.appendChild(renderer.domElement);
 
@@ -407,8 +456,6 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
           contextLost: contextLostRef.current,
         }),
       });
-      // Headless/automated browsers can suspend rAF. A synchronous single
-      // frame keeps draw-call measurements reproducible without that dependency.
       Object.defineProperty(window, '__linguaFarmRenderOnce', {
         configurable: true,
         value: () => {
@@ -440,15 +487,15 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.dampingFactor = 0.08;
-    controls.maxPolarAngle = Math.PI / 2.4;
-    controls.minPolarAngle = 0.28;
-    controls.minDistance = 7;
-    controls.maxDistance = 36;
-    controls.target.set(0, 0, 0);
+    controls.maxPolarAngle = Math.PI / 2.55;
+    controls.minPolarAngle = 0.36;
+    controls.minDistance = 8.5;
+    controls.maxDistance = 28;
+    controls.target.copy(pose.target);
     controls.update();
     controlsRef.current = controls;
 
-    // Lighting + full atmosphere (sky dome, clouds, floating island, living water, wind, motes)
+    // Lighting + full countryside environment
     const preset = FARM_AMBIENCE_PRESETS[interactionRef.current.ambience];
     renderer.toneMappingExposure = preset.exposure;
 
@@ -460,37 +507,36 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     sun.castShadow = !lowEnd;
     sun.shadow.mapSize.set(lowEnd ? 1024 : 2048, lowEnd ? 1024 : 2048);
     sun.shadow.camera.near = 1;
-    sun.shadow.camera.far = 85;
-    const d = 22;
+    sun.shadow.camera.far = 75;
+    const d = 17;
     sun.shadow.camera.left = -d;
     sun.shadow.camera.right = d;
     sun.shadow.camera.top = d;
     sun.shadow.camera.bottom = -d;
     sun.shadow.bias = -0.0005;
-    // Model shadow proxies live on layer 1: visible to the shadow camera,
-    // skipped by the main camera so they add no colour-pass draw call.
     sun.shadow.camera.layers.enable(FARM_SHADOW_PROXY_LAYER);
     scene.add(sun);
 
     const env = createFarmEnvironment(scene, interactionRef.current.ambience, { sun, hemi });
+    env.setTier(tierLevelRef.current);
     envRef.current = env;
     lightsRef.current = { sun, hemi };
 
-    // Ground: flat plane with rich procedural canvas texture
+    // Ground plane at y = 0.00 (strictly above countryside skirt at -0.04 -> zero z-fighting!)
     const groundTex = buildGroundTexture();
     const groundPlane = new THREE.Mesh(
       new THREE.PlaneGeometry(WORLD_SPAN, WORLD_SPAN, 1, 1),
-      new THREE.MeshLambertMaterial({ map: groundTex }),
+      new THREE.MeshStandardMaterial({ map: groundTex, roughness: 0.94, metalness: 0.0 }),
     );
     groundPlane.rotation.x = -Math.PI / 2;
-    groundPlane.position.y = -0.02;
+    groundPlane.position.y = 0;
     groundPlane.receiveShadow = true;
     scene.add(groundPlane);
     groundRef.current = groundPlane;
 
     // Golden Selection Ring
     const ring = new THREE.Mesh(
-      new THREE.RingGeometry(1.05, 1.28, 24),
+      new THREE.RingGeometry(1.02, 1.24, 24),
       new THREE.MeshBasicMaterial({ color: 0xfacc15, side: THREE.DoubleSide }),
     );
     ring.rotation.x = -Math.PI / 2;
@@ -503,7 +549,9 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
       const nw = container.clientWidth;
       const nh = container.clientHeight;
       if (nw <= 0 || nh <= 0) return;
-      camera.aspect = nw / nh;
+      const aspect = nw / nh;
+      camera.aspect = aspect;
+      camera.fov = aspect < 0.85 ? 44 : 38;
       camera.updateProjectionMatrix();
       renderer.setSize(nw, nh);
     };
@@ -528,19 +576,20 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
         const prev = frameStatsRef.current.fps;
         frameStatsRef.current.fps = prev > 0 ? prev * 0.9 + instant * 0.1 : instant;
       }
-      if (contextLostRef.current) return; // no WebGL work until the context is restored
+      if (contextLostRef.current) return;
 
-      // Sprint 3.3: reduced motion freezes every time-based animation. The loop
-      // still runs so OrbitControls input, purchases and ambience changes render.
       const frozen = reduceMotionRef.current;
       controls.enableDamping = !frozen;
       const tSec = frozen ? 0 : now / 1000;
       const frameDt = frozen ? 0 : dt;
 
+      // Keep pan bounded inside the cozy estate so the farmhouse never vanishes off-screen
+      controls.target.x = Math.max(-6.5, Math.min(6.5, controls.target.x));
+      controls.target.z = Math.max(-6.5, Math.min(6.5, controls.target.z));
+      controls.target.y = Math.max(0.2, Math.min(1.4, controls.target.y));
       controls.update();
       env.update(tSec);
 
-      // Adaptive quality: only downgrade, never oscillate back up mid-session.
       if (frameDt > 0.024) slowFrames++;
       else slowFrames = Math.max(0, slowFrames - 1);
       if (slowFrames > 60 && pixelCap > 1) {
@@ -566,7 +615,6 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
         );
       });
 
-      // Highlight selected 3D object
       const sel = interactionRef.current.selectedUid;
       const selGroup = sel ? placedMapRef.current.get(sel) : null;
       if (selGroup) {
@@ -668,13 +716,10 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
           scene.remove(group);
           disposeFarmModel(group);
         }
-        group = createFarmModel3D(
-          item.itemId,
-          isNight,
-          FARM_CATALOG_MAP[item.itemId]?.animatedBehavior,
-        );
+        group = createFarmModel3D(item.itemId, isNight);
         group.userData.uid = item.uid;
         group.userData.itemId = item.itemId;
+        group.userData.animatedBehavior ??= FARM_CATALOG_MAP[item.itemId]?.animatedBehavior ?? null;
         scene.add(group);
         placedMapRef.current.set(item.uid, group);
       }
@@ -690,7 +735,7 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     }
   }, [farm.items, farm.ambience]);
 
-  // 3. Update the entire atmosphere on ambience change
+  // 3. Update atmosphere & CEFR progression tier
   useEffect(() => {
     const env = envRef.current;
     const renderer = rendererRef.current;
@@ -700,7 +745,11 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     renderer.toneMappingExposure = preset.exposure;
   }, [farm.ambience]);
 
-  // 4. Swap in optional GLB models when a manifest/assets are present.
+  useEffect(() => {
+    envRef.current?.setTier(tier.level);
+  }, [tier.level]);
+
+  // 4. Optional GLB replacements if manifest exists
   useEffect(() => {
     let cancelled = false;
     loadFarmGLBModels().then((models) => {
@@ -734,7 +783,7 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     const ctrl = controlsRef.current;
     if (!cam || !ctrl) return;
     const offset = cam.position.clone().sub(ctrl.target);
-    const nextLen = Math.max(9, Math.min(38, offset.length() * factor));
+    const nextLen = Math.max(8.5, Math.min(28, offset.length() * factor));
     offset.setLength(nextLen);
     cam.position.copy(ctrl.target).add(offset);
     ctrl.update();
@@ -743,9 +792,14 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
   const resetCamera = () => {
     const cam = cameraRef.current;
     const ctrl = controlsRef.current;
+    const container = mountRef.current;
     if (!cam || !ctrl) return;
-    cam.position.set(0, 16, 20);
-    ctrl.target.set(0, 0, 0);
+    const aspect = container && container.clientHeight > 0 ? container.clientWidth / container.clientHeight : 0.7;
+    const pose = getDefaultCameraPose(aspect);
+    cam.fov = pose.fov;
+    cam.position.copy(pose.pos);
+    cam.updateProjectionMatrix();
+    ctrl.target.copy(pose.target);
     ctrl.update();
   };
 
@@ -757,7 +811,7 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
     const start = pointerDownPos.current;
     pointerDownPos.current = null;
     if (!start || (e.target as HTMLElement).closest('button')) return;
-    if (Math.hypot(e.clientX - start.x, e.clientY - start.y) > 7) return; // User orbited camera
+    if (Math.hypot(e.clientX - start.x, e.clientY - start.y) > 7) return;
 
     const container = mountRef.current;
     const cam = cameraRef.current;
@@ -777,6 +831,17 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
       const hits = raycaster.intersectObject(ground);
       if (hits.length > 0) {
         const pt = hits[0].point;
+        const activeItemId = pendingBuyId ?? (farm.items.find((i) => i.uid === movingUid)?.itemId ?? '');
+        const blocked = isBlockedForPlacement(pt.x, pt.z, activeItemId);
+        if (blocked === 'pond') {
+          toast(isTr ? 'Göletin içine yerleştirilemez, kıyıya dokun.' : 'Tap on meadow grass, not inside the pond.', 'info');
+          return;
+        }
+        if (blocked === 'cottage') {
+          toast(isTr ? 'Evin üzerine değil, çevresindeki avluya dokun.' : 'Place around the cottage yard, not on top of it.', 'info');
+          return;
+        }
+
         const [xPct, yPct] = worldToPct(pt.x, pt.z);
         if (pendingBuyId) {
           const uidCreated = buyAndPlaceFarmItem(pendingBuyId, xPct, yPct);
@@ -798,7 +863,6 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
       return;
     }
 
-    // Raycast placed 3D objects
     const groups = [...placedMapRef.current.values()];
     const objHits = raycaster.intersectObjects(groups, true);
     if (objHits.length > 0) {
@@ -832,152 +896,149 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
 
   const filteredCatalog = FARM_CATALOG.filter((i) => !i.starter && i.category === shopCat);
   const isNight = farm.ambience === 'night';
+  const progressPct = tier.nextRequirement > 0
+    ? Math.min(100, Math.round((tier.learnedTotal / tier.nextRequirement) * 100))
+    : 100;
 
   return (
     <div className={`farm-studio ambience-${farm.ambience} ${fullScreen ? 'fullscreen' : 'card'}`}>
-      {/* Top Floating HUD */}
-      <div className="farm-hud-bar">
-        <div>
-          <div className="farm-eyebrow">
-            <Sparkles size={12} /> {stats.rank}
+      <div className="farm-stage-col">
+        {/* Placement / Move Hint Bar */}
+        {pendingBuyDef ? (
+          <div className="farm-action-banner place">
+            <span>
+              {isTr
+                ? `"${pendingBuyDef.nameTr}" için çiftlik arazisine dokun (${pendingBuyDef.cost} Jeton)`
+                : `Tap the meadow to place "${pendingBuyDef.nameEn}"`}
+            </span>
+            <button type="button" onClick={() => setPendingBuyId(null)} aria-label="Cancel">
+              <X size={13} />
+            </button>
           </div>
-          <div className="farm-tier-sub">
-            {tier.nextLevel
-              ? (isTr
-                ? `${tier.nextLevel} için ${tier.learnedTotal}/${tier.nextRequirement} kelime · ${stats.count} öğe`
-                : `${tier.nextLevel}: ${tier.learnedTotal}/${tier.nextRequirement} words`)
-              : (isTr ? `C2 Ustalık Açık · ${stats.count} öğe` : `C2 Open · ${stats.count} items`)}
-          </div>
-        </div>
-        <div className="farm-coin-pill">
-          <Coins size={15} />
-          <span>{farm.coins.toLocaleString('tr-TR')}</span>
-          <small>{isTr ? 'Jeton' : 'Coins'}</small>
-        </div>
-      </div>
-
-      {/* Placement / Move Hint Bar */}
-      {pendingBuyDef ? (
-        <div className="farm-action-banner place">
-          <span>
-            {isTr
-              ? `📍 "${pendingBuyDef.nameTr}" için 3D araziye dokun (${pendingBuyDef.cost} Jeton)`
-              : `📍 Tap 3D ground to place "${pendingBuyDef.nameEn}"`}
-          </span>
-          <button type="button" onClick={() => setPendingBuyId(null)}>
-            <X size={13} />
-          </button>
-        </div>
-      ) : movingUid ? (
-        <div className="farm-action-banner move">
-          <span>
-            <Move size={13} /> {isTr ? 'Taşımak için arazide yeni noktaya dokun' : 'Tap new spot on 3D ground'}
-          </span>
-          <button type="button" onClick={() => setMovingUid(null)}>
-            <X size={13} />
-          </button>
-        </div>
-      ) : null}
-
-      {/* Real WebGL 3D Farm Stage */}
-      <div
-        ref={mountRef}
-        className={`farm-viewport ${fullScreen ? 'full' : ''} ${pendingBuyId || movingUid ? 'placing' : ''}`}
-        onPointerDown={handleStagePointerDown}
-        onPointerUp={handleStagePointerUp}
-      >
-        {contextLost ? (
-          <div style={{ display: 'grid', placeItems: 'center', height: '100%', padding: '1rem', textAlign: 'center', color: 'var(--text)' }}>
-            {isTr ? '3D grafik bağlamı yenileniyor...' : 'Restoring 3D context...'}
+        ) : movingUid ? (
+          <div className="farm-action-banner move">
+            <span>
+              <Move size={13} /> {isTr ? 'Taşımak için arazide yeni noktaya dokun' : 'Tap new spot on meadow'}
+            </span>
+            <button type="button" onClick={() => setMovingUid(null)} aria-label="Cancel">
+              <X size={13} />
+            </button>
           </div>
         ) : null}
 
-        {/* Living atmosphere label */}
-        <div className="farm-weather-chip" aria-live="polite">
-          <Sparkles size={12} />
-          {isTr
-            ? `${AMBIENCE_OPTIONS.find((o) => o.id === farm.ambience)?.labelTr ?? ''} · ${settings.reduceMotion ? 'durağan atmosfer' : 'canlı atmosfer'}`
-            : `${AMBIENCE_OPTIONS.find((o) => o.id === farm.ambience)?.labelEn ?? ''} · ${settings.reduceMotion ? 'still atmosphere' : 'living atmosphere'}`}
-        </div>
-
-        {/* Ambience Selector */}
-        <div className="farm-ambience-float">
-          {AMBIENCE_OPTIONS.map((opt) => {
-            const Icon = opt.icon;
-            return (
-              <button
-                key={opt.id}
-                type="button"
-                className={farm.ambience === opt.id ? 'active' : ''}
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setFarmAmbience(opt.id);
-                }}
-                title={isTr ? opt.labelTr : opt.labelEn}
-              >
-                <Icon size={14} />
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Camera Zoom Controls */}
-        <div className="farm-cam-controls">
-          <button type="button" onClick={() => adjustCameraDistance(0.8)} aria-label="Zoom in"><ZoomIn size={15} /></button>
-          <button type="button" onClick={() => adjustCameraDistance(1.25)} aria-label="Zoom out"><ZoomOut size={15} /></button>
-          <button type="button" onClick={resetCamera} aria-label="Reset camera"><RotateCcw size={14} /></button>
-        </div>
-
-        {/* Selected Item Floating Toolbar */}
-        {selectedItem && selectedDef ? (
-          <div className="farm-selected-float" onClick={(e) => e.stopPropagation()}>
-            <div className="farm-selected-meta">
-              <b>{isTr ? selectedDef.nameTr : selectedDef.nameEn}</b>
-              <span>{isTr ? selectedDef.descTr : selectedDef.descEn}</span>
+        {/* Real WebGL 3D Farm Stage */}
+        <div
+          ref={mountRef}
+          className={`farm-viewport ${fullScreen ? 'full' : ''} ${pendingBuyId || movingUid ? 'placing' : ''}`}
+          onPointerDown={handleStagePointerDown}
+          onPointerUp={handleStagePointerUp}
+        >
+          {contextLost ? (
+            <div style={{ display: 'grid', placeItems: 'center', height: '100%', padding: '1rem', textAlign: 'center', color: 'var(--text)' }}>
+              {isTr ? '3D grafik bağlamı yenileniyor...' : 'Restoring 3D context...'}
             </div>
-            <div className="farm-selected-btns">
-              <button
-                type="button"
-                className="btn outline"
-                style={{ padding: '0.36rem 0.6rem', fontSize: '0.72rem' }}
-                onClick={() => {
-                  setMovingUid(selectedItem.uid);
-                  setSelectedUid(null);
-                }}
-              >
-                <Move size={13} /> {isTr ? 'Taşı' : 'Move'}
-              </button>
-              <button
-                type="button"
-                className="btn outline"
-                style={{ padding: '0.36rem 0.5rem', fontSize: '0.72rem' }}
-                onClick={() => flipFarmItem(selectedItem.uid)}
-                title={isTr ? 'Döndür' : 'Rotate'}
-              >
-                <FlipHorizontal size={13} />
-              </button>
-              {!selectedDef.starter ? (
+          ) : null}
+
+          {/* Unified Compact Top Overlay (Rank + Progress + Coins) */}
+          <div className="farm-hud-float">
+            <div className="farm-rank-pill">
+              <span className="farm-rank-title">
+                <Sparkles size={12} /> {stats.rank}
+              </span>
+              <span className="farm-rank-sub">
+                {tier.nextLevel
+                  ? (isTr
+                    ? `${tier.nextLevel} için ${tier.learnedTotal}/${tier.nextRequirement}`
+                    : `${tier.nextLevel}: ${tier.learnedTotal}/${tier.nextRequirement}`)
+                  : (isTr ? `C2 Ustalık · ${stats.count} öğe` : `C2 Open · ${stats.count}`)}
+              </span>
+            </div>
+            <div className="farm-coin-pill">
+              <Coins size={14} />
+              <span>{farm.coins.toLocaleString('tr-TR')}</span>
+              <small>{isTr ? 'Jeton' : 'Coins'}</small>
+            </div>
+          </div>
+
+          {/* Ambience Selector */}
+          <div className="farm-ambience-float">
+            {AMBIENCE_OPTIONS.map((opt) => {
+              const Icon = opt.icon;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  className={farm.ambience === opt.id ? 'active' : ''}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setFarmAmbience(opt.id);
+                  }}
+                  title={isTr ? opt.labelTr : opt.labelEn}
+                >
+                  <Icon size={14} />
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Camera Zoom Controls */}
+          <div className="farm-cam-controls">
+            <button type="button" onClick={() => adjustCameraDistance(0.8)} aria-label="Zoom in"><ZoomIn size={15} /></button>
+            <button type="button" onClick={() => adjustCameraDistance(1.25)} aria-label="Zoom out"><ZoomOut size={15} /></button>
+            <button type="button" onClick={resetCamera} aria-label="Reset camera"><RotateCcw size={14} /></button>
+          </div>
+
+          {/* Selected Item Floating Toolbar */}
+          {selectedItem && selectedDef ? (
+            <div className="farm-selected-float" onClick={(e) => e.stopPropagation()}>
+              <div className="farm-selected-meta">
+                <b>{isTr ? selectedDef.nameTr : selectedDef.nameEn}</b>
+                <span>{isTr ? selectedDef.descTr : selectedDef.descEn}</span>
+              </div>
+              <div className="farm-selected-btns">
                 <button
                   type="button"
-                  className="btn danger-outline"
-                  style={{ padding: '0.36rem 0.55rem', fontSize: '0.72rem' }}
+                  className="btn outline"
+                  style={{ padding: '0.36rem 0.6rem', fontSize: '0.72rem' }}
                   onClick={() => {
-                    const refund = removeFarmItem(selectedItem.uid);
-                    toast(isTr ? `Kaldırıldı · +${refund} Jeton iade.` : `Removed · +${refund} coins.`, 'info');
+                    setMovingUid(selectedItem.uid);
                     setSelectedUid(null);
                   }}
-                  title={isTr ? 'Kaldır (%70 İade)' : 'Remove (70% Refund)'}
                 >
-                  <Trash2 size={13} />
+                  <Move size={13} /> {isTr ? 'Taşı' : 'Move'}
                 </button>
-              ) : null}
+                <button
+                  type="button"
+                  className="btn outline"
+                  style={{ padding: '0.36rem 0.5rem', fontSize: '0.72rem' }}
+                  onClick={() => flipFarmItem(selectedItem.uid)}
+                  title={isTr ? 'Döndür' : 'Rotate'}
+                >
+                  <FlipHorizontal size={13} />
+                </button>
+                {!selectedDef.starter ? (
+                  <button
+                    type="button"
+                    className="btn danger-outline"
+                    style={{ padding: '0.36rem 0.55rem', fontSize: '0.72rem' }}
+                    onClick={() => {
+                      const refund = removeFarmItem(selectedItem.uid);
+                      toast(isTr ? `Kaldırıldı · +${refund} Jeton iade.` : `Removed · +${refund} coins.`, 'info');
+                      setSelectedUid(null);
+                    }}
+                    title={isTr ? 'Kaldır (%70 İade)' : 'Remove (70% Refund)'}
+                  >
+                    <Trash2 size={13} />
+                  </button>
+                ) : null}
+              </div>
             </div>
-          </div>
-        ) : null}
+          ) : null}
+        </div>
       </div>
 
-      {/* Expandable Bottom Shop Dock */}
-      <div className={`farm-shop-dock ${shopOpen ? 'open' : ''}`}>
+      {/* Responsive Shop Dock (bottom drawer on mobile, persistent side panel on desktop) */}
+      <aside className={`farm-shop-dock ${shopOpen ? 'open' : ''}`}>
         <button
           type="button"
           className="farm-dock-toggle"
@@ -993,57 +1054,72 @@ export default function LinguaFarm3D({ fullScreen = false }: { fullScreen?: bool
           </span>
         </button>
 
-        {shopOpen ? (
-          <div className="farm-dock-body">
-            <div className="type-scroll" style={{ marginBottom: '0.7rem' }}>
-              {FARM_CATEGORIES.map((cat) => (
-                <button
-                  key={cat.id}
-                  type="button"
-                  className={`type-chip ${shopCat === cat.id ? 'on' : ''}`}
-                  onClick={() => setShopCat(cat.id)}
-                >
-                  {isTr ? cat.labelTr : cat.labelEn}
-                </button>
-              ))}
+        <div className="farm-dock-desktop-head">
+          <div className="farm-dock-title">
+            <ShoppingBag size={16} />
+            {isTr ? 'Çiftlik Mağazası' : 'Farm Shop'}
+            <small>{tier.level}</small>
+          </div>
+          <div className="farm-progress-mini">
+            <div className="farm-progress-row">
+              <span>{stats.rank}</span>
+              <b>{tier.nextLevel ? `${tier.learnedTotal}/${tier.nextRequirement} ${tier.nextLevel}` : 'C2'}</b>
             </div>
-
-            <div className="farm-shop-grid">
-              {filteredCatalog.map((item) => {
-                const unlocked = isItemUnlocked(item, tier.level);
-                const affordable = farm.coins >= item.cost;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    className={`farm-shop-card ${!unlocked ? 'tier-locked' : !affordable ? 'locked' : ''}`}
-                    onClick={() => handlePickFromShop(item.id)}
-                  >
-                    <span className={`farm-shop-lvl ${unlocked ? 'open' : 'closed'}`}>
-                      {!unlocked ? <Lock size={10} /> : null} {item.unlockLevel}
-                    </span>
-                    <div className="farm-shop-art">
-                      <FarmItemSvg itemId={item.id} night={isNight} />
-                    </div>
-                    <div className="farm-shop-name">{isTr ? item.nameTr : item.nameEn}</div>
-                    <div className="farm-shop-desc">{isTr ? item.descTr : item.descEn}</div>
-                    <div className={`farm-shop-cost ${unlocked && affordable ? 'ok' : 'no'}`}>
-                      <Coins size={12} /> {item.cost.toLocaleString('tr-TR')}
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
-
-            <div className="farm-eco-notes">
-              <span>✓ {isTr ? 'Doğru kelime: +4 (4sa soğuma)' : 'Correct: +4 (4h cooldown)'}</span>
-              <span>🎓 {isTr ? 'Öğrenildi: +15' : 'Mastered: +15'}</span>
-              <span>🎯 {isTr ? 'Günlük hedef: +30' : 'Daily goal: +30'}</span>
-              <span>🔥 {isTr ? '7 gün seri: +100' : '7d streak: +100'}</span>
+            <div className="farm-progress-track">
+              <div className="farm-progress-fill" style={{ width: `${progressPct}%` }} />
             </div>
           </div>
-        ) : null}
-      </div>
+        </div>
+
+        <div className={`farm-dock-body ${shopOpen ? 'mobile-open' : ''}`}>
+          <div className="type-scroll" style={{ marginBottom: '0.7rem' }}>
+            {FARM_CATEGORIES.map((cat) => (
+              <button
+                key={cat.id}
+                type="button"
+                className={`type-chip ${shopCat === cat.id ? 'on' : ''}`}
+                onClick={() => setShopCat(cat.id)}
+              >
+                {isTr ? cat.labelTr : cat.labelEn}
+              </button>
+            ))}
+          </div>
+
+          <div className="farm-shop-grid">
+            {filteredCatalog.map((item) => {
+              const unlocked = isItemUnlocked(item, tier.level);
+              const affordable = farm.coins >= item.cost;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  className={`farm-shop-card ${!unlocked ? 'tier-locked' : !affordable ? 'locked' : ''}`}
+                  onClick={() => handlePickFromShop(item.id)}
+                >
+                  <span className={`farm-shop-lvl ${unlocked ? 'open' : 'closed'}`}>
+                    {!unlocked ? <Lock size={10} /> : null} {item.unlockLevel}
+                  </span>
+                  <div className="farm-shop-art">
+                    <FarmItemSvg itemId={item.id} night={isNight} />
+                  </div>
+                  <div className="farm-shop-name">{isTr ? item.nameTr : item.nameEn}</div>
+                  <div className="farm-shop-desc">{isTr ? item.descTr : item.descEn}</div>
+                  <div className={`farm-shop-cost ${unlocked && affordable ? 'ok' : 'no'}`}>
+                    <Coins size={12} /> {item.cost.toLocaleString('tr-TR')}
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="farm-eco-notes">
+            <span>✓ {isTr ? 'Doğru: +4 (4sa)' : 'Correct: +4 (4h)'}</span>
+            <span>🎓 {isTr ? 'Öğrenildi: +15' : 'Mastered: +15'}</span>
+            <span>🎯 {isTr ? 'Günlük: +30' : 'Daily: +30'}</span>
+            <span>🔥 {isTr ? '7g Seri: +100' : '7d Streak: +100'}</span>
+          </div>
+        </div>
+      </aside>
     </div>
   );
 }

@@ -314,7 +314,7 @@ export const tr = {
     intro: 'Müfredattaki konuları seviyeye göre tek ekranda gör. Etiketler Lingua’nın editörsel sınıflandırmasıdır; resmî CEFR konu listesi değildir.',
     cardDesc: 'Seviyeye göre tüm temalar', levelFilter: 'Seviye', empty: 'Bu seviyede konu kaydı yok.', count: 'konu',
     themes: 'Tema Paketleri', themeCount: 'tema', themeBadge: 'Lingua teması',
-    grammar: 'Dilbilgisi', speaking: 'Konuşma', reading: 'Okuma', writing: 'Yazma', listening: 'Dinleme',
+    grammar: 'Dilbilgisi', speaking: 'Konuşma', reading: 'Okuma', writing: 'Yazma', listening: 'Dinleme', mistakes: 'Hata Defteri',
   },
   roadmap: {
     title: 'Seviye Yol Haritası', subtitle: 'A1’den C2’ye tek bakışta',

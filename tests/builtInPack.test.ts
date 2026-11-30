@@ -79,3 +79,13 @@ test('an unreadable index is reported instead of silently loading zero words', a
   assert.match(getLastPackError()?.reason ?? '', /index/);
   assert.equal(useToasts.getState().toasts.length, 1);
 });
+
+test('reloads pack words after v2 rehydration when installedPacks is persisted without pack word bodies', async () => {
+  reset();
+  useStore.setState({ installedPacks: ['lingua-en-core-v99'], words: [] });
+  stubFetch();
+  const added = await ensureBuiltInPackLoaded();
+  assert.equal(added, 2);
+  assert.equal(useStore.getState().words.length, 2);
+  assert.ok(useStore.getState().words.every((w) => w.sourcePackId === 'lingua-en-core-v99'));
+});

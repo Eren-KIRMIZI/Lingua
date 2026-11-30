@@ -316,7 +316,7 @@ export const en: Dict = {
     intro: 'See the curriculum themes by level in one place. Labels are Lingua editorial categories, not an official CEFR topic list.',
     cardDesc: 'All themes by level', levelFilter: 'Level', empty: 'No topic records for this level.', count: 'topics',
     themes: 'Theme Packs', themeCount: 'themes', themeBadge: 'Lingua theme',
-    grammar: 'Grammar', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', listening: 'Listening',
+    grammar: 'Grammar', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', listening: 'Listening', mistakes: 'Mistakes',
   },
   roadmap: {
     title: 'Level Roadmap', subtitle: 'A1 to C2 at a glance',

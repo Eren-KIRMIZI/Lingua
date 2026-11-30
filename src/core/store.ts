@@ -35,11 +35,11 @@ export interface FarmState {
 }
 
 const STARTER_MEADOW_ITEMS: FarmPlacedItem[] = [
-  { uid: 'starter-home', itemId: 'starter_cottage', x: 50, y: 52 },
-  { uid: 'starter-path', itemId: 'stone_path', x: 50, y: 61 },
-  { uid: 'starter-bush-l', itemId: 'bush', x: 43, y: 55 },
+  { uid: 'starter-home', itemId: 'starter_cottage', x: 50, y: 50 },
+  { uid: 'starter-path', itemId: 'stone_path', x: 50, y: 59 },
+  { uid: 'starter-bush-l', itemId: 'bush', x: 42, y: 52 },
   { uid: 'starter-bush-r', itemId: 'bush', x: 58, y: 52 },
-  { uid: 'starter-flower', itemId: 'flowerpot', x: 55, y: 58 },
+  { uid: 'starter-flower', itemId: 'flowerpot', x: 55, y: 56 },
 ];
 
 const WORD_REWARD_COOLDOWN_MS = 4 * 60 * 60 * 1000; // Prevent infinite coin farming on same word
@@ -476,7 +476,7 @@ export const useStore = create<AppState>()(
 
       installBuiltInPack: (packId, packWords, packCollections, retirePackIds = []) => {
         const s = get();
-        if (s.installedPacks.includes(packId)) return 0;
+        if (s.installedPacks.includes(packId) && s.words.some((w) => w.sourcePackId === packId)) return 0;
         const overlay = new Map(Object.entries(pendingPackProgress));
 
         const existingIds = new Set(s.words.map((w) => w.id));

@@ -107,7 +107,9 @@ export function ensureBuiltInPackLoaded(): Promise<number> {
       }
       const packId = corePackId(index.id, index.version);
       attemptedPackId = packId;
-      if (useStore.getState().installedPacks.includes(packId)) {
+      const state = useStore.getState();
+      const packWordsLoaded = state.words.some((w) => w.sourcePackId === packId);
+      if (state.installedPacks.includes(packId) && packWordsLoaded) {
         lastPackError = null;
         return 0;
       }
