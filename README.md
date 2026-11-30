@@ -11,6 +11,8 @@
 
 Aralıklı tekrar (SRS) algoritması, Türkçe okunuş ve IPA desteği, Türk öğrencilerin sık düştüğü hatalara odaklanan Hata Defteri, 6 farklı çalışma modu ve öğrenilen kelimelerle büyüyen etkileşimli **3D Çiftlik** dünyasıyla dil öğrenimini düzenli, ölçülebilir ve keyifli bir alışkanlığa dönüştürür.
 
+<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/2c28fd3e-7caf-4981-a37f-617a9bc83ebe" />
+
 ---
 
 ## Proje Ne İşe Yarar?
