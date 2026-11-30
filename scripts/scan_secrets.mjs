@@ -2,21 +2,24 @@
 /**
  * Lingua — repository secret scan (Sprint 5.3).
  *
- * Scans git-tracked text files for hardcoded credentials. READ-ONLY except for
- * data/secret-scan-report.json. No new dependency, no network access.
+ * Scans git-tracked text files (including data/ and public/datasets/) for
+ * hardcoded credentials. .env.example is scanned too, but every assignment in
+ * it must be empty. READ-ONLY except for data/secret-scan-report.json.
+ * No new dependency, no network access.
  *
  * Usage: node scripts/scan_secrets.mjs
  * Exit code 1 when a finding is present (suitable for `npm run check` and CI).
  */
 import { spawnSync } from 'node:child_process';
 import { statSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SELF = 'scripts/scan_secrets.mjs';
+const ENV_EXAMPLE = '.env.example';
 const MAX_BYTES = 2 * 1024 * 1024;
-const SKIP_DIRS = ['public/datasets/', 'data/', 'dist/', 'node_modules/'];
+const SKIP_DIRS = ['dist/', 'node_modules/'];
 const SKIP_EXT = ['.png', '.jpg', '.jpeg', '.gif', '.webp', '.woff', '.woff2', '.ttf', '.glb', '.gltf', '.mp3', '.pdf'];
 
 const patterns = [
@@ -37,30 +40,72 @@ if (trackedResult.error || trackedResult.status !== 0) {
 const tracked = trackedResult.stdout.split('\0').filter(Boolean);
 
 const findings = [];
-const skipped = { datasetsOrReports: 0, largeOrBinary: 0, self: 0, exampleEnv: 0 };
+// Legacy keys kept for report compatibility; new keys make skips explicit.
+const skipped = {
+  datasetsOrReports: 0,
+  largeOrBinary: 0,
+  self: 0,
+  exampleEnv: 0,
+  excludedDirs: 0,
+  largeFiles: 0,
+  binaryExt: 0,
+};
 let scannedFiles = 0;
+let exampleEnvAssignments = 0;
+
+/** .env.example documents names only: every value must be empty. */
+function checkExampleEnv(line, lineNo) {
+  if (/^\s*#/.test(line)) return;
+  const assignment = /^\s*(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/.exec(line);
+  if (!assignment) return;
+  const key = assignment[1];
+  const raw = assignment[2].trim();
+  const quoted = /^(["'])(.*)\1$/.exec(raw);
+  const value = quoted ? quoted[2] : raw;
+  exampleEnvAssignments += 1;
+  if (value.trim().length > 0) {
+    findings.push({
+      file: ENV_EXAMPLE,
+      line: lineNo,
+      pattern: 'env-example-nonempty-value',
+      label: '.env.example boş olmayan atama',
+      // Never echo the matched value into a report or console.
+      preview: `${key.slice(0, 4)}…(${value.length} chars)`,
+    });
+  }
+}
 
 for (const rel of tracked) {
   if (rel === SELF) { skipped.self += 1; continue; }
-  if (SKIP_DIRS.some((d) => rel.startsWith(d))) { skipped.datasetsOrReports += 1; continue; }
-  if (rel === '.env.example') { skipped.exampleEnv += 1; continue; }
-  if (SKIP_EXT.some((ext) => rel.toLowerCase().endsWith(ext))) { skipped.largeOrBinary += 1; continue; }
+  if (SKIP_DIRS.some((d) => rel.startsWith(d))) { skipped.excludedDirs += 1; continue; }
+  if (SKIP_EXT.some((ext) => rel.toLowerCase().endsWith(ext))) {
+    skipped.binaryExt += 1;
+    skipped.largeOrBinary += 1;
+    continue;
+  }
 
   const full = join(root, rel);
   let size;
   try { size = statSync(full).size; } catch { continue; }
-  if (size > MAX_BYTES) { skipped.largeOrBinary += 1; continue; }
+  if (size > MAX_BYTES) {
+    skipped.largeFiles += 1;
+    skipped.largeOrBinary += 1;
+    continue;
+  }
 
   let text;
   try { text = readFileSync(full, 'utf8'); } catch { continue; }
   scannedFiles += 1;
 
+  const isExampleEnv = rel === ENV_EXAMPLE;
   const lines = text.split(/\r?\n/);
+  if (isExampleEnv) lines.forEach(checkExampleEnv);
+
   for (const pattern of patterns) {
     for (let i = 0; i < lines.length; i++) {
       pattern.re.lastIndex = 0;
-      const match = pattern.re.exec(lines[i]);
-      if (match) {
+      let match;
+      while ((match = pattern.re.exec(lines[i])) !== null) {
         findings.push({
           file: rel,
           line: i + 1,
@@ -69,10 +114,14 @@ for (const rel of tracked) {
           // Never echo the matched secret into a report or console.
           preview: `${match[0].slice(0, 4)}…(${match[0].length} chars)`,
         });
+        if (match[0].length === 0) pattern.re.lastIndex += 1;
       }
     }
   }
 }
+
+const findingsByPattern = {};
+for (const f of findings) findingsByPattern[f.pattern] = (findingsByPattern[f.pattern] ?? 0) + 1;
 
 const reportPath = join(root, 'data', 'secret-scan-report.json');
 writeFileSync(reportPath, `${JSON.stringify({
@@ -81,6 +130,8 @@ writeFileSync(reportPath, `${JSON.stringify({
   trackedFiles: tracked.length,
   scannedFiles,
   skipped,
+  exampleEnvAssignments,
+  findingsByPattern,
   passed: findings.length === 0,
   findings,
 }, null, 2)}\n`, 'utf8');
@@ -88,6 +139,7 @@ writeFileSync(reportPath, `${JSON.stringify({
 console.log('[scan_secrets] Sonuç');
 console.log(`  Taranan dosya : ${scannedFiles} / ${tracked.length}`);
 console.log(`  Bulgu         : ${findings.length}`);
+console.log(`  Atlanan       : ${skipped.excludedDirs} excluded dir, ${skipped.largeFiles} large, ${skipped.binaryExt} binary, ${skipped.self} self`);
 console.log(`  Rapor         : data/secret-scan-report.json`);
 for (const f of findings) console.error(`  ✖ ${f.file}:${f.line} · ${f.label} · ${f.preview}`);
 process.exit(findings.length > 0 ? 1 : 0);

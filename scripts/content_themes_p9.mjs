@@ -17,7 +17,7 @@ export default [
     selectors: [
       { module: 'grammar', matchBy: 'category', match: 'nounsArticles', limit: 2 },
       { module: 'speaking', matchBy: 'category', match: 'introductions', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'daily life', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'daily life', limit: 1, objectiveTr: 'Kırda bir günü anlatan kısa metinde günlük rutin ve yer bilgilerini tanıyabilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'introductions', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'introductions', limit: 1 },
     ],
@@ -43,7 +43,7 @@ export default [
     objectiveEn: 'You can use short, clear sentences for food and shopping.',
     selectors: [
       { module: 'speaking', matchBy: 'category', match: 'dailySituations', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'food', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'food', limit: 1, objectiveTr: 'Pazarda alışveriş yapan bir aileyi anlatan metinde temel yiyecek ve ödeme bilgilerini bulabilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'food and health', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'café order', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'market', limit: 1 },
@@ -58,7 +58,7 @@ export default [
     selectors: [
       { module: 'grammar', matchBy: 'category', match: 'prepositions', limit: 1 },
       { module: 'speaking', matchBy: 'category', match: 'travelHousing', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'travel', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'travel', limit: 1, objectiveTr: 'İstasyonda geçen kısa metinde bilet, tren saati ve peron bilgilerini ayırt edebilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'weather', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'travel', limit: 1 },
     ],
@@ -87,7 +87,7 @@ export default [
     selectors: [
       { module: 'grammar', matchBy: 'category', match: 'prepositions', limit: 2 },
       { module: 'speaking', matchBy: 'category', match: 'travelHousing', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'travel', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'travel', limit: 1, objectiveTr: 'Sahile yapılan bir yolculuğu anlatan metinde bilet, peron ve günlük etkinlikleri takip edebilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'travel', limit: 2 },
       { module: 'listening', matchBy: 'topic', match: 'station', limit: 1 },
     ],
@@ -128,7 +128,7 @@ export default [
     objectiveEn: 'You can write a short work email and answer basic interview questions.',
     selectors: [
       { module: 'speaking', matchBy: 'category', match: 'workInterviews', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'work', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'work', limit: 1, objectiveTr: 'Yeni işte ilk haftayı anlatan metinde soru sorma, hata düzeltme ve yardım isteme ifadelerini kavrayabilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'email', limit: 1 },
       { module: 'writing', matchBy: 'topic', match: 'workplace', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'workplace', limit: 2 },
@@ -154,7 +154,7 @@ export default [
     objectiveTr: 'Bir kursu veya çevre konusunu birkaç cümleyle değerlendirebilirsin.',
     objectiveEn: 'You can evaluate a course or an environmental topic in a few sentences.',
     selectors: [
-      { module: 'reading', matchBy: 'topic', match: 'environment', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'environment', limit: 1, objectiveTr: 'Evde enerji tasarrufunu anlatan metinde alınan önlemleri ve bu önlemlerin gerekçesini çıkarabilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'education', limit: 2 },
       { module: 'writing', matchBy: 'topic', match: 'course review', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'library', limit: 1 },
@@ -184,7 +184,7 @@ export default [
     objectiveEn: 'You can summarise a work process in a clear, organised report.',
     selectors: [
       { module: 'speaking', matchBy: 'category', match: 'workInterviews', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'work', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'work', limit: 1, objectiveTr: 'Farklı saat dilimlerinde çalışan bir ekiple ilgili metinde toplantı düzenini ve yazılı güncellemenin rolünü değerlendirebilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'report', limit: 1 },
       { module: 'writing', matchBy: 'topic', match: 'workplace', limit: 2 },
       { module: 'listening', matchBy: 'topic', match: 'project update', limit: 1 },
@@ -213,8 +213,8 @@ export default [
     objectiveEn: 'You can restate the main claim of an academic or technical text.',
     selectors: [
       { module: 'speaking', matchBy: 'category', match: 'techEngineering', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'technology', limit: 1 },
-      { module: 'reading', matchBy: 'topic', match: 'academic', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'technology', limit: 1, objectiveTr: 'Dağınık bir ekipte karar alma sürecini anlatan metinde kararın nasıl gözden geçirilip kayda geçtiğini takip edebilirsin.' },
+      { module: 'reading', matchBy: 'topic', match: 'academic', limit: 1, objectiveTr: 'Kelime hatırlamayı inceleyen bir araştırma metninde yöntem, bulgu ve sınırı birbirinden ayırabilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'academic', limit: 2 },
       { module: 'writing', matchBy: 'topic', match: 'technology', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'academic', limit: 2 },
@@ -244,7 +244,7 @@ export default [
     objectiveEn: 'You can summarise the basis and conclusion of a research paper in measured language.',
     selectors: [
       { module: 'grammar', matchBy: 'category', match: 'complexStructures', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'academic', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'academic', limit: 1, objectiveTr: 'Kamu tartışmasında kanıt kullanımını ele alan metinde bir sayının bağlamını ve yöntem sınırlarını sorgulayabilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'position paper', limit: 1 },
       { module: 'writing', matchBy: 'topic', match: 'research', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'seminar', limit: 1 },
@@ -288,7 +288,7 @@ export default [
     objectiveEn: 'You can interpret a cultural observation and keep a measured tone in negotiation.',
     selectors: [
       { module: 'speaking', matchBy: 'category', match: 'meetingsDebate', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'psychology', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'psychology', limit: 1, objectiveTr: 'Seçim paradoksu üzerine metinde çok seçeneğin karar ertelemesi ve kaygıyla ilişkisini yorumlayabilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'culture', limit: 1 },
       { module: 'writing', matchBy: 'topic', match: 'media', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'culture', limit: 1 },
@@ -305,8 +305,8 @@ export default [
     objectiveEn: 'You can recast a complex text in your own words with precision and economy.',
     selectors: [
       { module: 'grammar', matchBy: 'category', match: 'complexStructures', limit: 2 },
-      { module: 'reading', matchBy: 'topic', match: 'academic', limit: 1 },
-      { module: 'reading', matchBy: 'topic', match: 'literature', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'academic', limit: 1, objectiveTr: 'Kurumların kayıtlarını ele alan metinde eksik belgelerin anlamını ve kanıtın seçilme sürecini tartışabilirsin.' },
+      { module: 'reading', matchBy: 'topic', match: 'literature', limit: 1, objectiveTr: 'Hafızanın yeniden kuruluşunu işleyen metinde tanıklık, tutarlılık ve doğruluk gerilimini analiz edebilirsin.' },
       { module: 'writing', matchBy: 'topic', match: 'abstract', limit: 1 },
       { module: 'writing', matchBy: 'topic', match: 'academic', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'conference', limit: 1 },
@@ -338,7 +338,7 @@ export default [
       { module: 'writing', matchBy: 'topic', match: 'policy', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'policy briefing', limit: 1 },
       { module: 'listening', matchBy: 'topic', match: 'historical memory', limit: 1 },
-      { module: 'reading', matchBy: 'topic', match: 'community', limit: 1 },
+      { module: 'reading', matchBy: 'topic', match: 'community', limit: 1, objectiveTr: 'Mahallenin sessiz dönüşünü anlatan metinde yerel alışkanlıkların kurumsal değişime etkisini değerlendirebilirsin.' },
     ],
   },
   {

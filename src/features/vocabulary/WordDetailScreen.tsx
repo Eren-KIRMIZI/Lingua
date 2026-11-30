@@ -11,23 +11,23 @@ import { LevelBadge, PosBadge, TopBar, ConfirmModal, Modal, PronunciationLine, s
 import { speakEnglish } from '../../core/audio';
 import { toast } from '../../shared/toastStore';
 
-const POS_TO_GRAMMAR_LESSON: Record<string, { label: string; lessonId: string }> = {
-  noun: { label: 'Belirli ve Belirsiz Tanımlıklar', lessonId: 'gram-nouns-a1' },
-  verb: { label: 'Fiiller ve Yardımcı Fiiller', lessonId: 'gram-verbs-b1' },
-  adjective: { label: 'Sıfatlar ve Zarflar', lessonId: 'gram-adj-adv-a2' },
-  adverb: { label: 'Sıfatlar ve Zarflar', lessonId: 'gram-adj-adv-a2' },
-  preposition: { label: 'Edatlar ve Kalıplar', lessonId: 'gram-prep-a2' },
-  conjunction: { label: 'İlgi ve Bağlaç Yapıları', lessonId: 'gram-complex-b2-relative' },
-  pronoun: { label: 'Zamirler ve Belirteçler', lessonId: 'gram-pronouns-a2' },
-  determiner: { label: 'Miktar Belirteçleri', lessonId: 'gram-pronouns-a2' },
-  phrasal: { label: 'Fiiller ve Yardımcı Fiiller', lessonId: 'gram-verbs-b1' },
-  phrase: { label: 'Soru ve Cümle Yapıları', lessonId: 'gram-questions-b1' },
+const POS_TO_GRAMMAR_LESSON: Record<string, { labelKey: string; lessonId: string }> = {
+  noun: { labelKey: 'detail.grammarNouns', lessonId: 'gram-nouns-a1' },
+  verb: { labelKey: 'detail.grammarVerbs', lessonId: 'gram-verbs-b1' },
+  adjective: { labelKey: 'detail.grammarAdjAdv', lessonId: 'gram-adj-adv-a2' },
+  adverb: { labelKey: 'detail.grammarAdjAdv', lessonId: 'gram-adj-adv-a2' },
+  preposition: { labelKey: 'detail.grammarPrepositions', lessonId: 'gram-prep-a2' },
+  conjunction: { labelKey: 'detail.grammarRelative', lessonId: 'gram-complex-b2-relative' },
+  pronoun: { labelKey: 'detail.grammarPronouns', lessonId: 'gram-pronouns-a2' },
+  determiner: { labelKey: 'detail.grammarQuantifiers', lessonId: 'gram-pronouns-a2' },
+  phrasal: { labelKey: 'detail.grammarVerbs', lessonId: 'gram-verbs-b1' },
+  phrase: { labelKey: 'detail.grammarQuestions', lessonId: 'gram-questions-b1' },
 };
 
-const SENSE_LABEL_TR: Record<string, string> = {
-  primary: 'Temel Anlam',
-  secondary: 'Yan Anlam',
-  figurative: 'Mecaz Anlam',
+const SENSE_LABEL_KEYS: Record<string, string> = {
+  primary: 'detail.sensePrimary',
+  secondary: 'detail.senseSecondary',
+  figurative: 'detail.senseFigurative',
 };
 
 const FAMILY_ROLE_LABELS: Record<WordFamilyRole, string> = {
@@ -95,7 +95,7 @@ export default function WordDetailScreen({ id }: { id: string }) {
   if (w.grammar?.noun) {
     if (w.grammar.noun.plural) grammarRows.push([t('common.plural'), w.grammar.noun.plural]);
     if (typeof w.grammar.noun.countable === 'boolean') {
-      grammarRows.push([t('editor.countable'), w.grammar.noun.countable ? 'Countable (C)' : 'Uncountable (U)']);
+      grammarRows.push([t('editor.countable'), w.grammar.noun.countable ? t('detail.countableC') : t('detail.uncountableU')]);
     }
   }
   if (w.grammar?.verb) {
@@ -114,11 +114,11 @@ export default function WordDetailScreen({ id }: { id: string }) {
   }
   if (w.grammar?.adverb) {
     const adv = w.grammar.adverb;
-    if (adv.derivedFrom) grammarRows.push(['Kök Sıfat', adv.derivedFrom]);
-    if (adv.position) grammarRows.push(['Cümle Konumu', adv.position]);
+    if (adv.derivedFrom) grammarRows.push([t('detail.baseAdjective'), adv.derivedFrom]);
+    if (adv.position) grammarRows.push([t('detail.sentencePosition'), adv.position]);
   }
   if (w.grammar?.other?.patternTr) {
-    grammarRows.push(['Kullanım Kalıbı', w.grammar.other.patternTr]);
+    grammarRows.push([t('detail.usagePattern'), w.grammar.other.patternTr]);
   }
 
   const grammarLesson = POS_TO_GRAMMAR_LESSON[w.partOfSpeech];
@@ -163,7 +163,9 @@ export default function WordDetailScreen({ id }: { id: string }) {
 
         <div className="card detail-section anim-in-1">
           <div className="detail-section-title">
-            {w.meanings[0]?.senseType ? (SENSE_LABEL_TR[w.meanings[0].senseType] ?? t('detail.primaryMeaning')) : t('detail.primaryMeaning')}
+            {w.meanings[0]?.senseType && SENSE_LABEL_KEYS[w.meanings[0].senseType]
+              ? t(SENSE_LABEL_KEYS[w.meanings[0].senseType])
+              : t('detail.primaryMeaning')}
           </div>
           <div className="detail-meaning">{w.meanings[0]?.tr}</div>
           {w.meanings[0]?.en ? <div className="detail-meaning-en">{w.meanings[0].en}</div> : null}
@@ -173,8 +175,8 @@ export default function WordDetailScreen({ id }: { id: string }) {
               {w.meanings.slice(1).map((m) => (
                 <div className="sense-item" key={m.id}>
                   <span style={{ fontWeight: 700, fontSize: '0.92rem' }}>{m.tr}</span>
-                  {m.senseType && SENSE_LABEL_TR[m.senseType] ? (
-                    <span className="sense-context">{SENSE_LABEL_TR[m.senseType]}</span>
+                  {m.senseType && SENSE_LABEL_KEYS[m.senseType] ? (
+                    <span className="sense-context">{t(SENSE_LABEL_KEYS[m.senseType])}</span>
                   ) : null}
                   {m.context ? <span className="sense-context">{m.context}</span> : null}
                   {m.en ? <div className="detail-meaning-en">{m.en}</div> : null}
@@ -186,20 +188,20 @@ export default function WordDetailScreen({ id }: { id: string }) {
 
         {(w.usageNotes?.turkishTrap || w.usageNotes?.falseFriend || w.usageNotes?.registerNote) ? (
           <div className="card detail-section anim-in-1">
-            <div className="detail-section-title">Kullanım &amp; Türkçe Uyarıları</div>
+            <div className="detail-section-title">{t('detail.usageWarnings')}</div>
             {w.usageNotes.turkishTrap ? (
               <p style={{ fontSize: '0.85rem', lineHeight: 1.55, color: 'var(--text-2)', marginBottom: '0.35rem' }}>
-                <strong>Türkçe Tuzağı:</strong> {w.usageNotes.turkishTrap}
+                <strong>{t('detail.turkishTrap')}</strong> {w.usageNotes.turkishTrap}
               </p>
             ) : null}
             {w.usageNotes.falseFriend ? (
               <p style={{ fontSize: '0.85rem', lineHeight: 1.55, color: 'var(--rose-text)', marginBottom: '0.35rem' }}>
-                <strong>Sahte Dost:</strong> {w.usageNotes.falseFriend}
+                <strong>{t('detail.falseFriend')}</strong> {w.usageNotes.falseFriend}
               </p>
             ) : null}
             {w.usageNotes.registerNote ? (
               <p style={{ fontSize: '0.84rem', lineHeight: 1.5, color: 'var(--text-3)' }}>
-                <strong>Kayıt / Üslup:</strong> {w.usageNotes.registerNote}
+                <strong>{t('detail.registerNote')}</strong> {w.usageNotes.registerNote}
               </p>
             ) : null}
           </div>
@@ -317,7 +319,7 @@ export default function WordDetailScreen({ id }: { id: string }) {
         {/* Grammar lesson shortcut */}
         {grammarLesson ? (
           <div className="card detail-section">
-            <div className="detail-section-title">İlgili Gramer Konusu</div>
+            <div className="detail-section-title">{t('detail.relatedGrammarTopic')}</div>
             <button
               className="practice-card"
               style={{ marginTop: '0.4rem' }}
@@ -325,8 +327,8 @@ export default function WordDetailScreen({ id }: { id: string }) {
             >
               <GraduationCap size={18} style={{ color: 'var(--primary)', flexShrink: 0 }} />
               <span className="practice-card-body">
-                <span className="practice-card-title">{grammarLesson.label}</span>
-                <div className="practice-card-desc">Gramer dersine git →</div>
+                <span className="practice-card-title">{t(grammarLesson.labelKey)}</span>
+                <div className="practice-card-desc">{t('detail.grammarLessonLink')}</div>
               </span>
               <ChevronRight size={15} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
             </button>

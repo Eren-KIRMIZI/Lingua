@@ -424,10 +424,10 @@ export function buildSeed(now: number): SeedResult {
   reviewLogs.sort((a, b) => a.ts - b.ts);
 
   const sessions: SessionRecord[] = [
-    { id: uid(), mode: 'flashcard', ts: today + 9 * 3600_000, total: 15, correct: 13, wrong: 2, hard: 2, durationSec: 245 },
-    { id: uid(), mode: 'meaning', ts: today - DAY + 18 * 3600_000, total: 12, correct: 10, wrong: 2, hard: 1, durationSec: 185, level: 'B1' },
-    { id: uid(), mode: 'listening', ts: today - 2 * DAY + 19 * 3600_000, total: 10, correct: 9, wrong: 1, hard: 1, durationSec: 160 },
-    { id: uid(), mode: 'writing', ts: today - 4 * DAY + 20 * 3600_000, total: 10, correct: 7, wrong: 3, hard: 2, durationSec: 290, level: 'B2' },
+    { id: 'seed-session-1', mode: 'flashcard', ts: today + 9 * 3600_000, total: 15, correct: 13, wrong: 2, hard: 2, durationSec: 245 },
+    { id: 'seed-session-2', mode: 'meaning', ts: today - DAY + 18 * 3600_000, total: 12, correct: 10, wrong: 2, hard: 1, durationSec: 185, level: 'B1' },
+    { id: 'seed-session-3', mode: 'listening', ts: today - 2 * DAY + 19 * 3600_000, total: 10, correct: 9, wrong: 1, hard: 1, durationSec: 160 },
+    { id: 'seed-session-4', mode: 'writing', ts: today - 4 * DAY + 20 * 3600_000, total: 10, correct: 7, wrong: 3, hard: 2, durationSec: 290, level: 'B2' },
   ];
 
   const byTag = (tag: string) => words.filter((w) => w.tags.includes(tag)).map((w) => w.id);

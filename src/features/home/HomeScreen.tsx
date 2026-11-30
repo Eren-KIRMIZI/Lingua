@@ -15,7 +15,8 @@ import { speakEnglish } from '../../core/audio';
 import { toast } from '../../shared/toastStore';
 import { startOfDay } from '../../core/types';
 import { useSocialSnapshot } from '../social/useSocialSnapshot';
-import { Avatar } from '../social/SocialBits';
+import { getSocialRepository } from '../social/socialRepository';
+import { Avatar, PreviewBadge } from '../social/SocialBits';
 
 export default function HomeScreen() {
   const { t, lang } = useI18n();
@@ -28,6 +29,7 @@ export default function HomeScreen() {
   const toggleFavorite = useStore((s) => s.toggleFavorite);
   const { push, setTab } = useNav();
   const social = useSocialSnapshot();
+  const repo = getSocialRepository();
   const buddyFriend = social.friends.find((f) => f.id === social.buddy?.friendId) ?? null;
   const hasSocialSignal = social.unreadCount > 0;
   const [goalModal, setGoalModal] = useState(false);
@@ -118,24 +120,27 @@ export default function HomeScreen() {
         </div>
 
         {social.buddy ? (
-          <button className="card buddy-preview anim-in-2" onClick={() => push({ name: 'friends' })}>
-            <Avatar
-              initials={buddyFriend?.initials ?? '?'}
-              tone={buddyFriend?.tone ?? 'green'}
-              size="sm"
-              online={buddyFriend?.online}
-            />
-            <span className="buddy-preview-copy">
-              <span className="buddy-preview-title">{t('friends.buddyPreviewTitle')}</span>
-              <span className="buddy-preview-sub muted">
-                {buddyFriend?.name ?? '—'} · {t('friends.streakDays', { n: social.buddy.days })}
+          <>
+            {repo.isMock ? <PreviewBadge /> : null}
+            <button className="card buddy-preview anim-in-2" onClick={() => push({ name: 'friends' })}>
+              <Avatar
+                initials={buddyFriend?.initials ?? '?'}
+                tone={buddyFriend?.tone ?? 'green'}
+                size="sm"
+                online={buddyFriend?.online}
+              />
+              <span className="buddy-preview-copy">
+                <span className="buddy-preview-title">{t('friends.buddyPreviewTitle')}</span>
+                <span className="buddy-preview-sub muted">
+                  {buddyFriend?.name ?? '—'} · {t('friends.streakDays', { n: social.buddy.days })}
+                </span>
               </span>
-            </span>
-            <span className="chip green">
-              {social.buddy.weeklyDone}/{social.buddy.weeklyTarget}
-            </span>
-            <ChevronRight size={16} className="buddy-preview-chevron" />
-          </button>
+              <span className="chip green">
+                {social.buddy.weeklyDone}/{social.buddy.weeklyTarget}
+              </span>
+              <ChevronRight size={16} className="buddy-preview-chevron" />
+            </button>
+          </>
         ) : null}
 
         {wod ? (

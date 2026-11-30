@@ -143,7 +143,7 @@ export default function LearnScreen() {
 
         {/* ── Learning path shortcuts ── */}
         <div className="section-head anim-in-1">
-          <span className="section-title">Öğrenme Yolları</span>
+          <span className="section-title">{t('learn.pathways')}</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem', marginBottom: '1.1rem' }} className="anim-in-1">
           <button className="practice-card" onClick={() => push({ name: 'levelRoadmap' })}>
@@ -157,16 +157,16 @@ export default function LearnScreen() {
           <button className="practice-card" onClick={() => push({ name: 'grammar' })}>
             <span className="mode-icon indigo"><BookMarked size={19} /></span>
             <span className="practice-card-body">
-              <span className="practice-card-title">Dil Bilgisi</span>
-              <div className="practice-card-desc">A1 – C2 · Gramer dersleri &amp; mini quiz</div>
+              <span className="practice-card-title">{t('learn.grammarShortcut')}</span>
+              <div className="practice-card-desc">{t('learn.grammarShortcutDesc')}</div>
             </span>
             <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
           </button>
           <button className="practice-card" onClick={() => push({ name: 'speaking' })}>
             <span className="mode-icon green"><MessageCircle size={19} /></span>
             <span className="practice-card-body">
-              <span className="practice-card-title">Konuşma Pratiği</span>
-              <div className="practice-card-desc">A1 – C2 · Diyalog, shadowing &amp; telaffuz</div>
+              <span className="practice-card-title">{t('learn.speakingShortcut')}</span>
+              <div className="practice-card-desc">{t('learn.speakingShortcutDesc')}</div>
             </span>
             <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
           </button>
@@ -174,7 +174,7 @@ export default function LearnScreen() {
             <span className="mode-icon amber"><BookOpenText size={19} /></span>
             <span className="practice-card-body">
               <span className="practice-card-title">{t('reading.title')}</span>
-              <div className="practice-card-desc">{t('reading.subtitle')} · Tap-to-translate</div>
+              <div className="practice-card-desc">{t('reading.subtitle')} · {t('learn.tapToTranslate')}</div>
             </span>
             <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
           </button>
@@ -229,8 +229,8 @@ export default function LearnScreen() {
           <button className="practice-card" onClick={() => push({ name: 'mistakes' })}>
             <span className="mode-icon rose"><AlertCircle size={19} /></span>
             <span className="practice-card-body">
-              <span className="practice-card-title">Hata Defteri</span>
-              <div className="practice-card-desc">Türkçe etkisiyle yapılan yaygın hatalar</div>
+              <span className="practice-card-title">{t('learn.mistakesShortcut')}</span>
+              <div className="practice-card-desc">{t('learn.mistakesShortcutDesc')}</div>
             </span>
             <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
           </button>

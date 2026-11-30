@@ -4,6 +4,7 @@ import {
 } from 'lucide-react';
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
+import { useI18n } from '../../localization';
 import { loadSpeakingDataset, SpeakingDataset } from '../../core/datasetLoaders';
 import { LEVELS, Level, SpeakingCategory, SpeakingLesson } from '../../core/types';
 import { LevelBadge, TopBar, PronunciationLine } from '../../shared/ui';
@@ -17,6 +18,7 @@ export default function SpeakingScreen({
   initialCategory?: SpeakingCategory;
   initialLessonId?: string;
 }) {
+  const { t } = useI18n();
   const settings = useStore((s) => s.settings);
   const completedIds = useStore((s) => s.completedLessonIds);
   const markLessonCompleted = useStore((s) => s.markLessonCompleted);
@@ -49,7 +51,7 @@ export default function SpeakingScreen({
   }, [dataset, levelFilter, catFilter]);
 
   const speak = (text: string) =>
-    speakEnglish(text, settings.ttsRate, settings.ttsAccent, () => toast('İngilizce ses bulunamadı', 'err'));
+    speakEnglish(text, settings.ttsRate, settings.ttsAccent, () => toast(t('common.audioMissing'), 'err'));
 
   if (active) {
     const isDone = completedIds.includes(active.id);
@@ -67,7 +69,7 @@ export default function SpeakingScreen({
               <span className="lingua-pos-tag">
                 {dataset?.categories.find((c) => c.id === active.category)?.nameTr ?? active.category}
               </span>
-              {isDone ? <span className="chip green"><CheckCircle2 size={12} /> Pratik Yapıldı</span> : null}
+              {isDone ? <span className="chip green"><CheckCircle2 size={12} /> {t('speaking.practiced')}</span> : null}
             </div>
             <div className="detail-word lingua-word-serif" style={{ fontSize: '1.35rem', lineHeight: 1.25 }}>
               {active.title}
@@ -76,19 +78,19 @@ export default function SpeakingScreen({
               {active.contextTr}
             </p>
             <div style={{ marginTop: '0.7rem' }}>
-              <div className="detail-section-title">Kazanım</div>
+              <div className="detail-section-title">{t('grammar.objective')}</div>
               <p className="muted" style={{ fontSize: '0.82rem', lineHeight: 1.5 }}>{active.learningObjectiveTr}</p>
-              <div className="detail-section-title" style={{ marginTop: '0.45rem' }}>İletişim işlevi</div>
+              <div className="detail-section-title" style={{ marginTop: '0.45rem' }}>{t('grammar.communicativeFunction')}</div>
               <p className="muted" style={{ fontSize: '0.82rem', lineHeight: 1.5 }}>{active.communicativeFunctionTr}</p>
             </div>
           </div>
 
           <div className="card detail-section anim-in-1">
-            <div className="detail-section-title">Anahtar Konuşma Kalıpları</div>
+            <div className="detail-section-title">{t('speaking.keyPhrases')}</div>
             {active.keyPhrases.map((p, i) => (
               <div key={i} className="example-item">
                 <div className="example-de">
-                  <button onClick={() => speak(p.en)} aria-label="Dinle"><Volume2 size={14} /></button>
+                  <button onClick={() => speak(p.en)} aria-label={t('common.listen')}><Volume2 size={14} /></button>
                   <span style={{ fontWeight: 700 }}>{p.en}</span>
                 </div>
                 {p.phonetic ? <PronunciationLine phonetic={p.phonetic} compact /> : null}
@@ -100,16 +102,16 @@ export default function SpeakingScreen({
 
           <div className="card detail-section anim-in-1">
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.65rem' }}>
-              <div className="detail-section-title" style={{ margin: 0 }}>Rol Yapma Diyalogu (Gölgeleme)</div>
+              <div className="detail-section-title" style={{ margin: 0 }}>{t('speaking.dialogueShadowing')}</div>
               <button className="link-btn" style={{ fontSize: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.3rem' }} onClick={() => setShowTr((v) => !v)}>
-                {showTr ? <EyeOff size={14} /> : <Eye size={14} />} {showTr ? 'Çeviriyi Gizle' : 'Çeviriyi Göster'}
+                {showTr ? <EyeOff size={14} /> : <Eye size={14} />} {showTr ? t('speaking.hideTranslation') : t('speaking.showTranslation')}
               </button>
             </div>
             {active.dialogue.map((turn, i) => (
               <div key={i} className={`dialogue-bubble ${turn.role === 'self' || turn.speaker === 'You' || turn.speaker === 'Eren' ? 'patient' : ''}`}>
                 <div className="dialogue-head">
                   <span>{turn.speaker}</span>
-                  <button className="icon-btn sm" onClick={() => speak(turn.en)} aria-label="Dinle"><Volume2 size={14} /></button>
+                  <button className="icon-btn sm" onClick={() => speak(turn.en)} aria-label={t('common.listen')}><Volume2 size={14} /></button>
                 </div>
                 <div className="dialogue-en">{turn.en}</div>
                 {showTr ? <div className="dialogue-tr">{turn.tr}</div> : null}
@@ -120,7 +122,7 @@ export default function SpeakingScreen({
 
           {active.pronunciationFocus ? (
             <div className="card detail-section anim-in-2">
-              <div className="detail-section-title"><Mic size={13} /> Telaffuz & Vurgu Odağı</div>
+              <div className="detail-section-title"><Mic size={13} /> {t('speaking.pronunciationFocus')}</div>
               <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>{active.pronunciationFocus.pattern}</div>
               <div className="lingua-ipa" style={{ margin: '0.2rem 0 0.45rem' }}>{active.pronunciationFocus.ipa}</div>
               <p className="muted" style={{ fontSize: '0.82rem', lineHeight: 1.5, marginBottom: '0.6rem' }}>
@@ -137,7 +139,7 @@ export default function SpeakingScreen({
           ) : null}
 
           <div className="card detail-section anim-in-2">
-            <div className="detail-section-title"><Sparkles size={13} /> Sen Konuş (Pratik Görevi)</div>
+            <div className="detail-section-title"><Sparkles size={13} /> {t('speaking.yourTurn')}</div>
             {active.practicePrompts.map((pr, i) => {
               const shown = revealedSamples.has(i);
               return (
@@ -150,12 +152,12 @@ export default function SpeakingScreen({
                       className="btn outline"
                       onClick={() => setRevealedSamples((prev) => new Set([...prev, i]))}
                     >
-                      <Eye size={15} /> Örnek Cevabı Göster & Dinle
+                      <Eye size={15} /> {t('speaking.showSampleAnswer')}
                     </button>
                   ) : (
                     <div className="rule-ex-box">
                       <div className="example-de">
-                        <button onClick={() => speak(pr.sampleAnswerEn)} aria-label="Dinle"><Volume2 size={14} /></button>
+                        <button onClick={() => speak(pr.sampleAnswerEn)} aria-label={t('common.listen')}><Volume2 size={14} /></button>
                         <span>“{pr.sampleAnswerEn}”</span>
                       </div>
                       <div className="example-tr">{pr.sampleAnswerTr}</div>
@@ -169,13 +171,13 @@ export default function SpeakingScreen({
               style={{ marginTop: '0.9rem' }}
               onClick={() => {
                 markLessonCompleted(active.id);
-                toast('Konuşma pratiği tamamlandı!');
+                toast(t('speaking.practiceCompleted'));
               }}
             >
-              <CheckCircle2 size={16} /> {isDone ? 'Tekrar Tamamlandı İşaretle' : 'Pratiği Tamamla'}
+              <CheckCircle2 size={16} /> {isDone ? t('speaking.markPracticedAgain') : t('speaking.completePractice')}
             </button>
             <p className="muted-3" style={{ fontSize: '0.7rem', marginTop: '0.45rem', lineHeight: 1.4 }}>
-              Gölgeleme ve manuel tamamlama ödül kazandırmaz; jeton yalnızca doğru cevaplardan gelir.
+              {t('speaking.practiceNote')}
             </p>
           </div>
         </div>
@@ -185,14 +187,14 @@ export default function SpeakingScreen({
 
   return (
     <div className="screen">
-      <TopBar title="Konuşma & Diyalog Stüdyosu" icon={<MessageSquare size={18} />} onBack={back} />
+      <TopBar title={t('speaking.title')} icon={<MessageSquare size={18} />} onBack={back} />
       <div className="screen-body no-nav">
         <p className="muted anim-in" style={{ fontSize: '0.84rem', margin: '0.85rem 0' }}>
-          Günlük hayattan iş mülakatlarına ve teknik toplantılara kadar sesli diyalog ve gölgeleme pratikleri.
+          {t('speaking.subtitle')}
         </p>
 
         <div className="filter-row anim-in-1">
-          <button className={`filter-chip ${levelFilter === 'all' ? 'active' : ''}`} onClick={() => setLevelFilter('all')}>Tümü</button>
+          <button className={`filter-chip ${levelFilter === 'all' ? 'active' : ''}`} onClick={() => setLevelFilter('all')}>{t('common.all')}</button>
           {LEVELS.map((l) => (
             <button key={l} className={`filter-chip ${levelFilter === l ? 'active' : ''}`} onClick={() => setLevelFilter(levelFilter === l ? 'all' : l)}>{l}</button>
           ))}
@@ -200,7 +202,7 @@ export default function SpeakingScreen({
 
         {dataset ? (
           <div className="type-scroll" style={{ marginBottom: '0.85rem' }}>
-            <button className={`type-chip ${catFilter === 'all' ? 'on' : ''}`} onClick={() => setCatFilter('all')}>Tüm Alanlar</button>
+            <button className={`type-chip ${catFilter === 'all' ? 'on' : ''}`} onClick={() => setCatFilter('all')}>{t('speaking.allAreas')}</button>
             {dataset.categories.map((c) => (
               <button key={c.id} className={`type-chip ${catFilter === c.id ? 'on' : ''}`} onClick={() => setCatFilter(catFilter === c.id ? 'all' : c.id)}>
                 {c.nameTr}
@@ -210,7 +212,7 @@ export default function SpeakingScreen({
         ) : null}
 
         {!dataset ? (
-          <div className="card" style={{ padding: '1.5rem', textAlign: 'center' }}>Yükleniyor…</div>
+          <div className="card" style={{ padding: '1.5rem', textAlign: 'center' }}>{t('common.loading')}</div>
         ) : (
           lessons.map((l) => {
             const done = completedIds.includes(l.id);

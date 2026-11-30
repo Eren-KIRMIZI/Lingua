@@ -469,7 +469,7 @@ export const useStore = create<AppState>()(
           collections: s.collections
             .filter((c) => !c.id.startsWith('col-'))
             .map((c) => ({ ...c, wordIds: c.wordIds.filter((id) => !seedIds.has(id)) })),
-          sessions: [],
+          sessions: s.sessions.filter((sess) => !sess.id.startsWith('seed-session-')),
           sampleData: false,
         });
       },

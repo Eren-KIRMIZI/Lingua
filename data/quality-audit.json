@@ -39,8 +39,7 @@
     "duplicate_word": 1157,
     "duplicate_word_pos": 1157,
     "collocation_junk": 3,
-    "meaning_bad_turkish": 3,
-    "definition_related": 1
+    "meaning_bad_turkish": 3
   },
   "samples": {
     "collocation_junk": [
@@ -75,13 +74,6 @@
         "en-r4-11895",
         "tracheal",
         "trakea ile ilgili"
-      ]
-    ],
-    "definition_related": [
-      [
-        "en-r5-01117",
-        "concerning",
-        "concerning — an English preposition in the everyday vocabulary; Turkish: ile ilgili olmak."
       ]
     ],
     "duplicate_word": [

@@ -228,3 +228,16 @@ APK yeniden derlenmedi.
     1552/1552 dolu; kelime yolu, mevcut CEFR etiketleri ve alt navigasyon
     sabit kaldı. Birleşik kapı 78 regresyon testiyle temiz; APK yeniden
     derlenmedi. (P9 anlık görüntüsü.)
+15. P9 sonrası sertleştirme: `removeSample()` yalnızca imzalı `seed-session-*`
+    oturumlarını siler, kullanıcı oturumları korunur. Grammar/Speaking/Learn/
+    WordDetail ekranlarının sabit Türkçe metinleri `t()` sözlüğüne taşındı
+    (TR/EN 837/837 anahtar) ve beş sosyal yüzey `repo.isMock` ise önizleme
+    rozeti gösterir. Kapıda report-only adımlar ayrıldı, production build
+    veri üreticilerinden sonraya alındı, themes/cando için
+    `validate_p9_datasets.mjs` ve üretilmiş dosya/HEAD senkronu için
+    `check_generated_sync.mjs` eklendi; secret taraması `data/` ve
+    `public/datasets/` dosyalarını da kapsıyor. `polish_vocab_copy.mjs`
+    üretilmiş fiil çekimlerini, şablon kopyayı ve boş `relatedWords`
+    alanlarını düzeltti; kelime silinmedi, CEFR etiketi değişmedi. 14 okuma
+    teması hedefi doldu (165/165 bağlantı geçerli). Birleşik kapı **81**
+    regresyon testiyle temiz; APK güncellenmedi.

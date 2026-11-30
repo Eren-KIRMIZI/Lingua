@@ -4,7 +4,7 @@ import { useNav } from '../../app/navigation';
 import { useI18n } from '../../localization';
 import { EmptyState, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
-import { Avatar, MiniWeek, ProgressTrack, relativeTime } from './SocialBits';
+import { Avatar, MiniWeek, PreviewBadge, ProgressTrack, relativeTime } from './SocialBits';
 import { getSocialRepository, markSocialSeen, socialErrorMessageKey } from './socialRepository';
 import { refreshSocialSnapshot, useSocialSnapshot } from './useSocialSnapshot';
 import type { ActivityItem } from './types';
@@ -57,7 +57,7 @@ export default function FriendsScreen() {
       <TopBar title={t('friends.title')} icon={<Users size={19} />} onBack={back} />
       <div className="screen-body no-nav social-body">
         <p className="muted social-subtitle anim-in">{t('friends.subtitle')}</p>
-        {repo.isMock ? <p className="muted-3 social-mock-note anim-in">{t('friends.mockNote')}</p> : null}
+        {repo.isMock ? <PreviewBadge /> : null}
 
         {/* Buddy Streak is the first and largest card. */}
         <div className="section-head">

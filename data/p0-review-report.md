@@ -1,6 +1,6 @@
 # Lingua P0 Seviye İnceleme Raporu
 
-> Oluşturulma: 2026-11-29T22:44:02.546Z
+> Oluşturulma: 2026-11-30T14:34:21.414Z
 > **Salt okunur.** Kaynak dosyalar, CEFR etiketleri ve müfredat değiştirilmedi; bu rapor yalnızca manuel inceleme içindir.
 > Üretim: `node scripts/generate_level_review_report.mjs` → `data/p0-review-report.md`
 > Aynı kuyruğun CSV biçimi: `node scripts/export_content_review_queue.mjs --out queue.csv`

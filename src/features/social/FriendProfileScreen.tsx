@@ -4,7 +4,7 @@ import { useNav } from '../../app/navigation';
 import { useI18n } from '../../localization';
 import { ConfirmModal, EmptyState, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
-import { Avatar, MiniWeek, ProgressTrack } from './SocialBits';
+import { Avatar, MiniWeek, PreviewBadge, ProgressTrack } from './SocialBits';
 import { getSocialRepository, socialErrorMessageKey } from './socialRepository';
 import { refreshSocialSnapshot, useSocialSnapshot } from './useSocialSnapshot';
 
@@ -21,7 +21,7 @@ export default function FriendProfileScreen({ id }: { id: string }) {
     try {
       await repo.removeFriend(friend.id);
       refreshSocialSnapshot();
-      toast(lang === 'tr' ? 'Arkadaş kaldırıldı' : 'Friend removed', 'ok');
+      toast(t('friends.friendRemoved'), 'ok');
       back();
     } catch (error) {
       toast(t(socialErrorMessageKey(error)), 'err');
@@ -47,6 +47,7 @@ export default function FriendProfileScreen({ id }: { id: string }) {
         }
       />
       <div className="screen-body no-nav social-body">
+        {repo.isMock ? <PreviewBadge /> : null}
         {!friend ? (
           <EmptyState icon={<Users size={28} />} title={t('friends.noResults')} desc={t('friends.noResultsDesc')} />
         ) : (
@@ -113,16 +114,14 @@ export default function FriendProfileScreen({ id }: { id: string }) {
                 </button>
               ) : null}
               <button className="btn danger social-action" onClick={() => setConfirmRemove(true)}>
-                <UserMinus size={16} /> {lang === 'tr' ? 'Arkadaşı kaldır' : 'Remove friend'}
+                <UserMinus size={16} /> {t('friends.removeFriend')}
               </button>
             </div>
             {confirmRemove ? (
               <ConfirmModal
-                title={lang === 'tr' ? 'Arkadaş kaldırılsın mı?' : 'Remove friend?'}
-                desc={lang === 'tr'
-                  ? `${friend.name} ile artık arkadaş olmayacaksınız. Daha sonra yeni istek gönderebilirsiniz.`
-                  : `You and ${friend.name} will no longer be friends. You can send a new request later.`}
-                confirmLabel={lang === 'tr' ? 'Arkadaşı kaldır' : 'Remove friend'}
+                title={t('friends.removeFriendConfirmTitle')}
+                desc={t('friends.removeFriendConfirmDesc', { name: friend.name })}
+                confirmLabel={t('friends.removeFriend')}
                 danger
                 onConfirm={() => { void handleRemoveFriend(); }}
                 onClose={() => setConfirmRemove(false)}

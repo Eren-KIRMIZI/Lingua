@@ -183,3 +183,28 @@ test('one review updates SRS, stats, logs, daily goal and coins consistently', (
   assert.equal(s.farm.coins, coinsBefore + 4 + 30, 'correct answer + one-time daily goal bonus');
   assert.equal(s.farm.totalEarned, coinsBefore + 4 + 30);
 });
+
+test('removeSample deletes only seed sessions and preserves user sessions added via addSession', () => {
+  reset();
+  useStore.getState().seedSample();
+  const seeded = useStore.getState().sessions.filter((sess) => sess.id.startsWith('seed-session-'));
+  assert.equal(seeded.length, 4, 'sample data includes four signed seed sessions');
+
+  useStore.getState().addSession({
+    id: 'user-session-1',
+    mode: 'flashcard',
+    ts: Date.now(),
+    total: 5,
+    correct: 4,
+    wrong: 1,
+    hard: 0,
+    durationSec: 60,
+  });
+  assert.equal(useStore.getState().sessions.length, 5);
+
+  useStore.getState().removeSample();
+  const remaining = useStore.getState().sessions;
+  assert.equal(remaining.length, 1, 'user session must survive sample removal');
+  assert.equal(remaining[0].id, 'user-session-1');
+  assert.ok(!remaining.some((sess) => sess.id.startsWith('seed-session-')), 'all seed sessions must be gone');
+});

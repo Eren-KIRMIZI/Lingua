@@ -1,4 +1,10 @@
+import { useI18n } from '../../localization';
 import type { AvatarTone } from './types';
+
+export function PreviewBadge() {
+  const { t } = useI18n();
+  return <p className="muted-3 social-mock-note anim-in">{t('common.preview')}</p>;
+}
 
 export function Avatar({
   initials, tone, size = 'md', online,

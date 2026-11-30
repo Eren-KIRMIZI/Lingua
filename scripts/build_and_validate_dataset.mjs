@@ -10,6 +10,9 @@
  *   6. public/datasets/writing/{index,a1..c2}.json
  *   7. public/datasets/listening/{index,a1..c2}.json
  *
+ * Scope note: the editorial themes/ and cando/ datasets are NOT part of this
+ * 7-module schema check. They are validated by scripts/validate_p9_datasets.mjs.
+ *
  * Usage:
  *   node scripts/build_and_validate_dataset.mjs
  */
@@ -621,6 +624,16 @@ const report = {
   schemaVersion: '1.0',
   layout: 'split-by-cefr-level',
   passed,
+  checks: [
+    'vocab: index + A1–C2 shards',
+    'grammar: index + A1–C2 shards',
+    'speaking: index + A1–C2 shards',
+    'mistakes: index + A1–C2 shards',
+    'reading: index + A1–C2 shards + cross-references',
+    'writing: index + A1–C2 shards',
+    'listening: index + A1–C2 shards',
+  ],
+  coverageNote: 'themes and cando are validated by scripts/validate_p9_datasets.mjs, not by this 7-module schema check',
   summary: {
     vocab: { total: totalVocab, byLevel: vocabLevelCounts },
     grammar: { total: totalGrammar, byLevel: grammarLevelCounts },
@@ -646,6 +659,7 @@ if (errors.length > 0) {
   if (errors.length > 30) console.log(`   ... and ${errors.length - 30} more (see report)`);
 } else {
   console.log('✅ 0 schema errors across ALL 7 A1–C2 paths (Vocab, Grammar, Speaking, Mistakes, Reading, Writing, Listening)!');
+  console.log('   (themes and cando are validated separately by scripts/validate_p9_datasets.mjs)');
 }
 
 if (warnings.length > 0) {

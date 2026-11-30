@@ -1,6 +1,6 @@
 # Lingua — Öğrenme hedefi / iletişim işlevi açığı
 
-> Oluşturulma: 2026-11-29T22:43:58.460Z
+> Oluşturulma: 2026-11-30T14:24:07.607Z
 > Kaynak veriye **yazılmaz**. Grammar/Speaking/Writing/Listening kayıtları korunur; bu rapor yazarlık kuyruğudur.
 > Üretim: `node scripts/audit_learning_objectives.mjs` → `data/learning-objectives-report.md` + `data/learning-objectives-report.json`
 

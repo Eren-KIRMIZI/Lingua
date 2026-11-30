@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-11-30T14:28:00.706Z",
+  "schemaVersion": 1,
+  "passed": true,
+  "counts": {
+    "themes": {
+      "total": 24,
+      "byLevel": {
+        "A1": 4,
+        "A2": 4,
+        "B1": 4,
+        "B2": 4,
+        "C1": 4,
+        "C2": 4
+      },
+      "items": 165,
+      "blankObjectives": 0,
+      "brokenLinks": 0,
+      "duplicateLinks": 0
+    },
+    "cando": {
+      "total": 36,
+      "byLevel": {
+        "A1": 6,
+        "A2": 6,
+        "B1": 6,
+        "B2": 6,
+        "C1": 6,
+        "C2": 6
+      },
+      "duplicateIds": 0,
+      "scoreFields": 0
+    }
+  },
+  "errorCount": 0,
+  "errors": []
+}

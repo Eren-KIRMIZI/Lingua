@@ -2,7 +2,7 @@
 /**
  * Lingua content provenance validator.
  *
- * Ensures every dataset record maps to a documented source rule with a
+ * Ensures every vocabulary record maps to a documented source rule with a
  * license status and production method. Content whose per-item source cannot
  * be verified is not silently treated as trusted: it gets `unverified` status
  * and is reported separately.

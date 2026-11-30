@@ -230,7 +230,7 @@ Her `MistakeEntry`:
   "version": 1,
   "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
   "categories": [ /* personal | everyday | workplace | academic | creative | digital */ ],
-  "totalTasks": 24,
+  "totalTasks": 72,
   "note": "Writing Studio görevleri; hedef kelimeler vocab, dilbilgisi referansları grammar veri setinden çözülür."
 }
 ```

@@ -4,13 +4,15 @@ import { useI18n } from '../../localization';
 import { EmptyState, TopBar } from '../../shared/ui';
 import { FarmItemSvg } from '../farm/FarmArtwork';
 import { FARM_CATALOG_MAP } from '../farm/farmCatalog';
-import { Avatar } from './SocialBits';
+import { Avatar, PreviewBadge } from './SocialBits';
+import { getSocialRepository } from './socialRepository';
 import { useSocialSnapshot } from './useSocialSnapshot';
 
 export default function FriendFarmScreen({ id }: { id: string }) {
   const { t, lang } = useI18n();
   const { back, setTab } = useNav();
   const snapshot = useSocialSnapshot();
+  const repo = getSocialRepository();
   const friend = snapshot.friends.find((f) => f.id === id) ?? null;
   const farm = friend?.farm ?? null;
 
@@ -31,6 +33,7 @@ export default function FriendFarmScreen({ id }: { id: string }) {
         }
       />
       <div className="screen-body no-nav social-body">
+        {repo.isMock ? <PreviewBadge /> : null}
         {!friend || !farm ? (
           <EmptyState icon={<Users size={28} />} title={t('friends.noResults')} desc={t('friends.noResultsDesc')} />
         ) : (

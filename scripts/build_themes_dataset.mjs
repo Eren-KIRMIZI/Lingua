@@ -57,6 +57,12 @@ function assertThemes(input) {
     if (!Array.isArray(theme.selectors) || theme.selectors.length === 0) {
       throw new Error(`${loc} (${theme.id}): selectors must be a non-empty array`);
     }
+    theme.selectors.forEach((selector, selectorIndex) => {
+      if (selector.module === 'reading' &&
+          (typeof selector.objectiveTr !== 'string' || !selector.objectiveTr.trim())) {
+        throw new Error(`${loc} (${theme.id}): selectors[${selectorIndex}] reading objectiveTr is empty`);
+      }
+    });
   });
   for (const level of LEVELS) {
     if (counts[level] !== 4) throw new Error(`themes: expected 4 themes for ${level}, got ${counts[level]}`);
@@ -84,13 +90,19 @@ function resolveTheme(theme) {
       const key = `${selector.module}:${record.id}`;
       if (seen.has(key)) continue;
       seen.add(key);
+      const learningObjectiveTr = typeof selector.objectiveTr === 'string' && selector.objectiveTr.trim()
+        ? selector.objectiveTr
+        : (record.learningObjectiveTr ?? '');
+      if (!String(learningObjectiveTr).trim()) {
+        throw new Error(`${theme.id}: ${key} has a blank learningObjectiveTr`);
+      }
       items.push({
         module: selector.module,
         id: record.id,
         title: record.title,
         titleTr: record.titleTr,
         topic: record[selector.matchBy],
-        learningObjectiveTr: record.learningObjectiveTr ?? '',
+        learningObjectiveTr,
       });
     }
   }

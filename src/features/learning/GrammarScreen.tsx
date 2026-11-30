@@ -4,6 +4,7 @@ import {
 } from 'lucide-react';
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
+import { useI18n } from '../../localization';
 import { loadGrammarDataset, GrammarDataset } from '../../core/datasetLoaders';
 import { GrammarCategory, GrammarLesson, LEVELS, Level } from '../../core/types';
 import { LevelBadge, TopBar } from '../../shared/ui';
@@ -17,6 +18,7 @@ export default function GrammarScreen({
   initialCategory?: GrammarCategory;
   initialLessonId?: string;
 }) {
+  const { t } = useI18n();
   const words = useStore((s) => s.words);
   const settings = useStore((s) => s.settings);
   const completedIds = useStore((s) => s.completedLessonIds);
@@ -49,7 +51,7 @@ export default function GrammarScreen({
   }, [dataset, levelFilter, catFilter]);
 
   const speak = (text: string) =>
-    speakEnglish(text, settings.ttsRate, settings.ttsAccent, () => toast('İngilizce ses bulunamadı', 'err'));
+    speakEnglish(text, settings.ttsRate, settings.ttsAccent, () => toast(t('common.audioMissing'), 'err'));
 
   const pickAnswer = (qIdx: number, optIdx: number) => {
     if (!activeLesson || answers[qIdx] !== undefined) return;
@@ -86,7 +88,7 @@ export default function GrammarScreen({
               <span className="lingua-pos-tag">
                 {dataset?.categories.find((c) => c.id === activeLesson.category)?.nameTr ?? activeLesson.category}
               </span>
-              {isDone ? <span className="chip green"><CheckCircle2 size={12} /> Tamamlandı</span> : null}
+              {isDone ? <span className="chip green"><CheckCircle2 size={12} /> {t('learn.completed')}</span> : null}
             </div>
             <div className="detail-word lingua-word-serif" style={{ fontSize: '1.35rem', lineHeight: 1.25 }}>
               {activeLesson.title}
@@ -95,16 +97,16 @@ export default function GrammarScreen({
               {activeLesson.summaryTr}
             </p>
             <div style={{ marginTop: '0.7rem' }}>
-              <div className="detail-section-title">Kazanım</div>
+              <div className="detail-section-title">{t('grammar.objective')}</div>
               <p className="muted" style={{ fontSize: '0.82rem', lineHeight: 1.5 }}>{activeLesson.learningObjectiveTr}</p>
-              <div className="detail-section-title" style={{ marginTop: '0.45rem' }}>İletişim işlevi</div>
+              <div className="detail-section-title" style={{ marginTop: '0.45rem' }}>{t('grammar.communicativeFunction')}</div>
               <p className="muted" style={{ fontSize: '0.82rem', lineHeight: 1.5 }}>{activeLesson.communicativeFunctionTr}</p>
             </div>
             <div className="grammar-formula-box">{activeLesson.formula}</div>
           </div>
 
           <div className="card detail-section anim-in-1">
-            <div className="detail-section-title">Temel Kurallar</div>
+            <div className="detail-section-title">{t('grammar.coreRules')}</div>
             <ul className="editorial-list">
               {activeLesson.rulesTr.map((r, i) => (
                 <li key={i}>{r}</li>
@@ -113,15 +115,15 @@ export default function GrammarScreen({
           </div>
 
           <div className="card detail-section anim-in-1">
-            <div className="detail-section-title">Örnek Cümleler</div>
+            <div className="detail-section-title">{t('common.examples')}</div>
             {activeLesson.examples.map((ex, i) => (
               <div className="example-item" key={i}>
                 <div className="example-de">
-                  <button onClick={() => speak(ex.en)} aria-label="Dinle"><Volume2 size={14} /></button>
+                  <button onClick={() => speak(ex.en)} aria-label={t('common.listen')}><Volume2 size={14} /></button>
                   <span>“{ex.en}”</span>
                 </div>
                 <div className="example-tr">{ex.tr}</div>
-                {ex.highlight ? <div className="lingua-ipa" style={{ fontSize: '0.7rem', marginTop: '0.2rem' }}>Odak: {ex.highlight}</div> : null}
+                {ex.highlight ? <div className="lingua-ipa" style={{ fontSize: '0.7rem', marginTop: '0.2rem' }}>{t('grammar.focus', { text: ex.highlight })}</div> : null}
                 {ex.explanationTr ? <div className="muted-3" style={{ fontSize: '0.74rem', marginTop: '0.2rem' }}>{ex.explanationTr}</div> : null}
               </div>
             ))}
@@ -129,7 +131,7 @@ export default function GrammarScreen({
 
           {activeLesson.commonMistakes.length > 0 ? (
             <div className="card detail-section anim-in-2">
-              <div className="detail-section-title"><AlertTriangle size={13} /> Türk Öğrenenlerin Sık Hataları</div>
+              <div className="detail-section-title"><AlertTriangle size={13} /> {t('grammar.commonMistakes')}</div>
               {activeLesson.commonMistakes.map((m, i) => (
                 <div key={i} className="issue-card" style={{ marginBottom: i < activeLesson.commonMistakes.length - 1 ? '0.65rem' : 0 }}>
                   <div className="issue-diff">
@@ -144,7 +146,7 @@ export default function GrammarScreen({
 
           {activeLesson.wordConnections && activeLesson.wordConnections.length > 0 ? (
             <div className="card detail-section">
-              <div className="detail-section-title"><Sparkles size={13} /> Bağlantılı Kelimeler</div>
+              <div className="detail-section-title"><Sparkles size={13} /> {t('grammar.relatedWords')}</div>
               <div className="tag-wrap">
                 {activeLesson.wordConnections.map((w) => (
                   <button key={w} className="relation-chip syn" onClick={() => openWord(w)}>
@@ -157,7 +159,7 @@ export default function GrammarScreen({
 
           {activeLesson.quiz.length > 0 ? (
             <div className="card detail-section anim-in-2">
-              <div className="detail-section-title">Mini Alıştırma</div>
+              <div className="detail-section-title">{t('grammar.miniExercise')}</div>
               {activeLesson.quiz.map((q, qi) => {
                 const picked = answers[qi];
                 const answered = picked !== undefined;
@@ -179,7 +181,7 @@ export default function GrammarScreen({
                       <div className={`quiz-feedback ${picked === q.answerIndex ? 'ok' : 'bad'}`} style={{ marginTop: '0.55rem' }}>
                         <div className="quiz-feedback-title">
                           {picked === q.answerIndex ? <CheckCircle2 size={15} /> : <XCircle size={15} />}
-                          {picked === q.answerIndex ? 'Doğru!' : 'Yanlış'}
+                          {picked === q.answerIndex ? t('learn.wellDone') : t('common.wrong')}
                         </div>
                         <div className="quiz-feedback-body">{q.explanationTr}</div>
                       </div>
@@ -196,14 +198,14 @@ export default function GrammarScreen({
 
   return (
     <div className="screen">
-      <TopBar title="Dil Bilgisi Stüdyosu" icon={<BookOpen size={18} />} onBack={back} />
+      <TopBar title={t('grammar.title')} icon={<BookOpen size={18} />} onBack={back} />
       <div className="screen-body no-nav">
         <p className="muted anim-in" style={{ fontSize: '0.84rem', margin: '0.85rem 0' }}>
-          A1’den C2’ye İngilizce cümle kurma kuralları, Türkçe karşılaştırmalı hatalar ve mini testler.
+          {t('grammar.subtitle')}
         </p>
 
         <div className="filter-row anim-in-1">
-          <button className={`filter-chip ${levelFilter === 'all' ? 'active' : ''}`} onClick={() => setLevelFilter('all')}>Tümü</button>
+          <button className={`filter-chip ${levelFilter === 'all' ? 'active' : ''}`} onClick={() => setLevelFilter('all')}>{t('common.all')}</button>
           {LEVELS.map((l) => (
             <button key={l} className={`filter-chip ${levelFilter === l ? 'active' : ''}`} onClick={() => setLevelFilter(levelFilter === l ? 'all' : l)}>{l}</button>
           ))}
@@ -211,7 +213,7 @@ export default function GrammarScreen({
 
         {dataset ? (
           <div className="type-scroll" style={{ marginBottom: '0.85rem' }}>
-            <button className={`type-chip ${catFilter === 'all' ? 'on' : ''}`} onClick={() => setCatFilter('all')}>Tüm Konular</button>
+            <button className={`type-chip ${catFilter === 'all' ? 'on' : ''}`} onClick={() => setCatFilter('all')}>{t('grammar.allTopics')}</button>
             {dataset.categories.map((c) => (
               <button key={c.id} className={`type-chip ${catFilter === c.id ? 'on' : ''}`} onClick={() => setCatFilter(catFilter === c.id ? 'all' : c.id)}>
                 {c.nameTr}
@@ -221,7 +223,7 @@ export default function GrammarScreen({
         ) : null}
 
         {!dataset ? (
-          <div className="card" style={{ padding: '1.5rem', textAlign: 'center' }}>Yükleniyor…</div>
+          <div className="card" style={{ padding: '1.5rem', textAlign: 'center' }}>{t('common.loading')}</div>
         ) : (
           lessons.map((l) => {
             const done = completedIds.includes(l.id);
@@ -242,7 +244,7 @@ export default function GrammarScreen({
         )}
 
         <button className="btn outline block" style={{ marginTop: '0.6rem' }} onClick={back}>
-          <ArrowLeft size={16} /> Öğrenme Ekranına Dön
+          <ArrowLeft size={16} /> {t('grammar.backToLearn')}
         </button>
       </div>
     </div>

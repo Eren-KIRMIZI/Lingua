@@ -4,7 +4,7 @@ import { useNav } from '../../app/navigation';
 import { useI18n } from '../../localization';
 import { EmptyState, TopBar } from '../../shared/ui';
 import { toast } from '../../shared/toastStore';
-import { Avatar } from './SocialBits';
+import { Avatar, PreviewBadge } from './SocialBits';
 import { getSocialRepository, socialErrorMessageKey } from './socialRepository';
 import { refreshSocialSnapshot, useSocialSnapshot } from './useSocialSnapshot';
 import type { SocialInvitation } from './types';
@@ -106,7 +106,7 @@ export default function AddFriendScreen() {
       <TopBar title={t('friends.addTitle')} icon={<UserPlus size={19} />} onBack={back} />
       <div className="screen-body no-nav social-body">
         <p className="muted social-subtitle anim-in">{t('friends.addSubtitle')}</p>
-        {repo.isMock ? <p className="muted-3 social-mock-note anim-in">{t('friends.mockNote')}</p> : null}
+        {repo.isMock ? <PreviewBadge /> : null}
 
         <label className="social-search">
           <Search size={17} />
