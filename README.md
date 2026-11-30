@@ -13,6 +13,21 @@ Aralıklı tekrar (SRS) algoritması, Türkçe okunuş ve IPA desteği, Türk ö
 
 ---
 
+### 3D Çiftliğim
+
+#### 3D İzometrik Çiftlik Sahnesi (`LinguaFarm3D`)
+<img src="docs/screenshots/13-farm.png" width="280" alt="3D Çiftlik" />
+
+Three.js ile oluşturulmuş etkileşimli 3D çiftlik alanıdır. Ortadaki verandalı kır evi, bahçe çitleri, sebze tarhları, taş yollar, nilüferli ve sandallı gölet, rüzgârda sallanan çiçekler/çimenler ve çevredeki tepelerle canlı bir vadi oluşturur. Sağ üstten **Sabah / Gündüz / Gün Batımı / Gece** atmosferi seçilebilir; parmakla döndürme, yakınlaştırma, kaydırma ve yeni öğe yerleştirme desteklenir. Öğrenilen kelime sayısı arttıkça çiftlik rütbesi ve CEFR kademesi (`A1` → `C2`) yükselir.
+
+#### Çiftlik Mağazası (`LinguaFarm3D` — Shop Drawer)
+<img src="docs/screenshots/13b-farm-shop.png" width="280" alt="Çiftlik Mağazası" />
+
+Ekranın altından açılan mağaza çekmecesi `Hayvanlar`, `Bitkiler`, `Yapılar` ve `Dekorasyon` kategorilerini barındırır. Öğrencinin kazandığı Jetonlar ve ulaştığı CEFR seviyesi doğrultusunda açılan öğeler (köpek, tavuk kümesi, kedi, ördek, koyun, inek, arı kovanı, ağaçlar, sera, yel değirmeni, çardak vb.) satın alınıp sahneye yerleştirilebilir, döndürülebilir veya yeri değiştirilebilir.
+
+---
+
+
 ## İçindekiler
 
 - [Proje Ne İşe Yarar?](#proje-ne-işe-yarar)
@@ -221,22 +236,6 @@ Kelime ve gramer sorularıyla uyarlanır kısa örnekleme testi çalıştırarak
 <img src="docs/screenshots/12-mistakes.png" width="280" alt="Hata Defteri" />
 
 Türkçe düşünmekten kaynaklanan yaygın hataları, *False Friends* (sahte dost kelimeler), edat/zaman/gramer tuzaklarını ve kullanıcının kendi eklediği kişisel düzeltmeleri yanlış/doğru karşılaştırması ve seslendirmesiyle sunar.
-
----
-
-### 3D Çiftliğim
-
-#### 3D İzometrik Çiftlik Sahnesi (`LinguaFarm3D`)
-<img src="docs/screenshots/13-farm.png" width="280" alt="3D Çiftlik" />
-
-Three.js ile oluşturulmuş etkileşimli 3D çiftlik alanıdır. Ortadaki verandalı kır evi, bahçe çitleri, sebze tarhları, taş yollar, nilüferli ve sandallı gölet, rüzgârda sallanan çiçekler/çimenler ve çevredeki tepelerle canlı bir vadi oluşturur. Sağ üstten **Sabah / Gündüz / Gün Batımı / Gece** atmosferi seçilebilir; parmakla döndürme, yakınlaştırma, kaydırma ve yeni öğe yerleştirme desteklenir. Öğrenilen kelime sayısı arttıkça çiftlik rütbesi ve CEFR kademesi (`A1` → `C2`) yükselir.
-
-#### Çiftlik Mağazası (`LinguaFarm3D` — Shop Drawer)
-<img src="docs/screenshots/13b-farm-shop.png" width="280" alt="Çiftlik Mağazası" />
-
-Ekranın altından açılan mağaza çekmecesi `Hayvanlar`, `Bitkiler`, `Yapılar` ve `Dekorasyon` kategorilerini barındırır. Öğrencinin kazandığı Jetonlar ve ulaştığı CEFR seviyesi doğrultusunda açılan öğeler (köpek, tavuk kümesi, kedi, ördek, koyun, inek, arı kovanı, ağaçlar, sera, yel değirmeni, çardak vb.) satın alınıp sahneye yerleştirilebilir, döndürülebilir veya yeri değiştirilebilir.
-
----
 
 ### Ayarlar, Veri Yönetimi ve İstatistikler
 
