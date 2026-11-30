@@ -13,44 +13,6 @@ Aralıklı tekrar (SRS) algoritması, Türkçe okunuş ve IPA desteği, Türk ö
 
 ---
 
-### 3D Çiftliğim
-
-#### 3D İzometrik Çiftlik Sahnesi (`LinguaFarm3D`)
-<img src="docs/screenshots/13-farm.png" width="280" alt="3D Çiftlik" />
-
-Three.js ile oluşturulmuş etkileşimli 3D çiftlik alanıdır. Ortadaki verandalı kır evi, bahçe çitleri, sebze tarhları, taş yollar, nilüferli ve sandallı gölet, rüzgârda sallanan çiçekler/çimenler ve çevredeki tepelerle canlı bir vadi oluşturur. Sağ üstten **Sabah / Gündüz / Gün Batımı / Gece** atmosferi seçilebilir; parmakla döndürme, yakınlaştırma, kaydırma ve yeni öğe yerleştirme desteklenir. Öğrenilen kelime sayısı arttıkça çiftlik rütbesi ve CEFR kademesi (`A1` → `C2`) yükselir.
-
-#### Çiftlik Mağazası (`LinguaFarm3D` — Shop Drawer)
-<img src="docs/screenshots/13b-farm-shop.png" width="280" alt="Çiftlik Mağazası" />
-
-Ekranın altından açılan mağaza çekmecesi `Hayvanlar`, `Bitkiler`, `Yapılar` ve `Dekorasyon` kategorilerini barındırır. Öğrencinin kazandığı Jetonlar ve ulaştığı CEFR seviyesi doğrultusunda açılan öğeler (köpek, tavuk kümesi, kedi, ördek, koyun, inek, arı kovanı, ağaçlar, sera, yel değirmeni, çardak vb.) satın alınıp sahneye yerleştirilebilir, döndürülebilir veya yeri değiştirilebilir.
-
----
-
-
-## İçindekiler
-
-- [Proje Ne İşe Yarar?](#proje-ne-işe-yarar)
-- [Modüller ve Mobil Ekran Görüntüleri](#modüller-ve-mobil-ekran-görüntüleri)
-  - [Ana Sayfa ve Sosyal Akış](#ana-sayfa-ve-sosyal-akış)
-  - [Kelimelerim ve Koleksiyonlar](#kelimelerim-ve-koleksiyonlar)
-  - [Öğren Merkezi ve Çalışma Oturumları](#öğren-merkezi-ve-çalışma-oturumları)
-  - [Müfredat, Dil Bilgisi ve Konuşma](#müfredat-dil-bilgisi-ve-konuşma)
-  - [Okuma, Yazma ve Dinleme Stüdyoları](#okuma-yazma-ve-dinleme-stüdyoları)
-  - [Konu Haritası, Öz Değerlendirme ve Hata Defteri](#konu-haritası-öz-değerlendirme-ve-hata-defteri)
-  - [3D Çiftliğim](#3d-çiftliğim)
-  - [Ayarlar, Veri Yönetimi ve İstatistikler](#ayarlar-veri-yönetimi-ve-istatistikler)
-- [Teknoloji Yığını ve Mimari](#teknoloji-yığını-ve-mimari)
-- [Kurulum ve Geliştirme](#kurulum-ve-geliştirme)
-- [Veri Setleri ve Doğrulama](#veri-setleri-ve-doğrulama)
-- [Mobil (Capacitor / Android)](#mobil-capacitor--android)
-- [Ortam Değişkenleri](#ortam-değişkenleri)
-- [Gizlilik ve Veri Yönetimi](#gizlilik-ve-veri-yönetimi)
-- [Sosyal Öğrenme Önizlemesi](#sosyal-öğrenme-önizlemesi)
-- [İçerik Durumu](#içerik-durumu)
-
----
-
 ## Proje Ne İşe Yarar?
 
 - **Türkçe Odaklı İngilizce Eğitimi:** Her kelimede Türkçe anlam, Türkçe fonetik okunuş kılavuzu, IPA transkripsiyonu, eşdizimler (*collocations*), fiil çekimleri ve doğal örnek cümleler sunar.
@@ -81,6 +43,23 @@ Ana Sayfa sağ üstteki arkadaşlar ikonundan açılır. Ortak çalışma serisi
 <img src="docs/screenshots/14b-add-friend.png" width="280" alt="Arkadaş Ekle" />
 
 Kullanıcı adı araması, tek dokunuşla kopyalanabilen kişisel davet kodu, gelen davetleri kabul/reddetme ve önerilen arkadaş listesi bu ekranda yönetilir.
+
+---
+
+### 3D Çiftliğim
+
+#### 3D İzometrik Çiftlik Sahnesi (`LinguaFarm3D`)
+<img src="docs/screenshots/13-farm.png" width="280" alt="3D Çiftlik" />
+
+Three.js ile oluşturulmuş etkileşimli 3D çiftlik alanıdır. Ortadaki verandalı kır evi, bahçe çitleri, sebze tarhları, taş yollar, nilüferli ve sandallı gölet, rüzgârda sallanan çiçekler/çimenler ve çevredeki tepelerle canlı bir vadi oluşturur. Sağ üstten **Sabah / Gündüz / Gün Batımı / Gece** atmosferi seçilebilir; parmakla döndürme, yakınlaştırma, kaydırma ve yeni öğe yerleştirme desteklenir. Öğrenilen kelime sayısı arttıkça çiftlik rütbesi ve CEFR kademesi (`A1` → `C2`) yükselir.
+
+#### Çiftlik Mağazası (`LinguaFarm3D` — Shop Drawer)
+<img src="docs/screenshots/13b-farm-shop.png" width="280" alt="Çiftlik Mağazası" />
+
+Ekranın altından açılan mağaza çekmecesi `Hayvanlar`, `Bitkiler`, `Yapılar` ve `Dekorasyon` kategorilerini barındırır. Öğrencinin kazandığı Jetonlar ve ulaştığı CEFR seviyesi doğrultusunda açılan öğeler (köpek, tavuk kümesi, kedi, ördek, koyun, inek, arı kovanı, ağaçlar, sera, yel değirmeni, çardak vb.) satın alınıp sahneye yerleştirilebilir, döndürülebilir veya yeri değiştirilebilir.
+
+---
+
 
 #### Arkadaş Profili (`FriendProfileScreen`)
 <img src="docs/screenshots/14c-friend-profile.png" width="280" alt="Arkadaş Profili" />
