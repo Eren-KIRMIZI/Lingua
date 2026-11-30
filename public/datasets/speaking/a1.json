@@ -1141,6 +1141,291 @@
       "learningObjectiveEn": "Place a simple order and ask about price.",
       "communicativeFunctionTr": "Bir kafede veya küçük dükkânda sipariş vermek.",
       "communicativeFunctionEn": "Handle a short food order in a service setting."
+    },
+    {
+      "id": "spk9-relay-a1",
+      "category": "mediation",
+      "level": "A1",
+      "title": "Passing On a Simple Message",
+      "titleTr": "Kısa Bir Mesajı İletmek",
+      "contextTr": "Bir arkadaşın söylediği kısa bilgiyi başka bir arkadaşa aktarmak; mesajın özünü korumak.",
+      "keyPhrases": [
+        {
+          "en": "Emma says the meeting is at three.",
+          "tr": "Emma toplantının saat üçte olduğunu söylüyor.",
+          "phonetic": "/ˈemə sez ðə ˈmiːtɪŋ ɪz æt θriː/",
+          "register": "daily",
+          "tipTr": "Söyleneni that ile aktarır."
+        },
+        {
+          "en": "She asked me to bring my book.",
+          "tr": "Kitabımı getirmemi istedi.",
+          "phonetic": "/ʃiː ɑːskt miː tə brɪŋ maɪ bʊk/",
+          "register": "daily",
+          "tipTr": "İstek mesajı to-infinitives ile iletilir."
+        },
+        {
+          "en": "Did she say anything else?",
+          "tr": "Başka bir şey söyledi mi?",
+          "phonetic": "/dɪd ʃiː seɪ ˈeniθɪŋ els/",
+          "register": "daily",
+          "tipTr": "Eksik bilgiyi nazikçe sorar."
+        },
+        {
+          "en": "That is all she said.",
+          "tr": "O kadar söyledi.",
+          "phonetic": "/ðæt ɪz ɔːl ʃiː sed/",
+          "register": "daily",
+          "tipTr": "Mesajın tamamlandığını belirtir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Emma says the meeting is at three.",
+          "tr": "Emma toplantının saat üçte olduğunu söylüyor.",
+          "noteTr": "Mesajı söyleyen kişiyle başlayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "At three? Did she say where?",
+          "tr": "Saat üçte mi? Nerede olduğunu söyledi mi?",
+          "noteTr": "Eksik bir bilgiyi kısaca sorun."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes, in the small room. She asked me to bring my book.",
+          "tr": "Evet, küçük odada. Kitabımı getirmemi istedi.",
+          "noteTr": "Yeni bilgiyi ekleyip isteği iletin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Thanks. That is all I need.",
+          "tr": "Teşekkürler. İhtiyacım olan buydu.",
+          "noteTr": "Kısa bir teşekkürle kapatın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Emma says ... — Emma şöyle diyor ...",
+        "ipa": "/ˈemə sez/",
+        "tipTr": "Says sonundaki /z/ sesini yumuşak tutun; vurgu mesajın ana bilgisindedir.",
+        "words": [
+          "message",
+          "meeting",
+          "book",
+          "time"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir toplantı saatini nasıl iletirsin?",
+          "sampleAnswerEn": "Emma says the meeting is at three.",
+          "sampleAnswerTr": "Emma toplantının saat üçte olduğunu söylüyor."
+        },
+        {
+          "promptTr": "Bir isteği nasıl aktarırsın?",
+          "sampleAnswerEn": "She asked me to bring my book.",
+          "sampleAnswerTr": "Kitabımı getirmemi istedi."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, duyduğu kısa bilgiyi doğru biçimde başkasına iletebilir.",
+      "learningObjectiveEn": "Learners can pass on a short message accurately.",
+      "communicativeFunctionTr": "Bir arkadaşın sözünü aktarırken ana bilgiyi korumak.",
+      "communicativeFunctionEn": "Relay a simple message without losing key information."
+    },
+    {
+      "id": "spk9-chat-a1",
+      "category": "onlineInteraction",
+      "level": "A1",
+      "title": "A Short Chat Message",
+      "titleTr": "Kısa Bir Sohbet Mesajı",
+      "contextTr": "Bir grup sohbetine kısa, nazik ve anlaşılır bir mesaj yazıp cevap beklemek.",
+      "keyPhrases": [
+        {
+          "en": "Hi everyone, I am here.",
+          "tr": "Merhaba herkese, ben buradayım.",
+          "phonetic": "/haɪ ˈevriwʌn, aɪ æm hɪə/",
+          "register": "daily",
+          "tipTr": "Gruba kısa bir giriş mesajı."
+        },
+        {
+          "en": "Are we starting now?",
+          "tr": "Şimdi başlıyor muyuz?",
+          "phonetic": "/ɑː wiː ˈstɑːtɪŋ naʊ/",
+          "register": "daily",
+          "tipTr": "Başlangıç zamanını sorar."
+        },
+        {
+          "en": "I can join at four.",
+          "tr": "Saat dörtte katılabilirim.",
+          "phonetic": "/aɪ kæn dʒɔɪn æt fɔː/",
+          "register": "daily",
+          "tipTr": "Uygunluğu net biçimde belirtir."
+        },
+        {
+          "en": "Please send the link again.",
+          "tr": "Lütfen bağlantıyı tekrar gönder.",
+          "phonetic": "/pliːz send ðə lɪŋk əˈɡen/",
+          "register": "daily",
+          "tipTr": "Nazik bir tekrar isteği."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hi everyone, I am here. Are we starting now?",
+          "tr": "Merhaba herkese, ben buradayım. Şimdi başlıyor muyuz?",
+          "noteTr": "Selam ve kısa soru birlikte gelir."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Not yet. We are waiting for Emma.",
+          "tr": "Henüz değil. Emma’yı bekliyoruz.",
+          "noteTr": "Durumu kısa açıklayın."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Okay. I can join at four if needed.",
+          "tr": "Tamam. Gerekirse saat dörtte katılabilirim.",
+          "noteTr": "Uygunluğu net verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Thanks. Please send the link again.",
+          "tr": "Teşekkürler. Lütfen bağlantıyı tekrar gönder.",
+          "noteTr": "İsteği please ile yumuşatın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Can join at ... — ... tarihinde katılabilirim",
+        "ipa": "/kæn dʒɔɪn æt/",
+        "tipTr": "Join sonundaki /n/ sesini net bitirin; vurgu saattedir.",
+        "words": [
+          "message",
+          "link",
+          "time",
+          "friend"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Gruba nasıl kısa giriş yaparsın?",
+          "sampleAnswerEn": "Hi everyone, I am here.",
+          "sampleAnswerTr": "Merhaba herkese, ben buradayım."
+        },
+        {
+          "promptTr": "Bağlantıyı nasıl tekrar istersin?",
+          "sampleAnswerEn": "Please send the link again.",
+          "sampleAnswerTr": "Lütfen bağlantıyı tekrar gönder."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, çevrim içi sohbete kısa ve nazik bir mesaj yazabilir.",
+      "learningObjectiveEn": "Learners can write a brief, polite chat message.",
+      "communicativeFunctionTr": "Dijital sohbete katılmak ve basit bir istekte bulunmak.",
+      "communicativeFunctionEn": "Join a short online chat and make a simple request."
+    },
+    {
+      "id": "spk9-thanks-a1",
+      "category": "mediation",
+      "level": "A1",
+      "title": "Passing On a Thank-You Message",
+      "titleTr": "Bir Teşekkür Mesajını İletmek",
+      "contextTr": "Bir kişinin teşekkür sözlerini başka bir kişiye sade ve doğru biçimde aktarmak.",
+      "keyPhrases": [
+        {
+          "en": "Tom says thank you for your help.",
+          "tr": "Tom yardımın için teşekkür ediyor.",
+          "phonetic": "/tɒm sez θæŋk juː fɔː jɔː help/",
+          "register": "daily",
+          "tipTr": "Teşekkür mesajını söyleyen kişiyle başlatır."
+        },
+        {
+          "en": "He liked the answer you gave.",
+          "tr": "Verdiğin cevabı beğendi.",
+          "phonetic": "/hiː laɪkt ði ˈɑːnsə juː ɡeɪv/",
+          "register": "daily",
+          "tipTr": "Nedenini kısa biçimde ekler."
+        },
+        {
+          "en": "Did he say it to the whole class?",
+          "tr": "Bunu tüm sınıfa mı söyledi?",
+          "phonetic": "/dɪd hiː seɪ ɪt tə ðə həʊl klɑːs/",
+          "register": "daily",
+          "tipTr": "Kapsamı nazikçe sorar."
+        },
+        {
+          "en": "Yes, he said it to everyone.",
+          "tr": "Evet, herkese söyledi.",
+          "phonetic": "/jes, hiː seɪt ɪt tuː ˈevriwʌn/",
+          "register": "daily",
+          "tipTr": "Mesajın kapsamını netleştirir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Tom says thank you for your help.",
+          "tr": "Tom yardımın için teşekkür ediyor.",
+          "noteTr": "Kimin gönderdiğini ilk söyleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is kind of him. Why did he thank me?",
+          "tr": "Bu çok nazik. Neden teşekkür etti?",
+          "noteTr": "Kısa bir soruyla nedeni öğrenin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "He liked the answer you gave in class.",
+          "tr": "Sınıfta verdiğin cevabı beğendi.",
+          "noteTr": "Nedeni sade biçimde aktarın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Thank you. Please tell him I am happy.",
+          "tr": "Teşekkürler. Lütfen ona mutlu olduğumu söyle.",
+          "noteTr": "Yanıt mesajını da iletin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Tom says thank you ... — Tom teşekkür ediyor ...",
+        "ipa": "/tɒm sez θæŋk juː/",
+        "tipTr": "Thank you iki hecedir; vurgu thank üzerindedir.",
+        "words": [
+          "answer",
+          "class",
+          "friend",
+          "help"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir teşekkürü nasıl iletirsin?",
+          "sampleAnswerEn": "Tom says thank you for your help.",
+          "sampleAnswerTr": "Tom yardımın için teşekkür ediyor."
+        },
+        {
+          "promptTr": "Nedenini nasıl eklersin?",
+          "sampleAnswerEn": "He liked the answer you gave.",
+          "sampleAnswerTr": "Verdiğin cevabı beğendi."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir teşekkür mesajını kimin söylediğiyle birlikte aktarabilir.",
+      "learningObjectiveEn": "Learners can relay a simple thank-you message with its source.",
+      "communicativeFunctionTr": "Bir övgüyü abartmadan ve kaynağını belirterek iletmek.",
+      "communicativeFunctionEn": "Pass on a compliment accurately without exaggeration."
     }
   ]
 }

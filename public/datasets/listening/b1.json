@@ -180,6 +180,358 @@
       "learningObjectiveEn": "Learners can distinguish the reason for a correction and follow-up instructions in a work message.",
       "communicativeFunctionTr": "Bir hatayı düzeltmek ve ekibe net talimat vermek.",
       "communicativeFunctionEn": "Correcting an error and giving the team clear instructions."
+    },
+    {
+      "id": "listen-b1-05",
+      "level": "B1",
+      "category": "travel",
+      "title": "A Train Announcement",
+      "titleTr": "Bir Tren Anonsu",
+      "topic": "travel",
+      "transcript": "Attention please. The train to the city centre will leave from platform four at six fifteen. It will stop at the station and at the university. Passengers for the airport should change at the station. We apologise for the ten-minute delay.",
+      "transcriptTr": "Dikkat lütfen. Şehir merkezine giden tren altı on beşte dört numaralı perondan kalkacak. İstasyonda ve üniversitede duracak. Havalimanına gidecek yolcular istasyonda aktarma yapmalı. On dakikalık gecikme için özür dileriz.",
+      "focusWords": [
+        "station",
+        "time",
+        "result",
+        "question"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Tren hangi perondan kalkıyor?",
+          "optionsTr": [
+            "İki",
+            "Dört",
+            "Altı"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“platform four” ifadesi geçiyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Havalimanına gidenler ne yapmalı?",
+          "optionsTr": [
+            "Üniversitede inmeli",
+            "İstasyonda aktarma yapmalı",
+            "Beklemeli"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Anons açıkça aktarmayı söylüyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir ulaşım anonsundan saat, peron ve aktarma bilgisi çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract time, platform and transfer details from an announcement.",
+      "communicativeFunctionTr": "İstasyon anonslarını dikkatle dinlemek.",
+      "communicativeFunctionEn": "Listen carefully to station announcements."
+    },
+    {
+      "id": "listen-b1-06",
+      "level": "B1",
+      "category": "workplace",
+      "title": "A Meeting Change",
+      "titleTr": "Bir Toplantı Değişikliği",
+      "topic": "workplace",
+      "transcript": "Hi team, the review meeting has moved to Wednesday afternoon. We will start at two and finish by three. Please read the report before the meeting, especially the last section. If you cannot attend, send your comments to Emma by Tuesday evening.",
+      "transcriptTr": "Merhaba ekip, inceleme toplantısı çarşamba öğleden sonraya alındı. Saat ikide başlayıp üçe kadar sürecek. Toplantıdan önce raporu, özellikle son bölümü okuyun. Katılamazsanız yorumlarınızı salı akşamına kadar Emma’ya gönderin.",
+      "focusWords": [
+        "meeting",
+        "report",
+        "time",
+        "request"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Toplantı ne zaman?",
+          "optionsTr": [
+            "Salı sabah",
+            "Çarşamba öğleden sonra",
+            "Perşembe"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk cümlede yeni zaman veriliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Katılamayanlar ne yapmalı?",
+          "optionsTr": [
+            "Raporu yazmalı",
+            "Yorumları Emma’ya göndermeli",
+            "Toplantıyı iptal etmeli"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Talimat açıkça verilmiş."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, iş toplantısıyla ilgili değişiklik ve hazırlık talimatlarını anlayabilir.",
+      "learningObjectiveEn": "Learners can understand meeting changes and preparation instructions.",
+      "communicativeFunctionTr": "İş yazışması benzeri kısa bir sesli notu takip etmek.",
+      "communicativeFunctionEn": "Follow a brief voice note about work arrangements."
+    },
+    {
+      "id": "listen-b1-07",
+      "level": "B1",
+      "category": "daily",
+      "title": "A Gym Visit",
+      "titleTr": "Spor Salonu Ziyareti",
+      "topic": "health",
+      "transcript": "I started going to the gym in March. At first I went three times a week, but that was too much. Now I go twice and walk on the other days. The trainer showed me a short routine for my back. I feel stronger, although I still dislike early mornings.",
+      "transcriptTr": "Martta spor salonuna gitmeye başladım. İlk önce haftada üç kez gidiyordum ama bu fazlaydı. Şimdi iki kez gidiyor, diğer günler yürüyorum. Antrenör sırtım için kısa bir rutin gösterdi. Daha güçlü hissediyorum, ama sabahları hâlâ sevmiyorum.",
+      "focusWords": [
+        "practice",
+        "result",
+        "time",
+        "morning"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Şimdi haftada kaç kez gidiyor?",
+          "optionsTr": [
+            "Üç",
+            "İki",
+            "Dört"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“Now I go twice” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Antrenör ne gösterdi?",
+          "optionsTr": [
+            "Uzun bir koşu",
+            "Sırt için kısa rutin",
+            "Yeni bir takvim"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“short routine for my back” açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kişisel alışkanlık değişimi ve nedenini anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a habit change and its reason.",
+      "communicativeFunctionTr": "Sağlık alışkanlığı hakkında kısa bir anlatımı dinlemek.",
+      "communicativeFunctionEn": "Listen to a short account of a health habit."
+    },
+    {
+      "id": "listen-b1-08",
+      "level": "B1",
+      "category": "academic",
+      "title": "Advice Before an Exam",
+      "titleTr": "Sınavdan Önce Tavsiye",
+      "topic": "education",
+      "transcript": "Do not study all night before the exam. Sleep helps your memory more than one extra chapter. Review your mistakes from previous tests, because they show the real gaps. In the exam, read each question twice and answer the easy ones first. You can return to difficult questions later.",
+      "transcriptTr": "Sınavdan önce bütün gece çalışma. Uyku, bir ekstra bölümden daha çok hafızana yardımcı olur. Önceki testlerdeki hatalarını gözden geçir; gerçek boşlukları onlar gösterir. Sınavda her soruyu iki kez oku ve kolay olanlara önce cevap ver. Zor sorulara sonra dönebilirsin.",
+      "focusWords": [
+        "question",
+        "result",
+        "practice",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Konuşmacı neyi önermiyor?",
+          "optionsTr": [
+            "Uyumayı",
+            "Bütün gece çalışmayı",
+            "Kolay sorularla başlamayı"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk cümle açıkça uyarıyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Zor sorular için ne öneriliyor?",
+          "optionsTr": [
+            "Hemen geçmek",
+            "Sonra dönmek",
+            "Atlamak"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“return to difficult questions later” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, sınav stratejisi tavsiyelerini sırayla anlayabilir.",
+      "learningObjectiveEn": "Learners can understand exam-strategy advice in sequence.",
+      "communicativeFunctionTr": "Akademik tavsiye içeren kısa bir konuşmayı takip etmek.",
+      "communicativeFunctionEn": "Follow a short talk with academic advice."
+    },
+    {
+      "id": "listen-b1-09",
+      "level": "B1",
+      "category": "daily",
+      "title": "A Weather Plan",
+      "titleTr": "Bir Hava Planı",
+      "topic": "weather",
+      "transcript": "The forecast says rain in the afternoon, so we will move the picnic to the park café. If the rain stops before three, we can still walk by the river. Please bring your umbrella in any case. I will send a message at one o’clock.",
+      "transcriptTr": "Tahmin öğleden sonra yağmur diyor, bu yüzden pikniği park kafesine taşıyacağız. Yağmur üçten önce durursa nehir boyunca yürüyebiliriz. Yine de şemsiyeni getir. Saat birde mesaj göndereceğim.",
+      "focusWords": [
+        "weather",
+        "time",
+        "message",
+        "result"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Piknik nereye taşınıyor?",
+          "optionsTr": [
+            "Park kafesine",
+            "Evde",
+            "Okula"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "İlk cümlede yer açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ne zaman mesaj gelecek?",
+          "optionsTr": [
+            "Saat birde",
+            "Saat üçte",
+            "Akşam"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede saat belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, hava koşullarına bağlı bir plan değişikliğini anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a plan change based on weather.",
+      "communicativeFunctionTr": "Koşullu planlar ve zaman bildirimleri dinlemek.",
+      "communicativeFunctionEn": "Listen for conditional plans and time updates."
+    },
+    {
+      "id": "listen-b1-10",
+      "level": "B1",
+      "category": "service",
+      "title": "A Service Complaint",
+      "titleTr": "Bir Hizmet Şikâyeti",
+      "topic": "service",
+      "transcript": "I called the company twice last week. The first person said the delivery would arrive on Friday, and the second person said Monday. Nobody sent a message. I only want a clear date and the name of the person responsible.",
+      "transcriptTr": "Geçen hafta şirketi iki kez aradım. İlk kişi teslimatın cuma geleceğini, ikincisi pazartesi geleceğini söyledi. Kimse mesaj göndermedi. Sadece net bir tarih ve sorumlu kişinin adını istiyorum.",
+      "focusWords": [
+        "delivery",
+        "request",
+        "result",
+        "question"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "İki görevli neyi farklı söyledi?",
+          "optionsTr": [
+            "Fiyatı",
+            "Teslimat tarihini",
+            "Adresi"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Cuma ve pazartesi tarihleri açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Müşteri ne istiyor?",
+          "optionsTr": [
+            "İndirim",
+            "Net tarih ve sorumlu adı",
+            "Yeni ürün"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede talamat belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir şikâyetteki tutarsızlık ve talebi ayırt edebilir.",
+      "learningObjectiveEn": "Learners can identify inconsistency and a request in a complaint.",
+      "communicativeFunctionTr": "Müşteri hizmetleri şikâyetini dinlemek.",
+      "communicativeFunctionEn": "Listen to a customer-service complaint."
+    },
+    {
+      "id": "listen-b1-11",
+      "level": "B1",
+      "category": "media",
+      "title": "A Short Story Detail",
+      "titleTr": "Kısa Bir Hikâye Ayrıntısı",
+      "topic": "leisure",
+      "transcript": "Maya found an old letter in a bookshop. It was written in 1968 and addressed to a person named Ece. She did not open it at first. Then she asked the shop owner, who remembered the family. The letter was finally returned to Ece’s daughter.",
+      "transcriptTr": "Maya bir kitapçıda eski bir mektup buldu. 1968’de yazılmıştı ve Ece adlı birine hitap ediyordu. Önce açmadı. Sonra aileyi hatırlayan dükkân sahibine sordu. Mektup sonunda Ece’nin kızına geri verildi.",
+      "focusWords": [
+        "book",
+        "letter",
+        "result",
+        "question"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Mektup kime yazılmıştı?",
+          "optionsTr": [
+            "Maya’ya",
+            "Ece’ye",
+            "Dükkân sahibine"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“addressed to a person named Ece” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Mektup kime geri verildi?",
+          "optionsTr": [
+            "Ece’nin kızına",
+            "Maya’ya",
+            "Kitapçıya"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede açıkça belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir hikâyedeki kişi ve sonuç ilişkisini takip edebilir.",
+      "learningObjectiveEn": "Learners can follow people and outcomes in a short narrative.",
+      "communicativeFunctionTr": "Hikâye ayrıntılarını dikkatle dinlemek.",
+      "communicativeFunctionEn": "Listen for details in a short narrative."
+    },
+    {
+      "id": "listen-b1-12",
+      "level": "B1",
+      "category": "workplace",
+      "title": "A Workload Discussion",
+      "titleTr": "İş Yükü Tartışması",
+      "topic": "workplace",
+      "transcript": "I know the report is important, but I am already handling two projects this week. If I take the extra task, the quality will suffer. Could we move the deadline to Friday? I can finish the main part by Wednesday and help after that.",
+      "transcriptTr": "Raporun önemli olduğunu biliyorum ama bu hafta zaten iki projeyi yürütüyorum. Ek işi alırsam kalite düşer. Süreyi cumaya alabilir miyiz? Ana kısmı çarşamba bitirebilir, sonra yardımcı olabilirim.",
+      "focusWords": [
+        "work",
+        "result",
+        "request",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Neden ek işi almak istemiyor?",
+          "optionsTr": [
+            "Bilmediği için",
+            "Kalitenin düşeceği için",
+            "Ücret düşük olduğu için"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Neden açıkça verilmiş."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ne öneriyor?",
+          "optionsTr": [
+            "Süreyi uzatmak",
+            "Raporu iptal etmek",
+            "Başkasına vermek"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“move the deadline to Friday” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, iş yükü tartışmasındaki gerekçe ve öneriyi anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a reason and proposal in a workload discussion.",
+      "communicativeFunctionTr": "İş yükü hakkında nazik bir tartışmayı dinlemek.",
+      "communicativeFunctionEn": "Listen to a polite discussion about workload."
     }
   ]
 }

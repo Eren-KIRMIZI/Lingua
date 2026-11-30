@@ -1428,6 +1428,291 @@
       "learningObjectiveEn": "Give a concise professional introduction at an event.",
       "communicativeFunctionTr": "Yeni bir mesleki bağlantıyla sohbet başlatmak.",
       "communicativeFunctionEn": "Exchange roles and contact details in a networking setting."
+    },
+    {
+      "id": "spk9-two-views-b1",
+      "category": "mediation",
+      "level": "B1",
+      "title": "Summarising Two Different Views",
+      "titleTr": "İki Farklı Görüşü Özetlemek",
+      "contextTr": "Bir tartışmada öne sürülen iki görüşü tarafsız biçimde özetleyip ortak noktayı bulmak.",
+      "keyPhrases": [
+        {
+          "en": "Emma focuses on cost; Tom focuses on quality.",
+          "tr": "Emma maliyete, Tom kaliteye odaklanıyor.",
+          "phonetic": "/ˈemə ˈfəʊkəsɪz ɒn kɒst; tɒm ˈfəʊkəsɪz ɒn ˈkwɒləti/",
+          "register": "formal",
+          "tipTr": "İki görüşü paralel biçimde sunar."
+        },
+        {
+          "en": "Both of them want a reliable result.",
+          "tr": "İkisi de güvenilir bir sonuç istiyor.",
+          "phonetic": "/bəʊθ ɒv ðem wɒnt ə rɪˈlaɪəbl rɪˈzʌlt/",
+          "register": "formal",
+          "tipTr": "Ortak noktayı vurgular."
+        },
+        {
+          "en": "So the real question is how to balance them.",
+          "tr": "Asıl soru onları nasıl dengeleyeceğimiz.",
+          "phonetic": "/səʊ ðə rɪəl ˈkwestʃən ɪz haʊ tə ˈbæləns ðem/",
+          "register": "formal",
+          "tipTr": "Tartışmayı çözüm sorusuna taşır."
+        },
+        {
+          "en": "Have I understood both positions correctly?",
+          "tr": "İki konumu doğru anladım mı?",
+          "phonetic": "/hæv aɪ ʌndəˈstʊd bəʊθ pəˈzɪʃənz kəˈrektli/",
+          "register": "formal",
+          "tipTr": "Özeti doğrulama isteği."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Emma focuses on cost; Tom focuses on quality.",
+          "tr": "Emma maliyete, Tom kaliteye odaklanıyor.",
+          "noteTr": "İki görüşü eşit biçimde aktarın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Both of them want a reliable result.",
+          "tr": "İkisi de güvenilir bir sonuç istiyor.",
+          "noteTr": "Ortak zemini ekleyin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "So the real question is how to balance them. Have I understood correctly?",
+          "tr": "Asıl soru onları nasıl dengeleyeceğimiz. Doğru anladım mı?",
+          "noteTr": "Özeti doğrulatarak tartışmayı ilerletin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes, that is a fair summary.",
+          "tr": "Evet, bu adil bir özet.",
+          "noteTr": "Özeti onaylayın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Both of them want ... — İkisi de ... istiyor",
+        "ipa": "/bəʊθ ɒv ðem wɒnt/",
+        "tipTr": "Both kelimesindeki /θ/ diş arası çıkar; vurgu ortak hededir.",
+        "words": [
+          "cost",
+          "result",
+          "question",
+          "team"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "İki görüşü nasıl tarafsız özetlersin?",
+          "sampleAnswerEn": "Emma focuses on cost; Tom focuses on quality.",
+          "sampleAnswerTr": "Emma maliyete, Tom kaliteye odaklanıyor."
+        },
+        {
+          "promptTr": "Özetini nasıl doğrulatırsın?",
+          "sampleAnswerEn": "Have I understood both positions correctly?",
+          "sampleAnswerTr": "İki konumu doğru anladım mı?"
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, iki görüşü tarafsızca özetleyip ortak noktayı belirtebilir.",
+      "learningObjectiveEn": "Learners can summarise opposing views neutrally.",
+      "communicativeFunctionTr": "Bir ekip tartışmasında tarafları doğru temsil etmek.",
+      "communicativeFunctionEn": "Represent both sides fairly in a team discussion."
+    },
+    {
+      "id": "spk9-thread-b1",
+      "category": "onlineInteraction",
+      "level": "B1",
+      "title": "Replying in an Online Thread",
+      "titleTr": "Çevrim İçi Başlıkta Yanıt Vermek",
+      "contextTr": "Uzun bir yazışma başlığında önceki mesajı özetleyip kendi görüşünü eklemek ve gereksiz tekrardan kaçınmak.",
+      "keyPhrases": [
+        {
+          "en": "To follow up on Emma’s point, the cost is still unclear.",
+          "tr": "Emma’nın noktasına ek olarak maliyet hâlâ belirsiz.",
+          "phonetic": "/tə ˈfɒləʊ ʌp ɒn ˈeməz pɔɪnt, ðə kɒst ɪz stɪl ʌnˈklɪə/",
+          "register": "formal",
+          "tipTr": "Önceki mesaja atıf yapar."
+        },
+        {
+          "en": "I agree with the general direction.",
+          "tr": "Genel yönlendirmeye katılıyorum.",
+          "phonetic": "/aɪ əˈɡriː wɪð ðə ˈdʒenrəl dəˈrekʃən/",
+          "register": "formal",
+          "tipTr": "Uzlaşmayı kısa biçimde belirtir."
+        },
+        {
+          "en": "One detail needs checking before Friday.",
+          "tr": "Cuma’dan önce bir ayrıntının kontrolü gerekiyor.",
+          "phonetic": "/wʌn ˈdiːteɪl niːdz ˈtʃekɪŋ bɪˈfɔː ˈfraɪdeɪ/",
+          "register": "formal",
+          "tipTr": "Eylem talebini netleştirir."
+        },
+        {
+          "en": "Could the owner of the file confirm it?",
+          "tr": "Dosyanın sahibi bunu doğrulayabilir mi?",
+          "phonetic": "/kʊd ði ˈəʊnər ɒv ðə faɪl kənˈfɜːm ɪt/",
+          "register": "formal",
+          "tipTr": "Sorumlu kişiye nazikçe seslenir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "To follow up on Emma’s point, the cost is still unclear.",
+          "tr": "Emma’nın noktasına ek olarak maliyet hâlâ belirsiz.",
+          "noteTr": "Önceki mesaja kısa atıf yapın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I agree with the general direction.",
+          "tr": "Genel yönlendirmeye katılıyorum.",
+          "noteTr": "Katılımı kısa ifade edin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "One detail needs checking before Friday. Could the owner confirm it?",
+          "tr": "Cuma’dan önce bir ayrıntı kontrol edilmeli. Sahibi doğrulayabilir mi?",
+          "noteTr": "Somut eylem ve sorumlu kişi."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I will confirm it today.",
+          "tr": "Bunu bugün doğrulayacağım.",
+          "noteTr": "Sorumluluğu üstlenin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "To follow up on ... — ... üzerine ek olarak",
+        "ipa": "/tə ˈfɒləʊ ʌp ɒn/",
+        "tipTr": "Follow up üç heceli akıcı bir öbektir; vurgu follow üzerindedir.",
+        "words": [
+          "point",
+          "cost",
+          "detail",
+          "file"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Önceki mesaja nasıl atıf yaparsın?",
+          "sampleAnswerEn": "To follow up on Emma’s point, the cost is unclear.",
+          "sampleAnswerTr": "Emma’nın noktasına ek olarak maliyet belirsiz."
+        },
+        {
+          "promptTr": "Bir eylem talebini nasıl netleştirirsin?",
+          "sampleAnswerEn": "One detail needs checking before Friday.",
+          "sampleAnswerTr": "Cuma’dan önce bir ayrıntı kontrol edilmeli."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, çevrim içi yazışmada önceki mesaja atıf yapıp net bir eylem talebi ekleyebilir.",
+      "learningObjectiveEn": "Learners can reply to a thread with a reference and a clear action.",
+      "communicativeFunctionTr": "Uzun yazışmalarda tekrarı önleyip sorumluluk atamak.",
+      "communicativeFunctionEn": "Avoid repetition and assign responsibility in online threads."
+    },
+    {
+      "id": "spk9-bridge-b1",
+      "category": "mediation",
+      "level": "B1",
+      "title": "Explaining One Side to Another",
+      "titleTr": "Bir Tarafın Görüşünü Diğerine Açıklamak",
+      "contextTr": "Bir kişinin itirazını, karşı tarafı savunmacı hissettirmeden sade bir dille açıklamak.",
+      "keyPhrases": [
+        {
+          "en": "Emma is worried about the timing, not about your idea.",
+          "tr": "Emma fikrini değil zamanlamayı endişe verici buluyor.",
+          "phonetic": "/ˈemə ɪz ˈwʌrid əˈbaʊt ðə ˈtaɪmɪŋ, nɒt əˈbaʊt jɔː aɪˈdɪə/",
+          "register": "formal",
+          "tipTr": "İtirazın hedefini doğru gösterir."
+        },
+        {
+          "en": "Her concern is that the test may take too long.",
+          "tr": "Endişesi testin çok uzun sürebilmesi.",
+          "phonetic": "/hɜː kənˈsɜːn ɪz ðæt ðə test meɪ teɪk tuː lɒŋ/",
+          "register": "formal",
+          "tipTr": "Sorunu somut bir cümleyle açıklar."
+        },
+        {
+          "en": "She is not rejecting the plan.",
+          "tr": "Planı reddetmiyor.",
+          "phonetic": "/ʃiː ɪz nɒt rɪˈdʒektɪŋ ðə plæn/",
+          "register": "formal",
+          "tipTr": "Olası yanlış anlamayı önler."
+        },
+        {
+          "en": "Would you like to answer that part first?",
+          "tr": "Önce o bölüme yanıt vermek ister misin?",
+          "phonetic": "/wʊd juː laɪk tə ˈɑːnsə ðæt pɑːt fɜːst/",
+          "register": "formal",
+          "tipTr": "Söz sırasını nazikçe verir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Emma is worried about the timing, not about your idea.",
+          "tr": "Emma fikrini değil zamanlamayı endişe verici buluyor.",
+          "noteTr": "İtirazın yönünü netleştirin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I thought she disliked the whole plan.",
+          "tr": "Planın tamamını beğenmediğini düşündüm.",
+          "noteTr": "Yanlış anlamayı kısa biçimde ifade edin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "She is not rejecting it. Her concern is that the test may take too long.",
+          "tr": "Planı reddetmiyor. Endişesi testin uzun sürebilmesi.",
+          "noteTr": "Sorunu somut ve tarafsız anlatın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Then I can shorten the test. Would you like me to explain?",
+          "tr": "O zaman testi kısaltabilirim. Açıklamamı ister misin?",
+          "noteTr": "Yapıcı bir çözüm önerin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Her concern is that ... — Endişesi ... olduğu",
+        "ipa": "/hɜː kənˈsɜːn ɪz ðæt/",
+        "tipTr": "Concern vurgusu ikinci hecededir; açıklama cümlesinde sakin bir ton kullanın.",
+        "words": [
+          "idea",
+          "plan",
+          "result",
+          "test"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir itirazı nasıl yeniden çerçevelersin?",
+          "sampleAnswerEn": "Emma is worried about the timing, not your idea.",
+          "sampleAnswerTr": "Emma fikrini değil zamanlamayı önemli buluyor."
+        },
+        {
+          "promptTr": "Söz sırasını nasıl verirsin?",
+          "sampleAnswerEn": "Would you like to answer that part first?",
+          "sampleAnswerTr": "Önce o bölüme yanıt vermek ister misin?"
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir itirazı savunucu olmadan yeniden çerçeveleyebilir.",
+      "learningObjectiveEn": "Learners can reframe an objection without sounding defensive.",
+      "communicativeFunctionTr": "Ekip iletişiminde yanlış anlamayı yapıcı bir açıklamaya çevirmek.",
+      "communicativeFunctionEn": "Turn a misunderstanding into a constructive explanation."
     }
   ]
 }

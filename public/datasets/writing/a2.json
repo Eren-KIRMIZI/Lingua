@@ -156,6 +156,310 @@
       "learningObjectiveEn": "Learners can write a simple recipe with ingredients and steps.",
       "communicativeFunctionTr": "Bir süreci adım adım anlatmak.",
       "communicativeFunctionEn": "Explaining a process step by step."
+    },
+    {
+      "id": "write-a2-05",
+      "level": "A2",
+      "category": "everyday",
+      "title": "A Weekend Plan",
+      "titleTr": "Bir Hafta Sonu Planı",
+      "topic": "daily routines",
+      "promptTr": "Hafta sonu için iki günlük basit bir plan yaz. Saatleri ve etkinlikleri belirt.",
+      "structureTr": [
+        "Cumartesi planını yaz.",
+        "Pazar planını ekle.",
+        "Bir saat bilgisi ver.",
+        "Bir neden söyle.",
+        "Kısa bir soruyla bitir."
+      ],
+      "targetWords": 45,
+      "modelAnswerEn": "On Saturday I will visit my neighbour in the morning. We will drink tea and talk about the garden. On Sunday I will clean my room and study for an hour. I want to rest before Monday. What will you do this weekend?",
+      "modelAnswerTr": "Cumartesi sabah komşumu ziyaret edeceğim. Çay içip bahçe hakkında konuşacağız. Pazar odamı temizleyip bir saat çalışacağım. Pazartesi’den önce dinlenmek istiyorum. Bu hafta sonu ne yapacaksın?",
+      "checklistTr": [
+        "İki gün belli mi?",
+        "Will kullanıldı mı?",
+        "Bir neden var mı?"
+      ],
+      "focusWords": [
+        "weekend",
+        "neighbour",
+        "time",
+        "work"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-future",
+        "gram-cond-a2-first"
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir gelecek planını will ile yazabilir.",
+      "learningObjectiveEn": "Learners can write a simple weekend plan using will.",
+      "communicativeFunctionTr": "Yakın gelecek planlarını zaman ve nedenle belirtmek.",
+      "communicativeFunctionEn": "State near-future plans with times and reasons."
+    },
+    {
+      "id": "write-a2-06",
+      "level": "A2",
+      "category": "everyday",
+      "title": "A Simple Recipe",
+      "titleTr": "Basit Bir Tarif",
+      "topic": "food and health",
+      "promptTr": "Sevdiğin basit bir yemeğin tarifini dört adımda yaz.",
+      "structureTr": [
+        "Malzemeleri listele.",
+        "İlk adımı yaz.",
+        "Pişirme veya hazırlama adımını ekle.",
+        "Servis önerisi ver.",
+        "Son cümlede nedenini belirt."
+      ],
+      "targetWords": 45,
+      "modelAnswerEn": "For a quick breakfast, I use bread, cheese and tomato. First, I put the cheese on the bread. Then I add tomato and a little salt. I eat it with a glass of water. It is simple and gives me energy.",
+      "modelAnswerTr": "Hızlı bir kahvaltı için ekmek, peynir ve domates kullanıyorum. Önce peyniri ekmeğin üzerine koyuyorum. Sonra domates ve biraz tuz ekliyorum. Bir bardak suyla yiyorum. Basit ve bana enerji veriyor.",
+      "checklistTr": [
+        "Malzemeler yazıldı mı?",
+        "Adım sırası belli mi?",
+        "Son cümlede neden var mı?"
+      ],
+      "focusWords": [
+        "bread",
+        "water",
+        "recipe",
+        "morning"
+      ],
+      "focusGrammar": [
+        "gram-adj-adv-a2",
+        "gram-tenses-a1-present"
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir tarifi sıra bildiren cümlelerle yazabilir.",
+      "learningObjectiveEn": "Learners can write a simple recipe using sequence markers.",
+      "communicativeFunctionTr": "Günlük bir işlemi adım adım tarif etmek.",
+      "communicativeFunctionEn": "Describe an everyday process step by step."
+    },
+    {
+      "id": "write-a2-07",
+      "level": "A2",
+      "category": "personal",
+      "title": "My Neighbourhood",
+      "titleTr": "Mahallem",
+      "topic": "community",
+      "promptTr": "Mahalleni tanıt. Orada olan yerleri ve yaptığın işleri yaz.",
+      "structureTr": [
+        "Mahallenin adını veya türünü belirt.",
+        "Bir yer tarif et.",
+        "Orada ne yaptığını yaz.",
+        "Bir sorun veya güzel yön ekle.",
+        "Kısa bir görüş bildir."
+      ],
+      "targetWords": 45,
+      "modelAnswerEn": "I live in a quiet neighbourhood near the station. There is a small park with two benches. I walk there after work and read for ten minutes. Sometimes the bus is late, but the people are friendly. I like this place.",
+      "modelAnswerTr": "İstasyonun yakınındaki sessiz bir mahallede yaşıyorum. İki banklı küçük bir park var. İşten sonra oraya yürüyüp on dakika okuyorum. Bazen otobüs geç kalıyor ama insanlar arkadaş canlısı. Burayı seviyorum.",
+      "checklistTr": [
+        "There is/are kullanıldı mı?",
+        "Bir yer tarif edildi mi?",
+        "Kişisel görüş var mı?"
+      ],
+      "focusWords": [
+        "station",
+        "park",
+        "work",
+        "people"
+      ],
+      "focusGrammar": [
+        "gram-there-is-a1",
+        "gram-prep-a2"
+      ],
+      "learningObjectiveTr": "Öğrenci, mahallesini there is/are ve basit sıfatlarla tanıtabilir.",
+      "learningObjectiveEn": "Learners can describe a neighbourhood with there is/are and simple adjectives.",
+      "communicativeFunctionTr": "Fiziksel çevreyi ve günlük deneyimi birlikte anlatmak.",
+      "communicativeFunctionEn": "Describe a place together with everyday experience."
+    },
+    {
+      "id": "write-a2-08",
+      "level": "A2",
+      "category": "workplace",
+      "title": "A Note About a Bus Trip",
+      "titleTr": "Bir Otobüs Yolculuğu Notu",
+      "topic": "travel",
+      "promptTr": "Bir otobüs yolculuğunu anlat. Nereye gittiğini ve ne olduğunu yaz.",
+      "structureTr": [
+        "Yolculuğun nedenini belirt.",
+        "Nereden nereye gittiğini yaz.",
+        "Yolda olan bir olayı ekle.",
+        "Varış saatini söyle.",
+        "Yolculuk hakkında bir görüş bildir."
+      ],
+      "targetWords": 45,
+      "modelAnswerEn": "Yesterday I took the bus to the city centre. I left home at eight and arrived at nine. A woman dropped her ticket, and I gave it back to her. The driver was kind and waited at the stop. The trip was slow but comfortable.",
+      "modelAnswerTr": "Dün şehir merkezine otobüsle gittim. Evden sekizde ayrılıp dokuzda vardım. Bir kadın biletini düşürdü ve ben ona geri verdim. Şoför nazikti ve durakta bekledi. Yolculuk yavaş ama rahattı.",
+      "checklistTr": [
+        "Geçmiş zaman kullanıldı mı?",
+        "Bir olay anlatıldı mı?",
+        "Son cümlede görüş var mı?"
+      ],
+      "focusWords": [
+        "ticket",
+        "city",
+        "journey",
+        "time"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-prep-a2"
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir yolculuğu geçmiş zamanla anlatabilir.",
+      "learningObjectiveEn": "Learners can narrate a short journey in the past tense.",
+      "communicativeFunctionTr": "Bir yolculuk olayını zaman ve olay bilgisiyle paylaşmak.",
+      "communicativeFunctionEn": "Share a travel event with time and sequence details."
+    },
+    {
+      "id": "write-a2-09",
+      "level": "A2",
+      "category": "everyday",
+      "title": "A Visit to the Pharmacy",
+      "titleTr": "Eczane Ziyareti",
+      "topic": "health",
+      "promptTr": "Bir eczaneye gittiğini varsay. Sorununu ve aldığın öneriyi yaz.",
+      "structureTr": [
+        "Sorununu kısaca yaz.",
+        "Eczaneye ne zaman gittiğini belirt.",
+        "Eczacının önerisini ekle.",
+        "Aldığın ürünü yaz.",
+        "Teşekkür cümlesiyle bitir."
+      ],
+      "targetWords": 45,
+      "modelAnswerEn": "On Friday I had a headache, so I went to the pharmacy. The pharmacist asked me two questions about my sleep. She advised me to rest and drink more water. I bought one small tablet, but I did not take it. Thank you for your help.",
+      "modelAnswerTr": "Cuma başım ağrıdı, bu yüzden eczaneye gittim. Eczacı uykum hakkında iki soru sordu. Dinlenmemi ve daha fazla su içmemi önerdi. Küçük bir tablet aldım ama içmedim. Yardımınız için teşekkür ederim.",
+      "checklistTr": [
+        "Sorun belli mi?",
+        "Öneri yazıldı mı?",
+        "Nezaket cümlesi var mı?"
+      ],
+      "focusWords": [
+        "pharmacy",
+        "tablet",
+        "water",
+        "question"
+      ],
+      "focusGrammar": [
+        "gram-modals-a2-obligation",
+        "gram-tenses-a2-past"
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir sağlık hizmeti etkileşimini yazabilir.",
+      "learningObjectiveEn": "Learners can describe a simple health-service interaction.",
+      "communicativeFunctionTr": "Bir sağlık sorununu ve alınan öneriyi sade biçimde iletmek.",
+      "communicativeFunctionEn": "Report a minor health issue and the advice received."
+    },
+    {
+      "id": "write-a2-10",
+      "level": "A2",
+      "category": "digital",
+      "title": "An Email About a Meeting",
+      "titleTr": "Toplantı Hakkında E-posta",
+      "topic": "workplace",
+      "promptTr": "Bir toplantıyı değiştirmek için kısa bir e-posta yaz. Yeni saati nedeniniyle belirt.",
+      "structureTr": [
+        "Alıcıya selam ver.",
+        "Değişikliği söyle.",
+        "Yeni saati yaz.",
+        "Nedenini ekle.",
+        "Nazik bir kapanış yap."
+      ],
+      "targetWords": 50,
+      "modelAnswerEn": "Hello Mr Kaya, I need to change our meeting to Tuesday at three. A delivery arrives on Monday morning, and I must be at home. The discussion can still take thirty minutes. Please tell me if this time is difficult. Best regards, Deniz",
+      "modelAnswerTr": "Merhaba Bay Kaya, toplantımızı salı saat üçe almam gerekiyor. Pazartesi sabah bir teslimat geliyor ve evde olmalıyım. Görüşme yine otuz dakika sürebilir. Bu saat sizin için zorsa lütfen bildirin. Saygılarımla, Deniz",
+      "checklistTr": [
+        "Yeni saat belli mi?",
+        "Neden yazıldı mı?",
+        "Kapanış nazik mi?"
+      ],
+      "focusWords": [
+        "email",
+        "meeting",
+        "delivery",
+        "time"
+      ],
+      "focusGrammar": [
+        "gram-modals-a2-obligation",
+        "gram3-linking-a2"
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa ve nazik bir e-posta ile toplantı değişikliği isteyebilir.",
+      "learningObjectiveEn": "Learners can request a meeting change in a brief polite email.",
+      "communicativeFunctionTr": "İş yazışmasında değişiklik talebini gerekçeyle iletmek.",
+      "communicativeFunctionEn": "Request a schedule change with a reason in workplace writing."
+    },
+    {
+      "id": "write-a2-11",
+      "level": "A2",
+      "category": "personal",
+      "title": "My Hobby and Why I Like It",
+      "titleTr": "Hobim ve Nedenini",
+      "topic": "leisure",
+      "promptTr": "Bir hobini tanıt. Ne yaptığını, ne sıklıkla yaptığını ve neden sevdiğini yaz.",
+      "structureTr": [
+        "Hobinin adını yaz.",
+        "Ne yaptığını anlat.",
+        "Sıklığı belirt.",
+        "Bir neden ekle.",
+        "Son cümlede bir soru sor."
+      ],
+      "targetWords": 45,
+      "modelAnswerEn": "My hobby is taking photos of old streets. I walk with my phone once a week and look for small details. I like this hobby because every photo keeps a quiet story. It also helps me practise English words for places. Do you take photos?",
+      "modelAnswerTr": "Hobim eski sokakların fotoğrafını çekmek. Haftada bir kez telefonumla yürüyüp küçük ayrıntılar arıyorum. Bu hobiyi seviyorum çünkü her fotoğraf sessiz bir hikâye saklıyor. Yerlerle ilgili İngilizce kelimeleri çalışmamı da sağlıyor. Fotoğraf çeker misin?",
+      "checklistTr": [
+        "Hobi adı var mı?",
+        "Sıklık belirtildi mi?",
+        "Neden anlaşılır mı?"
+      ],
+      "focusWords": [
+        "phone",
+        "city",
+        "question",
+        "practice"
+      ],
+      "focusGrammar": [
+        "gram-frequency-a1",
+        "gram3-linking-a2"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir hobyeyi sıklık ve neden bilgisiyle tanıtabilir.",
+      "learningObjectiveEn": "Learners can describe a hobby with frequency and reasons.",
+      "communicativeFunctionTr": "Kişisel ilgi alanını kısa bir açıklamayla paylaşmak.",
+      "communicativeFunctionEn": "Share a personal interest with a brief explanation."
+    },
+    {
+      "id": "write-a2-12",
+      "level": "A2",
+      "category": "creative",
+      "title": "A Postcard from the City",
+      "titleTr": "Şehirden Bir Kartpostal",
+      "topic": "travel",
+      "promptTr": "Bir şehirden kartpostal yaz. Gördüğün iki şeyi ve hislerini anlat.",
+      "structureTr": [
+        "Şehri veya yeri belirt.",
+        "Gördüğün bir yeri anlat.",
+        "İkinci bir ayrıntı ekle.",
+        "Hissini yaz.",
+        "Kısa bir selamlaşmayla bitir."
+      ],
+      "targetWords": 45,
+      "modelAnswerEn": "Dear Sara, I am in the old part of the city today. I saw a small museum near the station and a long street with book shops. The morning was cool and quiet. I felt curious everywhere I went. I miss our short walks. Love, Deniz",
+      "modelAnswerTr": "Sevgili Sara, bugün şehrin eski bölümündeyim. İstasyonun yakınında küçük bir müze ve kitap dükkânları olan uzun bir sokak gördüm. Sabah serin ve sessizdi. Gittiğim her yerde meraklı hissettim. Kısa yürüyüşlerimizi özlüyorum. Sevgiler, Deniz",
+      "checklistTr": [
+        "İki görülen şey var mı?",
+        "Duygu bildirildi mi?",
+        "Kartpostal kapanışı var mı?"
+      ],
+      "focusWords": [
+        "city",
+        "station",
+        "library",
+        "morning"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-adj-adv-a2"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir yer hakkında kısa bir kartpostal yazabilir.",
+      "learningObjectiveEn": "Learners can write a short postcard about a place.",
+      "communicativeFunctionTr": "Seyahat izlenimlerini kişisel bir hitapla aktarmak.",
+      "communicativeFunctionEn": "Convey travel impressions in a personal postcard."
     }
   ]
 }

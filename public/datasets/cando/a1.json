@@ -1,0 +1,59 @@
+{
+  "level": "A1",
+  "descriptors": [
+    {
+      "id": "cando-a1-01",
+      "level": "A1",
+      "skill": "understanding",
+      "descriptorTr": "Kısa ve tanıdık cümlelerdeki ad, sayı ve saati anlayabilirim.",
+      "descriptorEn": "I can understand names, numbers and times in short familiar sentences.",
+      "reflectionTr": "Birinin adını veya saatini duyduğumda hemen ayırt edebiliyor muyum?",
+      "reflectionEn": "Can I pick out a name or a time as soon as I hear it?"
+    },
+    {
+      "id": "cando-a1-02",
+      "level": "A1",
+      "skill": "spokenInteraction",
+      "descriptorTr": "Selamlaşabilir, adımı söyleyebilir ve basit bir soru sorabilirim.",
+      "descriptorEn": "I can greet someone, say my name and ask a simple question.",
+      "reflectionTr": "İlk karşılaşmada bir soru soracak kadar rahat mıyım?",
+      "reflectionEn": "Am I comfortable enough to ask a question in a first meeting?"
+    },
+    {
+      "id": "cando-a1-03",
+      "level": "A1",
+      "skill": "spokenProduction",
+      "descriptorTr": "Kendimi üç veya dört kısa cümleyle tanıtabilirim.",
+      "descriptorEn": "I can introduce myself in three or four short sentences.",
+      "reflectionTr": "Tanıtımımı tekrar etmeden söyleyebiliyor muyum?",
+      "reflectionEn": "Can I say my introduction without repeating myself?"
+    },
+    {
+      "id": "cando-a1-04",
+      "level": "A1",
+      "skill": "writing",
+      "descriptorTr": "Adımı, yaşımı ve bir hobimi kısa cümlelerle yazabilirim.",
+      "descriptorEn": "I can write my name, age and one hobby in short sentences.",
+      "reflectionTr": "Cümlelerimde temel kelimeleri doğru yazıyor muyum?",
+      "reflectionEn": "Do I spell the basic words correctly in my sentences?"
+    },
+    {
+      "id": "cando-a1-05",
+      "level": "A1",
+      "skill": "mediation",
+      "descriptorTr": "Bir arkadaşımın söylediği kısa bilgiyi başka birine aktarabilirim.",
+      "descriptorEn": "I can pass on a short message from a friend to someone else.",
+      "reflectionTr": "Mesajın önemli kısmını değiştirmeden iletebiliyor muyum?",
+      "reflectionEn": "Can I keep the main point of the message when I pass it on?"
+    },
+    {
+      "id": "cando-a1-06",
+      "level": "A1",
+      "skill": "strategies",
+      "descriptorTr": "Anlamadığım bir kelimeyi basit bir soruyla sorabilirim.",
+      "descriptorEn": "I can ask a simple question when I do not understand a word.",
+      "reflectionTr": "Anlamadığımda sessiz kalmak yerine soru soruyor muyum?",
+      "reflectionEn": "Do I ask instead of staying silent when I am lost?"
+    }
+  ]
+}

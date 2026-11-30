@@ -1,0 +1,22 @@
+{
+  "id": "lingua-cando",
+  "version": 1,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "totalDescriptors": 36,
+  "skills": [
+    "understanding",
+    "spokenInteraction",
+    "spokenProduction",
+    "writing",
+    "mediation",
+    "strategies"
+  ],
+  "note": "Lingua can-do self-assessment only. English Profile informed wording; not an official CEFR descriptor list or endorsement, and never an automatic score."
+}

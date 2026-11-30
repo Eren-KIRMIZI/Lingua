@@ -4,7 +4,8 @@ import { useNav } from '../../app/navigation';
 import { useI18n } from '../../localization';
 import { CEFRLevel, LEVELS } from '../../core/types';
 import {
-  loadGrammarDataset, loadListeningDataset, loadReadingDataset, loadSpeakingDataset, loadWritingDataset,
+  loadGrammarDataset, loadListeningDataset, loadReadingDataset, loadSpeakingDataset,
+  loadThemesDataset, loadWritingDataset, type Theme,
 } from '../../core/datasetLoaders';
 import { LevelBadge, TopBar } from '../../shared/ui';
 
@@ -29,17 +30,19 @@ function add(buckets: TopicBuckets, level: string, label: string, route: ModuleR
 }
 
 export default function TopicsScreen() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const { push, back } = useNav();
   const [buckets, setBuckets] = useState<TopicBuckets>({});
+  const [themes, setThemes] = useState<Theme[]>([]);
   const [loading, setLoading] = useState(true);
   const [level, setLevel] = useState<CEFRLevel | 'all'>('all');
 
   useEffect(() => {
     let alive = true;
     void Promise.all([
-      loadGrammarDataset(), loadSpeakingDataset(), loadReadingDataset(), loadWritingDataset(), loadListeningDataset(),
-    ]).then(([grammar, speaking, reading, writing, listening]) => {
+      loadGrammarDataset(), loadSpeakingDataset(), loadReadingDataset(), loadWritingDataset(),
+      loadListeningDataset(), loadThemesDataset(),
+    ]).then(([grammar, speaking, reading, writing, listening, themeData]) => {
       if (!alive) return;
       const next: TopicBuckets = {};
       for (const lesson of grammar?.lessons ?? []) add(next, lesson.level, lesson.category, 'grammar');
@@ -48,6 +51,7 @@ export default function TopicsScreen() {
       for (const task of writing?.tasks ?? []) add(next, task.level, task.topic, 'writing');
       for (const item of listening?.items ?? []) add(next, item.level, item.topic, 'listening');
       setBuckets(next);
+      setThemes(themeData?.themes ?? []);
       setLoading(false);
     });
     return () => { alive = false; };
@@ -56,6 +60,11 @@ export default function TopicsScreen() {
   const visibleLevels = useMemo(
     () => (level === 'all' ? LEVELS : [level]),
     [level],
+  );
+
+  const visibleThemes = useMemo(
+    () => themes.filter((theme) => level === 'all' || theme.level === level),
+    [themes, level],
   );
 
   return (
@@ -81,7 +90,31 @@ export default function TopicsScreen() {
         </div>
 
         {loading ? <p className="modal-desc">{t('common.loading')}</p> : null}
-        {!loading && visibleLevels.every((l) => (buckets[l]?.size ?? 0) === 0) ? <p className="modal-desc">{t('topics.empty')}</p> : null}
+        {!loading && visibleLevels.every((l) => (buckets[l]?.size ?? 0) === 0) && visibleThemes.length === 0
+          ? <p className="modal-desc">{t('topics.empty')}</p> : null}
+
+        {visibleThemes.length > 0 ? (
+          <section className="topics-section">
+            <div className="topics-head">
+              <span>{t('topics.themes')}</span>
+              <span>{visibleThemes.length} {t('topics.themeCount')}</span>
+            </div>
+            <div className="theme-grid">
+              {visibleThemes.map((theme) => (
+                <button
+                  key={theme.id}
+                  className="theme-card"
+                  onClick={() => push({ name: 'topicPack', level: theme.level, themeId: theme.id })}
+                >
+                  <span className="theme-level">{theme.level}</span>
+                  <strong>{lang === 'en' ? theme.title : theme.titleTr}</strong>
+                  <span className="theme-title-alt">{lang === 'en' ? theme.titleTr : theme.title}</span>
+                  <span className="theme-meta">{t('topics.themeBadge')} · {theme.items.length} {t('topics.count')}</span>
+                </button>
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         {visibleLevels.map((l) => {
           const entries = [...(buckets[l]?.values() ?? [])].sort((a, b) => a.label.localeCompare(b.label));

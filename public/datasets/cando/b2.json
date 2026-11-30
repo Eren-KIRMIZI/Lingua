@@ -1,0 +1,59 @@
+{
+  "level": "B2",
+  "descriptors": [
+    {
+      "id": "cando-b2-01",
+      "level": "B2",
+      "skill": "understanding",
+      "descriptorTr": "Uzmanlık alanımla ilgili bir metnin argümanını ve sonucunu takip edebilirim.",
+      "descriptorEn": "I can follow the argument and conclusion of a text in my field of interest.",
+      "reflectionTr": "Yazarın hangi kanıta dayandığını söyleyebiliyor muyum?",
+      "reflectionEn": "Can I identify which evidence the writer relies on?"
+    },
+    {
+      "id": "cando-b2-02",
+      "level": "B2",
+      "skill": "spokenInteraction",
+      "descriptorTr": "Bir tartışmada karşı görüşü nazikçe sorgulayabilirim.",
+      "descriptorEn": "I can question an opposing view politely in a discussion.",
+      "reflectionTr": "Katılmadığımda bile ölçülü bir dil kullanabiliyor muyum?",
+      "reflectionEn": "Can I keep a measured tone even when I disagree?"
+    },
+    {
+      "id": "cando-b2-03",
+      "level": "B2",
+      "skill": "spokenProduction",
+      "descriptorTr": "Karmaşık bir konuyu dinleyiciler için düzenli ve akıcı biçimde sunabilirim.",
+      "descriptorEn": "I can present a complex topic in an organised and fluent way.",
+      "reflectionTr": "Sunumumda ana noktaları net biçimde ayırıyor muyum?",
+      "reflectionEn": "Do I separate the main points clearly in my talk?"
+    },
+    {
+      "id": "cando-b2-04",
+      "level": "B2",
+      "skill": "writing",
+      "descriptorTr": "Bir rapor veya argüman yazısını tutarlı bir yapıda oluşturabilirim.",
+      "descriptorEn": "I can produce a report or argumentative text with a coherent structure.",
+      "reflectionTr": "Paragraflarım arasındaki bağlantılar okura açık mı?",
+      "reflectionEn": "Are the links between my paragraphs clear to the reader?"
+    },
+    {
+      "id": "cando-b2-05",
+      "level": "B2",
+      "skill": "mediation",
+      "descriptorTr": "İki tarafın farklı görüşlerini tarafsız bir dille özetleyebilirim.",
+      "descriptorEn": "I can summarise two parties’ different views in neutral language.",
+      "reflectionTr": "Özetimde kendi görüşümü istemeden katıyor muyum?",
+      "reflectionEn": "Do I accidentally add my own opinion to the summary?"
+    },
+    {
+      "id": "cando-b2-06",
+      "level": "B2",
+      "skill": "strategies",
+      "descriptorTr": "Bir ifadeyi daha net söylemek için cümlemi yeniden kurabilirim.",
+      "descriptorEn": "I can rephrase my sentence to make a point clearer.",
+      "reflectionTr": "Aynı fikri daha sade bir cümleyle söyleyebiliyor muyum?",
+      "reflectionEn": "Can I say the same idea in a simpler sentence?"
+    }
+  ]
+}

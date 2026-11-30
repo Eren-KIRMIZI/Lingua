@@ -180,6 +180,358 @@
       "learningObjectiveEn": "Learners can distinguish the cause of a delay and the contingency plan in a work update.",
       "communicativeFunctionTr": "Bir aksaklığı bildirmek ve ekibe geçici bir plan vermek.",
       "communicativeFunctionEn": "Reporting a setback and giving the team a fallback plan."
+    },
+    {
+      "id": "listen-b2-05",
+      "level": "B2",
+      "category": "workplace",
+      "title": "A Project Status Update",
+      "titleTr": "Bir Proje Durum Güncellemesi",
+      "topic": "workplace",
+      "transcript": "The onboarding platform is ahead of schedule. We completed the design review on Monday, and the first user tests start tomorrow. One issue remains: the invitation email is unclear on mobile phones. The team will rewrite it today and test it again on Thursday. No budget change is needed.",
+      "transcriptTr": "Katılım platformu plandan önde gidiyor. Tasarım incelemesini pazartesi tamamladık ve ilk kullanıcı testleri yarın başlıyor. Bir sorun kaldı: davet e-postası telefonda net değil. Ekip bunu bugün yeniden yazıp perşembe tekrar test edecek. Bütçe değişikliği gerekmiyor.",
+      "focusWords": [
+        "email",
+        "result",
+        "risk",
+        "test"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Hangi sorun kaldı?",
+          "optionsTr": [
+            "Bütçe",
+            "Mobil e-posta metni",
+            "Tasarım tarihi"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“invitation email is unclear on mobile phones” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ne zaman yeniden test var?",
+          "optionsTr": [
+            "Bugün",
+            "Yarın",
+            "Perşembe"
+          ],
+          "answerIndex": 2,
+          "explanationTr": "“test it again on Thursday” açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, proje durum raporundaki ilerleme, sorun ve eylem bilgilerini ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish progress, issue and action in a project update.",
+      "communicativeFunctionTr": "Teknik durum güncellemelerini dinlemek.",
+      "communicativeFunctionEn": "Listen to technical status updates."
+    },
+    {
+      "id": "listen-b2-06",
+      "level": "B2",
+      "category": "travel",
+      "title": "A Travel Disruption",
+      "titleTr": "Bir Seyahat Aksaması",
+      "topic": "travel",
+      "transcript": "Due to strong winds, all ferry services to the island are cancelled until four in the afternoon. Passengers with tickets can travel by bus from the north terminal. The bus leaves every thirty minutes. Refunds are available at the main office, but not online today.",
+      "transcriptTr": "Kuvvetli rüzgâr nedeniyle adaya giden tüm feribot seferleri saat dörde kadar iptal. Bilet sahibi yolcular kuzey terminalinden otobüsle gidebilir. Otobüsler otuz dakikada bir kalkıyor. İadeler ana ofisten yapılabilir, bugün çevrim içi değil.",
+      "focusWords": [
+        "transport",
+        "result",
+        "ticket",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Neden iptal var?",
+          "optionsTr": [
+            "Yağmur",
+            "Kuvvetli rüzgâr",
+            "Greve"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Neden ilk cümlede veriliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "İadeler bugün nerede yapılabilir?",
+          "optionsTr": [
+            "Çevrim içi",
+            "Ana ofiste",
+            "Otobüste"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“at the main office, but not online today” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, seyahat aksamasıyla ilgili resmî bilgilendirmeyi anlayabilir.",
+      "learningObjectiveEn": "Learners can understand an official update about travel disruption.",
+      "communicativeFunctionTr": "Ulaşım duyurularında neden ve alternatifi yakalamak.",
+      "communicativeFunctionEn": "Capture cause and alternatives in transport announcements."
+    },
+    {
+      "id": "listen-b2-07",
+      "level": "B2",
+      "category": "academic",
+      "title": "A Lecture Opening",
+      "titleTr": "Bir Ders Açılışı",
+      "topic": "academic",
+      "transcript": "Today we will look at how cities use data to plan transport. I will first describe two common methods, then compare their limits. Please note that the figures from 2019 are incomplete, so we will treat them as examples rather than proof. The reading for next week is on the course page.",
+      "transcriptTr": "Bugün şehirlerin ulaşım planlamak için verileri nasıl kullandığına bakacağız. Önce iki yaygın yöntemi anlatacağım, sonra sınırlarını karşılaştıracağım. 2019 rakamlarının eksik olduğunu not edin; onları kanıt değil örnek olarak ele alacağız. Gelecek haftanın okuması ders sayfasında.",
+      "focusWords": [
+        "data",
+        "method",
+        "example",
+        "result"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "2019 verileri nasıl ele alınacak?",
+          "optionsTr": [
+            "Kanıt olarak",
+            "Örnek olarak",
+            "Göz ardı edilerek"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“examples rather than proof” ifadesi açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ders önce ne yapacak?",
+          "optionsTr": [
+            "İki yöntemi anlatacak",
+            "Sınav yapacak",
+            "Film gösterecek"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "İlk cümlede sıra belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, akademik bir girişte kapsam ve veri sınırını anlayabilir.",
+      "learningObjectiveEn": "Learners can identify scope and data limits in an academic introduction.",
+      "communicativeFunctionTr": "Ders girişinde kapsam ve uyarıları dinlemek.",
+      "communicativeFunctionEn": "Listen for scope and caveats in a lecture opening."
+    },
+    {
+      "id": "listen-b2-08",
+      "level": "B2",
+      "category": "service",
+      "title": "A Call About an Order",
+      "titleTr": "Bir Sipariş Çağrısı",
+      "topic": "service",
+      "transcript": "Thank you for calling. Your order was shipped on Tuesday, but the delivery company did not scan it until Thursday. That is why the tracking page showed no movement. The parcel is now at the local office and will arrive tomorrow before noon.",
+      "transcriptTr": "Aradığınız için teşekkür ederiz. Siparişiniz salı gönderildi ama teslimat şirketi perşembeye kadar taramadı. Bu yüzden takip sayfası hareket göstermedi. Paket şu anda yerel ofiste ve yarın öğleden önce ulaşacak.",
+      "focusWords": [
+        "order",
+        "delivery",
+        "result",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Takip sayfası neden hareketsizdi?",
+          "optionsTr": [
+            "Paket kayboldu",
+            "Paket taranmadı",
+            "Site kapalıydı"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Sebep açıkça anlatılıyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Paket nerede şu anda?",
+          "optionsTr": [
+            "Yerel ofiste",
+            "Depoda",
+            "Gümrükte"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“at the local office” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, bir hizmet çağrısında teknik açıklama ve güncel durumu anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a technical explanation and current status in a service call.",
+      "communicativeFunctionTr": "Teslimat süreci açıklamasını takip etmek.",
+      "communicativeFunctionEn": "Follow an explanation of a delivery process."
+    },
+    {
+      "id": "listen-b2-09",
+      "level": "B2",
+      "category": "daily",
+      "title": "A Housing Discussion",
+      "titleTr": "Bir Konut Görüşmesi",
+      "topic": "housing",
+      "transcript": "The flat is larger than our old one, but the kitchen window faces a busy street. We can keep the window closed in summer if we add a simple curtain. The rent includes heating, which is important in winter. I would like to check the building rules before we sign.",
+      "transcriptTr": "Daire eskisinden büyük ama mutfak penceresi yoğun bir sokağa bakıyor. Yazın basit bir perde ekleyerek pencereyi kapalı tutabiliriz. Kira ısınmayı içeriyor; bu kışın önemli. İmzalamadan önce bina kurallarını kontrol etmek istiyorum.",
+      "focusWords": [
+        "housing",
+        "result",
+        "question",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kiraya neler dahil?",
+          "optionsTr": [
+            "Isınma",
+            "Elektrik",
+            "İnternet"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“rent includes heating” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Konuşmacı imzadan önce ne istiyor?",
+          "optionsTr": [
+            "Bina kurallarını görmek",
+            "Yeni pencere almak",
+            "Kirayı artırmak"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede açıkça belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, konut değerlendirmesindeki artı, eksi ve çekinceyi ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish advantages, drawbacks and reservations in housing talk.",
+      "communicativeFunctionTr": "Konut kararı hakkında ölçülü bir görüşmeyi dinlemek.",
+      "communicativeFunctionEn": "Listen to a measured discussion about housing."
+    },
+    {
+      "id": "listen-b2-10",
+      "level": "B2",
+      "category": "media",
+      "title": "A News Summary",
+      "titleTr": "Bir Haber Özeti",
+      "topic": "media",
+      "transcript": "The city council approved a smaller budget for the river project after a long discussion. Supporters said the first plan was too expensive and not clear enough. Opponents warned that a smaller budget could delay the work by a year. A final decision on the timetable will be made next month.",
+      "transcriptTr": "Uzun bir tartışmanın ardından şehir konseyi nehir projesi için daha küçük bir bütçeyi onayladı. Destekleyenler ilk planın çok pahalı ve yeterince açık olmadığını söyledi. Karşıtlar ise küçük bütçenin işi bir yıl geciktirebileceği uyarısında bulundu. Takvimle ilgili nihai karar gelecek ay verilecek.",
+      "focusWords": [
+        "budget",
+        "result",
+        "decision",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Karşıtların endişesi neydi?",
+          "optionsTr": [
+            "Maliyetin artması",
+            "Bir yıllık gecikme",
+            "Yeni vergi"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“delay the work by a year” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Nihai karar ne zaman?",
+          "optionsTr": [
+            "Bugün",
+            "Gelecek ay",
+            "Gelecek yıl"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, haber özetinde karar, gerekçe ve karşı görüşü ayırt edebilir.",
+      "learningObjectiveEn": "Learners can identify decision, rationale and opposition in a news summary.",
+      "communicativeFunctionTr": "Kısa haber özetlerini eleştirel dinlemek.",
+      "communicativeFunctionEn": "Listen critically to short news summaries."
+    },
+    {
+      "id": "listen-b2-11",
+      "level": "B2",
+      "category": "workplace",
+      "title": "Feedback on a Draft",
+      "titleTr": "Bir Taslak Hakkında Geri Bildirim",
+      "topic": "workplace",
+      "transcript": "Your draft is clear overall, and the examples are useful. I would remove the second paragraph because it repeats the introduction. The conclusion needs a concrete next step, not just a general wish. If you send a revised version by Friday, I can approve it before the meeting.",
+      "transcriptTr": "Taslağın genel olarak açık ve örnekler faydalı. İkinci paragrafı kaldırırdım çünkü girişi tekrarlıyor. Sonuç bölümünde genel bir dilek değil, somut bir sonraki adım olmalı. Cuma’ya kadar revize sürüm gönderirsen toplantıdan önce onaylayabilirim.",
+      "focusWords": [
+        "result",
+        "request",
+        "time",
+        "decision"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Hangi paragraf kaldırılmalı?",
+          "optionsTr": [
+            "Birinci",
+            "İkinci",
+            "Son"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“remove the second paragraph” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Sonuç bölümünde ne eksik?",
+          "optionsTr": [
+            "Daha uzun giriş",
+            "Somut sonraki adım",
+            "Daha fazla örnek"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“concrete next step” ifadesi açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, geri bildirimdeki olumlu ve düzeltıcı noktaları ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish positive and corrective feedback.",
+      "communicativeFunctionTr": "Yazılı geri bildirim benzeri bir konuşmayı dinlemek.",
+      "communicativeFunctionEn": "Listen to feedback similar to written comments."
+    },
+    {
+      "id": "listen-b2-12",
+      "level": "B2",
+      "category": "academic",
+      "title": "Interpreting a Figure",
+      "titleTr": "Bir Sayıyı Yorumlamak",
+      "topic": "academic",
+      "transcript": "The figure shows a rise from twelve to eighteen in the first quarter, followed by a small fall to sixteen. The change is visible, but we should not call it a trend yet. One reason is that the data cover only three months. A longer series would give a safer interpretation.",
+      "transcriptTr": "Rakam ilk çeyrekte on ikiden on sekize yükselmeyi, ardından on altıya küçük bir düşüşü gösteriyor. Değişim görünür ama henüz eğilim dememeliyiz. Nedenlerden biri verilerin yalnızca üç ayı kapsaması. Daha uzun bir seri daha güvenli yorum sağlar.",
+      "focusWords": [
+        "figure",
+        "result",
+        "risk",
+        "method"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Üçüncü ayın sonundaki değer kaç?",
+          "optionsTr": [
+            "On iki",
+            "On altı",
+            "On sekiz"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“fall to sixteen” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Neden eğilim denmiyor?",
+          "optionsTr": [
+            "Veri üç ayı kapsıyor",
+            "Rakam yanlış",
+            "Kimse inanmıyor"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Sınır açıkça belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, sayısal değişimi ve yorum sınırını ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish numerical change from interpretation limits.",
+      "communicativeFunctionTr": "Veri yorumunda öteleme dinlemek.",
+      "communicativeFunctionEn": "Listen for hedging in data interpretation."
     }
   ]
 }

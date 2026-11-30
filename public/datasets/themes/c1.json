@@ -1,0 +1,305 @@
+{
+  "level": "C1",
+  "themes": [
+    {
+      "id": "theme-c1-01",
+      "level": "C1",
+      "title": "Academic Argument",
+      "titleTr": "Akademik Argüman",
+      "summaryTr": "Karmaşık yapılar, araştırma yazısı ve seminer dinleme.",
+      "objectiveTr": "Bir araştırma yazısının dayanağını ve sonucunu ölçülü bir dille özetleyebilirsin.",
+      "objectiveEn": "You can summarise the basis and conclusion of a research paper in measured language.",
+      "icon": "graduation",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-complex-c1-inversion",
+          "title": "Inversion, Cleft Sentences & Participle Clauses",
+          "titleTr": "Devrik Vurgu Yapıları (Inversion) ve Participle Cümlecikleri",
+          "topic": "complexStructures",
+          "learningObjectiveTr": "Devrik yapı, vurgu cümlesi ve ortaç cümleciklerini akademik üslupta kullanabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram-discourse-c1",
+          "title": "Formal Concession & Discourse Precision (Albeit / Notwithstanding / Insofar as)",
+          "titleTr": "İleri Düzey Ödün Verme ve Bağlaç Hassasiyeti (Albeit / Insofar as)",
+          "topic": "complexStructures",
+          "learningObjectiveTr": "albeit/notwithstanding/insofar as gibi bağlaçlarla ödün ve sınır ifade edebilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-c1-02",
+          "title": "Evidence in public debate",
+          "titleTr": "Kamu tartışmasında kanıt",
+          "topic": "academic",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-02",
+          "title": "A position paper on flexible work",
+          "titleTr": "Esnek çalışma hakkında tutum belgesi",
+          "topic": "position paper",
+          "learningObjectiveTr": "Öğrenci, bir iş politikasını gerekçe, risk ve öneriyle tutarlı biçimde savunabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-06",
+          "title": "A Research Summary with Scope",
+          "titleTr": "Kapsamı Belirtilmiş Bir Araştırma Özeti",
+          "topic": "research",
+          "learningObjectiveTr": "Öğrenci, araştırma bulgusunu kapsam ve sınırlamayla özetleyebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c1-02",
+          "title": "Confidence is not proof",
+          "titleTr": "Kesinlik kanıt değildir",
+          "topic": "seminar",
+          "learningObjectiveTr": "Öğrenci, bir seminer konuşmasında güven ile doğruluk arasındaki ayrımı ve yöntem bulgusunu kavrayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c1-03",
+          "title": "Checking the method",
+          "titleTr": "Yöntemi kontrol etmek",
+          "topic": "research methods",
+          "learningObjectiveTr": "Öğrenci, bir araştırma sonucunun yönteme bağlı gücünü ve sorumlu bildirim ilkesini takip edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-c1-02",
+      "level": "C1",
+      "title": "Policy and Mediation",
+      "titleTr": "Politika ve Aracılık",
+      "summaryTr": "Politika önerisi, bilgi notu ve hassas bir mesajı aktarma.",
+      "objectiveTr": "Bir politika önerisini ve karşılıklı endişeleri dengeli biçimde aktarabilirsin.",
+      "objectiveEn": "You can convey a policy proposal and competing concerns in a balanced way.",
+      "icon": "layers",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-synthesis-c1",
+          "title": "Synthesising Viewpoints & Building on Contributions",
+          "titleTr": "Farklı Görüşleri Birleştirme ve Sözü Geliştirme",
+          "topic": "mediation",
+          "learningObjectiveTr": "Birden fazla görüşü sentezleyip tartışmayı yeni bir noktaya taşıyabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk4-mediation-c1",
+          "title": "Mediating a Disagreement Between Colleagues",
+          "titleTr": "İki Meslektaş Arasındaki Anlaşmazlığı Arabuluculukla Çözme",
+          "topic": "mediation",
+          "learningObjectiveTr": "İki tarafın görüşünü dengeleyerek arabuluculuk yapabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk9-paraphrase-c1",
+          "title": "Paraphrasing a Complex Position",
+          "titleTr": "Karmaşık Bir Konumu Yeniden İfade Etmek",
+          "topic": "mediation",
+          "learningObjectiveTr": "Öğrenci, yoğun bir açıklamayı anlamını koruyarak sadeleştirebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-05",
+          "title": "A Short Policy Brief",
+          "titleTr": "Kısa Bir Politika Notu",
+          "topic": "policy",
+          "learningObjectiveTr": "Öğrenci, kanıta dayalı kısa bir politika notu yapılandırabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-03",
+          "title": "A briefing note on reading habits",
+          "titleTr": "Okuma alışkanlıkları hakkında bilgi notu",
+          "topic": "briefing note",
+          "learningObjectiveTr": "Öğrenci, sınırlı kanıtı abartmadan bir bilgi notunda yorum ve öneriye dönüştürebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c1-05",
+          "title": "A Policy Opening",
+          "titleTr": "Bir Politika Açılışı",
+          "topic": "policy",
+          "learningObjectiveTr": "Öğrenci, politika konuşmasında yeniden çerçeveleme ve odak sınırını anlayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c1-07",
+          "title": "Mediating Two Views",
+          "titleTr": "İki Görüşe Arabuluculuk",
+          "topic": "mediation",
+          "learningObjectiveTr": "Öğrenci, iki konumu ve ortak çözüm çerçevesini ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-c1-03",
+      "level": "C1",
+      "title": "Nuanced Expression",
+      "titleTr": "İnce Anlam Farkları",
+      "summaryTr": "Şart cümleleri, akıcılık ve edebî bir gözlemi yazıya dökme.",
+      "objectiveTr": "Bir iddiayı kesinlik derecesini kaçırmadan ifade edebilirsin.",
+      "objectiveEn": "You can express a claim without losing its degree of certainty.",
+      "icon": "sparkles",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-concession-c1",
+          "title": "Condensed Concession, Purpose & Result",
+          "titleTr": "Yoğunlaştırılmış Ödünleşme, Amaç ve Sonuç",
+          "topic": "conditionals",
+          "learningObjectiveTr": "Zıtlık, amaç ve sonuç ilişkilerini yoğun ve doğru yapılarla kurabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram2-condition-conj-c1",
+          "title": "Nuanced Condition Connectors",
+          "titleTr": "İnce Koşul Bağlaçları",
+          "topic": "conditionals",
+          "learningObjectiveTr": "Koşul, varsayım ve istisna anlamlarını ileri bağlaçlarla ifade eder."
+        },
+        {
+          "module": "grammar",
+          "id": "gram9-dative-alternatives-c1",
+          "title": "Double-Object and Prepositional Dative Alternatives",
+          "titleTr": "Çift Nesne ve Edatlı Verme Yapıları",
+          "topic": "sentenceForms",
+          "learningObjectiveTr": "Öğrenci, verme ve gösterme fiillerinde iki nesne sıralamasını doğru seçebilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram9-fronted-adverbials-c1",
+          "title": "Fronted Adverbials for Cohesion",
+          "titleTr": "Akıcılık İçin Zarfları Öne Alma",
+          "topic": "sentenceForms",
+          "learningObjectiveTr": "Öğrenci, zarfları öne alarak paragraf bağlantısını ve vurguyu kontrol edebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-fluency-c1",
+          "title": "Executive Nuance, Hedging & Rhetorical Fluency",
+          "titleTr": "C1–C2 Akıcılık, Nüans ve İkna Stratejileri",
+          "topic": "fluencyPronunciation",
+          "learningObjectiveTr": "Yumuşatma ve nüans kullanarak akıcı, ikna edici ve ölçülü konuşabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-prosody-c1",
+          "title": "Prosody for Nuance: Stress, Intonation & Implicature",
+          "titleTr": "İncelik İçin Prozodi: Vurgu, Tonlama ve İma",
+          "topic": "fluencyPronunciation",
+          "learningObjectiveTr": "Vurgu ve tonlamayla ima inceliklerini ifade edebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk3-limitations-c1",
+          "title": "Explaining Limits and Assumptions",
+          "titleTr": "Sınırlılıkları ve Varsayımları Açıklama",
+          "topic": "fluencyPronunciation",
+          "learningObjectiveTr": "Bir bulgunun kapsamını ve varsayımlarını açıkça belirtebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-01",
+          "title": "Summarising a research article",
+          "titleTr": "Bir araştırma makalesini özetlemek",
+          "topic": "summary",
+          "learningObjectiveTr": "Öğrenci, akademik bir makaleyi iddia, yöntem, bulgu ve sınır olacak şekilde özetleyebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-09",
+          "title": "A Reflection on a Quote",
+          "titleTr": "Bir Söz Üzerine Düşünce",
+          "topic": "literature",
+          "learningObjectiveTr": "Öğrenci, bir fikri karşı okuma ve kişisel örnekle yorumlayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c1-01",
+          "title": "Statistics in public debate",
+          "titleTr": "Kamu tartışmasında istatistikler",
+          "topic": "interview",
+          "learningObjectiveTr": "Öğrenci, bir röportajda kanıt, belirsizlik ve güven arasındaki ilişkiyi takip edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-c1-04",
+      "level": "C1",
+      "title": "Culture, Media and Negotiation",
+      "titleTr": "Kültür, Medya ve Müzakere",
+      "summaryTr": "Kültürel gözlem, medya dili ve müzakere sırasında tutum belirleme.",
+      "objectiveTr": "Bir kültürel gözlemi yorumlayabilir ve müzakerede ölçülü bir tutum sergileyebilirsin.",
+      "objectiveEn": "You can interpret a cultural observation and keep a measured tone in negotiation.",
+      "icon": "compass",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-debate-c1",
+          "title": "Academic & Policy Debate: Challenging Assumptions Gracefully",
+          "titleTr": "Akademik ve Politika Tartışması: Varsayımları Zarifçe Sorgulama",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Varsayımları sorgulayarak akademik ve politika tartışmasına katılabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk2-findings-c1",
+          "title": "Presenting Research Findings Concisely",
+          "titleTr": "Araştırma Bulgularını Kısa ve Net Sunma",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Bir araştırma bulgusunu bağlamı ve sınırlılığıyla sunabilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-c1-01",
+          "title": "The paradox of choice",
+          "titleTr": "Seçim paradoksu",
+          "topic": "psychology",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-12",
+          "title": "A Cultural Observation",
+          "titleTr": "Bir Kültürel Gözlem",
+          "topic": "culture",
+          "learningObjectiveTr": "Öğrenci, kültürel bir iletişim farkını ötelemeyle yorumlayabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c1-07",
+          "title": "An Editorial on Public Transport",
+          "titleTr": "Toplu Taşıma Hakkında Bir Köşe Yazısı",
+          "topic": "media",
+          "learningObjectiveTr": "Öğrenci, karşı görüşü teslim ederek görüşünü savunan bir yazı yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c1-10",
+          "title": "A Cultural Observation",
+          "titleTr": "Bir Kültürel Gözlem",
+          "topic": "culture",
+          "learningObjectiveTr": "Öğrenci, kültürel yorumu öteleme ve karşılaştırmayla anlayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c1-11",
+          "title": "A Conditional Agreement",
+          "titleTr": "Koşullu Bir Anlaşma",
+          "topic": "negotiation",
+          "learningObjectiveTr": "Öğrenci, koşullu anlaşma ve kayıt tercihini anlayabilir."
+        }
+      ]
+    }
+  ]
+}

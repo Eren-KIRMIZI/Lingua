@@ -1,6 +1,6 @@
 # Lingua Müfredat Hizalaması Raporu
 
-> Oluşturulma: 2026-11-29T21:57:19.358Z
+> Oluşturulma: 2026-11-29T22:43:57.782Z
 > Kaynak dosyalar **değiştirilmedi**; bu rapor salt okunur karşılaştırmadır. Seviye etiketlerinde otomatik düzeltme yapılmaz.
 > Üretim: `node scripts/analyze_curriculum_gaps.mjs` → `data/curriculum-alignment-report.md` + `data/curriculum-alignment.json`
 
@@ -23,15 +23,15 @@ Dağıtılan tanım, örnek cümle ve collocation metinlerinin tamamı Lingua ö
 
 | Seviye | Vocab kelime | Grammar ders | Speaking ders | Writing görev | Listening metin | Omurga satır | Eksik listesi (referans) | Referanstan hâlâ eksik |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A1 | 1247 | 16 | 12 | 4 | 4 | 1164 | 541 | 0 |
-| A2 | 1788 | 18 | 14 | 4 | 4 | 1411 | 877 | 0 |
-| B1 | 3021 | 20 | 15 | 4 | 4 | 2446 | 1717 | 0 |
-| B2 | 3439 | 21 | 15 | 4 | 4 | 2778 | 2273 | 0 |
-| C1 | 2050 | 18 | 13 | 4 | 4 | 1111 | 929 | 1 |
-| C2 | 17884 | 16 | 12 | 4 | 4 | 1025 | 880 | 0 |
-| **Toplam** | **29429** | **109** | **81** | **24** | **24** | **9935** | **7217** | **1** |
+| A1 | 1247 | 16 | 15 | 12 | 12 | 1164 | 541 | 0 |
+| A2 | 1788 | 18 | 17 | 12 | 12 | 1411 | 877 | 0 |
+| B1 | 3021 | 20 | 18 | 12 | 12 | 2446 | 1717 | 0 |
+| B2 | 3439 | 21 | 18 | 12 | 12 | 2778 | 2273 | 0 |
+| C1 | 2050 | 36 | 16 | 12 | 12 | 1111 | 929 | 1 |
+| C2 | 17884 | 34 | 15 | 12 | 12 | 1025 | 880 | 0 |
+| **Toplam** | **29429** | **145** | **99** | **72** | **72** | **9935** | **7217** | **1** |
 
-Grammar `status` dağılımı: {"(yok)":109}; speaking `status` dağılımı: {"(yok)":81}.
+Grammar `status` dağılımı: {"(yok)":145}; speaking `status` dağılımı: {"(yok)":99}.
 Kaynak pakette tüm dersler `status: "todo"` iskeleti olarak gelir; yukarıdaki sayımlar `public/datasets` içinde yayınlanmış dersleri esas alır.
 
 Omurga kaynak dağılımı:

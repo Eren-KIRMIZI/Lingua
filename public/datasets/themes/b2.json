@@ -1,0 +1,313 @@
+{
+  "level": "B2",
+  "themes": [
+    {
+      "id": "theme-b2-01",
+      "level": "B2",
+      "title": "Workplace Reports",
+      "titleTr": "İş Yeri Raporları",
+      "summaryTr": "Proje güncellemesi, yazılı rapor ve iş yerindeki kısa konuşmalar.",
+      "objectiveTr": "Bir iş sürecini net ve düzenli bir raporla özetleyebilirsin.",
+      "objectiveEn": "You can summarise a work process in a clear, organised report.",
+      "icon": "briefcase",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-negotiation-b2",
+          "title": "Negotiating Deadlines, Scope & Salary Calmly",
+          "titleTr": "Teslim Tarihi, Kapsam ve Maaş Müzakeresi",
+          "topic": "workInterviews",
+          "learningObjectiveTr": "Teslim tarihi, kapsam ve ücret konularında sakin biçimde pazarlık yapabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-work-b2",
+          "title": "Project Updates, Scope Changes & Negotiation",
+          "titleTr": "Proje Güncellemesi, Kapsam Değişikliği ve Müzakere",
+          "topic": "workInterviews",
+          "learningObjectiveTr": "Proje durumu ve kapsam değişikliğini net biçimde aktarıp müzakere edebilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-b2-01",
+          "title": "Working across time zones",
+          "titleTr": "Farklı saat dilimlerinde çalışmak",
+          "topic": "work",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-01",
+          "title": "A short progress report",
+          "titleTr": "Kısa bir ilerleme raporu",
+          "topic": "report",
+          "learningObjectiveTr": "Öğrenci, bir projenin durumunu tamamlanan işler, sorun ve öneriyle raporlayabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-05",
+          "title": "A Project Update Note",
+          "titleTr": "Bir Proje Güncelleme Notu",
+          "topic": "workplace",
+          "learningObjectiveTr": "Öğrenci, proje durumunu risk ve eylemle birlikte özetleyebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-11",
+          "title": "A Career Decision",
+          "titleTr": "Bir Kariyer Kararı",
+          "topic": "workplace",
+          "learningObjectiveTr": "Öğrenci, kariyer tercihini gerekçeleriyle açıklayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-02",
+          "title": "Customer project update",
+          "titleTr": "Müşteri projesi güncellemesi",
+          "topic": "project update",
+          "learningObjectiveTr": "Öğrenci, bir iş güncellemesinde tamamlanan işleri, gecikme nedenini ve öneriyi ayırabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-05",
+          "title": "A Project Status Update",
+          "titleTr": "Bir Proje Durum Güncellemesi",
+          "topic": "workplace",
+          "learningObjectiveTr": "Öğrenci, proje durum raporundaki ilerleme, sorun ve eylem bilgilerini ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-b2-02",
+      "level": "B2",
+      "title": "Debate and Mediation",
+      "titleTr": "Tartışma ve Aracılık",
+      "summaryTr": "Güçlü bir argüman kurma ve farklı görüşleri uzlaştırma.",
+      "objectiveTr": "Bir argümanı destekleyebilir ve karşı görüşü ölçülü biçimde değerlendirebilirsin.",
+      "objectiveEn": "You can support an argument and weigh an opposing view measuredly.",
+      "icon": "message",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-cond-b2-third-mixed",
+          "title": "Third & Mixed Conditionals (Regrets & Past-to-Present Links)",
+          "titleTr": "3. Tip ve Karma Koşul Cümleleri (Geçmiş Pişmanlıklar)",
+          "topic": "conditionals",
+          "learningObjectiveTr": "Geçmiş pişmanlıkları ve bunların şimdiki sonuçlarını karma koşullarla anlatabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram-conditionals-b1-b2",
+          "title": "Conditionals (0, 1, 2, 3 & Mixed)",
+          "titleTr": "Koşul Cümleleri (If Clauses & Wish)",
+          "topic": "conditionals",
+          "learningObjectiveTr": "Tüm koşul tiplerini ve karışık yapıları bağlama uygun seçebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-debate-b2",
+          "title": "Evaluating Trade-offs & Counterarguments Fairly",
+          "titleTr": "Artı-Eksileri Tartma ve Karşı Görüşü Çürütme",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Artıları eksileri tartıp karşı argümanı ölçülü biçimde yanıtlayabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-meetings-b2",
+          "title": "Expressing Opinions, Agreeing & Politely Disagreeing",
+          "titleTr": "Toplantıda Fikir Belirtme ve Nazikçe İtiraz Etme",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Toplantıda görüş belirtip uzlaşma sağlayan değişiklik önerileri sunabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-presentation-b2",
+          "title": "Structuring Clear Presentations & Handling Q&A",
+          "titleTr": "Etkili Sunum Akışı Kurma ve Soru-Cevap Yönetimi",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Sunumunu yapılandırabilir ve gelen soruları düzenli yanıtlayabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-summary-b2",
+          "title": "Summarising a Text, Chart or Conversation",
+          "titleTr": "Metin, Tablo veya Sohbeti Özetleme",
+          "topic": "mediation",
+          "learningObjectiveTr": "Bir kaynağın özünü seçip başka birine doğru aktarabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk2-summary-b2",
+          "title": "Summarising Someone Else’s Point",
+          "titleTr": "Başkasının Görüşünü Özetleme",
+          "topic": "mediation",
+          "learningObjectiveTr": "Duyduğu görüşü doğru ve tarafsız biçimde özetleyebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-02",
+          "title": "Should cities reduce car traffic?",
+          "titleTr": "Şehirler araba trafiğini azaltmalı mı?",
+          "topic": "argument",
+          "learningObjectiveTr": "Öğrenci, karşı görüşü de gözeten yapılandırılmış bir argüman yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-03",
+          "title": "A neighbourhood survey",
+          "titleTr": "Bir mahalle anketi",
+          "topic": "survey",
+          "learningObjectiveTr": "Öğrenci, bir anket bulgusunu ve yöntem sınırını ayırt ederek sonraki adımı kavrayabilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-b2-03",
+      "level": "B2",
+      "title": "Technology and Academic Reading",
+      "titleTr": "Teknoloji ve Akademik Okuma",
+      "summaryTr": "Teknik konuşma, akademik metin ve araştırma temelli yazı.",
+      "objectiveTr": "Bir akademik veya teknik metnin ana iddiasını yeniden anlatabilirsin.",
+      "objectiveEn": "You can restate the main claim of an academic or technical text.",
+      "icon": "graduation",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-tech-b2",
+          "title": "Technical Discussions, Trade-offs & Code Reviews",
+          "titleTr": "Teknik Tartışma, Trade-off ve Code Review",
+          "topic": "techEngineering",
+          "learningObjectiveTr": "Teknik tercihleri, ödünleşimleri ve kod incelemesi yorumlarını açıklayabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk3-teleconference-b2",
+          "title": "Managing a Busy Video Call",
+          "titleTr": "Yoğun Bir Görüntülü Toplantıyı Yönetme",
+          "topic": "techEngineering",
+          "learningObjectiveTr": "Yoğun bir çevrimiçi toplantıda soruları ve gündemi yönetebilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-b2-03",
+          "title": "Decisions in a remote team",
+          "titleTr": "Dağınık ekipte kararlar",
+          "topic": "technology",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "reading",
+          "id": "read-b2-04",
+          "title": "How we remember words",
+          "titleTr": "Kelimeleri nasıl hatırlarız",
+          "topic": "academic",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-07",
+          "title": "A Paragraph Summary of an Article",
+          "titleTr": "Bir Makalenin Paragraf Özeti",
+          "topic": "academic",
+          "learningObjectiveTr": "Öğrenci, bir makalenin iddiasını sınırlandırmayla birlikte özetleyebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-12",
+          "title": "Interpreting a Simple Chart",
+          "titleTr": "Basit Bir Grafiği Yorumlamak",
+          "topic": "academic",
+          "learningObjectiveTr": "Öğrenci, basit veriyi karşılaştırıp ötelemeyle yorumlayabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-10",
+          "title": "Feedback on an Online Service",
+          "titleTr": "Çevrim İçi Hizmet Hakkında Geri Bildirim",
+          "topic": "technology",
+          "learningObjectiveTr": "Öğrenci, dijital hizmet deneyimini dengeli geri bildirimle yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-07",
+          "title": "A Lecture Opening",
+          "titleTr": "Bir Ders Açılışı",
+          "topic": "academic",
+          "learningObjectiveTr": "Öğrenci, akademik bir girişte kapsam ve veri sınırını anlayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-12",
+          "title": "Interpreting a Figure",
+          "titleTr": "Bir Sayıyı Yorumlamak",
+          "topic": "academic",
+          "learningObjectiveTr": "Öğrenci, sayısal değişimi ve yorum sınırını ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-b2-04",
+      "level": "B2",
+      "title": "Digital Services and Housing",
+      "titleTr": "Dijital Hizmetler ve Konut",
+      "summaryTr": "Çevrimiçi işlemler, teslimat ve konutla ilgili kısa metinler.",
+      "objectiveTr": "Bir dijital hizmet veya konut konusunda bilgi isteyebilirsin.",
+      "objectiveEn": "You can ask for information about a digital service or housing.",
+      "icon": "home",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk9-facilitate-b2",
+          "title": "Facilitating an Online Meeting",
+          "titleTr": "Çevrim İçi Toplantıyı Yönetmek",
+          "topic": "onlineInteraction",
+          "learningObjectiveTr": "Öğrenci, çevrim içi toplantıyı gündem, sıra ve özetle yönetebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk9-share-screen-b2",
+          "title": "Guiding a Shared Screen",
+          "titleTr": "Paylaşılan Ekranı Yönlendirmek",
+          "topic": "onlineInteraction",
+          "learningObjectiveTr": "Öğrenci, paylaşılan ekranı çevrim içi olarak net biçimde yönlendirebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b2-09",
+          "title": "A Letter About Housing",
+          "titleTr": "Konut Hakkında Bir Mektup",
+          "topic": "housing",
+          "learningObjectiveTr": "Öğrenci, konut sorununu etkisi ve çözüm talebiyle yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-04",
+          "title": "A delivery problem",
+          "titleTr": "Bir teslimat sorunu",
+          "topic": "delivery",
+          "learningObjectiveTr": "Öğrenci, bir iş güncellemesinde gecikme nedenini ve yedek planı ayırt edebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-09",
+          "title": "A Housing Discussion",
+          "titleTr": "Bir Konut Görüşmesi",
+          "topic": "housing",
+          "learningObjectiveTr": "Öğrenci, konut değerlendirmesindeki artı, eksi ve çekinceyi ayırt edebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b2-01",
+          "title": "Urban heat",
+          "titleTr": "Kentsel ısı",
+          "topic": "environment",
+          "learningObjectiveTr": "Öğrenci, bir konuşmadaki ana nedenselliği ve yeniden çerçevelenen soruyu ayırt edebilir."
+        }
+      ]
+    }
+  ]
+}

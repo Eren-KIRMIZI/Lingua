@@ -156,6 +156,310 @@
       "learningObjectiveEn": "Learners can evaluate a learning experience with examples and a suggestion.",
       "communicativeFunctionTr": "Deneyimi özetlemek ve yapıcı geri bildirim vermek.",
       "communicativeFunctionEn": "Summarising an experience and offering constructive feedback."
+    },
+    {
+      "id": "write-b1-05",
+      "level": "B1",
+      "category": "everyday",
+      "title": "A Travel Problem and a Solution",
+      "titleTr": "Bir Seyahat Sorunu ve Çözümü",
+      "topic": "travel",
+      "promptTr": "Bir seyahatte yaşadığın bir sorunu ve çözümünü anlat. Olayları sırayla yaz.",
+      "structureTr": [
+        "Sorunun ne olduğunu belirt.",
+        "Nerede ve ne zaman olduğunu yaz.",
+        "İlk tepkini anlat.",
+        "Çözüm adımını ekle.",
+        "Sonuç ve ders çıkarımı yaz."
+      ],
+      "targetWords": 80,
+      "modelAnswerEn": "Last month my train was cancelled just before the journey. At first I felt annoyed because the ticket office was crowded. I checked the board again and saw a bus to the same city. I asked the staff member, bought a new ticket and arrived two hours later than planned. I learned to keep a backup plan for long trips.",
+      "modelAnswerTr": "Geçen ay trenim yolculuktan hemen önce iptal edildi. İlk önce bilet gişesi kalabalık olduğu için sinirlendim. Panoyu tekrar kontrol edip aynı şehre giden bir otobüs gördüm. Görevliye sordum, yeni bilet aldım ve plandan iki saat sonra vardım. Uzun yolculuklar için yedek plan tutmayı öğrendim.",
+      "checklistTr": [
+        "Sorun ve çözüm ayrı mı?",
+        "Zaman bilgisi var mı?",
+        "Son cümlede ders çıkarımı var mı?"
+      ],
+      "focusWords": [
+        "ticket",
+        "journey",
+        "station",
+        "result"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b1-perfect",
+        "gram2-time-clauses-b1"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir seyahat sorununu geçmiş zamanla ve çözümüyle anlatabilir.",
+      "learningObjectiveEn": "Learners can narrate a travel problem and its solution.",
+      "communicativeFunctionTr": "Beklenmeyen bir durumu sakin biçimde raporlamak.",
+      "communicativeFunctionEn": "Report an unexpected situation calmly with a resolution."
+    },
+    {
+      "id": "write-b1-06",
+      "level": "B1",
+      "category": "workplace",
+      "title": "A Request to a Colleague",
+      "titleTr": "Bir Meslektaşa İstek",
+      "topic": "workplace",
+      "promptTr": "Bir meslektaşından belge paylaşmasını isteyen kısa bir not yaz. Nedenini ve son tarihi belirt.",
+      "structureTr": [
+        "Kısa selam yaz.",
+        "İsteği net biçimde söyle.",
+        "Nedenini ekle.",
+        "Son tarihi belirt.",
+        "Teşekkürle bitir."
+      ],
+      "targetWords": 80,
+      "modelAnswerEn": "Hi Emre, could you send me the meeting notes from Tuesday? I need them to finish my part of the report before Friday. If the file is long, a short summary is enough. Please let me know if you need more time. Thanks, Deniz",
+      "modelAnswerTr": "Merhaba Emre, salı günkü toplantı notlarını bana gönderebilir misin? Cuma’dan önce rapordaki kısmımı bitirmek için onlara ihtiyacım var. Dosya uzunsa kısa bir özet yeterli. Daha fazla zamana ihtiyacın olursa lütfen söyle. Teşekkürler, Deniz",
+      "checklistTr": [
+        "İstek net mi?",
+        "Neden var mı?",
+        "Son tarih belli mi?"
+      ],
+      "focusWords": [
+        "meeting",
+        "report",
+        "request",
+        "file"
+      ],
+      "focusGrammar": [
+        "gram-modals-b1",
+        "gram-cond-b1-second"
+      ],
+      "learningObjectiveTr": "Öğrenci, nazik ve net bir iş isteği yazabilir.",
+      "learningObjectiveEn": "Learners can write a polite and precise workplace request.",
+      "communicativeFunctionTr": "İş birliği talebini neden ve süreyle çerçevelemek.",
+      "communicativeFunctionEn": "Frame a collaboration request with purpose and deadline."
+    },
+    {
+      "id": "write-b1-07",
+      "level": "B1",
+      "category": "academic",
+      "title": "A Short Learning Reflection",
+      "titleTr": "Kısa Bir Öğrenme Yansıması",
+      "topic": "education",
+      "promptTr": "Yeni bir dilbilgisi konusunu nasıl öğrendiğini anlat. Zorluğu ve bir çözümü yaz.",
+      "structureTr": [
+        "Konuyu belirt.",
+        "Neden zor olduğunu yaz.",
+        "Kullandığın yöntemi anlat.",
+        "Sonucu değerlendir.",
+        "Bir sonraki adımı ekle."
+      ],
+      "targetWords": 80,
+      "modelAnswerEn": "This week I studied the present perfect. It was difficult because I often confused it with the simple past. I wrote two lists of example sentences and compared them with a partner. Now I can explain the difference in my own words. Next week I will practise speaking with longer answers.",
+      "modelAnswerTr": "Bu hafta present perfect çalıştım. Basit geçmiş zamanla sık karıştırdığım için zordu. İki örnek cümle listesi yazıp bir arkadaşla karşılaştırdım. Şimdi farkı kendi sözlerimle açıklayabilirim. Gelecek hafta daha uzun cevaplarla konuşma pratiği yapacağım.",
+      "checklistTr": [
+        "Zorluk açıkça yazıldı mı?",
+        "Yöntem belli mi?",
+        "Sonraki adım var mı?"
+      ],
+      "focusWords": [
+        "practice",
+        "question",
+        "result",
+        "time"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b1-perfect",
+        "gram4-present-perfect-b1"
+      ],
+      "learningObjectiveTr": "Öğrenci, kendi öğrenme sürecini kısa bir yansımayla anlatabilir.",
+      "learningObjectiveEn": "Learners can reflect briefly on their own learning process.",
+      "communicativeFunctionTr": "Öğrenme güçlüğünü ve çözüm yöntemini ifade etmek.",
+      "communicativeFunctionEn": "Express a learning difficulty and the strategy used."
+    },
+    {
+      "id": "write-b1-08",
+      "level": "B1",
+      "category": "everyday",
+      "title": "An Invitation to a Community Event",
+      "titleTr": "Topluluk Etkinliğine Davet",
+      "topic": "community",
+      "promptTr": "Mahallende bir etkinliğe arkadaşını davet eden kısa bir mesaj yaz.",
+      "structureTr": [
+        "Etkinliğin adını yaz.",
+        "Yeri ve saati belirt.",
+        "Neden ilginç olduğunu söyle.",
+        "Getiyecek bir şey öner.",
+        "Cevap isteyen soru sor."
+      ],
+      "targetWords": 80,
+      "modelAnswerEn": "Hi Sara, there will be a small book exchange in our neighbourhood library on Saturday at two. It is a friendly event, and people bring one book and take another. You can bring any old book in English. I will be there from one thirty. Can you come with me?",
+      "modelAnswerTr": "Merhaba Sara, cumartesi saat ikide mahalle kütüphanesinde küçük bir kitap değişimi olacak. Samimi bir etkinlik; insanlar bir kitap getirip bir başkasını alıyor. İngilizce eski bir kitap getirebilirsin. Saat bir buçuktan orada olacağım. Benimle gelebilir misin?",
+      "checklistTr": [
+        "Yer ve saat var mı?",
+        "Etkinlik açıklandı mı?",
+        "Soruyla bitiyor mu?"
+      ],
+      "focusWords": [
+        "library",
+        "book",
+        "neighbour",
+        "message"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-future",
+        "gram-there-is-a1"
+      ],
+      "learningObjectiveTr": "Öğrenci, yerel bir etkinliğe net bir davet yazabilir.",
+      "learningObjectiveEn": "Learners can write a clear invitation to a local event.",
+      "communicativeFunctionTr": "Topluluk etkinliğini davet formatında tanıtmak.",
+      "communicativeFunctionEn": "Introduce a community event in invitation format."
+    },
+    {
+      "id": "write-b1-09",
+      "level": "B1",
+      "category": "workplace",
+      "title": "A Product Review",
+      "titleTr": "Bir Ürün İncelemesi",
+      "topic": "technology",
+      "promptTr": "Kullandığın bir ürünü değerlendir. İyi yönlerini ve bir eksikliğini yaz.",
+      "structureTr": [
+        "Ürünü tanıt.",
+        "Bir güçlü yönü açıkla.",
+        "İkinci güçlü yönü ekle.",
+        "Bir eksikliği belirt.",
+        "Genel önerini yaz."
+      ],
+      "targetWords": 80,
+      "modelAnswerEn": "I use a simple note application on my phone for work. Its best feature is fast search, so I can find an old note in seconds. I also like that it works without internet. The only weakness is the small text size. I recommend it to students, but I prefer a larger screen for long notes.",
+      "modelAnswerTr": "İş için telefonumda basit bir not uygulaması kullanıyorum. En iyi özelliği hızlı arama; eski bir notu saniyeler içinde bulabiliyorum. İnternetsiz çalışması da hoşuma gidiyor. Tek zayıf yönü küçük yazı boyutu. Öğrencilere tavsiye ederim ama uzun notlar için daha büyük ekran tercih ederim.",
+      "checklistTr": [
+        "Güçlü yönler belli mi?",
+        "Eksiklik yazıldı mı?",
+        "Öneri var mı?"
+      ],
+      "focusWords": [
+        "phone",
+        "note",
+        "screen",
+        "work"
+      ],
+      "focusGrammar": [
+        "gram-adj-adv-a2",
+        "gram-modals-b1"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir ürünü dengeli biçimde değerlendirebilir.",
+      "learningObjectiveEn": "Learners can write a balanced product review.",
+      "communicativeFunctionTr": "Güçlü ve zayıf yönleri örnekleyerek değerlendirmek.",
+      "communicativeFunctionEn": "Evaluate strengths and weaknesses with concrete examples."
+    },
+    {
+      "id": "write-b1-10",
+      "level": "B1",
+      "category": "personal",
+      "title": "An Apology and an Explanation",
+      "titleTr": "Bir Özür ve Açıklama",
+      "topic": "interpersonal",
+      "promptTr": "Bir randevuya geç kaldığın için özür dileyen kısa bir mesaj yaz.",
+      "structureTr": [
+        "Özrü doğrudan söyle.",
+        "Ne olduğunu açıkla.",
+        "Etkisini belirt.",
+        "Telafi önerisi getir.",
+        "Nazik kapanış yap."
+      ],
+      "targetWords": 75,
+      "modelAnswerEn": "I am sorry I arrived late to our meeting yesterday. I missed the first bus, and the next one was delayed by heavy traffic. I know you waited for fifteen minutes, and I appreciate your patience. I can send the notes today and call you this evening. Thank you for understanding.",
+      "modelAnswerTr": "Dün toplantıya geç kaldığım için özür dilerim. İlk otobüsü kaçırdım ve sonraki yoğun trafikte gecikti. On beş dakika beklediğini biliyorum ve sabrını takdir ediyorum. Notları bugün gönderebilir, akşam seni arayabilirim. Anlayışın için teşekkür ederim.",
+      "checklistTr": [
+        "Özür açık mı?",
+        "Açıklama mantıklı mı?",
+        "Telafi önerisi var mı?"
+      ],
+      "focusWords": [
+        "meeting",
+        "time",
+        "message",
+        "result"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-modals-b1"
+      ],
+      "learningObjectiveTr": "Öğrenci, gecikme için sorumlu ve nazik bir özür yazabilir.",
+      "learningObjectiveEn": "Learners can write a responsible apology for a delay.",
+      "communicativeFunctionTr": "Bir hatayı kabul edip telafi önerisi sunmak.",
+      "communicativeFunctionEn": "Acknowledge a mistake and offer a concrete remedy."
+    },
+    {
+      "id": "write-b1-11",
+      "level": "B1",
+      "category": "everyday",
+      "title": "Advice for a New Student",
+      "titleTr": "Yeni Bir Öğrenciye Tavsiye",
+      "topic": "education",
+      "promptTr": "Yeni gelen bir öğrenciye şehir ve okul hakkında üç tavsiye ver.",
+      "structureTr": [
+        "Öğrenciyi selamla.",
+        "İlk tavsiyeyi ver.",
+        "İkinci tavsiyeyi ekle.",
+        "Üçüncü tavsiyeyi yaz.",
+        "Destekleyici cümleyle bitir."
+      ],
+      "targetWords": 80,
+      "modelAnswerEn": "Welcome to our school. First, write down the names of two classmates on your first day; it makes later questions much easier. Second, use the library before lunch because it is usually quiet then. Third, do not worry about speaking slowly; clear words are better than fast ones. We are all here to help you.",
+      "modelAnswerTr": "Okulumuza hoş geldin. Önce ilk gün iki sınıf arkadaşının adını yaz; sonra soru sormak çok kolaylaşır. İkincisi, öğle yemeğinden önce kütüphaneyi kullan çünkü genellikle sessiz olur. Üçüncüsü, yavaş konuşmak konusunda endişelenme; açık kelimeler hızlı olanlardan daha iyidir. Hepimiz burada sana yardım etmek için buradayız.",
+      "checklistTr": [
+        "Üç tavsiye var mı?",
+        "Tavsiyeler somut mu?",
+        "Destekleyici ton korundu mu?"
+      ],
+      "focusWords": [
+        "student",
+        "library",
+        "question",
+        "practice"
+      ],
+      "focusGrammar": [
+        "gram-modals-b1",
+        "gram3-suggestions-a1"
+      ],
+      "learningObjectiveTr": "Öğrenci, yeni birine üç somut tavsiye yazabilir.",
+      "learningObjectiveEn": "Learners can give three concrete pieces of advice.",
+      "communicativeFunctionTr": "Tavsiyeleri somut ve destekleyici biçimde sıralamak.",
+      "communicativeFunctionEn": "Sequence practical advice in a supportive tone."
+    },
+    {
+      "id": "write-b1-12",
+      "level": "B1",
+      "category": "creative",
+      "title": "A Short Story with a Twist",
+      "titleTr": "Sürprizli Kısa Hikâye",
+      "topic": "leisure",
+      "promptTr": "Günlük bir olayı anlatan kısa bir hikâye yaz; son cümlede küçük bir sürpriz olsun.",
+      "structureTr": [
+        "Karakteri ve yeri tanıt.",
+        "Bir sorun oluştur.",
+        "Karakterin tepkisini yaz.",
+        "Beklenen sonucu ver.",
+        "Son cümlede sürpriz ekle."
+      ],
+      "targetWords": 85,
+      "modelAnswerEn": "Deniz waited at the station with an old blue bag. She was sure she had left her ticket at home, so she searched every pocket twice. A kind driver offered to call her mother. Just then, Deniz found the ticket under her book. She laughed and showed it to the driver. The ticket had been in her hand the whole time.",
+      "modelAnswerTr": "Deniz istasyonda eski mavi çantasıyla bekliyordu. Biletini evde bıraktığından emindi, bu yüzden her cebini iki kez aradı. Nazik bir şoför annesini aramayı önerdi. O anda Deniz biletini kitabının altında buldu. Gülüp biletini şöföre gösterdi. Bilet bütün zaman onun elindeydi.",
+      "checklistTr": [
+        "Bir sorun var mı?",
+        "Hikâye sıralı mı?",
+        "Son cümlede sürpriz var mı?"
+      ],
+      "focusWords": [
+        "station",
+        "ticket",
+        "book",
+        "result"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b1-perfect",
+        "gram-narrative-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir hikâyeyi sıralı ve sürprizli biçimde yazabilir.",
+      "learningObjectiveEn": "Learners can write a short narrative with a twist.",
+      "communicativeFunctionTr": "Günlük olayı kurgusal bir sıraya dönüştürmek.",
+      "communicativeFunctionEn": "Shape an everyday event into a compact narrative."
     }
   ]
 }

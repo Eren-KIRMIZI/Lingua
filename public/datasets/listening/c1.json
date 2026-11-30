@@ -180,6 +180,358 @@
       "learningObjectiveEn": "Learners can follow the distinction between familiarity and evidence and the effect of information order.",
       "communicativeFunctionTr": "Bir iddianın tekrarının etkisini sorgulamak ve ölçülü bir açıklamayı değerlendirmek.",
       "communicativeFunctionEn": "Questioning the effect of repetition and weighing a measured explanation."
+    },
+    {
+      "id": "listen-c1-05",
+      "level": "C1",
+      "category": "academic",
+      "title": "A Policy Opening",
+      "titleTr": "Bir Politika Açılışı",
+      "topic": "policy",
+      "transcript": "The question is not whether the scheme is popular, but whether it works in practice. Evidence from two regions suggests that it reduces delays when teams receive clear guidance. It is less effective where responsibilities overlap. In what follows, I will focus on those cases rather than on the overall average.",
+      "transcriptTr": "Soru planın popüler olup olmadığı değil, pratikte işe yarayıp yaramadığı. İki bölgeden gelen kanıt, ekipler açık yönergeler aldığında gecikmeleri azalttığını gösteriyor. Sorumlulukların örtüştüğü yerlerde daha az etkili. Bundan sonra genel ortalamayı değil, o durumları ele alacağım.",
+      "focusWords": [
+        "evidence",
+        "practice",
+        "result",
+        "context"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Konuşmacı nereye odaklanacak?",
+          "optionsTr": [
+            "Genel ortalamaya",
+            "Sorumluluğun örtüştüğü durumlara",
+            "Ankete"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede odak açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Plan ne zaman daha etkili?",
+          "optionsTr": [
+            "Popüler olduğunda",
+            "Açık yönerge verildiğinde",
+            "Bütçe arttığında"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“clear guidance” koşulu belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, politika konuşmasında yeniden çerçeveleme ve odak sınırını anlayabilir.",
+      "learningObjectiveEn": "Learners can identify reframing and focus limits in a policy talk.",
+      "communicativeFunctionTr": "Akademik-politik girişlerde vurguyu takip etmek.",
+      "communicativeFunctionEn": "Follow emphasis in academic-policy introductions."
+    },
+    {
+      "id": "listen-c1-06",
+      "level": "C1",
+      "category": "academic",
+      "title": "A Methods Discussion",
+      "titleTr": "Bir Yöntem Tartışması",
+      "topic": "research",
+      "transcript": "We used interviews because they reveal how staff interpret the guidance, not just how often they follow it. That choice limits comparison across sites, but it gives us a clearer account of reasoning. Given that the aim was to understand decisions, the trade-off was reasonable.",
+      "transcriptTr": "Görüşmeleri kullandık çünkü çalışanların yönergeleri ne sıklıkla izlediğini değil, nasıl yorumladığını ortaya çıkarıyor. Bu seçim siteler arası karşılaştırmayı sınırlıyor ama akıl yürütmeyi daha net gösteriyor. Amaç kararları anlamak olduğu için bu ödünleşim makuldi.",
+      "focusWords": [
+        "method",
+        "result",
+        "reason",
+        "context"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Görüşmeler neden seçildi?",
+          "optionsTr": [
+            "Yorumları göstermek için",
+            "Daha ucuz olduğu için",
+            "Sayısal karşılaştırma için"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Neden ilk cümlede açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Yöntemin sınırı ne?",
+          "optionsTr": [
+            "Karşılaştırmayı sınırlaması",
+            "Çok uzun olması",
+            "Kayıt yapılmaması"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“limits comparison across sites” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, yöntem seçimi ve ödünleşim açıklamasını anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a method choice and its trade-off.",
+      "communicativeFunctionTr": "Araştırma yöntemi gerekçelerini dinlemek.",
+      "communicativeFunctionEn": "Listen to rationales for research methods."
+    },
+    {
+      "id": "listen-c1-07",
+      "level": "C1",
+      "category": "workplace",
+      "title": "Mediating Two Views",
+      "titleTr": "İki Görüşe Arabuluculuk",
+      "topic": "mediation",
+      "transcript": "Emma is concerned about cost; Tom is concerned about reliability. Both want the same outcome, which is a service that staff trust. I suggest a short pilot with two sites. That would answer the cost question without asking every team to change at once.",
+      "transcriptTr": "Emma maliyet konusunda, Tom güvenilirlik konusunda endişeli. İkisi de aynı sonucu istiyor: çalışanların güvendiği bir hizmet. İki siteyle kısa bir pilot öneriyorum. Bu, tüm ekiplerin aynı anda değişmesini istemeden maliyet sorusunu yanıtlar.",
+      "focusWords": [
+        "cost",
+        "result",
+        "decision",
+        "team"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ortak amaç ne?",
+          "optionsTr": [
+            "Daha hızlı toplantı",
+            "Çalışanların güvendiği hizmet",
+            "Daha az e-posta"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“a service that staff trust” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Pilotun amacı ne?",
+          "optionsTr": [
+            "Maliyet sorusunu yanıtlamak",
+            "Tüm ekipleri değiştirmek",
+            "Bütçeyi kapatmak"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, iki konumu ve ortak çözüm çerçevesini ayırt edebilir.",
+      "learningObjectiveEn": "Learners can identify two positions and a shared solution frame.",
+      "communicativeFunctionTr": "Arabuluculuk konuşmasında ortak zemini bulmak.",
+      "communicativeFunctionEn": "Find common ground in a mediation talk."
+    },
+    {
+      "id": "listen-c1-08",
+      "level": "C1",
+      "category": "media",
+      "title": "An Editorial Position",
+      "titleTr": "Bir Köşe Yazısı Tutumu",
+      "topic": "media",
+      "transcript": "The council says the new rule is about safety. It may be, but the wording is so broad that it also covers ordinary student events. That may be true in the best cases, yet the effect is to discourage voluntary activity. A narrower rule would protect safety without punishing goodwill.",
+      "transcriptTr": "Konsey yeni kuralın güvenlik için olduğunu söylüyor. Olabilir ama ifade o kadar geniş ki sıradan öğrenci etkinliklerini de kapsıyor. En iyi durumlarda doğru olabilir; ancak etkisi gönüllü etkinliği caydırmak. Daha dar bir kural güvenliği korur iyi niyeti cezalandırmaz.",
+      "focusWords": [
+        "rule",
+        "result",
+        "argument",
+        "people"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Konuşmacının asıl itirazı ne?",
+          "optionsTr": [
+            "Kuralın güvenlik amaçlı olması",
+            "Kuralın çok geniş yazılması",
+            "Öğrencilerin şikâyeti"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Geniş ifade eleştiriliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Önerilen çözüm ne?",
+          "optionsTr": [
+            "Kuralı kaldırmak",
+            "Daha dar kural",
+            "Daha fazla toplantı"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede “narrower rule” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, öteleme ve teslim içeren bir yorumu analiz edebilir.",
+      "learningObjectiveEn": "Learners can analyse commentary with hedging and concession.",
+      "communicativeFunctionTr": "Kamuoyu yorumunda ton ve öneriyi ayırt etmek.",
+      "communicativeFunctionEn": "Distinguish tone and proposal in public commentary."
+    },
+    {
+      "id": "listen-c1-09",
+      "level": "C1",
+      "category": "workplace",
+      "title": "A Technical Briefing",
+      "titleTr": "Teknik Bir Brifing",
+      "topic": "technology",
+      "transcript": "The update will not change the interface, so most users will notice nothing. Internally, however, it changes how requests are grouped. Instead of one long queue, the system now keeps three short queues. This should reduce delays, provided the support team updates its labels this week.",
+      "transcriptTr": "Güncelleme arayüzü değiştirmeyecek, çoğu kullanıcı fark etmeyecek. İçeride ise isteklerin nasıl gruplandığını değiştiriyor. Tek uzun kuyruk yerine sistem üç kısa kuyruk tutuyor. Destek ekibi etiketlerini bu hafta güncellerse gecikmeler azalmalı.",
+      "focusWords": [
+        "system",
+        "result",
+        "condition",
+        "support"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kullanıcılar ne fark edecek?",
+          "optionsTr": [
+            "Yeni arayüz",
+            "Çoğunlukla hiçbir şey",
+            "Daha uzun kuyruk"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk cümlede açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Azalma hangi koşula bağlı?",
+          "optionsTr": [
+            "Etiketlerin güncellenmesine",
+            "Yeni bütçeye",
+            "Arayüz değişikliğine"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“provided the support team updates its labels” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, teknik değişiklik ve koşullu sonucu anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a technical change and a conditional outcome.",
+      "communicativeFunctionTr": "Teknik brifinglerde koşul cümlelerini yakalamak.",
+      "communicativeFunctionEn": "Capture conditional clauses in technical briefings."
+    },
+    {
+      "id": "listen-c1-10",
+      "level": "C1",
+      "category": "media",
+      "title": "A Cultural Observation",
+      "titleTr": "Bir Kültürel Gözlem",
+      "topic": "culture",
+      "transcript": "In one office, a quick question in a meeting shows engagement. In another, it can be read as impatience. Neither reading is wrong; they simply begin from different assumptions about politeness. What matters is not the question itself but the time we allow for it.",
+      "transcriptTr": "Bir ofiste toplantıda hızlı soru sormak ilgi göstergesidir. Başka bir ofiste sabırsızlık olarak okunabilir. Ne okuma yanlıştır; sadece nezaket hakkında farklı varsayımlarla başlarlar. Önemli olan sorunun kendisi değil, ona ayırdığımız zaman.",
+      "focusWords": [
+        "question",
+        "context",
+        "result",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Farkın nedeni ne?",
+          "optionsTr": [
+            "Nezaket varsayımları",
+            "Yanlış çeviri",
+            "Kötü niyet"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Farklı varsayımlar açıkça söyleniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Konuşmacıya göre önemli olan ne?",
+          "optionsTr": [
+            "Soruya ayrılan zaman",
+            "Soru sayısı",
+            "Toplantı uzunluğu"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede vurgu zaman."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kültürel yorumu öteleme ve karşılaştırmayla anlayabilir.",
+      "learningObjectiveEn": "Learners can understand cultural commentary with nuance.",
+      "communicativeFunctionTr": "Kültürel fark üzerine yapılan kısa yorumu takip etmek.",
+      "communicativeFunctionEn": "Follow short commentary on cultural difference."
+    },
+    {
+      "id": "listen-c1-11",
+      "level": "C1",
+      "category": "workplace",
+      "title": "A Conditional Agreement",
+      "titleTr": "Koşullu Bir Anlaşma",
+      "topic": "negotiation",
+      "transcript": "We can agree on the principle today. Our approval is conditional on the review being shared before publication. If that happens, the rest of the wording is acceptable. I would rather record the condition in the note than rely on memory.",
+      "transcriptTr": "İlke üzerinde bugün anlaşabiliriz. Onayımız, incelemenin yayından önce paylaşılmasına bağlı. Bu olursa metnin geri kalanı kabul edilebilir. Koşulu notta kaydetmeyi hafızaya güvenmeye tercih ederim.",
+      "focusWords": [
+        "agreement",
+        "result",
+        "review",
+        "record"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Onay hangi koşula bağlı?",
+          "optionsTr": [
+            "İncelemenin önceden paylaşılmasına",
+            "Daha yüksek bütçeye",
+            "Yeni toplantıya"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Koşul açıkça veriliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Konuşmacı neyi tercih ediyor?",
+          "optionsTr": [
+            "Koşulu kaydetmeyi",
+            "Koşulu unutmayı",
+            "Metni değiştirmeyi"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede tercih belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, koşullu anlaşma ve kayıt tercihini anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a conditional agreement and a record preference.",
+      "communicativeFunctionTr": "Müzakere dili ve koşul cümlelerini dinlemek.",
+      "communicativeFunctionEn": "Listen to negotiation language and conditions."
+    },
+    {
+      "id": "listen-c1-12",
+      "level": "C1",
+      "category": "academic",
+      "title": "Study Advice at C1",
+      "titleTr": "C1 Seviyesinde Çalışma Tavsiyesi",
+      "topic": "education",
+      "transcript": "At this level, do not collect more rules. Instead, notice which errors change the meaning for your reader. Keep a small record of those cases and rewrite one sentence each day. It is better to revise deeply than to cover many topics quickly.",
+      "transcriptTr": "Bu seviyede daha fazla kural toplama. Bunun yerine, hangi hataların okur için anlamı değiştirdiğini fark et. Bu durumların küçük bir kaydını tut ve her gün bir cümleyi yeniden yaz. Birçok konuyu hızla geçmek yerine derinlemesine revize etmek daha iyi.",
+      "focusWords": [
+        "practice",
+        "result",
+        "question",
+        "record"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ne tür hatalar kaydedilmeli?",
+          "optionsTr": [
+            "Anlamı değiştirenler",
+            "En çok görülenler",
+            "En kısa olanlar"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Kriter açıkça verilmiş."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Günlük öneri ne?",
+          "optionsTr": [
+            "Bir cümleyi yeniden yazmak",
+            "On yeni kural ezberlemek",
+            "Uzun metin okumak"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“rewrite one sentence each day” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, ileri seviye çalışma stratejisi önerisini anlayabilir.",
+      "learningObjectiveEn": "Learners can understand advanced study-strategy advice.",
+      "communicativeFunctionTr": "İleri öğrenenlere yönelik tavsiyeleri dinlemek.",
+      "communicativeFunctionEn": "Listen to advice aimed at advanced learners."
     }
   ]
 }

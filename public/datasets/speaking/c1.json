@@ -1246,6 +1246,291 @@
       "learningObjectiveEn": "Signpost a data story with clear sequencing.",
       "communicativeFunctionTr": "Veriyi bağlam, bulgu ve sınırlılık sırasıyla anlatmak.",
       "communicativeFunctionEn": "Guide listeners through context, finding and limitation."
+    },
+    {
+      "id": "spk9-synthesis-c1",
+      "category": "mediation",
+      "level": "C1",
+      "title": "Synthesising Sources for a Team",
+      "titleTr": "Kaynakları Ekip İçin Sentezlemek",
+      "contextTr": "İki yazılı kaynağın ve bir sözlü yorumun ortak mesajını ayırt edip ekibe tek bir özet sunmak.",
+      "keyPhrases": [
+        {
+          "en": "The report and the interview point in the same direction.",
+          "tr": "Rapor ve görüşme aynı yöne işaret ediyor.",
+          "phonetic": "/ðə rɪˈpɔːt ænd ði ˈɪntəvjuː pɔɪnt ɪn ðə seɪm dəˈrekʃən/",
+          "register": "academic",
+          "tipTr": "Kaynaklar arası ortaklığı belirtir."
+        },
+        {
+          "en": "The figures differ only on timing, not on the trend.",
+          "tr": "Rakamlar yalnızca zamanlamada, eğilimde değil farklılaşıyor.",
+          "phonetic": "/ðə ˈfɪɡəz ˈdɪfər ˈəʊnli ɒn ˈtaɪmɪŋ, nɒt ɒn ðə trend/",
+          "register": "academic",
+          "tipTr": "Farkı dar bir alana indirger."
+        },
+        {
+          "en": "Taken together, the evidence supports a cautious plan.",
+          "tr": "Birlikte değerlendirildiğinde kanıtlar temkinli bir planı destekliyor.",
+          "phonetic": "/ˈteɪkən təˈɡeðə, ðə ˈevɪdəns səˈpɔːts ə ˈkɔːʃəs plæn/",
+          "register": "academic",
+          "tipTr": "Sentenin sonucunu sunar."
+        },
+        {
+          "en": "I have left out details that do not affect the decision.",
+          "tr": "Kararı etkilemeyen ayrıntıları dışarıda bıraktım.",
+          "phonetic": "/aɪ hæv left aʊt ˈdiːteɪlz ðæt dʊ nɒt əˈfekt ðə dɪˈsɪʒən/",
+          "register": "academic",
+          "tipTr": "Özetin kapsamını şeffaf biçimde sınırlar."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The report and the interview point in the same direction.",
+          "tr": "Rapor ve görüşme aynı yöne işaret ediyor.",
+          "noteTr": "Kaynaklar arası ortaklığı öne çıkarın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Do the figures disagree anywhere?",
+          "tr": "Rakamlar bir yerde çelişiyor mu?",
+          "noteTr": "Olası çelişkiyi sorun."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Only on timing, not on the trend. Taken together, the evidence supports a cautious plan.",
+          "tr": "Yalnızca zamanlamada, eğilimde değil. Birlikte kanıtlar temkinli planı destekliyor.",
+          "noteTr": "Farkı sınırlayıp sentezi verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That is enough for the decision today.",
+          "tr": "Bugünkü karar için bu yeterli.",
+          "noteTr": "Özetin yeterliliğini onaylayın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Taken together, the evidence ... — Birlikte değerlendirildiğinde kanıt ...",
+        "ipa": "/ˈteɪkən təˈɡeðə/",
+        "tipTr": "Taken vurgusu ilk hecede; together ikinci hecede vurgulanır.",
+        "words": [
+          "report",
+          "evidence",
+          "decision",
+          "result"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Farkı nasıl daraltırsın?",
+          "sampleAnswerEn": "The figures differ only on timing, not on the trend.",
+          "sampleAnswerTr": "Rakamlar sadece zamanlamada farklı, eğilimde değil."
+        },
+        {
+          "promptTr": "Senteni nasıl sunarsın?",
+          "sampleAnswerEn": "Taken together, the evidence supports a cautious plan.",
+          "sampleAnswerTr": "Birlikte kanıtlar temkinli bir planı destekliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, birden çok kaynağı sentezleyip kapsamını belirterek özetleyebilir.",
+      "learningObjectiveEn": "Learners can synthesise multiple sources with an explicit scope.",
+      "communicativeFunctionTr": "Farklı kaynaklardan gelen bilgiyi karar verilebilir bir özete dönüştürmek.",
+      "communicativeFunctionEn": "Turn several sources into one decision-ready summary."
+    },
+    {
+      "id": "spk9-moderate-c1",
+      "category": "onlineInteraction",
+      "level": "C1",
+      "title": "Moderating a Difficult Online Discussion",
+      "titleTr": "Zor Bir Çevrim İçi Tartışmayı Yönetmek",
+      "contextTr": "Yüksek sesli bir çevrim içi tartışmada tonu düşürmek, tekrarı kesmek ve konuyu karara taşımak.",
+      "keyPhrases": [
+        {
+          "en": "Let me pause us for a moment so we do not talk past each other.",
+          "tr": "Bir an duraklayalım ki birbirimizi göz ardı etmeyelim.",
+          "phonetic": "/let miː ˈpɔːz ʌs fɔː ə ˈməʊmənt səʊ wiː dʊ nɒt tɔːk pɑːst iːtʃ ˈʌðə/",
+          "register": "formal",
+          "tipTr": "Tartışmayı nazikçe durdurur."
+        },
+        {
+          "en": "The point has been made; let us move to options.",
+          "tr": "Bu nokta söylendi; seçeneklere geçelim.",
+          "phonetic": "/ðə pɔɪnt hæz bɪn meɪd; let ʌs muːv tə ˒ˈɒpʃənz/",
+          "register": "formal",
+          "tipTr": "Tekrarı kesip ilerlemeyi sağlar."
+        },
+        {
+          "en": "I want to hear the quieter voices before we close.",
+          "tr": "Kapatmadan daha sessiz sesleri duymak istiyorum.",
+          "phonetic": "/aɪ wɒnt tə hɪə ðə ˈkwaɪətə ˈvɔɪsɪz bɪˈfɔː wiː kləʊz/",
+          "register": "formal",
+          "tipTr": "Katılım dengesini kurar."
+        },
+        {
+          "en": "We will record the decision, not the disagreement.",
+          "tr": "Kararı kaydedeceğiz, anlaşmazlığı değil.",
+          "phonetic": "/wiː wɪl ˈrɛkɔːd ðə dɪˈsɪʒən, nɒt ðə dɪsəˈɡriːmənt/",
+          "register": "formal",
+          "tipTr": "Odağı sonuca çevirir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Let me pause us for a moment so we do not talk past each other.",
+          "tr": "Bir an duraklayalım ki birbirimizi göz ardı etmeyelim.",
+          "noteTr": "Tartışmayı nazikçe durdurun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I was only responding to Emma’s point.",
+          "tr": "Sadece Emma’nın noktasına yanıt veriyordum.",
+          "noteTr": "Savunucu olmadan kısa açıklama yapın."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The point has been made; let us move to options. I want to hear quieter voices.",
+          "tr": "Nokta söylendi; seçeneklere geçelim. Daha sessiz sesleri duymak istiyorum.",
+          "noteTr": "Tekrarı kesip kapsayıcılığı sağlayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Then let us record the decision, not the disagreement.",
+          "tr": "O zaman kararı kaydedelim, anlaşmazlığı değil.",
+          "noteTr": "Odak sonuca çevirin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Let me pause us ... — Bir an duraklayalım ...",
+        "ipa": "/let miː pɔːz ʌs/",
+        "tipTr": "Pause vurgusu tek hecededir; sakin ve alçak bir ton kullanın.",
+        "words": [
+          "decision",
+          "question",
+          "result",
+          "team"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Tartışmayı nasıl nazikçe durdurursun?",
+          "sampleAnswerEn": "Let me pause us for a moment.",
+          "sampleAnswerTr": "Bir an duraklayalım."
+        },
+        {
+          "promptTr": "Tekrarı nasıl kesersin?",
+          "sampleAnswerEn": "The point has been made; let us move to options.",
+          "sampleAnswerTr": "Nokta söylendi; seçeneklere geçelim."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, zor bir çevrim içi tartışmada tonu ve odağı yönetebilir.",
+      "learningObjectiveEn": "Learners can manage tone and focus in a heated online discussion.",
+      "communicativeFunctionTr": "Çatışmalı dijital görüşmeleri karara taşımak.",
+      "communicativeFunctionEn": "Bring a tense virtual discussion back to a decision."
+    },
+    {
+      "id": "spk9-paraphrase-c1",
+      "category": "mediation",
+      "level": "C1",
+      "title": "Paraphrasing a Complex Position",
+      "titleTr": "Karmaşık Bir Konumu Yeniden İfade Etmek",
+      "contextTr": "Teknik veya yoğun bir açıklamayı, asıl anlamı koruyarak daha sade bir dile çevirmek.",
+      "keyPhrases": [
+        {
+          "en": "In other words, the team wants certainty before spending.",
+          "tr": "Başka bir deyişle ekip harcamadan önce kesinlik istiyor.",
+          "phonetic": "/ɪn ˈʌðə wɜːdz, ðə tiːm wɒnt ˈsɜːtnti bɪˈfɔː ˈspendɪŋ/",
+          "register": "formal",
+          "tipTr": "Karmaşık ifadeyi sadeleştirir."
+        },
+        {
+          "en": "Their point is not opposition; it is sequencing.",
+          "tr": "Noktaları karşıtlık değil sıralama.",
+          "phonetic": "/ðeə pɔɪnt ɪz nɒt ˌɒpəˈzɪʃən; ɪt ɪz ˈsiːkwənsɪŋ/",
+          "register": "formal",
+          "tipTr": "Yanlış yorumu önler."
+        },
+        {
+          "en": "So the practical question is what we can verify first.",
+          "tr": "Pratik soru, önce neyi doğrulayabileceğimiz.",
+          "phonetic": "/səʊ ðə ˈpræktɪkl ˈkwestʃən ɪz wɒt wiː kæn ˈverɪfaɪ fɜːst/",
+          "register": "formal",
+          "tipTr": "Soyut tartışmayı eyleme çevirir."
+        },
+        {
+          "en": "Have I kept the original meaning?",
+          "tr": "Asıl anlamı korudum mu?",
+          "phonetic": "/hæv aɪ kept ði ɒˈrɪdʒənl ˈmiːnɪŋ/",
+          "register": "formal",
+          "tipTr": "Paraphrase’in sadakatini doğrular."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "In other words, the team wants certainty before spending.",
+          "tr": "Başka bir deyişle ekip harcamadan önce kesinlik istiyor.",
+          "noteTr": "Karmaşık açıklamayı sadeleştirin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That sounds like resistance to the whole project.",
+          "tr": "Bu tüm projeye direnç gibi geliyor.",
+          "noteTr": "Olası yanlış okumayı belirtin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Their point is not opposition; it is sequencing. Have I kept the meaning?",
+          "tr": "Noktaları karşıtlık değil sıralama. Anlamı korudum mu?",
+          "noteTr": "Ayrımı netleştirip doğrulama isteyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes. The practical question is what we verify first.",
+          "tr": "Evet. Pratik soru önce neyi doğrulayacağımız.",
+          "noteTr": "Sadeleştirilmiş sürümü kabul edin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "In other words ... — Başka bir deyişle ...",
+        "ipa": "/ɪn ˈʌðə wɜːdz/",
+        "tipTr": "Other vurgusu ilk hecede; paraphrase sırasında tempo yavaş ve net olur.",
+        "words": [
+          "meaning",
+          "project",
+          "result",
+          "team"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Bir açıklamayı nasıl sadeleştirirsin?",
+          "sampleAnswerEn": "In other words, the team wants certainty before spending.",
+          "sampleAnswerTr": "Başka bir deyişle ekip harcamadan önce kesinlik istiyor."
+        },
+        {
+          "promptTr": "Anlamı nasıl doğrulatırsın?",
+          "sampleAnswerEn": "Have I kept the original meaning?",
+          "sampleAnswerTr": "Asıl anlamı korudum mu?"
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, yoğun bir açıklamayı anlamını koruyarak sadeleştirebilir.",
+      "learningObjectiveEn": "Learners can paraphrase dense input without losing meaning.",
+      "communicativeFunctionTr": "Uzman dilini karar vericiler için erişilebilir hâle getirmek.",
+      "communicativeFunctionEn": "Make specialist language accessible to decision-makers."
     }
   ]
 }

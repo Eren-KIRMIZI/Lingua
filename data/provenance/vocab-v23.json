@@ -18,14 +18,14 @@
       "id": "lingua-editorial-grammar",
       "label": "Lingua grammar editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün yazarlık + editör ve şema doğrulaması; kural, örnek ve quiz içeriği (25 araştırma temelli + 24 dengeli tur dersi)",
+      "method": "YZ destekli özgün yazarlık + editör ve şema doğrulaması; kural, örnek ve quiz içeriği (25 araştırma temelli + 24 dengeli tur + 36 P9 C1/C2 dersi)",
       "verification": "internal"
     },
     "speaking": {
       "id": "lingua-editorial-speaking",
       "label": "Lingua speaking editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün diyalog yazarlığı + editör doğrulama; TTS, gölgeleme ve manuel tamamlama için (15 araştırma temelli + 24 dengeli tur modülü)",
+      "method": "YZ destekli özgün diyalog yazarlığı + editör doğrulama; TTS, gölgeleme ve manuel tamamlama için (15 araştırma temelli + 24 dengeli tur + 18 P9 modülü)",
       "verification": "internal"
     },
     "reading": {
@@ -46,14 +46,28 @@
       "id": "lingua-editorial-writing",
       "label": "Lingua writing studio editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün yazma görevi, plan, kontrol listesi ve model cevap yazarlığı + editör/şema doğrulaması; 24 görev (seviye başına 4), otomatik yazma puanı yok",
+      "method": "YZ destekli özgün yazma görevi, plan, kontrol listesi ve model cevap yazarlığı + editör/şema doğrulaması; 72 görev (seviye başına 12), otomatik yazma puanı yok",
       "verification": "internal"
     },
     "listening": {
       "id": "lingua-editorial-listening",
       "label": "Lingua listening lab editorial",
       "license": "Lingua internal original content",
-      "method": "YZ destekli özgün dinleme metni, çeviri ve anlama soruları + editör/şema doğrulaması; 24 öğe (seviye başına 4), ses cihaz TTS ile üretilir, otomatik telaffuz puanı yok",
+      "method": "YZ destekli özgün dinleme metni, çeviri ve anlama soruları + editör/şema doğrulaması; 72 öğe (seviye başına 12), ses cihaz TTS ile üretilir, otomatik telaffuz puanı yok",
+      "verification": "internal"
+    },
+    "themes": {
+      "id": "lingua-editorial-themes",
+      "label": "Lingua theme packs editorial",
+      "license": "Lingua internal original content",
+      "method": "YZ destekli özgün editörel tema yolları + mevcut modül kimliklerine bağlantı doğrulaması; 24 tema (seviye başına 4), resmî CEFR konu listesi değildir",
+      "verification": "internal"
+    },
+    "cando": {
+      "id": "lingua-editorial-cando",
+      "label": "Lingua can-do self-assessment editorial",
+      "license": "Lingua internal original content",
+      "method": "English Profile bilgili özgün öz değerlendirme ifadeleri + editör doğrulama; 36 ifade (seviye başına 6), otomatik puan veya resmî onay yok",
       "verification": "internal"
     }
   },

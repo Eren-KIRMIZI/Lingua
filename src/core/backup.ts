@@ -1,6 +1,6 @@
 import type {
-  Collection, MistakeEntry, ReviewLog, SessionRecord, Settings, SrsState, Word,
-  WordExample, WordMeaning,
+  CanDoSelfAssessment, Collection, MistakeEntry, ReviewLog, SessionRecord, Settings,
+  SrsState, Word, WordExample, WordMeaning,
 } from './types';
 import { freshSrs } from './srs';
 
@@ -43,10 +43,20 @@ export interface BackupFile {
   installedPacks?: string[];
   /** v3-only: compact progress overlay keyed by built-in word id. */
   wordProgress?: WordProgressMap;
+  /** P9: can-do self-assessment selections. Older backups omit them. */
+  canDoSelfAssessment?: CanDoSelfAssessment;
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+}
+
+const CANDO_STATUSES = new Set(['notYet', 'developing', 'confident']);
+
+/** Can-do entries are local self-assessment markers, never scores. */
+export function isCanDoSelfAssessment(value: unknown): value is CanDoSelfAssessment {
+  if (!isRecord(value)) return false;
+  return Object.values(value).every((status) => typeof status === 'string' && CANDO_STATUSES.has(status));
 }
 
 /** Defensive check for file imports, cloud pulls and queued offline backups. */
@@ -69,7 +79,8 @@ export function isBackupFile(value: unknown): value is BackupFile {
       && Object.values(value.wordProgress).every(
         (entry) => Array.isArray(entry) && typeof entry[0] === 'string' && entry.length >= 11,
       )
-    ));
+    ))
+    && (value.canDoSelfAssessment === undefined || isCanDoSelfAssessment(value.canDoSelfAssessment));
 }
 
 const FRESH_SRS = freshSrs();

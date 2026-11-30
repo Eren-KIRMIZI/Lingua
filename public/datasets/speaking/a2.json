@@ -1333,6 +1333,291 @@
       "learningObjectiveEn": "Return or exchange an item politely.",
       "communicativeFunctionTr": "Bir mağazada iade sürecini başlatmak.",
       "communicativeFunctionEn": "Handle a simple return in a retail conversation."
+    },
+    {
+      "id": "spk9-relay-a2",
+      "category": "mediation",
+      "level": "A2",
+      "title": "Relaying Plans Between Friends",
+      "titleTr": "Arkadaşlar Arasında Plan İletmek",
+      "contextTr": "İki arkadaşın farklı saat önerilerini üçüncü bir kişiye sade biçimde aktarmak.",
+      "keyPhrases": [
+        {
+          "en": "Emma said she could come at five.",
+          "tr": "Emma saat beşte gelebileceğini söyledi.",
+          "phonetic": "/ˈemə sed ʃiː kʊd kʌm æt faɪv/",
+          "register": "daily",
+          "tipTr": "Dolaylı anlatımda zaman uyumu görülür."
+        },
+        {
+          "en": "Tom suggested meeting after work.",
+          "tr": "Tom işten sonra buluşmayı önerdi.",
+          "phonetic": "/tɒm səˈdʒestɪd ˈmiːtɪŋ ˈɑːftə wɜːk/",
+          "register": "daily",
+          "tipTr": "suggest sonrası -ing kullanılır."
+        },
+        {
+          "en": "So we can choose five or after work.",
+          "tr": "Yani beşi veya iş sonrasını seçebiliriz.",
+          "phonetic": "/səʊ wiː kæn tʃuːz faɪv ɔː ˈɑːftə wɜːk/",
+          "register": "daily",
+          "tipTr": "İki öneriyi özetler."
+        },
+        {
+          "en": "Which one should I tell them?",
+          "tr": "Hangisini söylemeliyim?",
+          "phonetic": "/wɪtʃ wʌn ʃʊd aɪ tel ðem/",
+          "register": "daily",
+          "tipTr": "Kararı karşı tarafa bırakır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Emma said she could come at five.",
+          "tr": "Emma saat beşte gelebileceğini söyledi.",
+          "noteTr": "İlk öneriyi dolaylı anlatımla verin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Tom suggested meeting after work.",
+          "tr": "Tom işten sonra buluşmayı önerdi.",
+          "noteTr": "İkinci öneriyi ekleyin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "So we can choose five or after work. Which do you prefer?",
+          "tr": "Yani beşi veya iş sonrasını seçebiliriz. Hangisini tercih edersin?",
+          "noteTr": "Özetleyip tercihi sorun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Let us choose five. Please tell Emma.",
+          "tr": "Beşi seçelim. Lütfen Emma’ya söyle.",
+          "noteTr": "Kararı net biçimde iletin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "So we can choose ... — Yani ... seçebiliriz",
+        "ipa": "/səʊ wiː kæn tʃuːz/",
+        "tipTr": "So ile başlayan özet cümlesinde vurgu seçeneklere gelir.",
+        "words": [
+          "message",
+          "time",
+          "work",
+          "friend"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "İki öneriyi nasıl özetlersin?",
+          "sampleAnswerEn": "Emma can come at five, or we can meet after work.",
+          "sampleAnswerTr": "Emma beşte gelebilir ya da işten sonra buluşabiliriz."
+        },
+        {
+          "promptTr": "Kararı nasıl iletirsin?",
+          "sampleAnswerEn": "Let us choose five. Please tell Emma.",
+          "sampleAnswerTr": "Beşi seçelim. Lütfen Emma’ya söyle."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, iki farklı öneriyi özetleyip üçüncü kişiye aktarabilir.",
+      "learningObjectiveEn": "Learners can summarise two suggestions for a third person.",
+      "communicativeFunctionTr": "Arkadaşlar arasındaki plan farkını sade biçimde çözmek.",
+      "communicativeFunctionEn": "Mediate between two simple plans between friends."
+    },
+    {
+      "id": "spk9-video-a2",
+      "category": "onlineInteraction",
+      "level": "A2",
+      "title": "Joining a Video Call",
+      "titleTr": "Görüntülü Aramaya Katılmak",
+      "contextTr": "Bir görüntülü görüşmeye girerken kendini tanıtmak, sesi kontrol etmek ve söz sırası istemek.",
+      "keyPhrases": [
+        {
+          "en": "Can you hear me clearly?",
+          "tr": "Beni net duyuyor musun?",
+          "phonetic": "/kæn juː hɪə miː ˈklɪəli/",
+          "register": "daily",
+          "tipTr": "Teknik kontrol için yaygın soru."
+        },
+        {
+          "en": "I will raise my hand if I have a question.",
+          "tr": "Sorum olursa elimi kaldıracağım.",
+          "phonetic": "/aɪ wɪl reɪz maɪ hænd ɪf aɪ hæv ə ˈkwestʃən/",
+          "register": "formal",
+          "tipTr": "Söz sırası için görsel bir işaret."
+        },
+        {
+          "en": "Sorry, you are breaking up.",
+          "tr": "Kusura bakmayın, sesiniz kesiliyor.",
+          "phonetic": "/ˈsɒri, juː ɑː ˈbreɪkɪŋ ʌp/",
+          "register": "daily",
+          "tipTr": "Bağlantı sorununu nazikçe bildirir."
+        },
+        {
+          "en": "Could you repeat the last part?",
+          "tr": "Son kısmı tekrar edebilir misiniz?",
+          "phonetic": "/kʊd juː rɪˈpiːt ðə lɑːst pɑːt/",
+          "register": "formal",
+          "tipTr": "Nazik tekrar isteği."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Hello, can you hear me clearly?",
+          "tr": "Merhaba, beni net duyuyor musun?",
+          "noteTr": "Önce teknik kontrolü yapın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes, but you are breaking up a little.",
+          "tr": "Evet, ama sesiniz biraz kesiliyor.",
+          "noteTr": "Sorunu kısa ve nazik belirtin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Sorry. Could you repeat the last part?",
+          "tr": "Kusura bakmayın. Son kısmı tekrar edebilir misiniz?",
+          "noteTr": "Özür dileyip tekrar isteyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Of course. I will raise my hand for questions.",
+          "tr": "Tabii. Sorular için elimi kaldıracağım.",
+          "noteTr": "Süreç kuralını kısaca açıklayın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Can you hear me? — Beni duyuyor musun?",
+        "ipa": "/kæn juː hɪə miː/",
+        "tipTr": "Hear kelimesindeki /ɪə/ sesini uzatmayın; vurgu clearly üzerindedir.",
+        "words": [
+          "question",
+          "part",
+          "time",
+          "answer"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Ses kontrolünü nasıl yaparsın?",
+          "sampleAnswerEn": "Can you hear me clearly?",
+          "sampleAnswerTr": "Beni net duyuyor musun?"
+        },
+        {
+          "promptTr": "Bağlantı sorununu nasıl bildirirsin?",
+          "sampleAnswerEn": "Sorry, you are breaking up.",
+          "sampleAnswerTr": "Kusura bakmayın, sesiniz kesiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, görüntülü görüşmede temel teknik ve sıra ifadelerini kullanabilir.",
+      "learningObjectiveEn": "Learners can handle basic checks and turn-taking in a video call.",
+      "communicativeFunctionTr": "Çevrim içi görüşmede ses ve söz sırasını yönetmek.",
+      "communicativeFunctionEn": "Manage audio checks and turn-taking online."
+    },
+    {
+      "id": "spk9-clarify-a2",
+      "category": "onlineInteraction",
+      "level": "A2",
+      "title": "Clarifying a Short Chat Message",
+      "titleTr": "Kısa Bir Sohbet Mesajını Netleştirmek",
+      "contextTr": "Sohbet sırasında anlaşılmayan kısa bir mesajı nazikçe sorup karşı tarafın açıklamasını sağlamak.",
+      "keyPhrases": [
+        {
+          "en": "Do you mean Friday or Monday?",
+          "tr": "Cuma mı pazartesi mi demek istiyorsun?",
+          "phonetic": "/duː juː miːn ˈfraɪdeɪ ɔː ˈmʌndeɪ/",
+          "register": "daily",
+          "tipTr": "İki seçeneği net biçimde ayırır."
+        },
+        {
+          "en": "I meant the first option.",
+          "tr": "İlk seçeneği kastettim.",
+          "phonetic": "/aɪ ment ðə fɜːst ˈɒpʃən/",
+          "register": "daily",
+          "tipTr": "Yanlış anlamayı düzeltir."
+        },
+        {
+          "en": "Could you write it once more?",
+          "tr": "Bunu bir kez daha yazabilir misin?",
+          "phonetic": "/kʊd juː raɪt ɪt wʌns mɔː/",
+          "register": "daily",
+          "tipTr": "Yazılı tekrar talebi."
+        },
+        {
+          "en": "Thanks, now it is clear.",
+          "tr": "Teşekkürler, şimdi açık.",
+          "phonetic": "/θæŋks, naʊ ɪt ɪz klɪə/",
+          "register": "daily",
+          "tipTr": "Anlaşıldığını kısaca bildirir."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Do you mean Friday or Monday?",
+          "tr": "Cuma mı pazartesi mi demek istiyorsun?",
+          "noteTr": "Belirsiz iki seçeneği sorun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "I meant the first option.",
+          "tr": "İlk seçeneği kastettim.",
+          "noteTr": "Kastettiğiniz seçeneği net belirtin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Could you write it once more? I want to be sure.",
+          "tr": "Bunu bir kez daha yazabilir misin? Emin olmak istiyorum.",
+          "noteTr": "Nazikçe tekrar isteyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Of course. Friday at four.",
+          "tr": "Tabii. Cuma saat dört.",
+          "noteTr": "Net bilgiyi tekrar yazın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Do you mean ...? — ... demek mi istiyorsun?",
+        "ipa": "/duː juː miːn/",
+        "tipTr": "Mean vurgusu tek hecededir; soru cümlesinde son kelime hafif yükselir.",
+        "words": [
+          "option",
+          "Friday",
+          "Monday",
+          "message"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Belirsiz bir günü nasıl sorarsın?",
+          "sampleAnswerEn": "Do you mean Friday or Monday?",
+          "sampleAnswerTr": "Cuma mı pazartesi mi demek istiyorsun?"
+        },
+        {
+          "promptTr": "Tekrar isteğini nasıl yumuşatırsın?",
+          "sampleAnswerEn": "Could you write it once more?",
+          "sampleAnswerTr": "Bunu bir kez daha yazabilir misin?"
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, yazılı sohbette belirsizliği nazikçe giderebilir.",
+      "learningObjectiveEn": "Learners can resolve ambiguity politely in a chat.",
+      "communicativeFunctionTr": "Dijital yazışmada yanlış anlamayı hızlıca düzeltmek.",
+      "communicativeFunctionEn": "Repair a misunderstanding quickly in written chat."
     }
   ]
 }

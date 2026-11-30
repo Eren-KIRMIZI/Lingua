@@ -11,9 +11,12 @@
 > **22.345**; C1 yolu **5.350**, C2/C1 = **1,402**.
 > P7'de Writing Studio (12 görev) ve Listening Lab (12 öğe) eklendi; P8'de
 > ikisi de seviye başına 4'e çıkarıldı (24 + 24) ve 106 özgün C2 QA kaydı
-> dahili omurga boşluklarını kapattı. Ham veri **29.429**, hedef alanlar
-> **238 kayıtta 952/952** dolu. Müfredat yolu ve mevcut CEFR etiketleri
-> değişmedi; P8'in C2 kayıtları hiçbir müfredat yolunda değildir. Dayanak ve kaynaklar:
+> dahili omurga boşluklarını kapattı. P9'da grammar **145**, speaking **99**,
+> writing/listening **72 + 72**'ye çıkarıldı; ayrıca 24 Lingua editörel teması
+> ve 36 can-do öz değerlendirme ifadesi eklendi. Ham veri **29.429**, hedef
+> alanlar **388 kayıtta 1552/1552** dolu. Müfredat yolu ve mevcut CEFR etiketleri
+> değişmedi; P8'in C2 kayıtları hiçbir müfredat yolunda değildir. Tema ve can-do
+> içerikleri resmî CEFR onayı iddiası taşımaz. Dayanak ve kaynaklar:
 > [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md).
 
 ## 1. Neden gerekiyor?
@@ -87,19 +90,22 @@ olarak üretilir; onay olmadan etiket veya koleksiyon değişmez.
 | C2 | 4 → 16 | 3 → 12 | 2 → 4 | 6 → 8 |
 | **Toplam** | **48 → 109** | **30 → 81** | **12 → 27** | **58 → 65** |
 
-Writing Studio ve Listening Lab her seviyede 4'er girdi ekler; toplam
-**24 yazma görevi** ve **24 dinleme öğesi** (seviye başına 4 + 4). P7'de seviye
-başına 2 + 2 olan mevcut görev/öğe metinleri değiştirilmedi; P8 yalnızca yeni
-kimlikler ekledi.
+Writing Studio ve Listening Lab P9 itibarıyla her seviyede 12'er girdi ekler;
+toplam **72 yazma görevi** ve **72 dinleme öğesi** (P7 2 + 2, P8 +2 +2,
+P9 +8 +8; A1'de P9'in ilk iki kaydı `11`/`12`, kalanları `05`–`10` kimliklerini kullanır). P7'de seviye başına
+2 + 2 olan mevcut görev/öğe metinleri değiştirilmedi; P8 ve P9 yalnızca yeni
+kimlikler ekledi. P9 grammar/speaking kimlikleri `gram9-*` ve `spk9-*` önekini
+taşır (18 C1 + 18 C2 grammar; her seviyeye 3 speaking).
 
 İleri seviyelerde yeni kural sayısı artsa da önceki seviyelerin tekrarı
 (spiral tekrar) müfredatın parçası sayılır; hedef alanlar bu bağı tarif eder.
 
 Dengeli turlar (P5c, P6, P7) her seviyeye tur başına +2 grammar ve +2 speaking
-dersi ekledi; nihai sayılar: grammar **16 / 18 / 20 / 21 / 18 / 16 = 109**,
-speaking **12 / 14 / 15 / 15 / 13 / 12 = 81** (A1 → C2). Yeni ders kimlikleri
-`gram2-*`, `gram3-*`, `gram4-*`, `spk2-*`, `spk3-*` ve `spk4-*` önekini taşır;
-mevcut derslerin içeriği değişmedi.
+dersi ekledi; P9 C1/C2'ye +18 +18 grammar, her seviyeye +3 speaking eklendi.
+Nihai sayılar: grammar **16 / 18 / 20 / 21 / 36 / 34 = 145**, speaking
+**15 / 17 / 18 / 18 / 16 / 15 = 99** (A1 → C2). Yeni ders kimlikleri
+`gram2-*`, `gram3-*`, `gram4-*`, `gram9-*`, `spk2-*`, `spk3-*`, `spk4-*` ve
+`spk9-*` önekini taşır; mevcut derslerin içeriği değişmedi.
 
 ### Zorunlu hedef alanları (grammar + speaking + writing + listening)
 
@@ -110,8 +116,8 @@ Her kayıt şu 4 alanı içerir ve **hepsi dolu** olur:
 
 Writing Studio görevleri ve Listening Lab öğeleri de aynı 4 alanı taşır.
 Başlangıçta bu alanlar 78 dersin tamamında eksikti; P2 ile dolduruldu. Yeni
-dersler de aynı zorunlulukla üretilir. P8 itibarıyla 238 kayıt × 4 alan =
-**952/952** dolu, 0 eksik.
+dersler de aynı zorunlulukla üretilir. P9 itibarıyla 388 kayıt × 4 alan =
+**1552/1552** dolu, 0 eksik.
 
 ## 5. Uygulama aşamaları
 
@@ -127,15 +133,17 @@ dersler de aynı zorunlulukla üretilir. P8 itibarıyla 238 kayıt × 4 alan =
 | P5c | Dengeli tur: 250 phrase + 12 grammar + 12 speaking | Vocab + grammar + speaking | ✅ Tamam (`scripts/expand_curriculum_vocab.mjs`, `scripts/expand_curriculum_balanced.mjs`) |
 | P7 | Üçüncü dengeli tur: 250 phrase + 12 grammar + 12 speaking; Writing Studio (12) + Listening Lab (12) + Topic Map | Vocab + grammar + speaking + writing + listening | ✅ Tamam (P7 üretim betikleri; bkz. `CONTENT_GENERATION_POLICY.md`) |
 | P8 | C2 omurga QA kapanışı (106 kayıt); writing/listening 12 → 24; okunabilir P0 inceleme raporu; Seviye Yol Haritası + Konu Paketi ekranları | Vocab (C2 arşiv) + writing + listening + UI + raporlar | ✅ Tamam (`scripts/content_vocab_p8.mjs`, `scripts/generate_level_review_report.mjs`) |
+| P9 | C1/C2 grammar (36) + her seviyeye 3 speaking (18); writing/listening 24 → 72; 24 Lingua teması; 36 can-do öz değerlendirme ifadesi; yerel kalıcılık ve yedek desteği | Grammar + speaking + writing + listening + themes + can-do + UI + store | ✅ Tamam (`scripts/expand_curriculum_p9.mjs`, `scripts/build_themes_dataset.mjs`, `scripts/build_cando_dataset.mjs`) |
 
 P1 tamamlandığında mevcut veri hedefleri karşılamadığı için doğrulama
 "bilgi" (warn) modunda çalışır; P2/P3 tamamlandıktan sonra **yol bütünlüğü ve
-hedef alanları hata (error) modunda** doğrulanır. P5a/P5b/P5c/P6/P7/P8
+hedef alanları hata (error) modunda** doğrulanır. P5a/P5b/P5c/P6/P7/P8/P9
 tamamlandıktan sonra tüm modül sayıları hedeflere ulaştı: `validate_curriculum`
 **0 hata, 0 uyarı**. Birleşik kapı `node scripts/check_all.mjs` de geçti
-(TypeScript, production build, şema, içerik referansları, provenance, müfredat
-hizalaması, P0 inceleme raporu, hedefler, curriculum, kelime kalitesi, secret
-taraması — 0 bulgu — ve 77 regresyon testi); APK yeniden derlenmedi.
+(TypeScript, production build, veri seti üretimi, şema, içerik referansları,
+provenance, müfredat hizalaması, P0 inceleme raporu, hedefler, curriculum,
+kelime kalitesi, secret taraması — 0 bulgu — ve 78 regresyon testi);
+APK yeniden derlenmedi.
 Üretim yöntemi ve yasal sınırlar için
 [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md).
 
@@ -146,7 +154,9 @@ taraması — 0 bulgu — ve 77 regresyon testi); APK yeniden derlenmedi.
 - A1 ≤ A2 ≤ B1 ≤ B2 (modül bazında); C1/C2 sayıları §4 hedef tablosundaki sabit değerlerle doğrulanır.
 - Her müfredat yolu kelimesi tam bir seviyede, arşiv kelimesi hiçbir yolda değil.
 - Grammar/speaking/writing/listening: 4 hedef alanı dolu, boş alan = hata
-  (238 kayıt, 952/952).
+  (388 kayıt, 1552/1552).
+- Tema bağlantıları mevcut grammar/speaking/reading/writing/listening kimliklerini
+  gösterir; can-do ifadeleri öz değerlendirmedir, otomatik puan üretmez.
 - Özgünlük: `unverified: 0`, tek `lingua-original-v24` kuralı.
 
 ## 7. Kararlar ve üretilen artefaktlar
@@ -206,4 +216,15 @@ taraması — 0 bulgu — ve 77 regresyon testi); APK yeniden derlenmedi.
     Haritası / Konu Paketi ekranları Öğren sekmesinde; alt navigasyon değişmedi.
     P0 kuyruğu manuel incelemede tutuldu; CEFR etiketleri otomatik
     düzeltilmedi. Birleşik kapı 77 regresyon testiyle temiz; APK yeniden
-    derlenmedi.
+    derlenmedi. (P8 anlık görüntüsü.)
+14. P9: C1/C2 grammar 36 yeni dersle (`gram9-*`) 145'e, her seviyeye 3'er
+    speaking modülüyle (`spk9-*`) 99'a çıkarıldı. Writing Studio ve Listening
+    Lab seviye başına 12'ye çıkarıldı (72 + 72); mevcut 24 + 24 görev/öğe
+    metni değişmedi. 24 Lingua editörel teması (`public/datasets/themes/`)
+    mevcut modül kimliklerine bağlanır; 36 can-do ifadesi
+    (`public/datasets/cando/`) yalnızca yerel öz değerlendirme içindir ve puan
+    üretmez. Can-do seçimleri `partialize`/`merge`/yedek dosyası üzerinden
+    korunur; `PERSIST_VERSION` değişmedi. Hedef alanlar 388 kayıtta
+    1552/1552 dolu; kelime yolu, mevcut CEFR etiketleri ve alt navigasyon
+    sabit kaldı. Birleşik kapı 78 regresyon testiyle temiz; APK yeniden
+    derlenmedi. (P9 anlık görüntüsü.)

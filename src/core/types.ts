@@ -14,6 +14,9 @@ import type {
 import { CEFR_LEVELS, PARTS_OF_SPEECH } from './linguaTypes';
 
 export type Level = CEFRLevel;
+/** Self-assessment only. Never converted into a score or a certificate. */
+export type CanDoStatus = 'notYet' | 'developing' | 'confident';
+export type CanDoSelfAssessment = Record<string, CanDoStatus>;
 export type WordType = PartOfSpeech;
 export type SrsState = LinguaSrsState;
 export type StudyMode = LinguaStudyMode;

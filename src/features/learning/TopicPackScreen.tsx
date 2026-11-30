@@ -4,12 +4,22 @@ import { useNav, Route } from '../../app/navigation';
 import { useI18n } from '../../localization';
 import { CEFRLevel } from '../../core/types';
 import {
-  loadGrammarDataset, loadListeningDataset, loadReadingDataset,
-  loadSpeakingDataset, loadWritingDataset,
+  loadGrammarDataset, loadListeningDataset, loadReadingDataset, loadSpeakingDataset,
+  loadThemesDataset, loadWritingDataset, type Theme, type ThemeModule,
 } from '../../core/datasetLoaders';
 import { LevelBadge, TopBar } from '../../shared/ui';
 
-type ModuleKey = 'grammar' | 'speaking' | 'reading' | 'writing' | 'listening';
+type ModuleKey = ThemeModule;
+
+function routeFor(module: ThemeModule, id: string): Route {
+  switch (module) {
+    case 'grammar': return { name: 'grammar', lessonId: id };
+    case 'speaking': return { name: 'speaking', lessonId: id };
+    case 'reading': return { name: 'readingDetail', id };
+    case 'writing': return { name: 'writingDetail', id };
+    case 'listening': return { name: 'listeningDetail', id };
+  }
+}
 
 interface PackItem {
   id: string;
@@ -21,19 +31,26 @@ interface PackItem {
   route: Route;
 }
 
-export default function TopicPackScreen({ level, topic }: { level: CEFRLevel; topic?: string }) {
-  const { t } = useI18n();
+export default function TopicPackScreen(
+  { level, topic, themeId }: { level: CEFRLevel; topic?: string; themeId?: string },
+) {
+  const { t, lang } = useI18n();
   const { push, back } = useNav();
   const [items, setItems] = useState<PackItem[]>([]);
+  const [theme, setTheme] = useState<Theme | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     let alive = true;
     void Promise.all([
       loadGrammarDataset(), loadSpeakingDataset(), loadReadingDataset(),
-      loadWritingDataset(), loadListeningDataset(),
-    ]).then(([grammar, speaking, reading, writing, listening]) => {
+      loadWritingDataset(), loadListeningDataset(), loadThemesDataset(),
+    ]).then(([grammar, speaking, reading, writing, listening, themeData]) => {
       if (!alive) return;
+      const selectedTheme = themeId
+        ? (themeData?.themes ?? []).find((item) => item.id === themeId && item.level === level) ?? null
+        : null;
+      setTheme(selectedTheme);
       const next: PackItem[] = [];
       for (const lesson of (grammar?.lessons ?? []).filter((x) => x.level === level)) {
         next.push({
@@ -70,33 +87,51 @@ export default function TopicPackScreen({ level, topic }: { level: CEFRLevel; to
           route: { name: 'listeningDetail', id: item.id },
         });
       }
+      if (selectedTheme) {
+        next.length = 0;
+        for (const link of selectedTheme.items) {
+          next.push({
+            id: link.id, module: link.module, topic: link.topic,
+            title: link.title, titleTr: link.titleTr,
+            objective: link.learningObjectiveTr || undefined,
+            route: routeFor(link.module, link.id),
+          });
+        }
+      }
       setItems(next);
       setLoading(false);
     });
     return () => { alive = false; };
-  }, [level]);
+  }, [level, themeId]);
 
   const groups = useMemo(() => {
-    const filtered = topic ? items.filter((item) => item.topic === topic) : items;
+    const filtered = theme ? items : (topic ? items.filter((item) => item.topic === topic) : items);
     const map = new Map<string, PackItem[]>();
     for (const item of filtered) {
-      if (!map.has(item.topic)) map.set(item.topic, []);
-      map.get(item.topic)!.push(item);
+      const key = theme ? t(`topics.${item.module}`) : item.topic;
+      if (!map.has(key)) map.set(key, []);
+      map.get(key)!.push(item);
     }
     return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0]));
-  }, [items, topic]);
+  }, [items, topic, theme, t]);
 
-  const title = topic ?? t('topicPack.allTopics');
+  const title = theme
+    ? (lang === 'en' ? theme.title : theme.titleTr)
+    : topic ?? t('topicPack.allTopics');
+  const intro = theme
+    ? (lang === 'en' ? theme.objectiveEn : `${theme.summaryTr} ${theme.objectiveTr}`)
+    : t('topicPack.intro');
+  const note = theme ? t('themePack.note') : t('topicPack.note');
 
   return (
     <div className="screen">
-      <TopBar title={t('topicPack.title')} icon={<Compass size={19} />} onBack={back} />
+      <TopBar title={t(theme ? 'themePack.title' : 'topicPack.title')} icon={<Compass size={19} />} onBack={back} />
       <div className="screen-body">
         <div className="reading-intro">
           <div className="reading-intro-icon"><Compass size={22} /></div>
           <div>
             <h2>{title}</h2>
-            <p>{t('topicPack.intro')}</p>
+            <p>{intro}</p>
           </div>
         </div>
 
@@ -133,7 +168,7 @@ export default function TopicPackScreen({ level, topic }: { level: CEFRLevel; to
           </section>
         ))}
 
-        <p className="pack-note">{t('topicPack.note')}</p>
+        <p className="pack-note">{note}</p>
       </div>
     </div>
   );

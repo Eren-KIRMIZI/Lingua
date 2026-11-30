@@ -1,0 +1,305 @@
+{
+  "level": "C2",
+  "themes": [
+    {
+      "id": "theme-c2-01",
+      "level": "C2",
+      "title": "Academic and Literary Precision",
+      "titleTr": "Akademik ve Edebi Kesinlik",
+      "summaryTr": "Özet, akademik yazı ve edebî metinde kesin ifade seçimi.",
+      "objectiveTr": "Karmaşık bir metni kendi sözcüklerinle kesin ve özlü biçimde yeniden kurabilirsin.",
+      "objectiveEn": "You can recast a complex text in your own words with precision and economy.",
+      "icon": "graduation",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-absolutes-c2",
+          "title": "Absolute Constructions & Fronted Adverbials",
+          "titleTr": "Mutlak Yapılar ve Öne Alınmış Zarf Öbekleri",
+          "topic": "complexStructures",
+          "learningObjectiveTr": "Mutlak yapı ve geçiş öbekleriyle anlatıma retorik çerçeve kurabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram-complex-c2-nuance",
+          "title": "Subjunctive, Ellipsis & Fronting for Rhetorical Precision",
+          "titleTr": "Mandative Subjunctive, Eksiltme (Ellipsis) ve Vurgu Öne Çekme",
+          "topic": "complexStructures",
+          "learningObjectiveTr": "Subjunctive, ellipsis ve fronting yapılarını retorik hassasiyetle kullanabilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-c2-03",
+          "title": "What institutions remember",
+          "titleTr": "Kurumlar neyi hatırlar",
+          "topic": "academic",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "reading",
+          "id": "read-c2-01",
+          "title": "The architecture of memory",
+          "titleTr": "Hafızanın mimarisi",
+          "topic": "literature",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-01",
+          "title": "An abstract on collective memory",
+          "titleTr": "Kolektif hafıza hakkında bir özet",
+          "topic": "abstract",
+          "learningObjectiveTr": "Öğrenci, akademik bir özette problem, yaklaşım, yöntem ve katkıyı ölçülü bir kayıtla birleştirebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-05",
+          "title": "A Compact Research Abstract",
+          "titleTr": "Özlü Bir Araştırma Özeti",
+          "topic": "academic",
+          "learningObjectiveTr": "Öğrenci, akademik bir abstract’ı amaç, yöntem, bulgu ve sınırla yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c2-02",
+          "title": "How institutions remember",
+          "titleTr": "Kurumlar nasıl hatırlar?",
+          "topic": "conference",
+          "learningObjectiveTr": "Öğrenci, bir akademik konuşmada kurum hafızası, tutarlılık ve doğruluk ayrımını takip edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-c2-02",
+      "level": "C2",
+      "title": "Public Communication",
+      "titleTr": "Kamu İletişimi",
+      "summaryTr": "Geniş kitleye yönelik konuşma, yazı ve medya dili.",
+      "objectiveTr": "Kamuya yönelik bir açıklamayı net, ölçülü ve tutarlı bir üslupla yazabilirsin.",
+      "objectiveEn": "You can write a public statement in a clear, measured and consistent register.",
+      "icon": "sparkles",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-fluency-c2",
+          "title": "Diplomacy, Irony & High-Stakes Negotiation",
+          "titleTr": "C2 Diplomasi, İnce Vurgu ve Üst Düzey Müzakere",
+          "topic": "fluencyPronunciation",
+          "learningObjectiveTr": "Diplomasi, ince vurgu ve ironik anlamı bağlama uygun kullanabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-improv-c2",
+          "title": "Extended Improvised Discourse with Minimal Repair",
+          "titleTr": "Minimal Düzeltmeyle Uzun Doğaçlama Konuşma",
+          "topic": "fluencyPronunciation",
+          "learningObjectiveTr": "Hazırlıksız uzun ve yapılandırılmış bir konuşmayı akıcı sürdürebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-debate-c2",
+          "title": "Intellectual Debate, Nuanced Reframing & Epistemic Precision",
+          "titleTr": "Üst Düzey Münazara, Çerçeve Değiştirme ve İncelikli İfade",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Bir argümanı yeniden çerçevelendirip epistemik hassasiyetle tartışabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-07",
+          "title": "A Diplomatic Response",
+          "titleTr": "Diplomatik Bir Yanıt",
+          "topic": "public communication",
+          "learningObjectiveTr": "Öğrenci, hassas bir konuda teslim edici ve kararlı bir yanıt yazabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-12",
+          "title": "A Nuanced Public Statement",
+          "titleTr": "İncelikli Bir Kamuoyu Açıklaması",
+          "topic": "public communication",
+          "learningObjectiveTr": "Öğrenci, belirsiz bir konuda ölçülü ve güven veren açıklama yazabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-02",
+          "title": "Editorial: the cost of convenience",
+          "titleTr": "Başyazı: Kolaylığın bedeli",
+          "topic": "editorial",
+          "learningObjectiveTr": "Öğrenci, karşıt görüşü ciddiye alan ve ölçülü bir öneriye varan bir başyazı yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c2-06",
+          "title": "A Diplomatic Statement",
+          "titleTr": "Diplomatik Bir Açıklama",
+          "topic": "public communication",
+          "learningObjectiveTr": "Öğrenci, teslim edici dildeki kesin sınırı ve öneriyi anlayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c2-09",
+          "title": "A Public Statement Under Uncertainty",
+          "titleTr": "Belirsizlikte Kamuoyu Açıklaması",
+          "topic": "public communication",
+          "learningObjectiveTr": "Öğrenci, belirsizlik ile doğrulanmış bilgiyi ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-c2-03",
+      "level": "C2",
+      "title": "Policy and Historical Memory",
+      "titleTr": "Politika ve Tarihsel Bellek",
+      "summaryTr": "Politika notu, tarihsel bağlam ve kurumsal kararların dili.",
+      "objectiveTr": "Bir politika kararını tarihsel bağlamıyla birlikte ayrıntılı biçimde açıklayabilirsin.",
+      "objectiveEn": "You can explain a policy decision together with its historical context in detail.",
+      "icon": "layers",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram9-granted-that-c2",
+          "title": "Premise Concessions: “granted that / granting that”",
+          "titleTr": "Öncül Teslimi: “granted that / granting that”",
+          "topic": "conditionals",
+          "learningObjectiveTr": "Öğrenci, granted that ile tartışma öncülleri kurabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram9-had-it-not-c2",
+          "title": "Inverted Third Conditionals: “Had it not been for ...”",
+          "titleTr": "“Had it not been for ...” ile Üçüncü Koşul Devrikliği",
+          "topic": "conditionals",
+          "learningObjectiveTr": "Öğrenci, geçmişe ait karşılgıçlı koşulları devrik yapıda yazabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-04",
+          "title": "A policy memo on slow travel",
+          "titleTr": "Yavaş seyahat hakkında bir politika notu",
+          "topic": "policy memo",
+          "learningObjectiveTr": "Öğrenci, bir politika önerisini kaynak, itiraz ve ölçülebilir sonuçla birlikte yazabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-06",
+          "title": "A Critical Review of a Proposal",
+          "titleTr": "Bir Önerinin Eleştirel İncelemesi",
+          "topic": "policy",
+          "learningObjectiveTr": "Öğrenci, bir öneriyi varsayımlarıyla birlikte eleştirel biçimde değerlendirebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c2-04",
+          "title": "A briefing on resources",
+          "titleTr": "Kaynaklar hakkında bir bilgi notu",
+          "topic": "policy briefing",
+          "learningObjectiveTr": "Öğrenci, bir bilgi notunda niyet, itiraz ve ölçülebilir sonucu ayırt edebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c2-03",
+          "title": "Agreement is not accuracy",
+          "titleTr": "Uyum doğruluk değildir",
+          "topic": "historical memory",
+          "learningObjectiveTr": "Öğrenci, bir akademik tartışmada uyum, doğruluk ve koşullar arasındaki ayrımı takip edebilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-c2-04",
+          "title": "The quiet return of the neighbourhood",
+          "titleTr": "Mahallenin sessiz dönüşü",
+          "topic": "community",
+          "learningObjectiveTr": ""
+        }
+      ]
+    },
+    {
+      "id": "theme-c2-04",
+      "level": "C2",
+      "title": "Negotiation and Mediation",
+      "titleTr": "Müzakere ve Aracılık",
+      "summaryTr": "Çok taraflı görüşme, aracılık ve kesin sonuç cümleleri.",
+      "objectiveTr": "Farklı tarafların konumlarını hassas biçimde özetleyip ortak bir zemin önerebilirsin.",
+      "objectiveEn": "You can summarise different parties’ positions and propose common ground with precision.",
+      "icon": "compass",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-rhetorical-c2",
+          "title": "Rhetorical Questions & Appositive Framing",
+          "titleTr": "Retorik Sorular ve Apposition Çerçevesi",
+          "topic": "sentenceForms",
+          "learningObjectiveTr": "Retorik soru ve appositive yapılarla ikna edici bir anlatım kurabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram9-let-alone-c2",
+          "title": "After a Negative: “let alone”",
+          "titleTr": "Olumsuz Cümleden Sonra: “let alone”",
+          "topic": "sentenceForms",
+          "learningObjectiveTr": "Öğrenci, let alone ile olumsuzlamayı daha güçlü bir öğeye taşıyabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-mediation-c2",
+          "title": "Mediating Stance, Register & Cultural Assumptions",
+          "titleTr": "Tutum, Register ve Kültürel Varsayımları Aracılık Etme",
+          "topic": "mediation",
+          "learningObjectiveTr": "Farklı üslup ve kültürel varsayımları taraflara anlaşılır biçimde aktarabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk2-stakeholders-c2",
+          "title": "Mediating Between Conflicting Stakeholders",
+          "titleTr": "Çatışan Paydaşlar Arasında Aracılık",
+          "topic": "mediation",
+          "learningObjectiveTr": "İki tarafın konumunu tarafsızca çerçeveleyip ortak bir karara yönlendirebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk3-closing-decision-c2",
+          "title": "Closing a High-Stakes Decision",
+          "titleTr": "Yüksek Riskli Bir Kararı Sonuçlandırma",
+          "topic": "mediation",
+          "learningObjectiveTr": "Yüksek riskli bir kararı gerekçe ve gözden geçirme planıyla kapatabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk4-diplomatic-decline-c2",
+          "title": "Declining an Invitation Diplomatically",
+          "titleTr": "Bir Daveti Nazik ve Net Biçimde Reddetme",
+          "topic": "interactionStrategies",
+          "learningObjectiveTr": "Bir daveti takdirle, netlikle ve alternatifle reddedebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-c2-10",
+          "title": "A Post-Mortem Summary",
+          "titleTr": "Bir Olay Sonrası Değerlendirme Özeti",
+          "topic": "workplace",
+          "learningObjectiveTr": "Öğrenci, bir süreç hatasını suçlamadan ve önlemle özetleyebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c2-11",
+          "title": "High-Stakes Virtual Negotiation",
+          "titleTr": "Yüksek Riskli Sanal Müzakere",
+          "topic": "negotiation",
+          "learningObjectiveTr": "Öğrenci, yüksek riskli müzakerede çekince ve koşullu kapanışı anlayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-c2-01",
+          "title": "The moral cost of convenience",
+          "titleTr": "Kolaylığın ahlaki maliyeti",
+          "topic": "debate",
+          "learningObjectiveTr": "Öğrenci, bir tartışmada karşıt konumları ve ortak zemini ayırt edebilir."
+        }
+      ]
+    }
+  ]
+}

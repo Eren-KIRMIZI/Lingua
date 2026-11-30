@@ -156,6 +156,310 @@
       "learningObjectiveEn": "Learners can answer a complaint with accountability, clarity and a concrete remedy.",
       "communicativeFunctionTr": "Özür dilemek, açıklama sunmak ve telafi önermek.",
       "communicativeFunctionEn": "Apologising, explaining and offering a remedy."
+    },
+    {
+      "id": "write-c1-05",
+      "level": "C1",
+      "category": "academic",
+      "title": "A Short Policy Brief",
+      "titleTr": "Kısa Bir Politika Notu",
+      "topic": "policy",
+      "promptTr": "Bir okul politikası için kısa bir not yaz. Sorun, kanıt, seçenek ve öneri bölümlerini kullan.",
+      "structureTr": [
+        "Sorunu bir cümlede tanımla.",
+        "Kanıtı özetle.",
+        "İki seçeneği karşılaştır.",
+        "Önerini gerekçelendir.",
+        "Uygulama sınırını belirt."
+      ],
+      "targetWords": 180,
+      "modelAnswerEn": "Late homework reduces the usefulness of feedback in our courses. A small survey of three classes shows that most students submit work after the evening deadline, when teachers have already prepared the next lesson. One option is to move the deadline earlier; another is to introduce a short grace period. The second option seems more practical because it preserves the routine while recognising genuine delays. It should be reviewed after one term, since the survey does not cover part-time students.",
+      "modelAnswerTr": "Ödev gecikmeleri derslerimizde geri bildirimin faydasını azaltıyor. Üç sınıfla yapılan küçük bir anket, çoğu öğrencinin akşam son teslim saatinden sonra ödev verdiğini ve öğretmenlerin sonraki dersi hazırladığını gösteriyor. Bir seçenek süreyi öne almak, diğeri kısa bir hoşgörü süresi eklemek. İkinci seçenek daha uygulanabilir görünüyor; rutini korurken gerçek gecikmeleri tanıyor. Anket yarı zamanlı öğrencileri kapsamadığı için bir dönem sonra gözden geçirilmeli.",
+      "checklistTr": [
+        "Sorun bir cümlede mi?",
+        "Seçenekler karşılaştırıldı mı?",
+        "Sınırlandırma yazıldı mı?"
+      ],
+      "focusWords": [
+        "policy",
+        "evidence",
+        "practice",
+        "result"
+      ],
+      "focusGrammar": [
+        "gram9-appositive-that-c1",
+        "gram9-participial-conjunctions-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, kanıta dayalı kısa bir politika notu yapılandırabilir.",
+      "learningObjectiveEn": "Learners can structure a brief evidence-informed policy note.",
+      "communicativeFunctionTr": "Kurumsal bir sorunu seçenek ve sınırla birlikte sunmak.",
+      "communicativeFunctionEn": "Present an institutional problem with options and limits."
+    },
+    {
+      "id": "write-c1-06",
+      "level": "C1",
+      "category": "academic",
+      "title": "A Research Summary with Scope",
+      "titleTr": "Kapsamı Belirtilmiş Bir Araştırma Özeti",
+      "topic": "research",
+      "promptTr": "Bir araştırmanın bulgusunu özetle; kapsamını ve tek bir sınırını açıkça belirt.",
+      "structureTr": [
+        "Araştırma sorusunu yaz.",
+        "Ana bulguyu özetle.",
+        "Örneklemi belirt.",
+        "Sonucun geçerli olduğu alanı sınırla.",
+        "Bir sınırlama ekle."
+      ],
+      "targetWords": 180,
+      "modelAnswerEn": "The study asked whether short practice sessions improve accuracy in second-language writing. Its main finding is that ten-minute sessions, repeated four times a week, reduced repeated errors in a group of university students. The result applies to guided practice, not to unrestricted free writing. Because the group included only one faculty, the authors avoid a general claim about all learners.",
+      "modelAnswerTr": "Çalışma kısa pratik oturumlarının ikinci dil yazımındaki doğruluğu artırıp artırmadığını sordu. Ana bulgu, haftada dört kez tekrarlanan on dakikalık oturumların üniversite öğrencilerinde tekrar eden hataları azalttığı. Sonuç, yönlendirilmiş pratik için geçerli; serbest yazım için değil. Grup yalnızca bir fakülteden oluştuğu için yazarlar tüm öğrenenler hakkında genel bir iddia ileri sürmüyor.",
+      "checklistTr": [
+        "Bulgu net mi?",
+        "Kapsam sınırlandırıldı mı?",
+        "Sınırlama açık mı?"
+      ],
+      "focusWords": [
+        "research",
+        "result",
+        "practice",
+        "context"
+      ],
+      "focusGrammar": [
+        "gram9-insofar-as-c2",
+        "gram9-appositive-that-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, araştırma bulgusunu kapsam ve sınırlamayla özetleyebilir.",
+      "learningObjectiveEn": "Learners can summarise a finding with scope and limitation.",
+      "communicativeFunctionTr": "Akademik sonuçları dikkatli ve ölçülü aktarmak.",
+      "communicativeFunctionEn": "Report academic findings with precision and restraint."
+    },
+    {
+      "id": "write-c1-07",
+      "level": "C1",
+      "category": "creative",
+      "title": "An Editorial on Public Transport",
+      "titleTr": "Toplu Taşıma Hakkında Bir Köşe Yazısı",
+      "topic": "media",
+      "promptTr": "Toplu taşıma ile ilgili kısa bir köşe yazısı yaz. Bir görüşü savun ve karşı görüşe yer ver.",
+      "structureTr": [
+        "Görüşünü açıkça belirt.",
+        "İki gerekçe sun.",
+        "Karşı görüşü teslim et.",
+        "Yanıtını ver.",
+        "Ölçülü bir sonuç yaz."
+      ],
+      "targetWords": 185,
+      "modelAnswerEn": "A reliable bus service matters more than a new road in our district. Frequent buses reduce the need for parking and give students and older residents a predictable way to travel. Supporters of the road argue that cars move faster when traffic is spread out; that may be true at off-peak hours. Yet the road does not help people who cannot drive. A better timetable would serve more residents at a lower social cost.",
+      "modelAnswerTr": "Bölgemizde güvenilir bir otobüs hizmeti yeni bir yoldan daha önemli. Sık otobüsler park ihtiyacını azaltır ve öğrencilere ile yaşlı sakinlere öngörülebilir bir ulaşım sağlar. Yolun savunucuları trafik dağıldığında arabaların daha hızlı gittiğini söylüyor; bu yoğun olmayan saatlerde doğru olabilir. Ancak yol, araç kullanamayan insanlara yardımcı olmuyor. Daha iyi bir tarife daha az toplumsal maliyetle daha çok kişiye hizmet eder.",
+      "checklistTr": [
+        "Görüş açık mı?",
+        "Karşı görüş teslim edildi mi?",
+        "Yanıt gerekçeli mi?"
+      ],
+      "focusWords": [
+        "transport",
+        "result",
+        "argument",
+        "people"
+      ],
+      "focusGrammar": [
+        "gram9-not-so-much-as-c1",
+        "gram-concession-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, karşı görüşü teslim ederek görüşünü savunan bir yazı yazabilir.",
+      "learningObjectiveEn": "Learners can defend a position while conceding a counterargument.",
+      "communicativeFunctionTr": "Kamuoyu yazısında denge ve kesinliği birlikte kullanmak.",
+      "communicativeFunctionEn": "Balance concession and conviction in public writing."
+    },
+    {
+      "id": "write-c1-08",
+      "level": "C1",
+      "category": "workplace",
+      "title": "A Mediation Note",
+      "titleTr": "Bir Arabuluculuk Notu",
+      "topic": "mediation",
+      "promptTr": "İki tarafın konumunu özetleyip ortak bir çerçeve öneren not yaz.",
+      "structureTr": [
+        "Tarafları tanıt.",
+        "Her konumu tarafsız özetle.",
+        "Ortak noktayı belirt.",
+        "Çerçeve önerisi getir.",
+        "Doğrulama cümlesiyle bitir."
+      ],
+      "targetWords": 185,
+      "modelAnswerEn": "The design team prioritises visual consistency; the support team prioritises speed of change. Both are responding to real user needs, and neither position is unreasonable. The shared aim is to make the product easier to use without delaying fixes. I suggest a two-tier review: urgent changes follow a short path, while visual changes follow the full checklist. Have I represented both concerns fairly?",
+      "modelAnswerTr": "Tasarım ekibi görsel tutarlılığı, destek ekibi değişiklik hızını önceliklendiriyor. İkisi de gerçek kullanıcı ihtiyaçlarına yanıt veriyor ve hiçbir konum mantıksız değil. Ortak amaç, ürünü geciktirmeden kullanımı kolaylaştırmak. İki aşamalı bir inceleme öneriyorum: acil değişiklikler kısa yoldan, görsel değişiklikler tam kontrol listesiyle ilerler. İki endişeyi adil temsil ettim mi?",
+      "checklistTr": [
+        "İki konum tarafsız mı?",
+        "Ortak nokta var mı?",
+        "Öneri uygulanabilir mi?"
+      ],
+      "focusWords": [
+        "design",
+        "result",
+        "question",
+        "product"
+      ],
+      "focusGrammar": [
+        "gram9-whether-or-c1",
+        "gram-stance-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, iki tarafı tarafsızca özetleyip ortak çözüm çerçevesi önerebilir.",
+      "learningObjectiveEn": "Learners can summarise two positions neutrally and propose a shared frame.",
+      "communicativeFunctionTr": "Anlaşmazlığı suçlamadan yapıcı bir çerçeveye taşımak.",
+      "communicativeFunctionEn": "Reframe a disagreement without assigning blame."
+    },
+    {
+      "id": "write-c1-09",
+      "level": "C1",
+      "category": "creative",
+      "title": "A Reflection on a Quote",
+      "titleTr": "Bir Söz Üzerine Düşünce",
+      "topic": "literature",
+      "promptTr": "Kısa bir sözü yorumlayan bir paragraf yaz. Anlamını ve kişisel bir örneğini ver.",
+      "structureTr": [
+        "Sözü veya fikri aktar.",
+        "Olası anlamını açıkla.",
+        "Başka bir okumayı teslim et.",
+        "Kişisel örnek ver.",
+        "Sonuç cümlesi yaz."
+      ],
+      "targetWords": 180,
+      "modelAnswerEn": "The idea that careful listening is a form of action changes how we view quiet people in a meeting. It suggests that attention is not passive; it shapes what others feel able to say. One might object that action requires a visible decision. My own experience with a student who spoke only after a long pause suggests otherwise: the pause was not silence, but preparation. We should therefore treat listening as skilled work.",
+      "modelAnswerTr": "Dikkatli dinlemenin bir eylem biçimi olduğu fikri, toplantıdaki sessiz insanlara bakışımızı değiştirir. Dikkat edilmenin pasif olmadığını; başkalarının neyi söyleyebileceğini şekillendirdiğini gösterir. Bir kişi eylemin görünür bir karar gerektirdiğine itiraz edebilir. Uzun bir duraklamadan sonra konuşan bir öğrenciyle yaşadığım deneyim bunun aksini gösteriyor: o duraklama sessizlik değil hazırlıktı. Bu yüzden dinlemeyi uzmanlık gerektiren bir iş olarak görmeliyiz.",
+      "checklistTr": [
+        "Fikir açıkça aktarıldı mı?",
+        "Karşı okuma teslim edildi mi?",
+        "Kişisel örnek var mı?"
+      ],
+      "focusWords": [
+        "question",
+        "result",
+        "practice",
+        "idea"
+      ],
+      "focusGrammar": [
+        "gram9-as-it-were-c2",
+        "gram9-fronted-adverbials-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir fikri karşı okuma ve kişisel örnekle yorumlayabilir.",
+      "learningObjectiveEn": "Learners can interpret an idea with a counter-reading and example.",
+      "communicativeFunctionTr": "Edebi bir fikli kişisel deneyimle ilişkilendirmek.",
+      "communicativeFunctionEn": "Connect an abstract idea to lived experience."
+    },
+    {
+      "id": "write-c1-10",
+      "level": "C1",
+      "category": "workplace",
+      "title": "A Negotiation Email with Conditions",
+      "titleTr": "Koşullu Bir Müzakere E-postası",
+      "topic": "negotiation",
+      "promptTr": "Bir iş anlaşmasına koşullu onay veren e-posta yaz. Çekinceni ve sonraki adımı belirt.",
+      "structureTr": [
+        "Kararı açıkla.",
+        "Onayın koşullarını yaz.",
+        "Çekinceni gerekçelendir.",
+        "Sonraki adımı öner.",
+        "Kapanışı net biçimde yap."
+      ],
+      "targetWords": 190,
+      "modelAnswerEn": "We are prepared to approve the proposal in principle. Our approval is conditional on a revised timeline and on the safety review being completed before publication. The current timeline assumes that two teams can share one reviewer, which we do not consider realistic. If the review is scheduled for the first week of next month, we can sign the agreement on Friday. Please confirm both points by Wednesday.",
+      "modelAnswerTr": "Öneriyi ilke olarak onaylamaya hazırız. Onayımız revize edilmiş bir takvime ve yayından önce güvenlik incelemesinin tamamlanmasına bağlı. Mevcut takvim iki ekibin aynı inceleyiciyi paylaşabileceğini varsayıyor; bunu gerçekçi bulmuyoruz. İnceleme gelecek ayın ilk haftasına planlanırsa cuma günü anlaşmayı imzalayabiliriz. Lütfen iki noktayı çarşamba’ya kadar doğrulayın.",
+      "checklistTr": [
+        "Koşullar belli mi?",
+        "Çekince gerekçeli mi?",
+        "Sonraki adım net mi?"
+      ],
+      "focusWords": [
+        "agreement",
+        "result",
+        "review",
+        "decision"
+      ],
+      "focusGrammar": [
+        "gram9-whether-or-c1",
+        "gram9-insofar-as-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, koşullu onayı net ve profesyonel bir e-postada ifade edebilir.",
+      "learningObjectiveEn": "Learners can express conditional approval in a professional email.",
+      "communicativeFunctionTr": "Ticari yazışmada çekince ve kabulü birlikte yönetmek.",
+      "communicativeFunctionEn": "Manage reservation and acceptance in professional correspondence."
+    },
+    {
+      "id": "write-c1-11",
+      "level": "C1",
+      "category": "academic",
+      "title": "A Technical Process Explanation",
+      "titleTr": "Teknik Bir Süreç Açıklaması",
+      "topic": "technology",
+      "promptTr": "Bir yazılım sürecini uzman olmayan bir okura sade biçimde açıkla.",
+      "structureTr": [
+        "Amacı belirt.",
+        "İlk aşamayı anlat.",
+        "İkinci aşamayı ekle.",
+        "Bir riski açıkla.",
+        "Sonucu özetle."
+      ],
+      "targetWords": 185,
+      "modelAnswerEn": "The purpose of the update is to reduce repeated errors without slowing the service. First, the system collects a short record of each failed request. Next, it compares that record with earlier cases and groups similar patterns. Engineers then review only the largest group, which makes the work manageable. One risk is that rare errors remain hidden because they appear in small groups. The team therefore checks a small sample of those cases every week.",
+      "modelAnswerTr": "Güncellemenin amacı hizmeti yavaşlatmadan tekrar eden hataları azaltmak. Önce sistem her başarısız isteğin kısa kaydını toplar. Ardından bu kaydı önceki durumlarla karşılaştırıp benzer örüntüleri gruplar. Mühendisler sadece en büyük grubu inceler; böylece iş yönetilebilir olur. Bir risk, nadir hataların küçük gruplarda gizli kalması. Bu yüzden ekip her hafta o durumlardan küçük bir örnek kontrol eder.",
+      "checklistTr": [
+        "Aşamalar sıralı mı?",
+        "Risk açıklandı mı?",
+        "Dil sade mi?"
+      ],
+      "focusWords": [
+        "system",
+        "error",
+        "result",
+        "process"
+      ],
+      "focusGrammar": [
+        "gram9-extraposition-c1",
+        "gram9-participial-conjunctions-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, teknik bir süreci uzman olmayan okura sadeleştirerek açıklayabilir.",
+      "learningObjectiveEn": "Learners can explain a technical process to a non-specialist.",
+      "communicativeFunctionTr": "Uzman bilgisini erişilebilir ve doğru biçimde sunmak.",
+      "communicativeFunctionEn": "Make technical knowledge accessible without distortion."
+    },
+    {
+      "id": "write-c1-12",
+      "level": "C1",
+      "category": "creative",
+      "title": "A Cultural Observation",
+      "titleTr": "Bir Kültürel Gözlem",
+      "topic": "culture",
+      "promptTr": "İki kültür arasındaki küçük bir iletişim farkını gözlem ve yorumla birlikte yaz.",
+      "structureTr": [
+        "Gözlemi tanıt.",
+        "İki davranışı karşılaştır.",
+        "Olası yanlış anlamayı yaz.",
+        "Yorumunu ekle.",
+        "Son cümlede genel bir ders çıkar."
+      ],
+      "targetWords": 195,
+      "modelAnswerEn": "In one meeting style, a direct question is treated as a sign of preparation; in another, it can sound like a challenge. The difference is small but consequential. A visitor who asks for immediate clarification may be read as impatient, while the visitor believes they are efficient. Neither reading is wrong; they simply start from different expectations. Noticing this gap allows us to ask about intentions before judging tone.",
+      "modelAnswerTr": "Bir toplantı tarzında doğrudan soru hazırlık işareti sayılır; başka bir tarzda meydan okuma gibi duyulabilir. Fark küçük ama sonuçları önemli. Hemen açıklama isteyen bir ziyaretçi sabırsız olarak okunabilir; ziyaretçi ise verimli olduğunu düşünür. Ne okuma yanlıştır; yalnızca farklı beklentilerle başlarlar. Bu boşluğu fark etmek, tonda karar vermeden önce niyeti sormamızı sağlar.",
+      "checklistTr": [
+        "İki davranış karşılaştırıldı mı?",
+        "Yanlış anlama yazıldı mı?",
+        "Genel ders var mı?"
+      ],
+      "focusWords": [
+        "question",
+        "context",
+        "result",
+        "people"
+      ],
+      "focusGrammar": [
+        "gram9-not-so-much-as-c1",
+        "gram9-fronted-adverbials-c1"
+      ],
+      "learningObjectiveTr": "Öğrenci, kültürel bir iletişim farkını ötelemeyle yorumlayabilir.",
+      "learningObjectiveEn": "Learners can interpret a cultural communication difference with nuance.",
+      "communicativeFunctionTr": "Kültürel farkı yargılamadan açıklamak.",
+      "communicativeFunctionEn": "Explain a cultural difference without judging it."
     }
   ]
 }

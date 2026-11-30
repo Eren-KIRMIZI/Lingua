@@ -5,16 +5,17 @@
 > Mevcut CEFR etiketleri otomatik değiştirilmez; grammar veri setine dokunulmaz; alt navigasyon değişmez.
 >
 > Not: aşağıdaki sayılar yazıldığı turun anlık görüntüsüdür. Güncel kapsam
-> (P8): 29.429 ham kelime, 22.345 kelime yolu, 109 grammar, 81 speaking,
-> 238 kayıtta 952/952 hedef alanı; ayrıntı: [`CURRICULUM_SPEC.md`](CURRICULUM_SPEC.md).
+> (P9): 29.429 ham kelime, 22.345 kelime yolu, 145 grammar, 99 speaking,
+> 388 kayıtta 1552/1552 hedef alanı; ayrıntı: [`CURRICULUM_SPEC.md`](CURRICULUM_SPEC.md).
 >
-> P8 notu: Writing Studio (24 görev, seviye başına 4) ve Listening Lab
-> (24 öğe, seviye başına 4) mevcut **Öğren** sekmesinde; alt navigasyon değişmez
-> (Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar). Topic Map mevcut
-> grammar/speaking/reading/writing/listening konularını seviye bazında toplayan
-> toplu görünümdür, yeni veri seti değildir. Seviye Yol Haritası, Konu Paketi ve
-> okunabilir P0 inceleme raporu da eklendi. Birleşik kapı
-> `node scripts/check_all.mjs` geçti (77 regresyon testi); APK güncellenmedi.
+> P9 notu: Writing Studio (72 görev, seviye başına 12) ve Listening Lab
+> (72 öğe, seviye başına 12) mevcut **Öğren** sekmesinde; alt navigasyon değişmez
+> (Ana Sayfa, Kelimelerim, Öğren, Çiftliğim, Ayarlar). Topic Map, Seviye Yol
+> Haritası, Konu Paketi ve 24 Lingua teması mevcut modüllerin seviye/başlık
+> bazında toplu görünümleridir; yeni kelime veri seti değildir. 36 can-do ifadesi
+> yalnızca yerel öz değerlendirme içindir, puan vermez. Okunabilir P0 inceleme
+> raporu da eklendi. Birleşik kapı `node scripts/check_all.mjs` geçti
+> (78 regresyon testi); APK güncellenmedi.
 
 ## Sprint 0 — Temel güvenilirlik (P0 · 1 sprint)
 

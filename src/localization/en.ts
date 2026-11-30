@@ -116,6 +116,7 @@ export const en: Dict = {
     fillBlank: 'Sentence Completion', fillBlankDesc: 'Fill the missing word in real context',
     hard: 'Hard Words', hardDesc: 'Focus on words you miss most often',
     custom: 'Custom Session', customDesc: 'Choose mode, count, collection and CEFR level',
+    canDoShortcut: 'My Can-Do Skills', canDoShortcutDesc: 'A1 – C2 · Assess yourself, no automatic score',
     recentSessions: 'Recent Sessions', completed: 'Completed', great: 'Great', goodJob: 'Good job',
     noSessions: 'No sessions yet', noSessionsDesc: 'Pick a mode to start your first session.',
     setup: 'Session Setup', mode: 'Mode', wordCount: 'Word count', source: 'Word source',
@@ -277,6 +278,7 @@ export const en: Dict = {
     title: 'Topic Map', subtitle: 'A1–C2 topics and skills',
     intro: 'See the curriculum themes by level in one place. Labels are Lingua editorial categories, not an official CEFR topic list.',
     cardDesc: 'All themes by level', levelFilter: 'Level', empty: 'No topic records for this level.', count: 'topics',
+    themes: 'Theme Packs', themeCount: 'themes', themeBadge: 'Lingua theme',
     grammar: 'Grammar', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', listening: 'Listening',
   },
   roadmap: {
@@ -302,6 +304,22 @@ export const en: Dict = {
     title: 'Topic Pack', intro: 'Every module record for this topic on one screen. Lingua original content; not an official CEFR topic list.',
     allTopics: 'All topics', items: 'records', empty: 'No records for this topic at this level.',
     note: 'Writing and listening do not assign scores; they are for self-assessment and comprehension.',
+  },
+  themePack: {
+    title: 'Theme Pack', intro: 'This Lingua theme brings together related grammar, speaking, reading, writing and listening work at the same level.',
+    items: 'activities', empty: 'No activities in this theme yet.',
+    note: 'Themes are Lingua editorial routes, not an official CEFR topic list or endorsement. Links open existing content.',
+  },
+  canDo: {
+    title: 'My Can-Do Skills', subtitle: 'A1–C2 self-assessment',
+    intro: 'Rate each statement yourself. This section gives no automatic score, level certificate or official CEFR endorsement.',
+    levelFilter: 'Level', progress: '{{n}} / {{total}} marked', empty: 'No descriptors for this level.',
+    note: 'Your choices stay on this device and are included in your backup file.',
+    skills: {
+      understanding: 'Understanding', spokenInteraction: 'Interaction', spokenProduction: 'Spoken production',
+      writing: 'Writing', mediation: 'Mediation', strategies: 'Strategies',
+    },
+    statuses: { notYet: 'Not yet', developing: 'Developing', confident: 'Confident' },
   },
   placement: {
     title: 'Placement Test', subtitle: 'Short adaptive test',

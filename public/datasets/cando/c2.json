@@ -1,0 +1,59 @@
+{
+  "level": "C2",
+  "descriptors": [
+    {
+      "id": "cando-c2-01",
+      "level": "C2",
+      "skill": "understanding",
+      "descriptorTr": "Farklı üslup ve kaynaklardan gelen metinlerde ince ayrımları ve çağrışımları yakalayabilirim.",
+      "descriptorEn": "I can capture fine distinctions and connotations in texts from different styles and sources.",
+      "reflectionTr": "Bir sözcüğün seçilme nedenini üslup içinde açıklayabiliyor muyum?",
+      "reflectionEn": "Can I explain why a word was chosen within its style?"
+    },
+    {
+      "id": "cando-c2-02",
+      "level": "C2",
+      "skill": "spokenInteraction",
+      "descriptorTr": "Çok taraflı bir görüşmede farklı konumları hassas biçimde dengeleyebilirim.",
+      "descriptorEn": "I can balance different positions delicately in a multi-party discussion.",
+      "reflectionTr": "Herkesi kapsayan bir ortak zemin önerebiliyor muyum?",
+      "reflectionEn": "Can I propose common ground that includes everyone?"
+    },
+    {
+      "id": "cando-c2-03",
+      "level": "C2",
+      "skill": "spokenProduction",
+      "descriptorTr": "Kamuya yönelik bir konuşmayı tutarlı, ölçülü ve etkili bir üslupla yapabilirim.",
+      "descriptorEn": "I can deliver a public talk with a coherent, measured and effective register.",
+      "reflectionTr": "Üslubum dinleyiciye saygılı ve tutarlı mı?",
+      "reflectionEn": "Is my tone respectful and consistent for the audience?"
+    },
+    {
+      "id": "cando-c2-04",
+      "level": "C2",
+      "skill": "writing",
+      "descriptorTr": "Karmaşık bir konuyu özlü, kesin ve kendi sesimle yazıya dökebilirim.",
+      "descriptorEn": "I can render a complex subject in concise, precise language with my own voice.",
+      "reflectionTr": "Metnimde gereksiz sözcükler kalmadan anlamı koruyor muyum?",
+      "reflectionEn": "Do I keep the meaning without leaving in needless words?"
+    },
+    {
+      "id": "cando-c2-05",
+      "level": "C2",
+      "skill": "mediation",
+      "descriptorTr": "Çelişen kaynakları tarafsız bir sentezle bir araya getirebilirim.",
+      "descriptorEn": "I can bring conflicting sources together in an impartial synthesis.",
+      "reflectionTr": "Sentezimde kaynakların ağırlığını doğru veriyor muyum?",
+      "reflectionEn": "Do I give each source its proper weight in the synthesis?"
+    },
+    {
+      "id": "cando-c2-06",
+      "level": "C2",
+      "skill": "strategies",
+      "descriptorTr": "Belirsiz bir ifadeyi bağlam, üslup ve amaç açısından yeniden yorumlayabilirim.",
+      "descriptorEn": "I can reinterpret an ambiguous line by considering context, register and purpose.",
+      "reflectionTr": "İlk yorumumu sorgulayıp alternatif bir okuma bulabiliyor muyum?",
+      "reflectionEn": "Can I question my first reading and find an alternative one?"
+    }
+  ]
+}

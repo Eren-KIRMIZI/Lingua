@@ -180,6 +180,358 @@
       "learningObjectiveEn": "Learners can distinguish intention, objection and measurable outcome in a briefing.",
       "communicativeFunctionTr": "Mütevazı bir öneriyi savunmak ve başarı ölçütlerini önceden tanımlamak.",
       "communicativeFunctionEn": "Defending a modest proposal and defining success criteria in advance."
+    },
+    {
+      "id": "listen-c2-05",
+      "level": "C2",
+      "category": "academic",
+      "title": "A Research Abstract Aloud",
+      "titleTr": "Okunan Bir Araştırma Özeti",
+      "topic": "academic",
+      "transcript": "The study asks whether structured prompts improve revision quality. Sixty learners revised two texts: one with general comments and one with a question checklist. The checklist condition produced more substantive changes in argument structure. Because the sample came from one faculty, the authors avoid a general claim about transfer.",
+      "transcriptTr": "Çalışma yapılandırılmış soruların revizyon kalitesini artırıp artırmadığını soruyor. Altmış öğrenen iki metni revize etti: biri genel yorumlarla, diğeri soru listesiyle. Soru listesi koşulu argüman yapısında daha özlü değişiklikler üretti. Örneklem tek bir fakülteden geldiği için yazarlar aktarım hakkında genel iddia ileri sürmüyor.",
+      "focusWords": [
+        "research",
+        "result",
+        "method",
+        "evidence"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Hangi koşul daha fazla değişiklik üretti?",
+          "optionsTr": [
+            "Genel yorumlar",
+            "Soru listesi",
+            "Hiçbiri"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“checklist condition” açıkça belirtiliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Neden genel iddia yapılmıyor?",
+          "optionsTr": [
+            "Örneklem tek fakülteden",
+            "Yöntem çok yeni",
+            "Rakamlar eksik"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Sınır gerekçesi açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, yoğun bir özetten amaç, yöntem, bulgu ve sınırı çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract aim, method, finding and limit from a dense abstract.",
+      "communicativeFunctionTr": "Akademik özetleri kritik biçimde dinlemek.",
+      "communicativeFunctionEn": "Listen critically to academic abstracts."
+    },
+    {
+      "id": "listen-c2-06",
+      "level": "C2",
+      "category": "media",
+      "title": "A Diplomatic Statement",
+      "titleTr": "Diplomatik Bir Açıklama",
+      "topic": "public communication",
+      "transcript": "We recognise the concern about timing, and we share the wish for a prompt decision. Much as we agree with the objective, we cannot accept a timetable that omits the safety review. That review is the condition that makes the outcome durable. We propose one week of daily updates before the announcement.",
+      "transcriptTr": "Zamanlama endişesini tanıyor ve hızlı karar arzusunu paylaşıyoruz. Amaca katılsak da güvenlik incelemesini atlayan takvimi kabul edemeyiz. Bu inceleme sonucu kalıcı kılan koşul. Duyurudan önce bir hafta günlük güncelleme öneriyoruz.",
+      "focusWords": [
+        "decision",
+        "result",
+        "condition",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kabul edilmeyen şey ne?",
+          "optionsTr": [
+            "Güvenlik incelemesi",
+            "İncelemeyi atlayan takvim",
+            "Günlük güncellemeler"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İkinci cümlede açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ne öneriliyor?",
+          "optionsTr": [
+            "Duyuruyu ertelemeden imzalamak",
+            "Bir haftalık güncellemeler",
+            "İncelemeyi kaldırmak"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede öneri veriliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, teslim edici dildeki kesin sınırı ve öneriyi anlayabilir.",
+      "learningObjectiveEn": "Learners can identify a firm limit and proposal in concessive language.",
+      "communicativeFunctionTr": "Diplomatik açıklamalarda tonu ve talebi ayırt etmek.",
+      "communicativeFunctionEn": "Distinguish tone and request in diplomatic statements."
+    },
+    {
+      "id": "listen-c2-07",
+      "level": "C2",
+      "category": "academic",
+      "title": "A Methodological Caveat",
+      "titleTr": "Metodolojik Bir Uyarı",
+      "topic": "research",
+      "transcript": "The study relies on self-reported frequency. That is efficient for a large group, but it is vulnerable to memory error. To the extent that the outcome depends on precise timing, our confidence in the comparison falls. If anything, the early estimates were less reliable than we first suggested. A diary method would be stronger.",
+      "transcriptTr": "Çalışma kendini bildirme sıklığına dayanıyor. Bu büyük grup için verimli ama hafıza hatasına açık. Sonuç kesin zamanlamaya bağlı olduğu ölçüde karşılaştırmaya güvenimiz azalıyor. Erken tahminler ilk düşündüğümüzden daha az güvenilirdi. Günlük yöntemi daha güçlü olurdu.",
+      "focusWords": [
+        "method",
+        "result",
+        "evidence",
+        "risk"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ana yöntemsel sorun ne?",
+          "optionsTr": [
+            "Hafıza hatası",
+            "Çok fazla katılımcı",
+            "Yanlış grafik"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“vulnerable to memory error” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Daha güçlü yöntem olarak ne öneriliyor?",
+          "optionsTr": [
+            "Günlük yöntemi",
+            "Daha büyük anket",
+            "Daha kısa rapor"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, metodolojik uyarının sonuç güvenine etkisini kavrayabilir.",
+      "learningObjectiveEn": "Learners can grasp how a caveat affects confidence in results.",
+      "communicativeFunctionTr": "Araştırma uyarılarını sonuçla ilişkilendirmek.",
+      "communicativeFunctionEn": "Relate research caveats to conclusions."
+    },
+    {
+      "id": "listen-c2-08",
+      "level": "C2",
+      "category": "workplace",
+      "title": "A Post-Mortem Summary",
+      "titleTr": "Bir Olay Sonrası Özet",
+      "topic": "workplace",
+      "transcript": "The release slipped by two days after the checklist was marked complete. Three conditions contributed: the reviewer changed, the test file used old figures, and final approval was assumed rather than recorded. Had the approval been visible, the mismatch would have surfaced earlier. The root cause was an implicit handover, not individual error.",
+      "transcriptTr": "Yayın, kontrol listesi tamamlandı işaretlendikten sonra iki gün kaydı. Üç koşul katkıda bulundu: inceleyici değişti, test dosyası eski rakamları kullandı ve son onay varsayıldı. Onay görünür olsaydı uyumsuzluk daha erken ortaya çıkardı. Kök neden bireysel hata değil, örtük devir teslimdi.",
+      "focusWords": [
+        "result",
+        "process",
+        "record",
+        "decision"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kök neden ne olarak tanımlanıyor?",
+          "optionsTr": [
+            "Bireysel hata",
+            "Örtük devir teslim",
+            "Yazılım hatası"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Görünür onay neyi sağlardı?",
+          "optionsTr": [
+            "Uyumsuzluğu erken göstermeyi",
+            "Daha hızlı yazmayı",
+            "Bütçe artışını"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“mismatch would have surfaced earlier” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, süreç analizinde koşulları ve kök nedeni ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish contributing conditions from root cause.",
+      "communicativeFunctionTr": "Olay sonrası değerlendirme dilini dinlemek.",
+      "communicativeFunctionEn": "Listen to post-mortem reasoning."
+    },
+    {
+      "id": "listen-c2-09",
+      "level": "C2",
+      "category": "media",
+      "title": "A Public Statement Under Uncertainty",
+      "titleTr": "Belirsizlikte Kamuoyu Açıklaması",
+      "topic": "public communication",
+      "transcript": "We are aware of the questions about the figures. At this stage, we cannot confirm the final reason for the difference. What we can confirm is that the records were preserved and that an independent check began yesterday. If anything, the early estimates were less precise than we first suggested. We will publish a corrected note once the check is complete.",
+      "transcriptTr": "Rakamlarla ilgili soruların farkındayız. Bu aşamada farkın nihai nedenini doğrulayamayız. Doğrulayabildiğimiz şey kayıtların korunduğu ve bağımsız kontrolün dün başladığı. Erken tahminler ilk söylediğimizden daha az kesindi. Kontrol bitince düzeltilmiş not yayımlayacağız.",
+      "focusWords": [
+        "figure",
+        "result",
+        "evidence",
+        "question"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Neler doğrulanabiliyor?",
+          "optionsTr": [
+            "Nihai neden",
+            "Kayıtların korunduğu ve kontrol",
+            "Gelecek bütçe"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Üçüncü cümlede açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Erken tahminler için ne söyleniyor?",
+          "optionsTr": [
+            "Daha az kesin",
+            "Tamamen yanlış",
+            "Resmî onaylı"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“if anything, less precise” ifadesi geçiyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, belirsizlik ile doğrulanmış bilgiyi ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish uncertainty from confirmed information.",
+      "communicativeFunctionTr": "Kamuoyu açıklamalarında öteleme dinlemek.",
+      "communicativeFunctionEn": "Listen for hedging in public statements."
+    },
+    {
+      "id": "listen-c2-10",
+      "level": "C2",
+      "category": "academic",
+      "title": "A Literary Interpretation",
+      "titleTr": "Edebi Bir Yorum",
+      "topic": "literature",
+      "transcript": "The critic argues that the silence at the end of the story is not emptiness but restraint. That reading is persuasive because earlier scenes prepare the reader for what is withheld. It is not the only reading, however; the same silence could mark exhaustion. The strength of the argument lies in its attention to small verbal echoes.",
+      "transcriptTr": "Eleştirmen, hikâyenin sonundaki sessizliğin boşluk değil ölçülülük olduğunu savunuyor. Bu okuma ikna edici çünkü önceki sahneler okuru saklanan şeye hazırlıyor. Tek okuma bu değil; aynı sessizlik yorgunluğu da gösterebilir. Argümanın gücü küçük sözel yankılara gösterdiği dikkatte.",
+      "focusWords": [
+        "result",
+        "argument",
+        "context",
+        "question"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Alternatif okuma ne?",
+          "optionsTr": [
+            "Yorgunluk işareti",
+            "Mutluluk işareti",
+            "Zaman hatası"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“could mark exhaustion” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Argümanın gücü nerede?",
+          "optionsTr": [
+            "Uzun alıntılarda",
+            "Küçük sözel yankılarda",
+            "Yazarın biyografisinde"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, edebî yorumda ana ve alternatif okumayı ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish a main reading from an alternative reading.",
+      "communicativeFunctionTr": "Edebi tartışmalarda gerekçe ve alternatifi dinlemek.",
+      "communicativeFunctionEn": "Listen to rationale and alternatives in literary discussion."
+    },
+    {
+      "id": "listen-c2-11",
+      "level": "C2",
+      "category": "workplace",
+      "title": "High-Stakes Virtual Negotiation",
+      "titleTr": "Yüksek Riskli Sanal Müzakere",
+      "topic": "negotiation",
+      "transcript": "Before we move on, I should place one reservation on the record. Our approval is conditional on the safety review being completed first. Can we settle the principle today and the wording tomorrow? Then we would have an agreement in principle, subject to that review.",
+      "transcriptTr": "Devam etmeden önce bir çekincemi kayda geçirmeliyim. Onayımız güvenlik incelemesinin önce tamamlanmasına bağlı. İlkeyi bugün, ifadeyi yarın netleştirebilir miyiz? O zaman o incelemeye tabi ilke anlaşmamız olur.",
+      "focusWords": [
+        "agreement",
+        "review",
+        "result",
+        "decision"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Çekince neye ilişkin?",
+          "optionsTr": [
+            "Ödeme",
+            "Güvenlik incelemesi",
+            "Ofis saati"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Koşul açıkça belirtiliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Anlaşma nasıl nitelendiriliyor?",
+          "optionsTr": [
+            "Nihai ve koşulsuz",
+            "İlke olarak, koşula tabi",
+            "Geçersiz"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede “subject to that review” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, yüksek riskli müzakerede çekince ve koşullu kapanışı anlayabilir.",
+      "learningObjectiveEn": "Learners can understand reservations and conditional closure in negotiation.",
+      "communicativeFunctionTr": "Sanal müzakere kayıtlarını kritik dinlemek.",
+      "communicativeFunctionEn": "Listen critically to virtual negotiation records."
+    },
+    {
+      "id": "listen-c2-12",
+      "level": "C2",
+      "category": "academic",
+      "title": "Synthesising Three Sources",
+      "titleTr": "Üç Kaynağı Sentezlemek",
+      "topic": "research",
+      "transcript": "The report and the interview point in the same direction; the survey differs only on timing. Taken together, the evidence supports a cautious plan. I have left out details that do not affect the decision, and I have not treated the survey as proof of a trend. That distinction matters for how we present the result.",
+      "transcriptTr": "Rapor ve görüşme aynı yöne işaret ediyor; anket yalnızca zamanlamada farklı. Birlikte değerlendirildiğinde kanıtlar temkinli bir planı destekliyor. Kararı etkilemeyen ayrıntıları dışarıda bıraktım ve anketi bir eğilimin kanıtı saymadım. Bu ayrım sonucu sunuşumuz için önemli.",
+      "focusWords": [
+        "evidence",
+        "result",
+        "method",
+        "context"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Anket nasıl ele alınıyor?",
+          "optionsTr": [
+            "Eğilimin kanıtı olarak",
+            "Zamanlamada farklı kaynak olarak",
+            "Göz ardı edilerek"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Ayrım açıkça yapılıyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Sunum için önemli olan ne?",
+          "optionsTr": [
+            "Bu ayrım",
+            "Daha uzun rapor",
+            "Daha çok grafik"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede vurgu belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, çoklu kaynak sentezindeki kapsam ve ayrımı anlayabilir.",
+      "learningObjectiveEn": "Learners can understand scope and distinction in a multi-source synthesis.",
+      "communicativeFunctionTr": "Kaynak sentezlerindeki sınırları dinlemek.",
+      "communicativeFunctionEn": "Listen for boundaries in source synthesis."
     }
   ]
 }

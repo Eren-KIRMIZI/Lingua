@@ -180,6 +180,358 @@
       "learningObjectiveEn": "Learners can extract instructions and a follow-up condition from a health dialogue.",
       "communicativeFunctionTr": "Belirti anlatmak ve verilen talimatları takip etmek.",
       "communicativeFunctionEn": "Describing symptoms and following given medical instructions."
+    },
+    {
+      "id": "listen-a2-05",
+      "level": "A2",
+      "category": "daily",
+      "title": "A Changed Timetable",
+      "titleTr": "Değişen Program",
+      "topic": "daily routines",
+      "transcript": "Good morning. Today the library opens at ten, not at nine. The first study group will meet in the small room at ten thirty. If you need a computer, please ask at the desk before you sit down. The afternoon group is still at two.",
+      "transcriptTr": "Günaydın. Kütüphane bugün dokuzda değil, onda açılıyor. İlk çalışma grubu on buçukta küçük odada buluşacak. Bilgisayara ihtiyacınız varsa oturmadan önce masaya sorun. Öğleden sonra grup saat ikide aynı.",
+      "focusWords": [
+        "library",
+        "question",
+        "time",
+        "result"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kütüphane bugün kaçta açılıyor?",
+          "optionsTr": [
+            "Dokuzda",
+            "Onda",
+            "İkide"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“at ten, not at nine” açıkça söyleniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Bilgisayar için ne yapılmalı?",
+          "optionsTr": [
+            "Masaya sorulmalı",
+            "Beklenmeli",
+            "Gruba katılınmalı"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“please ask at the desk” talimatı veriliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, program değişikliği ve talimatları anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a schedule change and instructions.",
+      "communicativeFunctionTr": "Günlük program değişikliklerini takip etmek.",
+      "communicativeFunctionEn": "Follow changes to an everyday schedule."
+    },
+    {
+      "id": "listen-a2-06",
+      "level": "A2",
+      "category": "daily",
+      "title": "Making a Simple Salad",
+      "titleTr": "Basit Bir Salata Yapmak",
+      "topic": "food",
+      "transcript": "First, wash two tomatoes and one cucumber. Then cut them into small pieces and put them in a bowl. Add a little salt and some olive oil. Mix everything for one minute. You can eat it with bread or rice.",
+      "transcriptTr": "Önce iki domates ve bir salatalık yıkayın. Sonra küçük parçalara kesip bir kâseye koyun. Biraz tuz ve zeytinyağı ekleyin. Her şeyi bir dakika karıştırın. Ekmek veya pilavla yiyebilirsiniz.",
+      "focusWords": [
+        "recipe",
+        "water",
+        "bread",
+        "step"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kaç domates kullanılıyor?",
+          "optionsTr": [
+            "Bir",
+            "İki",
+            "Üç"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“two tomatoes” ifadesi geçiyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Son adım ne?",
+          "optionsTr": [
+            "Doğramak",
+            "Karıştırmak",
+            "Yıkamak"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“Mix everything for one minute” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir tarifin adımlarını sırayla takip edebilir.",
+      "learningObjectiveEn": "Learners can follow the steps of a simple recipe.",
+      "communicativeFunctionTr": "Yemek hazırlama talimatlarını dinlemek.",
+      "communicativeFunctionEn": "Listen to cooking instructions in sequence."
+    },
+    {
+      "id": "listen-a2-07",
+      "level": "A2",
+      "category": "service",
+      "title": "A Lost Bag",
+      "titleTr": "Kayıp Çanta",
+      "topic": "service",
+      "transcript": "Excuse me, I think I left my blue bag on the number twelve bus this morning. It had my book and a small key ring in it. The bus went from the station to the city centre. I do not know the driver’s name.",
+      "transcriptTr": "Affedersiniz, bu sabah on iki numaralı otobüste mavi çantamı unuttum sanıyorum. İçinde kitabım ve küçük bir anahtarlığım vardı. Otobüs istasyondan şehir merkezine gidiyordu. Şoförün adını bilmiyorum.",
+      "focusWords": [
+        "bag",
+        "key",
+        "station",
+        "book"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Çantanın içinde ne vardı?",
+          "optionsTr": [
+            "Kitap ve anahtarlık",
+            "Telefon ve su",
+            "Ekmek ve para"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Kitap ve anahtarlık açıkça sayılıyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Otobüs nereye gidiyordu?",
+          "optionsTr": [
+            "İstasyona",
+            "Şehir merkezine",
+            "Okula"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“from the station to the city centre” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kayıp eşya bildirimindeki ayırt edici bilgileri çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract identifying details from a lost-property report.",
+      "communicativeFunctionTr": "Kayıp eşya tarifini dikkatle dinlemek.",
+      "communicativeFunctionEn": "Listen carefully to a description of a lost item."
+    },
+    {
+      "id": "listen-a2-08",
+      "level": "A2",
+      "category": "service",
+      "title": "At the Pharmacy",
+      "titleTr": "Eczanede",
+      "topic": "health",
+      "transcript": "Hello. I have a small problem with my sleep. I drink coffee in the evening, and then I cannot sleep before midnight. Do I need a tablet? No, thank you. I will try tea instead.",
+      "transcriptTr": "Merhaba. Uykumla ilgili küçük bir sorunum var. Akşam kahve içiyorum, sonra gece yarısından önce uyuyamıyorum. Bir tablete ihtiyacım var mı? Hayır, teşekkür ederim. Bunun yerine çay deneyeceğim.",
+      "focusWords": [
+        "pharmacy",
+        "coffee",
+        "tablet",
+        "question"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Sorun ne?",
+          "optionsTr": [
+            "Sabah geç kalkıyor",
+            "Akşam kahve içince uyuyamıyor",
+            "Başı ağrıyor"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Neden açıkça anlatılıyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ne yapmaya karar veriyor?",
+          "optionsTr": [
+            "Tablet almak",
+            "Çay denemek",
+            "Doktora gitmek"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede “try tea instead” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir sağlık görüşmesinde sorun ve kararı anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a problem and decision in a health conversation.",
+      "communicativeFunctionTr": "Sağlık önerisi içeren kısa bir diyaloğu takip etmek.",
+      "communicativeFunctionEn": "Follow a short dialogue with health advice."
+    },
+    {
+      "id": "listen-a2-09",
+      "level": "A2",
+      "category": "travel",
+      "title": "A Weekend Trip",
+      "titleTr": "Bir Hafta Sonu Gezisi",
+      "topic": "travel",
+      "transcript": "We will leave on Saturday at seven in the morning. The train takes three hours, and we will arrive near the old city. Our hotel is small but clean. On Sunday we will visit the museum and come back in the evening.",
+      "transcriptTr": "Cumartesi sabah saat yedide yola çıkacağız. Tren üç saat sürüyor ve eski şehrin yakınına varacağız. Otelimiz küçük ama temiz. Pazar müzeyi ziyaret edip akşam geri döneceğiz.",
+      "focusWords": [
+        "journey",
+        "hotel",
+        "time",
+        "city"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Yolculuk ne kadar sürüyor?",
+          "optionsTr": [
+            "İki saat",
+            "Üç saat",
+            "Beş saat"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“The train takes three hours” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Pazar ne yapacaklar?",
+          "optionsTr": [
+            "Müzeye gidecekler",
+            "Otele taşınacaklar",
+            "Tren kaçıracaklar"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede müze ziyareti belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir seyahat planındaki süre ve etkinlikleri çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract duration and activities from a travel plan.",
+      "communicativeFunctionTr": "Hafta sonu gezisi planını dinlemek.",
+      "communicativeFunctionEn": "Listen to a simple weekend trip plan."
+    },
+    {
+      "id": "listen-a2-10",
+      "level": "A2",
+      "category": "service",
+      "title": "A Phone Message",
+      "titleTr": "Bir Telefon Mesajı",
+      "topic": "digital communication",
+      "transcript": "Hi Deniz, this is Emma. I cannot come to the meeting at four. I have a delivery at home, so I will join at four thirty. Please keep my place on the agenda. I will send the file before the call.",
+      "transcriptTr": "Merhaba Deniz, ben Emma. Saat dörtteki toplantıya gelemiyorum. Evde bir teslimatım var, bu yüzden dört buçukta katılacağım. Lütfen gündemdeki yerimi koru. Aramadan önce dosyayı göndereceğim.",
+      "focusWords": [
+        "message",
+        "meeting",
+        "delivery",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Emma neden gecikiyor?",
+          "optionsTr": [
+            "Treni kaçırdı",
+            "Evde teslimat var",
+            "Hasta"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Neden açıkça verilmiş."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ne zaman katılacak?",
+          "optionsTr": [
+            "Dörtte",
+            "Dört buçukta",
+            "Beşte"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“join at four thirty” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir sesli mesajda değişiklik ve nedenini anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a change and its reason in a voice message.",
+      "communicativeFunctionTr": "Telefon mesajında gecikme bildirimini dinlemek.",
+      "communicativeFunctionEn": "Listen for a delay notice in a voice message."
+    },
+    {
+      "id": "listen-a2-11",
+      "level": "A2",
+      "category": "daily",
+      "title": "A Helpful Neighbour",
+      "titleTr": "Yardımcı Bir Komşu",
+      "topic": "community",
+      "transcript": "My neighbour lives next door. Last week I was at work, and my key was inside the flat. She waited with my bag until I came home. I gave her a small cake on Sunday. Now we talk every morning near the station.",
+      "transcriptTr": "Komşum yan dairede yaşıyor. Geçen hafta işteydim ve anahtarım dairenin içinde kaldı. Çantamla eve gelene kadar bekledi. Pazar ona küçük bir kek verdim. Şimdi her sabah istasyonun yakınında konuşuyoruz.",
+      "focusWords": [
+        "neighbour",
+        "key",
+        "cake",
+        "station"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Komşu ne yaptı?",
+          "optionsTr": [
+            "Çantayı aldı",
+            "Çantayla bekledi",
+            "Anahtarı kırdı"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“waited with my bag” ifadesi açık."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Konuşmalar nerede oluyor?",
+          "optionsTr": [
+            "İşte",
+            "İstasyon yakınında",
+            "Kütüphanede"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede yer belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, komşulukla ilgili kısa bir olayı olay sırasıyla anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a short neighbourhood event in sequence.",
+      "communicativeFunctionTr": "Günlük yardım öyküsündeki olayları takip etmek.",
+      "communicativeFunctionEn": "Follow events in a short story about everyday help."
+    },
+    {
+      "id": "listen-a2-12",
+      "level": "A2",
+      "category": "daily",
+      "title": "Library Rules",
+      "titleTr": "Kütüphane Kuralları",
+      "topic": "education",
+      "transcript": "Welcome to our library. You can take two books for two weeks. If you need more time, please ask at the desk. You cannot eat near the computers. The quiet room is open until seven in the evening.",
+      "transcriptTr": "Kütüphanemize hoş geldiniz. İki hafta için iki kitap alabilirsiniz. Daha fazla zamana ihtiyacınız varsa lütfen masaya sorun. Bilgisayarların yakınında yemek yiyemezsiniz. Sessiz oda akşam yedideye kadar açık.",
+      "focusWords": [
+        "library",
+        "book",
+        "question",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kaç kitap alınabilir?",
+          "optionsTr": [
+            "Bir",
+            "İki",
+            "Üç"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“two books” açıkça söyleniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Nerede yemek yasak?",
+          "optionsTr": [
+            "Sessiz odada",
+            "Bilgisayarların yakınında",
+            "Masada"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Kural doğrudan belirtiliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir kurallar listesindeki sayı ve yasağı ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish numbers and prohibitions in a short rule list.",
+      "communicativeFunctionTr": "Kütüphane kurallarını dinleyip uygulamak.",
+      "communicativeFunctionEn": "Listen to and apply simple library rules."
     }
   ]
 }

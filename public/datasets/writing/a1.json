@@ -156,6 +156,309 @@
       "learningObjectiveEn": "Learners can write about weather and a simple activity with time and place phrases.",
       "communicativeFunctionTr": "Günlük bir durumu sırayla anlatmak.",
       "communicativeFunctionEn": "Narrating a simple everyday situation in order."
+    },
+    {
+      "id": "write-a1-11",
+      "level": "A1",
+      "category": "personal",
+      "title": "A Note About My Morning",
+      "titleTr": "Sabahım Hakkında Bir Not",
+      "topic": "daily routines",
+      "promptTr": "Sabahını beş kısa cümleyle anlat. Saati, bir işi ve bir yiyeceği yaz.",
+      "structureTr": [
+        "Kalktığın saati yaz.",
+        "İlk yaptığın işi söyle.",
+        "Ne yediğini ekle.",
+        "Günün nasıl başladığını belir.",
+        "Son cümlede bir duygu bildir."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "I get up at seven. I wash my face and brush my teeth. I drink water and eat bread. Then I take my bag and leave home. My morning is busy, but I feel ready.",
+      "modelAnswerTr": "Saat yedide kalkıyorum. Yüzümü yıkayıp dişlerimi fırçalıyorum. Su içiyor ve ekmek yiyorum. Sonra çantamı alıp evden çıkıyorum. Sabahım yoğun ama hazır hissediyorum.",
+      "checklistTr": [
+        "Saat bildiren bir cümle var mı?",
+        "En az iki günlük eylem yazdın mı?",
+        "Son cümlede bir duygu var mı?"
+      ],
+      "focusWords": [
+        "morning",
+        "water",
+        "bread",
+        "bag"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a1-present"
+      ],
+      "learningObjectiveTr": "Öğrenci, günlük rutini kısa ve sıralı cümlelerle yazabilir.",
+      "learningObjectiveEn": "Learners can write a short ordered description of a daily routine.",
+      "communicativeFunctionTr": "Kişisel bir sabah rutinini sade biçimde paylaşmak.",
+      "communicativeFunctionEn": "Share a simple personal morning routine."
+    },
+    {
+      "id": "write-a1-12",
+      "level": "A1",
+      "category": "personal",
+      "title": "My Family at Home",
+      "titleTr": "Evde Ailem",
+      "topic": "family",
+      "promptTr": "Ailenden iki kişiyi tanıt. Kim olduklarını ve ne yaptıklarını yaz.",
+      "structureTr": [
+        "İki kişinin adını yaz.",
+        "Onların kim olduğunu belirt.",
+        "Birer eylem ekle.",
+        "Onlar hakkında bir his bildir.",
+        "Kısa bir soruyla bitir."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "My mother is called Ana. She makes tea in the morning. My brother is Emre. He plays with his ball in the garden. I love my family. Who is in your family?",
+      "modelAnswerTr": "Annemin adı Ana. Sabahları çay yapıyor. Kardeşim Emre. Bahçede topuyla oynuyor. Ailemi seviyorum. Senin ailende kim var?",
+      "checklistTr": [
+        "İki kişi tanıtıldı mı?",
+        "Fiiller şimdiki zamanda mı?",
+        "Son cümle bir soru mu?"
+      ],
+      "focusWords": [
+        "family",
+        "morning",
+        "tea",
+        "friend"
+      ],
+      "focusGrammar": [
+        "gram-tobe-a1",
+        "gram-tenses-a1-present"
+      ],
+      "learningObjectiveTr": "Öğrenci, aile üyelerini temel cümlelerle tanıtabilir.",
+      "learningObjectiveEn": "Learners can introduce family members with basic sentences.",
+      "communicativeFunctionTr": "Aile bireylerini ad ve eylem bilgisiyle tanıtmak.",
+      "communicativeFunctionEn": "Introduce family members with names and actions."
+    },
+    {
+      "id": "write-a1-05",
+      "level": "A1",
+      "category": "everyday",
+      "title": "What I Like to Eat",
+      "titleTr": "Yemek Tercihlerim",
+      "topic": "food and health",
+      "promptTr": "Sevdiğin ve sevmediğin iki yiyeceği yaz. Nedenlerini kısa cümlelerle ekle.",
+      "structureTr": [
+        "Sevdiğin yiyeceği yaz.",
+        "Bir neden ekle.",
+        "Sevmediğin yiyeceği yaz.",
+        "Kısa bir neden ekle.",
+        "Son cümlede soru sor."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "I like cheese because it is tasty. I also like apples after school. I do not like coffee because it is bitter. I drink water with my dinner. What food do you like?",
+      "modelAnswerTr": "Peyniri seviyorum çünkü lezzetli. Okuldan sonra elmayı da severim. Kahveyi sevmiyorum çünkü acı. Akşam yemeğinde su içiyorum. Hangi yiyeceği seviyorsun?",
+      "checklistTr": [
+        "İki yiyecek adı var mı?",
+        "Olumlu ve olumsuz cümle var mı?",
+        "Nedenler anlaşılır mı?"
+      ],
+      "focusWords": [
+        "bread",
+        "coffee",
+        "dinner",
+        "water"
+      ],
+      "focusGrammar": [
+        "gram-sentence-a1-wh",
+        "gram-modals-a1-can"
+      ],
+      "learningObjectiveTr": "Öğrenci, basit neden cümleleriyle yiyecek tercihlerini yazabilir.",
+      "learningObjectiveEn": "Learners can express food preferences with simple reason clauses.",
+      "communicativeFunctionTr": "Beğeni ve beğenmeme durumunu nedeniyle belirtmek.",
+      "communicativeFunctionEn": "State likes and dislikes with brief reasons."
+    },
+    {
+      "id": "write-a1-06",
+      "level": "A1",
+      "category": "everyday",
+      "title": "At the Shop",
+      "titleTr": "Dükkânda",
+      "topic": "shopping",
+      "promptTr": "Bir dükkândan bir şey aldığını varsay. Neyi aldığını ve parasını nasıl ödediğini yaz.",
+      "structureTr": [
+        "Dükkânı veya yeri belirt.",
+        "Aldığın eşyayı yaz.",
+        "Ödeme şeklini ekle.",
+        "Bir teşekkür cümlesi yaz.",
+        "Kısa bir kapanış yap."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "I go to a small shop near my home. I buy a notebook and a pen. I pay with cash. The man puts them in a bag. I say thank you and go home.",
+      "modelAnswerTr": "Evimin yakınındaki küçük bir dükkâna gidiyorum. Bir defter ve bir kalem alıyorum. Nakit ödüyorum. Adam onları bir çantaya koyuyor. Teşekkür edip evime gidiyorum.",
+      "checklistTr": [
+        "Aldığın eşya belli mi?",
+        "Ödeme bilgisi var mı?",
+        "Cümleler sıralı mı?"
+      ],
+      "focusWords": [
+        "cash",
+        "bag",
+        "book",
+        "key"
+      ],
+      "focusGrammar": [
+        "gram-prep-a1-time-place",
+        "gram-verbs-b1"
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir alışveriş olayını sırayla anlatabilir.",
+      "learningObjectiveEn": "Learners can narrate a simple shopping event in order.",
+      "communicativeFunctionTr": "Alışverişte temel bilgi ve nezaket ifadelerini kullanmak.",
+      "communicativeFunctionEn": "Use basic information and polite phrases while shopping."
+    },
+    {
+      "id": "write-a1-07",
+      "level": "A1",
+      "category": "digital",
+      "title": "A Short Message to a Friend",
+      "titleTr": "Arkadaşa Kısa Mesaj",
+      "topic": "digital communication",
+      "promptTr": "Bir arkadaşına buluşma öneren kısa bir mesaj yaz. Yeri ve saati belirt.",
+      "structureTr": [
+        "Arkadaşına selam ver.",
+        "Buluşma önerisini yaz.",
+        "Yeri ve saati ekle.",
+        "Bir soru sor.",
+        "Kısa bir kapanış yap."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "Hi Deniz, let us meet after school. I can wait near the library at four. We can talk about the test. Can you come? Please send a short answer.",
+      "modelAnswerTr": "Merhaba Deniz, okuldan sonra buluşalım. Saat dörtte kütüphane yakınında bekleyebilirim. Sınav hakkında konuşabiliriz. Gelebilir misin? Lütfen kısa bir cevap gönder.",
+      "checklistTr": [
+        "Selam var mı?",
+        "Yer ve saat belli mi?",
+        "Cevap isteyen soru var mı?"
+      ],
+      "focusWords": [
+        "message",
+        "library",
+        "question",
+        "time"
+      ],
+      "focusGrammar": [
+        "gram3-suggestions-a1",
+        "gram-sentence-a1-wh"
+      ],
+      "learningObjectiveTr": "Öğrenci, dijital ortamda kısa ve net bir buluşma mesajı yazabilir.",
+      "learningObjectiveEn": "Learners can write a brief, clear meeting message online.",
+      "communicativeFunctionTr": "Çevrim içi kısa bir daveti net biçimde iletmek.",
+      "communicativeFunctionEn": "Send a brief online invitation with clear details."
+    },
+    {
+      "id": "write-a1-08",
+      "level": "A1",
+      "category": "everyday",
+      "title": "The Weather Today",
+      "titleTr": "Bugünün Havası",
+      "topic": "weather",
+      "promptTr": "Bugünün havasını ve ne yaptığını dört cümleyle yaz.",
+      "structureTr": [
+        "Havayı anlat.",
+        "Sıcaklık veya yağmur bilgisi ekle.",
+        "Ne yaptığını yaz.",
+        "Bir duygu bildir.",
+        "Kısa bir soru sor."
+      ],
+      "targetWords": 30,
+      "modelAnswerEn": "Today the weather is sunny and cool. There is no rain in the morning. I walk to school with my friend. I feel happy in the fresh air. What is the weather like where you are?",
+      "modelAnswerTr": "Bugün hava güneşli ve serin. Sabah yağmur yok. Arkadaşımla okula yürüyorum. Temiz havada mutlu hissediyorum. Senin orada hava nasıl?",
+      "checklistTr": [
+        "Hava bilgisi var mı?",
+        "Yaptığın eylem yazıldı mı?",
+        "Son cümle soru mu?"
+      ],
+      "focusWords": [
+        "weather",
+        "morning",
+        "friend",
+        "time"
+      ],
+      "focusGrammar": [
+        "gram-tobe-a1",
+        "gram-there-is-a1"
+      ],
+      "learningObjectiveTr": "Öğrenci, hava durumunu ve ilgili bir eylemi sade cümlelerle yazabilir.",
+      "learningObjectiveEn": "Learners can describe weather and a related action simply.",
+      "communicativeFunctionTr": "Günlük hava gözlemini paylaşmak.",
+      "communicativeFunctionEn": "Share a simple observation about the weather."
+    },
+    {
+      "id": "write-a1-09",
+      "level": "A1",
+      "category": "creative",
+      "title": "My Favourite Object",
+      "titleTr": "En Sevdiğim Eşya",
+      "topic": "personal possessions",
+      "promptTr": "Sık kullandığın bir eşyayı tanıt. Nerede olduğunu ve neden önemli olduğunu yaz.",
+      "structureTr": [
+        "Eşyanın adını yaz.",
+        "Nerede durduğunu belirt.",
+        "Ne için kullandığını ekle.",
+        "Neden önemli olduğunu söyle.",
+        "Bir soruyla bitir."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "My favourite object is my blue key ring. It is in my bag every day. I use it to open the door after school. It reminds me of my grandmother. What object do you use every day?",
+      "modelAnswerTr": "En sevdiğim eşya mavi anahtarlığım. Her gün çantamda. Okuldan sonra kapıyı açmak için kullanıyorum. Bana büyükannemi hatırlatıyor. Sen her gün hangi eşyayı kullanıyorsun?",
+      "checklistTr": [
+        "Eşya adı belli mi?",
+        "Kullanım amacı yazıldı mı?",
+        "Kişisel bir neden var mı?"
+      ],
+      "focusWords": [
+        "key",
+        "bag",
+        "door",
+        "family"
+      ],
+      "focusGrammar": [
+        "gram-havegot-a1",
+        "gram-prep-a1-time-place"
+      ],
+      "learningObjectiveTr": "Öğrenci, kişisel bir eşyayı konum ve anlamıyla tanıtabilir.",
+      "learningObjectiveEn": "Learners can describe a personal object with location and meaning.",
+      "communicativeFunctionTr": "Bir eşyanın işlevini ve kişisel değerini anlatmak.",
+      "communicativeFunctionEn": "Describe an object’s function and personal value."
+    },
+    {
+      "id": "write-a1-10",
+      "level": "A1",
+      "category": "personal",
+      "title": "My First English Class",
+      "titleTr": "İlk İngilizce Dersim",
+      "topic": "education",
+      "promptTr": "İlk İngilizce dersini hatırla. Sınıfta ne yaptığını ve nasıl hissettiğini yaz.",
+      "structureTr": [
+        "Dersin zamanını belirt.",
+        "Sınıfta bir etkinlik yaz.",
+        "Öğrendiğin bir kelimeyi ekle.",
+        "Hissini söyle.",
+        "Son cümlede bugünü bağla."
+      ],
+      "targetWords": 35,
+      "modelAnswerEn": "My first English class was on Monday. We said our names in a circle. I learned the word “morning” and wrote it in my book. I was shy, but I was happy. Now I like English class.",
+      "modelAnswerTr": "İlk İngilizce dersim pazartesi gündü. Daire hâlinde adlarımızı söyledik. “Morning” kelimesini öğrenip defterime yazdım. Utangaçtım ama mutluydum. Şimdi İngilizce dersini seviyorum.",
+      "checklistTr": [
+        "Geçmiş zaman kullanıldı mı?",
+        "Bir kelime örneği var mı?",
+        "Duygu belirtildi mi?"
+      ],
+      "focusWords": [
+        "class",
+        "book",
+        "morning",
+        "question"
+      ],
+      "focusGrammar": [
+        "gram-tenses-a2-past",
+        "gram-tobe-a1"
+      ],
+      "learningObjectiveTr": "Öğrenci, ilk ders deneyimini geçmiş zamanla sade biçimde anlatabilir.",
+      "learningObjectiveEn": "Learners can recount a first class experience in simple past sentences.",
+      "communicativeFunctionTr": "Bir öğrenme deneyimini duyguyla birlikte aktarmak.",
+      "communicativeFunctionEn": "Narrate a learning experience with a personal feeling."
     }
   ]
 }

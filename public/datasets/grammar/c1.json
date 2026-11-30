@@ -1506,6 +1506,1536 @@
       "learningObjectiveEn": "Connect past causes to present results with mixed conditionals.",
       "communicativeFunctionTr": "Bir kararın bugünkü etkisini varsayımsal olarak değerlendirmek.",
       "communicativeFunctionEn": "Explain how alternative past actions shape the present."
+    },
+    {
+      "id": "gram9-extraposition-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Extraposition with Anticipatory “it”",
+      "titleTr": "Öncü “it” ile İsim Tamlamasını Sonaya Taşıma",
+      "summaryTr": "Uzun bir that veya to-infinitives yapısını cümlenin sonuna alıp özne yerine it kullanmak, cümleyi dengeler ve okuru ana fikre erken ulaştırır.",
+      "formula": "It + be + adjective/noun + to-infinitive | It + be + adjective + that-clause",
+      "rulesTr": [
+        "Use anticipatory it when the real subject is a long clause: It is clear that the plan has changed.",
+        "The to-infinitive pattern is common after evaluative adjectives: It is difficult to measure the impact.",
+        "Formal writing often prefers extraposition to a very long subject: It is widely accepted that the data are reliable.",
+        "The construction keeps new, heavy information at the end where readers expect it."
+      ],
+      "examples": [
+        {
+          "en": "It is important to check the source before you quote it.",
+          "tr": "Alıntı yapmadan önce kaynağı kontrol etmek önemlidir.",
+          "highlight": "It is important to check",
+          "explanationTr": "Gerçek özne sonradaki to-infinitives yapıdır; it öncü öznedir."
+        },
+        {
+          "en": "It seems that the committee has reached a decision.",
+          "tr": "Komitenin bir karara vardığı anlaşılıyor.",
+          "highlight": "It seems that",
+          "explanationTr": "That-cümlesi özne görevindedir ve sona taşınmıştır."
+        },
+        {
+          "en": "It was useful to compare both proposals in detail.",
+          "tr": "İki öneriyi ayrıntılı karşılaştırmak faydalıydı.",
+          "highlight": "It was useful to compare",
+          "explanationTr": "Değerlendirme sıfatından sonra to-infinitives gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Is important to check the source.",
+          "right": "It is important to check the source.",
+          "whyTr": "İngilizcede özne olarak it zorunludur."
+        },
+        {
+          "wrong": "It is important checking the source.",
+          "right": "It is important to check the source.",
+          "whyTr": "Bu kalıpta genellikle to-infinitives kullanılır."
+        },
+        {
+          "wrong": "It seems the committee has reached a decision that.",
+          "right": "It seems that the committee has reached a decision.",
+          "whyTr": "That bağlacı cümle ortasına değil hemen seem sonuna gelir."
+        }
+      ],
+      "wordConnections": [
+        "evidence",
+        "claim",
+        "context"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which sentence uses anticipatory “it” correctly?",
+          "options": [
+            "Important is to verify the claim.",
+            "It is important to verify the claim.",
+            "It important to verifying the claim.",
+            "Is important verifying the claim."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Öncü it + be + sıfat + to-infinitives doğru kalıptır."
+        },
+        {
+          "prompt": "Choose the most natural formal version.",
+          "options": [
+            "That the data are reliable is widely accepted by researchers.",
+            "It is widely accepted that the data are reliable.",
+            "It widely accepted that the data are reliable.",
+            "Accepted is that the data are reliable."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Uzun özne cümlesini sona almak yazılı dilde daha doğaldır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, uzun özne yapılarını öncü it ile dengeli cümlelere dönüştürebilir.",
+      "learningObjectiveEn": "Learners can rewrite heavy subjects with anticipatory it for clearer prose.",
+      "communicativeFunctionTr": "Akademik yazıda uzun ve yoğun fikirleri okunabilir biçimde sunmak.",
+      "communicativeFunctionEn": "Present dense ideas in readable academic sentences."
+    },
+    {
+      "id": "gram9-sentential-relative-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Sentential Relative Clauses with “which”",
+      "titleTr": "Bütün Cümleyi Gönderen “which” Yan Cümlesi",
+      "summaryTr": "which bazen tek bir ismi değil, önceki bütün cümleyi gösterir; bu yapı yazıda yorum veya sonuç eklemek için kullanılır.",
+      "formula": ", which + verb ... | which is why + clause",
+      "rulesTr": [
+        "A comma before which signals that the clause comments on the whole previous statement.",
+        "The verb in a sentential relative clause is singular: The team finished early, which was unexpected.",
+        "Which is why introduces a consequence: The road was closed, which is why we stayed home.",
+        "Do not use that for this function; that refers to a noun, not to a whole clause."
+      ],
+      "examples": [
+        {
+          "en": "The report arrived late, which made the meeting longer.",
+          "tr": "Rapor geç geldi ve bu da toplantıyı uzattı.",
+          "highlight": "which made the meeting longer",
+          "explanationTr": "Which önceki bütün cümleyi gösterir."
+        },
+        {
+          "en": "She did not explain the risk, which surprised the client.",
+          "tr": "Riski açıklamadı ve bu müşteriyi şaşırttı.",
+          "highlight": "which surprised the client",
+          "explanationTr": "Yorum tüm önceki cümleye yöneliktir."
+        },
+        {
+          "en": "The system failed twice, which is why we changed the provider.",
+          "tr": "Sistem iki kez çöktü, bu yüzden sağlayıcıyı değiştirdik.",
+          "highlight": "which is why",
+          "explanationTr": "Sonuç cümlesi bu kalıpla bağlanır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The report arrived late, that made the meeting longer.",
+          "right": "The report arrived late, which made the meeting longer.",
+          "whyTr": "Cümle yorumu that ile değil which ile yapılır."
+        },
+        {
+          "wrong": "The report arrived late, which make the meeting longer.",
+          "right": "The report arrived late, which made the meeting longer.",
+          "whyTr": "Önceki cümle tek olay olduğu için fiil tekildir."
+        },
+        {
+          "wrong": "The report arrived late which, made the meeting longer.",
+          "right": "The report arrived late, which made the meeting longer.",
+          "whyTr": "Which’ten önce virgül, sonra virgül konmaz."
+        }
+      ],
+      "wordConnections": [
+        "report",
+        "result",
+        "context"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “which” refer to in “The lift broke, which delayed us”?",
+          "options": [
+            "The lift alone",
+            "The whole previous clause",
+            "A person in the lift",
+            "The time of day"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Virgüllü which önceki cümlenin tamamını gösterir."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "The plan changed, that confused everyone.",
+            "The plan changed, which confused everyone.",
+            "The plan changed which, confused everyone.",
+            "The plan changed, which confuse everyone."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Cümle yorumu ve tekil fiil doğru kullanımdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, which ile bütün cümleyi gösteren yorum cümlecikleri yazabilir.",
+      "learningObjectiveEn": "Learners can add clause-level commentary using sentential which.",
+      "communicativeFunctionTr": "Bir olayın sonucunu veya şaşırtıcı yönünü aynı cümlede belirtmek.",
+      "communicativeFunctionEn": "Comment on an entire preceding statement in writing."
+    },
+    {
+      "id": "gram9-free-relative-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Free Relative Clauses: “whatever”, “whoever”, “wherever”",
+      "titleTr": "Bağımsız İlişgi Cümleleri: whatever, whoever, wherever",
+      "summaryTr": "wh-ever sözcükleri hem bağlaç hem özne görevi görerek isim cümleciği kurar; ayrı bir isme ihtiyaç yoktur.",
+      "formula": "whatever + clause | whoever + clause | wherever + clause",
+      "rulesTr": [
+        "Whatever happens, we will finish the report together.",
+        "Whoever calls first will get the appointment.",
+        "Wherever you travel, keep a copy of your documents.",
+        "A free relative clause acts as a single noun phrase inside the larger sentence."
+      ],
+      "examples": [
+        {
+          "en": "Whatever you decide, I will support the choice.",
+          "tr": "Ne karar verirsen ver, bu seçimi destekleyeceğim.",
+          "highlight": "Whatever you decide",
+          "explanationTr": "Wh-ever yapısı cümlenin özne görevini görmektedir."
+        },
+        {
+          "en": "Whoever designed this process understood the risk.",
+          "tr": "Bu süreci tasarlayan kişi riski anlamıştı.",
+          "highlight": "Whoever designed this process",
+          "explanationTr": "Belirli bir kişi adı yerine whoever kullanılmıştır."
+        },
+        {
+          "en": "Wherever there is uncertainty, clear communication helps.",
+          "tr": "Belirsizliğin olduğu her yerde açık iletişim yardımcı olur.",
+          "highlight": "Wherever there is uncertainty",
+          "explanationTr": "Yer bildiren wh-ever yapısı özne cümleciğidir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Whatever you will decide, I will support you.",
+          "right": "Whatever you decide, I will support you.",
+          "whyTr": "Wh-ever cümlesinde genellikle will kullanılmaz."
+        },
+        {
+          "wrong": "Whoever will call first gets the appointment.",
+          "right": "Whoever calls first gets the appointment.",
+          "whyTr": "Bu yapıda şimdiki zaman formu tercih edilir."
+        },
+        {
+          "wrong": "No matter whatever happens, we will continue.",
+          "right": "Whatever happens, we will continue.",
+          "whyTr": "No matter what ve whatever aynı cümlede birlikte kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "decision",
+        "risk",
+        "question"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which word completes: “___ happens, we will continue”?",
+          "options": [
+            "Whatever",
+            "However",
+            "Whenever",
+            "Therefore"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Whatever happens kalıbı “ne olursa olsun” anlamı verir."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Whoever arrives first can start.",
+            "Whoever will arrive first can start.",
+            "Whoever arrive first can start.",
+            "Whoever arriving first can start."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Whoever sonrası şimdiki zaman ve tekil fiil kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, wh-ever yapılarıyla bağımsız özne cümlecikleri kurabilir.",
+      "learningObjectiveEn": "Learners can form free relative clauses with wh-ever words.",
+      "communicativeFunctionTr": "Belirsiz bir kişi, seçenek veya yer hakkında genelleme yapmak.",
+      "communicativeFunctionEn": "Refer to an unspecified person, choice or place in a clause."
+    },
+    {
+      "id": "gram9-what-clauses-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "“What”-Clauses as Subject and Complement",
+      "titleTr": "Özne ve Tümleç Olarak “what” Cümlecikleri",
+      "summaryTr": "what, “the thing(s) that” anlamında kendi kendine isim görevü gören cümlecikler kurar; özne, nesne veya tümleç olabilir.",
+      "formula": "What + clause + verb | verb + what + clause | be + what + clause",
+      "rulesTr": [
+        "What worries me is the lack of clear evidence.",
+        "We need to understand what the figures actually show.",
+        "What happened next surprised the whole team.",
+        "A what-clause is a free relative: it contains its own missing object or subject."
+      ],
+      "examples": [
+        {
+          "en": "What matters most is accuracy, not speed.",
+          "tr": "En önemli şey hız değil doğruluktur.",
+          "highlight": "What matters most is",
+          "explanationTr": "What-cümleciği özne görevindedir."
+        },
+        {
+          "en": "I could not follow what the speaker was arguing.",
+          "tr": "Konuşmacının neyi savunduğunu takip edemedim.",
+          "highlight": "what the speaker was arguing",
+          "explanationTr": "What-cümleciği follow fiilinin nesnesidir."
+        },
+        {
+          "en": "The problem is what we do after the test.",
+          "tr": "Sorun testten sonra ne yaptığımızdır.",
+          "highlight": "what we do after the test",
+          "explanationTr": "Be fiilinden sonra tümleç olarak gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "What worries me are the lack of evidence.",
+          "right": "What worries me is the lack of evidence.",
+          "whyTr": "What-cümleciği tekil kabul edilir."
+        },
+        {
+          "wrong": "I could not follow that what the speaker said.",
+          "right": "I could not follow what the speaker said.",
+          "whyTr": "Follow fiilinden sonra that ve what birlikte kullanılmaz."
+        },
+        {
+          "wrong": "The problem is that what we do after the test.",
+          "right": "The problem is what we do after the test.",
+          "whyTr": "Tümleç cümlesinde gereksiz that kullanılmıştır."
+        }
+      ],
+      "wordConnections": [
+        "evidence",
+        "problem",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which clause is the subject? “What the data show is clear.”",
+          "options": [
+            "What the data show",
+            "is clear",
+            "the data",
+            "show"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "What ile başlayan bölüm özne görevindedir."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "What concerns us are the cost.",
+            "What concerns us is the cost.",
+            "What concerns us that the cost.",
+            "That concerns us is the cost."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "What-cümleciği özne olduğunda fiil genellikle tekildir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, what-cümleciğini özne ve tümleç olarak kullanabilir.",
+      "learningObjectiveEn": "Learners can use what-clauses as subjects and complements.",
+      "communicativeFunctionTr": "Bir konunun özünü isimlendirmeden öne çıkarmak.",
+      "communicativeFunctionEn": "Frame a topic as a noun phrase without naming it directly."
+    },
+    {
+      "id": "gram9-fronted-adverbials-c1",
+      "category": "sentenceForms",
+      "level": "C1",
+      "title": "Fronted Adverbials for Cohesion",
+      "titleTr": "Akıcılık İçin Zarfları Öne Alma",
+      "summaryTr": "Zaman, yer ve derece zarflarını cümle başına almak paragraf içindeki bağlantıyı güçlendirir ve vurguyu değiştirir.",
+      "formula": "Adverbial, subject + verb | Only after + clause + inversion | By the time + clause, ...",
+      "rulesTr": [
+        "In the morning, the office is quiet; by noon, it becomes busy.",
+        "Only after the audit did we understand the scale of the problem.",
+        "By the time the client replied, the deadline had passed.",
+        "Fronting changes emphasis; it does not automatically require inversion."
+      ],
+      "examples": [
+        {
+          "en": "After the interview, we received a short thank-you note.",
+          "tr": "Görüşmeden sonra kısa bir teşekkür notu aldık.",
+          "highlight": "After the interview,",
+          "explanationTr": "Zaman zarfı öne alınmış ve virgülle ayrılmıştır."
+        },
+        {
+          "en": "Only then did the real cost become visible.",
+          "tr": "O zaman gerçek maliyet görünür oldu.",
+          "highlight": "Only then did",
+          "explanationTr": "Only + zarf cümle başına gelince devriklik gerekir."
+        },
+        {
+          "en": "In every report, the same pattern appears.",
+          "tr": "Her raporda aynı örüntü görünür.",
+          "highlight": "In every report,",
+          "explanationTr": "Yer/zarf öbeği öne alınarak bağlam kurulmuştur."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Only then the real cost became visible.",
+          "right": "Only then did the real cost become visible.",
+          "whyTr": "Only then cümle başında yardımcı fiil öne geçer."
+        },
+        {
+          "wrong": "After the interview we, received a note.",
+          "right": "After the interview, we received a note.",
+          "whyTr": "Öne alınan zarf öbeğinden sonra virgül gelir."
+        },
+        {
+          "wrong": "By the time the client replied, the deadline has passed.",
+          "right": "By the time the client replied, the deadline had passed.",
+          "whyTr": "Geçmişe ait iki olayda past perfect kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "report",
+        "cost",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which sentence requires inversion?",
+          "options": [
+            "In the morning, the office is quiet.",
+            "Only after the audit did we understand.",
+            "By noon, the office is busy.",
+            "In every report, the pattern appears."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Only + zarf öne gelince yardımcı fiil özneye geçer."
+        },
+        {
+          "prompt": "Choose the correct punctuation.",
+          "options": [
+            "After the interview we received a note.",
+            "After the interview, we received a note.",
+            "After the interview; we received a note.",
+            "After, the interview we received a note."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Öne alınan zarf öbeği virgülle ayrılır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, zarfları öne alarak paragraf bağlantısını ve vurguyu kontrol edebilir.",
+      "learningObjectiveEn": "Learners can front adverbials to manage cohesion and emphasis.",
+      "communicativeFunctionTr": "Yazıda olayların sırasını ve vurgusunu bilinçli biçimde kurmak.",
+      "communicativeFunctionEn": "Control sequence and emphasis through adverbial fronting."
+    },
+    {
+      "id": "gram9-appositive-that-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Appositive “that”-Clauses: “the fact that ...”",
+      "titleTr": "“the fact that ...” Appositif Cümleleri",
+      "summaryTr": "the fact that, the idea that ve the claim that gibi kalıplar bir ismi that-cümlesiyle açıklar; akademik yazıda yaygındır.",
+      "formula": "the fact / idea / claim + that + clause",
+      "rulesTr": [
+        "The fact that both teams agree is encouraging.",
+        "The claim that the figures are inaccurate needs evidence.",
+        "We accepted the idea that the process could be improved.",
+        "The noun before that carries the meaning; the clause explains its content."
+      ],
+      "examples": [
+        {
+          "en": "The fact that the data changed surprised the committee.",
+          "tr": "Verilerin değiştiği gerçeği komiteyi şaşırttı.",
+          "highlight": "The fact that the data changed",
+          "explanationTr": "That-cümlesi fact ismini açıklar."
+        },
+        {
+          "en": "The claim that costs will fall is not yet proven.",
+          "tr": "Maliyetlerin düşeceği iddiası henüz kanıtlanmadı.",
+          "highlight": "The claim that costs will fall",
+          "explanationTr": "İddianın içeriği that ile verilir."
+        },
+        {
+          "en": "We rejected the suggestion that the deadline be extended.",
+          "tr": "Sürenin uzatılması önerisini reddettik.",
+          "highlight": "the suggestion that the deadline be extended",
+          "explanationTr": "Öneri cümlelerinde mandative yapı görülür."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The fact the data changed surprised the committee.",
+          "right": "The fact that the data changed surprised the committee.",
+          "whyTr": "Fact ve cümle arasında that gerekir."
+        },
+        {
+          "wrong": "The fact that the data changed are surprising.",
+          "right": "The fact that the data changed is surprising.",
+          "whyTr": "Özne \"the fact\" olduğu için fiil tekildir."
+        },
+        {
+          "wrong": "The claim that costs will fall it is not proven.",
+          "right": "The claim that costs will fall is not proven.",
+          "whyTr": "Cümlede gereksiz ikinci özne kullanılmıştır."
+        }
+      ],
+      "wordConnections": [
+        "claim",
+        "evidence",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "The fact that both agree are encouraging.",
+            "The fact that both agree is encouraging.",
+            "The fact both agree is encouraging.",
+            "The fact that both agree encouraging."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "The fact tekil öznedir ve fiil tekil olur."
+        },
+        {
+          "prompt": "Which noun best completes: “The ___ that costs will fall needs proof.”",
+          "options": [
+            "claim",
+            "way",
+            "time",
+            "place"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Bir iddiadan that-cümlesiyle bahsedilir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, appositif that-cümleleriyle iddia ve gerçekleri net biçimde sunabilir.",
+      "learningObjectiveEn": "Learners can present claims and facts with appositive that-clauses.",
+      "communicativeFunctionTr": "Kaynak veya görüş içeriğini yazıda açıkça belirtmek.",
+      "communicativeFunctionEn": "State the content of a claim or idea precisely in academic prose."
+    },
+    {
+      "id": "gram9-would-rather-had-better-c1",
+      "category": "modals",
+      "level": "C1",
+      "title": "“Would rather” and “had better” with Clauses",
+      "titleTr": "“would rather” ve “had better” Kullanımı",
+      "summaryTr": "would rather tercih, had better ise güçlü tavsiye veya uyarı bildirir; ikisi de kendi cümle yapısına sahiptir.",
+      "formula": "would rather + bare infinitive | would rather + subject + past | had better + bare infinitive",
+      "rulesTr": [
+        "I would rather work from home today.",
+        "I would rather you did not share the file yet.",
+        "We had better leave before the traffic gets worse.",
+        "Had better is stronger than should and often warns of a consequence."
+      ],
+      "examples": [
+        {
+          "en": "I would rather wait for the official answer.",
+          "tr": "Resmî cevabı beklerim daha iyi.",
+          "highlight": "would rather wait",
+          "explanationTr": "Would rather sonrası yalın fiil gelir."
+        },
+        {
+          "en": "She would rather we discussed the risk openly.",
+          "tr": "Riski açıkça konuşmamızı tercih ederdi.",
+          "highlight": "would rather we discussed",
+          "explanationTr": "Farklı özne varsa past tense kullanılır."
+        },
+        {
+          "en": "You had better check the date before you sign.",
+          "tr": "İmzalamadan önce tarihi kontrol etsen iyi olur.",
+          "highlight": "had better check",
+          "explanationTr": "Had better sonrası yalın fiil gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I would rather to wait for the answer.",
+          "right": "I would rather wait for the answer.",
+          "whyTr": "Would rather sonrası to kullanılmaz."
+        },
+        {
+          "wrong": "She would rather we discuss the risk openly.",
+          "right": "She would rather we discussed the risk openly.",
+          "whyTr": "Farklı özneli tercihte past tense gerekir."
+        },
+        {
+          "wrong": "You had better to check the date.",
+          "right": "You had better check the date.",
+          "whyTr": "Had better sonrası yalın fiil kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "decision",
+        "risk",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "I would rather to stay home.",
+            "I would rather stay home.",
+            "I would rather staying home.",
+            "I had rather stay home."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Would rather sonrası yalın fiil gelir."
+        },
+        {
+          "prompt": "Which sentence warns of a consequence?",
+          "options": [
+            "I would rather wait.",
+            "You had better leave now.",
+            "I think we could leave.",
+            "Maybe we should wait."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Had better güçlü tavsiye ve uyarı anlamı taşır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, tercih ve güçlü tavsiye cümlelerini doğru yapıda kurabilir.",
+      "learningObjectiveEn": "Learners can express preferences and strong advice with would rather and had better.",
+      "communicativeFunctionTr": "Bir kararı nazikçe tercih etmek veya acele ettirici uyarı vermek.",
+      "communicativeFunctionEn": "Express a preference or issue a firm warning politely."
+    },
+    {
+      "id": "gram9-participial-conjunctions-c1",
+      "category": "complexStructures",
+      "level": "C1",
+      "title": "Participial Conjunctions: “given”, “considering”, “assuming”",
+      "titleTr": "Katılımcı Bağlaçlar: given, considering, assuming",
+      "summaryTr": "Given, considering ve assuming gibi sözcükler koşul veya gerekçe cümleciği kurar; cümle başında veya sonunda kullanılabilir.",
+      "formula": "Given (that) + clause, main clause | Assuming (that) + clause, main clause",
+      "rulesTr": [
+        "Given that the deadline is fixed, we should prioritise quality.",
+        "Considering the cost, the smaller option makes sense.",
+        "Assuming the data are correct, the conclusion is reasonable.",
+        "These conjunctions are more formal than if and introduce a shared premise."
+      ],
+      "examples": [
+        {
+          "en": "Given that the budget is limited, we will reduce travel.",
+          "tr": "Bütçe sınırlı olduğu için seyahati azaltacağız.",
+          "highlight": "Given that the budget is limited",
+          "explanationTr": "Given that gerekçe cümleciği kurar."
+        },
+        {
+          "en": "Assuming the train is on time, we can join the meeting.",
+          "tr": "Tren zamanında gelirse toplantıya katılabiliriz.",
+          "highlight": "Assuming the train is on time",
+          "explanationTr": "Koşul varsayımı bu yapıyla verilir."
+        },
+        {
+          "en": "Considering the risks, the team chose a slower method.",
+          "tr": "Riskler göz önüne alındığında ekip daha yavaş bir yöntem seçti.",
+          "highlight": "Considering the risks",
+          "explanationTr": "Değerlendirme önceki cümleyle bağlanır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Given that the budget is limited, so we will reduce travel.",
+          "right": "Given that the budget is limited, we will reduce travel.",
+          "whyTr": "Given that ile so birlikte kullanılmaz."
+        },
+        {
+          "wrong": "Assuming that the train is on time, we can joined the meeting.",
+          "right": "Assuming the train is on time, we can join the meeting.",
+          "whyTr": "Ana cümlede modal sonrası yalın fiil gelir."
+        },
+        {
+          "wrong": "Considering the risks, the team choosing a slower method.",
+          "right": "Considering the risks, the team chose a slower method.",
+          "whyTr": "Ana cümlede finite fiil gerekir."
+        }
+      ],
+      "wordConnections": [
+        "budget",
+        "risk",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which conjunction introduces an assumption?",
+          "options": [
+            "Given",
+            "Assuming",
+            "Although",
+            "Because"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Assuming varsayımsal koşul bildirir."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Given the cost, so we chose a smaller option.",
+            "Given the cost, we chose a smaller option.",
+            "Given the cost, choosing a smaller option.",
+            "Given the cost we, chose a smaller option."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Bağlaç cümleciği virgülle ana cümleye bağlanır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, given/assuming/considering ile gerekçe ve varsayım cümleleri yazabilir.",
+      "learningObjectiveEn": "Learners can introduce premises with participial conjunctions.",
+      "communicativeFunctionTr": "Bir kararın dayanağını veya varsayımını resmî yazıda belirtmek.",
+      "communicativeFunctionEn": "State the premise behind a decision in formal writing."
+    },
+    {
+      "id": "gram9-whether-or-c1",
+      "category": "sentenceForms",
+      "level": "C1",
+      "title": "“Whether ... or ...” Alternative Clauses",
+      "titleTr": "“whether ... or ...” Alternatif Cümleleri",
+      "summaryTr": "Whether bazen “olup olmadığı” değil, iki açık seçenek arasındaki alternatifi gösterir; if bu görevde kullanılamaz.",
+      "formula": "whether + clause + or + clause | whether + to-infinitive + or + to-infinitive",
+      "rulesTr": [
+        "Whether we travel by train or by car, the cost is similar.",
+        "The question is whether to invest now or to wait.",
+        "Whether he agrees or not, the plan will go ahead.",
+        "Use whether, not if, when an explicit or-alternative follows."
+      ],
+      "examples": [
+        {
+          "en": "Whether you agree or disagree, we need a decision today.",
+          "tr": "Katılıp katılmaman fark etmez, bugün bir karar vermeliyiz.",
+          "highlight": "Whether you agree or disagree",
+          "explanationTr": "Açık iki alternatif whether ile bağlanır."
+        },
+        {
+          "en": "We cannot decide whether to repair or replace the machine.",
+          "tr": "Makineyi onarıp onarmayacağımıza karar veremiyoruz.",
+          "highlight": "whether to repair or replace",
+          "explanationTr": "Whether sonrası to-infinitives alternatifi olabilir."
+        },
+        {
+          "en": "Whether the data are old or new, the pattern remains.",
+          "tr": "Veriler eski ya da yeni, örüntü aynı kalıyor.",
+          "highlight": "Whether the data are old or new",
+          "explanationTr": "Alternatif cümle özne görevindedir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If you agree or disagree, we need a decision.",
+          "right": "Whether you agree or disagree, we need a decision.",
+          "whyTr": "Açık alternatiflerde whether kullanılır."
+        },
+        {
+          "wrong": "We cannot decide whether repair or replace the machine.",
+          "right": "We cannot decide whether to repair or replace the machine.",
+          "whyTr": "Whether sonrası to-infinitives gerekir."
+        },
+        {
+          "wrong": "Whether you agree or disagree, but we need a decision.",
+          "right": "Whether you agree or disagree, we need a decision.",
+          "whyTr": "But gereksizdir; bir bağlaç yeterlidir."
+        }
+      ],
+      "wordConnections": [
+        "decision",
+        "option",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct word: “___ we go by train or by car, the cost is similar.”",
+          "options": [
+            "If",
+            "Whether",
+            "Unless",
+            "While"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Açık or alternatifi varsa whether gerekir."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "We cannot decide whether to wait or leaving.",
+            "We cannot decide whether to wait or to leave.",
+            "We cannot decide whether waiting or leave.",
+            "We cannot decide whether wait or leave."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İki seçenek de to-infinitives ile paralel olur."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, açık alternatifleri whether ... or yapısıyla ifade edebilir.",
+      "learningObjectiveEn": "Learners can express explicit alternatives with whether ... or.",
+      "communicativeFunctionTr": "İki seçeneğin sonucunun aynı olduğunu vurgulamak.",
+      "communicativeFunctionEn": "Emphasise that two alternatives lead to the same result."
+    },
+    {
+      "id": "gram9-modified-comparatives-c1",
+      "category": "adjectivesAdverbs",
+      "level": "C1",
+      "title": "Modified Comparatives: “twice as likely”, “no less than”",
+      "titleTr": "Ölçü ve Derece Bildiren Karşılaştırmalar",
+      "summaryTr": "As ... as yapısından önce twice, half, three times gibi ölçüler; comparatively ve no less gibi ifadeler karşılaştırmayı daha kesin kılar.",
+      "formula": "twice/half/three times + as + adjective + as | no less + adjective + than",
+      "rulesTr": [
+        "The new method is twice as fast as the old one.",
+        "This route is no less reliable than the direct road.",
+        "The second group was three times more likely to agree.",
+        "The multiplier comes before the first as in an as ... as structure."
+      ],
+      "examples": [
+        {
+          "en": "The new system is twice as fast as the old one.",
+          "tr": "Yeni sistem eskisinin iki katı hızlı.",
+          "highlight": "twice as fast as",
+          "explanationTr": "Çarpan ilk as’ten önce gelir."
+        },
+        {
+          "en": "This option is no less expensive than that one.",
+          "tr": "Bu seçenek o kadar pahalı değil (daha ucuz değil anlamında eşit pahalı).",
+          "highlight": "no less expensive than",
+          "explanationTr": "No less than eşitlik vurgusu katar."
+        },
+        {
+          "en": "The second group was three times more likely to respond.",
+          "tr": "İkinci grubun yanıt verme olasılığı üç kat daha yüksekti.",
+          "highlight": "three times more likely",
+          "explanationTr": "Çarpan more likely önüne gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The new system is as twice fast as the old one.",
+          "right": "The new system is twice as fast as the old one.",
+          "whyTr": "Çarpan ilk as’ten önce gelir."
+        },
+        {
+          "wrong": "This option is no less expensive like that one.",
+          "right": "This option is no less expensive than that one.",
+          "whyTr": "Karşılaştırmada than kullanılır."
+        },
+        {
+          "wrong": "The group was three times more likely to responded.",
+          "right": "The group was three times more likely to respond.",
+          "whyTr": "Likely sonrası to-infinitives gelir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "cost",
+        "method"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "The tool is twice as faster as before.",
+            "The tool is twice as fast as before.",
+            "The tool is as twice fast as before.",
+            "The tool is twice faster than before."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "As ... as yapısında sıfat yalın hâldedir."
+        },
+        {
+          "prompt": "Which phrase stresses equality despite a negative form?",
+          "options": [
+            "no less than",
+            "much more than",
+            "far less than",
+            "rather than"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "No less than eşitlik vurgusu yapar."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, ölçü ve derece bildiren karşılaştırmaları doğru kurabilir.",
+      "learningObjectiveEn": "Learners can build precise comparative structures with multipliers.",
+      "communicativeFunctionTr": "Veri ve sonuçları abartmadan kesin biçimde karşılaştırmak.",
+      "communicativeFunctionEn": "Compare results precisely without exaggeration."
+    },
+    {
+      "id": "gram9-not-so-much-as-c1",
+      "category": "adjectivesAdverbs",
+      "level": "C1",
+      "title": "Correlative Contrast: “not so much ... as ...”",
+      "titleTr": "“not so much ... as ...” Zıtlık Kalıbı",
+      "summaryTr": "Bu kalıp iki olasılıktan birinin daha az doğru olduğunu, asıl vurgunun ikincide olduğunu gösterir.",
+      "formula": "not so much + X + as + Y | not so much that ... as that ...",
+      "rulesTr": [
+        "The problem is not so much cost as reliability.",
+        "She is not so much unhappy as tired.",
+        "It is not so much what he said as how he said it.",
+        "The elements after so much and as should be grammatically parallel."
+      ],
+      "examples": [
+        {
+          "en": "The delay was not so much bad luck as poor planning.",
+          "tr": "Gecikme daha çok kötü şans değil, kötü planlamaydı.",
+          "highlight": "not so much bad luck as poor planning",
+          "explanationTr": "İki öğe paralel yapıdadır."
+        },
+        {
+          "en": "He is not so much rude as rushed.",
+          "tr": "Kaba değil, daha çok aceleci.",
+          "highlight": "not so much rude as rushed",
+          "explanationTr": "Vurgu ikinci sıfattadır."
+        },
+        {
+          "en": "The issue is not so much the price as the timing.",
+          "tr": "Mesele fiyattan çok zamanlamadır.",
+          "highlight": "not so much the price as the timing",
+          "explanationTr": "İsim öbekleri paraleldir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The problem is not so much cost then reliability.",
+          "right": "The problem is not so much cost as reliability.",
+          "whyTr": "Kalıpta as kullanılır."
+        },
+        {
+          "wrong": "She is not so much unhappy as tiring.",
+          "right": "She is not so much unhappy as tired.",
+          "whyTr": "Paralel sıfatlar aynı biçimde olur."
+        },
+        {
+          "wrong": "Not so much that he left as that he did not explain is the issue.",
+          "right": "The issue is not so much that he left as that he did not explain.",
+          "whyTr": "Cümle yapısı daha doğal biçimde kurulur."
+        }
+      ],
+      "wordConnections": [
+        "problem",
+        "price",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which word completes the pattern: “not so much cost ___ reliability”?",
+          "options": [
+            "as",
+            "than",
+            "like",
+            "but"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Kalıp not so much X as Y şeklindedir."
+        },
+        {
+          "prompt": "Choose the parallel version.",
+          "options": [
+            "not so much rude as rushing",
+            "not so much rude as rushed",
+            "not so much rudely as rushed",
+            "not so much rude than rushed"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İki sıfat aynı biçimde olmalıdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, not so much ... as kalıbıyla vurguyu doğru yöne kaydırabilir.",
+      "learningObjectiveEn": "Learners can shift emphasis with the not so much ... as pattern.",
+      "communicativeFunctionTr": "Bir sorunun asıl nedenini nazik ve kesin biçimde ayırt etmek.",
+      "communicativeFunctionEn": "Distinguish the real cause of a problem with nuance."
+    },
+    {
+      "id": "gram9-hardly-scarcely-when-c1",
+      "category": "tenses",
+      "level": "C1",
+      "title": "“Hardly / Scarcely ... when ...” Structures",
+      "titleTr": "“hardly / scarcely ... when ...” Yapıları",
+      "summaryTr": "Hardly veya scarcely cümle başına gelirse yardımcı fiil öne geçer; ikinci olay when ile bağlanır ve zaman ilişkisi past perfect ile kurulur.",
+      "formula": "Hardly/Scarcely + had + subject + past participle + when + past simple",
+      "rulesTr": [
+        "Hardly had we started when the alarm went off.",
+        "Scarcely had the meeting begun when the power failed.",
+        "The normal order is: We had hardly started when the alarm went off.",
+        "Use when, not than, with hardly and scarcely; no sooner takes than."
+      ],
+      "examples": [
+        {
+          "en": "Hardly had the train stopped when the doors opened.",
+          "tr": "Tren durur durmaz kapılar açıldı.",
+          "highlight": "Hardly had the train stopped",
+          "explanationTr": "Hardly öne gelince had özneye geçer."
+        },
+        {
+          "en": "Scarcely had we received the file when the client called.",
+          "tr": "Dosyayı alır almaz müşteri aradı.",
+          "highlight": "Scarcely had we received",
+          "explanationTr": "İnversiyon ve past perfect birlikte kullanılır."
+        },
+        {
+          "en": "We had hardly finished the test when the bell rang.",
+          "tr": "Testi bitirir bitirmez zil çaldı.",
+          "highlight": "had hardly finished",
+          "explanationTr": "Normal sıralamada inversiyon gerekmez."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Hardly we had started when the alarm went off.",
+          "right": "Hardly had we started when the alarm went off.",
+          "whyTr": "Hardly cümle başında inversiyon gerektirir."
+        },
+        {
+          "wrong": "Hardly had we started than the alarm went off.",
+          "right": "Hardly had we started when the alarm went off.",
+          "whyTr": "Hardly ile when, no sooner ile than kullanılır."
+        },
+        {
+          "wrong": "Hardly had we start when the alarm went off.",
+          "right": "Hardly had we started when the alarm went off.",
+          "whyTr": "Had sonrası past participle gelir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "time",
+        "question"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which word follows “no sooner”?",
+          "options": [
+            "when",
+            "than",
+            "while",
+            "since"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "No sooner ... than kalıbı kullanılır."
+        },
+        {
+          "prompt": "Choose the correct inverted form.",
+          "options": [
+            "Hardly had the meeting begun when the power failed.",
+            "Hardly the meeting had begun when the power failed.",
+            "Hardly had the meeting begin when the power failed.",
+            "Hardly did the meeting begun when the power failed."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Hardly + had + özne + past participle + when doğru sıralamadır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, ardışık olayları hardly/scarcely yapılarıyla anlatabilir.",
+      "learningObjectiveEn": "Learners can narrate immediate sequences with hardly and scarcely.",
+      "communicativeFunctionTr": "Bir olayın hemen ardından gelen ikinci olayı vurgulamak.",
+      "communicativeFunctionEn": "Emphasise an event that happens immediately after another."
+    },
+    {
+      "id": "gram9-object-to-infinitive-c1",
+      "category": "verbsAuxiliaries",
+      "level": "C1",
+      "title": "Verb + Object + To-Infinitive Patterns",
+      "titleTr": "Fiil + Nesne + “to” Kalıpları",
+      "summaryTr": "Expect, allow, advise, invite ve require gibi fiiller nesne aldıktan sonra to-infinitives ile devam eder; make/let ise yalın fiil alır.",
+      "formula": "verb + object + to-infinitive | make/let + object + bare infinitive",
+      "rulesTr": [
+        "The manager allowed the team to choose the method.",
+        "We advised the client to keep a copy of the agreement.",
+        "Make sure you let him know about the change.",
+        "Suggest and recommend do not take an object + to-infinitive pattern."
+      ],
+      "examples": [
+        {
+          "en": "They invited us to join the afternoon session.",
+          "tr": "Bizi öğleden sonraki oturuma katılmaya davet ettiler.",
+          "highlight": "invited us to join",
+          "explanationTr": "Invite sonrası nesne ve to-infinitives gelir."
+        },
+        {
+          "en": "The new rule requires staff to record every change.",
+          "tr": "Yeni kural çalışanlardan her değişikliği kaydetmelerini istiyor.",
+          "highlight": "requires staff to record",
+          "explanationTr": "Require bu kalıpla kullanılır."
+        },
+        {
+          "en": "My teacher made me rewrite the last paragraph.",
+          "tr": "Öğretmenim son paragrafı yeniden yazdırdı.",
+          "highlight": "made me rewrite",
+          "explanationTr": "Make sonrası yalın fiil gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "They invited us join the session.",
+          "right": "They invited us to join the session.",
+          "whyTr": "Invite sonrası to-infinitives gereklidir."
+        },
+        {
+          "wrong": "The rule requires staff recording every change.",
+          "right": "The rule requires staff to record every change.",
+          "whyTr": "Require sonrası to-infinitives kullanılır."
+        },
+        {
+          "wrong": "My teacher made me to rewrite the paragraph.",
+          "right": "My teacher made me rewrite the paragraph.",
+          "whyTr": "Make sonrası to kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "manager",
+        "agreement",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "We advised him keep the receipt.",
+            "We advised him to keep the receipt.",
+            "We advised him keeping the receipt.",
+            "We advised to him keep the receipt."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Advise + nesne + to-infinitives doğru kalıptır."
+        },
+        {
+          "prompt": "Which verb takes a bare infinitive after an object?",
+          "options": [
+            "allow",
+            "make",
+            "advise",
+            "invite"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Make + nesne + yalın fiil kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, nesne + to-infinitives ve yalın fiil kalıplarını ayırt edebilir.",
+      "learningObjectiveEn": "Learners can distinguish object + infinitive verb patterns.",
+      "communicativeFunctionTr": "Talimat, izin ve tavsiyeyi doğru fiil kalıbıyla vermek.",
+      "communicativeFunctionEn": "Give instructions, permission and advice with the right pattern."
+    },
+    {
+      "id": "gram9-perception-verbs-c1",
+      "category": "verbsAuxiliaries",
+      "level": "C1",
+      "title": "Perception Verbs with Bare Infinitive or “-ing”",
+      "titleTr": "Algı Fiilleri ve Yalın / -ing Tümleçleri",
+      "summaryTr": "See, hear, watch ve notice gibi algı fiillerinden sonra yalın fiil bütün eylemi, -ing ise devam eden eylemi gösterir.",
+      "formula": "see/hear/watch + object + bare infinitive | see/hear/watch + object + -ing",
+      "rulesTr": [
+        "I saw her cross the street and enter the building.",
+        "I saw her crossing the street when the rain started.",
+        "We heard the team discuss the proposal for an hour.",
+        "In passive voice, the to-infinitive usually returns: She was seen to cross."
+      ],
+      "examples": [
+        {
+          "en": "I heard him lock the door before he left.",
+          "tr": "Kapıyı kilitlediğini duydum, sonra ayrıldı.",
+          "highlight": "heard him lock",
+          "explanationTr": "Yalın fiil eylemin tamamlandığını gösterir."
+        },
+        {
+          "en": "I heard him locking the door when I passed.",
+          "tr": "Geçerken kapıyı kilitlediğini duydum.",
+          "highlight": "heard him locking",
+          "explanationTr": "-ing eylemin devam ettiğini gösterir."
+        },
+        {
+          "en": "She was seen to enter the laboratory at eight.",
+          "tr": "Saat sekizde laboratuvara girdiği görüldü.",
+          "highlight": "was seen to enter",
+          "explanationTr": "Edilgen çatıda to geri gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I heard him to lock the door.",
+          "right": "I heard him lock the door.",
+          "whyTr": "Algı fiilinden sonra yalın fiil kullanılır."
+        },
+        {
+          "wrong": "I saw her crossed the street.",
+          "right": "I saw her cross the street.",
+          "whyTr": "Yalın fiil formu gerekir."
+        },
+        {
+          "wrong": "She was seen enter the laboratory.",
+          "right": "She was seen to enter the laboratory.",
+          "whyTr": "Edilgen yapıda to-infinitives gerekir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "time",
+        "evidence"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which form suggests an action in progress?",
+          "options": [
+            "I saw him cross the road.",
+            "I saw him crossing the road.",
+            "I saw him to cross the road.",
+            "I was seeing him cross the road."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "-ing formu eylemin devam ettiğini gösterir."
+        },
+        {
+          "prompt": "Choose the passive form.",
+          "options": [
+            "He was seen cross the room.",
+            "He was seen to cross the room.",
+            "He was seen crossing to the room.",
+            "He saw to cross the room."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Edilgen yapıda saw → was seen to cross olur."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, algı fiillerinden sonraki yalın ve -ing yapılarını ayırt edebilir.",
+      "learningObjectiveEn": "Learners can choose between bare infinitive and -ing after perception verbs.",
+      "communicativeFunctionTr": "Görülen veya duyulan olayın tamamını mı sürecini mi anlattığını belirtmek.",
+      "communicativeFunctionEn": "Distinguish a completed event from an ongoing one in reports."
+    },
+    {
+      "id": "gram9-complex-transitives-c1",
+      "category": "verbsAuxiliaries",
+      "level": "C1",
+      "title": "Complex Transitive Verbs: “consider + object + complement”",
+      "titleTr": "Karmaşık Geçişli Fiiller: consider + nesne + tümleç",
+      "summaryTr": "Consider, find, call ve elect gibi fiiller nesneyi ve ona verilen niteliği yan yana alır; bu yapı resmî yazıda sık görülür.",
+      "formula": "consider/find/call/elect + object + adjective/noun",
+      "rulesTr": [
+        "We considered the proposal unrealistic.",
+        "The team found the instructions confusing.",
+        "They elected her chair of the committee.",
+        "The complement describes the object, not the subject."
+      ],
+      "examples": [
+        {
+          "en": "I find the new policy difficult to explain.",
+          "tr": "Yeni politikayı açıklamayı zor buluyorum.",
+          "highlight": "find the new policy difficult",
+          "explanationTr": "Tümleç nesneyi nitelendirir."
+        },
+        {
+          "en": "They considered him a reliable partner.",
+          "tr": "Onu güvenilir bir ortak olarak gördüler.",
+          "highlight": "considered him a reliable partner",
+          "explanationTr": "İsim tümleci nesneyi tanımlar."
+        },
+        {
+          "en": "The review called the method impractical.",
+          "tr": "İnceleme yöntemi uygulanamaz olarak nitelendirdi.",
+          "highlight": "called the method impractical",
+          "explanationTr": "Call nesne + sıfat yapısı alır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I find the new policy is difficult.",
+          "right": "I find the new policy difficult.",
+          "whyTr": "Find sonrası gereksiz be kullanılmaz."
+        },
+        {
+          "wrong": "They considered he a reliable partner.",
+          "right": "They considered him a reliable partner.",
+          "whyTr": "Nesne zamiri him olur."
+        },
+        {
+          "wrong": "The review called the method as impractical.",
+          "right": "The review called the method impractical.",
+          "whyTr": "Call sonrası as kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "policy",
+        "method",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "We considered the plan as risky.",
+            "We considered the plan risky.",
+            "We considered that the plan risky.",
+            "We considered risky the plan."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Consider + nesne + sıfat doğru yapıdır."
+        },
+        {
+          "prompt": "Which word completes: “They elected her ___ of the committee.”",
+          "options": [
+            "chair",
+            "chairman of",
+            "as chair",
+            "to chair"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Elect + nesne + isim tümleci kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, nesneyi nitelendiren karmaşık geçişli yapıları kullanabilir.",
+      "learningObjectiveEn": "Learners can use complex transitive verbs with object complements.",
+      "communicativeFunctionTr": "Bir kararı veya kişiyi resmî biçimde nitelendirmek.",
+      "communicativeFunctionEn": "Characterise a decision or person in formal writing."
+    },
+    {
+      "id": "gram9-dative-alternatives-c1",
+      "category": "sentenceForms",
+      "level": "C1",
+      "title": "Double-Object and Prepositional Dative Alternatives",
+      "titleTr": "Çift Nesne ve Edatlı Verme Yapıları",
+      "summaryTr": "Give, send, offer ve show iki farklı sıralamada kullanılabilir; nesne zamir olduğunda sıralama kuralı önem kazanır.",
+      "formula": "verb + object + to + object | verb + object + object (when the second is a noun)",
+      "rulesTr": [
+        "She sent the report to the manager.",
+        "She sent the manager the report.",
+        "She sent it to him, not: She sent him it in careful formal style.",
+        "With two pronouns, use the prepositional pattern: Give it to me."
+      ],
+      "examples": [
+        {
+          "en": "I showed the email to the whole team.",
+          "tr": "E-postayı tüm ekibe gösterdim.",
+          "highlight": "showed the email to the whole team",
+          "explanationTr": "Edatlı sıralama resmî ve nettir."
+        },
+        {
+          "en": "I showed the whole team the email.",
+          "tr": "Tüm ekibe e-postayı gösterdim.",
+          "highlight": "showed the whole team the email",
+          "explanationTr": "İkinci nesne isim olduğunda çift nesne mümkündür."
+        },
+        {
+          "en": "Could you send it to me before five?",
+          "tr": "Bunu beşten önce bana gönderir misin?",
+          "highlight": "send it to me",
+          "explanationTr": "İki zamirle edatlı yapı tercih edilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Could you send me it before five?",
+          "right": "Could you send it to me before five?",
+          "whyTr": "İki zamirde edatlı sıralama kullanılır."
+        },
+        {
+          "wrong": "She sent the report the manager.",
+          "right": "She sent the report to the manager.",
+          "whyTr": "Edatlı yapıda to gerekir."
+        },
+        {
+          "wrong": "She sent to the manager the report yesterday.",
+          "right": "She sent the report to the manager yesterday.",
+          "whyTr": "Doğal sıra nesne + to + alıcıdır."
+        }
+      ],
+      "wordConnections": [
+        "email",
+        "manager",
+        "request"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which version is safest with two pronouns?",
+          "options": [
+            "Give me it.",
+            "Give it to me.",
+            "Give to me it.",
+            "Give it me to."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İki zamirle edatlı yapı kullanılır."
+        },
+        {
+          "prompt": "Choose the correct alternative.",
+          "options": [
+            "I showed the team the email.",
+            "I showed the email the team.",
+            "I showed to the team the email.",
+            "I showed the email to team."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Çift nesne yapısında alıcı önce, şey sonra gelir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, verme ve gösterme fiillerinde iki nesne sıralamasını doğru seçebilir.",
+      "learningObjectiveEn": "Learners can choose the right dative pattern with two objects.",
+      "communicativeFunctionTr": "Bir belgeyi veya bilgiyi kime ilettiğini net biçimde söylemek.",
+      "communicativeFunctionEn": "State clearly who receives a document or message."
+    },
+    {
+      "id": "gram9-high-time-c1",
+      "category": "tenses",
+      "level": "C1",
+      "title": "“It is high time + past tense”",
+      "titleTr": "“It is high time + geçmiş zaman” Kalıbı",
+      "summaryTr": "Bu kalıp bir şeyin yapılmasının geciktiğini nazik ama kesin biçimde bildirir; geçmiş zaman biçimi şimdiki anlam taşır.",
+      "formula": "It is (about/high) time + subject + past simple | It is time + to-infinitive",
+      "rulesTr": [
+        "It is high time we reviewed the old agreement.",
+        "It is about time the team agreed on a schedule.",
+        "It is time to make a decision.",
+        "The past tense here is modal, not really past in meaning."
+      ],
+      "examples": [
+        {
+          "en": "It is high time we replaced the old system.",
+          "tr": "Eski sistemi değiştirmemizin zamanı geldi.",
+          "highlight": "It is high time we replaced",
+          "explanationTr": "Kalıptan sonra geçmiş zaman kullanılır."
+        },
+        {
+          "en": "It is about time you told the client the truth.",
+          "tr": "Müşteriye gerçeği söylemenin zamanı geldi.",
+          "highlight": "It is about time you told",
+          "explanationTr": "About time aynı anlamda kullanılır."
+        },
+        {
+          "en": "It is time to leave before the traffic gets worse.",
+          "tr": "Trafik kötüleşmeden ayrılmanın zamanı.",
+          "highlight": "time to leave",
+          "explanationTr": "To-infinitives alternatifi mümkündür."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "It is high time we replace the old system.",
+          "right": "It is high time we replaced the old system.",
+          "whyTr": "Bu kalıpta geçmiş zaman kullanılır."
+        },
+        {
+          "wrong": "It is high time that we will replace the system.",
+          "right": "It is high time we replaced the system.",
+          "whyTr": "Will kullanılmaz; that isteğe bağlıdır."
+        },
+        {
+          "wrong": "It is about time you are telling the truth.",
+          "right": "It is about time you told the truth.",
+          "whyTr": "Geçmiş zaman formu gerekir."
+        }
+      ],
+      "wordConnections": [
+        "system",
+        "decision",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "It is high time we review the plan.",
+            "It is high time we reviewed the plan.",
+            "It is high time we will review the plan.",
+            "It is high time reviewing the plan."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Kalıptan sonra past simple kullanılır."
+        },
+        {
+          "prompt": "Which alternative has the same meaning?",
+          "options": [
+            "It is time to leave.",
+            "It was time leaving.",
+            "It is time for leave.",
+            "It is time we are leaving."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "It is time to leave aynı uyarı anlamını verir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, gecikmiş bir eylemi nazik ve kesin biçimde dile getirebilir.",
+      "learningObjectiveEn": "Learners can signal that action is overdue with it is high time.",
+      "communicativeFunctionTr": "Bir toplantıda değişiklik ihtiyacını dolaylı ama net biçimde belirtmek.",
+      "communicativeFunctionEn": "Raise the need for change tactfully in a meeting."
+    },
+    {
+      "id": "gram9-supposing-c1",
+      "category": "conditionals",
+      "level": "C1",
+      "title": "“Suppose / Supposing” for Hypotheticals",
+      "titleTr": "“suppose / supposing” ile Varsayımsal Cümleler",
+      "summaryTr": "Suppose ve supposing genellikle şimdiki zamanla olası bir durumu, past tense ile hayali bir durumu sunar; if’den daha konuşmacıdır.",
+      "formula": "Suppose + present, result | Supposing + past, would + verb",
+      "rulesTr": [
+        "Suppose the train is late — what will we do then?",
+        "Supposing we had more time, where would we start?",
+        "Suppose you were the client; would you accept this plan?",
+        "These forms are common in discussion and problem-solving tasks."
+      ],
+      "examples": [
+        {
+          "en": "Suppose the data are wrong, how would we check them?",
+          "tr": "Veriler yanlışsa bunu nasıl kontrol ederiz?",
+          "highlight": "Suppose the data are wrong",
+          "explanationTr": "Gerçekçi bir varsayım şimdiki zamanla verilir."
+        },
+        {
+          "en": "Supposing we had a smaller budget, what would you cut?",
+          "tr": "Daha küçük bir bütçemiz olsaydı neyi keserdin?",
+          "highlight": "Supposing we had",
+          "explanationTr": "Hayali durum past tense ile kurulur."
+        },
+        {
+          "en": "Suppose you were leading the team, would you agree?",
+          "tr": "Ekibi sen yönetseydin kabul eder miydin?",
+          "highlight": "Suppose you were leading",
+          "explanationTr": "Were hayali durumda kullanılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Supposing we have more time, what would you do?",
+          "right": "Supposing we had more time, what would you do?",
+          "whyTr": "Hayali koşulda past tense gerekir."
+        },
+        {
+          "wrong": "Suppose the data are wrong, how will we checked them?",
+          "right": "Suppose the data are wrong, how will we check them?",
+          "whyTr": "Modal sonrası yalın fiil gelir."
+        },
+        {
+          "wrong": "Suppose you was leading the team.",
+          "right": "Suppose you were leading the team.",
+          "whyTr": "Hayali durumda were kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "data",
+        "budget",
+        "decision"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which form introduces an imaginary situation?",
+          "options": [
+            "Suppose we have time.",
+            "Supposing we had time.",
+            "Suppose the train is late.",
+            "Suppose you are right."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Hayali durum için past tense kullanılır."
+        },
+        {
+          "prompt": "Choose the correct result clause.",
+          "options": [
+            "Supposing we had more time, what will you do?",
+            "Supposing we had more time, what would you do?",
+            "Supposing we had more time, what did you do?",
+            "Supposing we have more time, what would you do?"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Hayali koşul would ile sonuçlanır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, suppose ve supposing ile gerçekçi ve hayali varsayımlar kurabilir.",
+      "learningObjectiveEn": "Learners can introduce real and imaginary scenarios with suppose.",
+      "communicativeFunctionTr": "Tartışmada alternatif senaryoları hızlı biçimde açmak.",
+      "communicativeFunctionEn": "Open up alternative scenarios in a discussion."
     }
   ]
 }

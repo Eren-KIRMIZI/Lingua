@@ -1,10 +1,12 @@
 # Araştırma temelli A1–C2 müfredat denetimi
 
-> Durum: Uygulandı (grammar 48 → 109, speaking 30 → 81). Üç dengeli turda A1–C1
+> Durum: Uygulandı (grammar 48 → 145, speaking 30 → 99). Üç dengeli turda A1–C1
 > için 750 iki kelimeli phrase ve seviye başına tur başına 2 grammar + 2 speaking
 > dersi eklendi; P7'de Writing Studio (12 görev) ve Listening Lab (12 öğe), P8'de
 > ikisinde de seviye başına 4 girdi, 106 C2 QA kaydı, Seviye Yol Haritası ve
-> Konu Paketi Öğren sekmesine girdi. Mevcut CEFR etiketleri ve ders içeriği korundu.
+> Konu Paketi Öğren sekmesine girdi. P9'da C1/C2 grammar, her seviyeye 3 speaking,
+> writing/listening 72 + 72, 24 Lingua teması ve 36 can-do ifadesi eklendi.
+> Mevcut CEFR etiketleri ve ders içeriği korundu.
 > Bu belge, `docs/CURRICULUM_SPEC.md` içindeki onaylı hedeflerin **neden**
 > makul olduğunu ve hangi boşlukların kapatıldığını açıklar.
 
@@ -112,13 +114,15 @@ eşiğine ulaşmasıdır.
 |---|---:|---:|---:|---|
 | Kelime yolu | 21.595 | 22.345 | 22.345 | ✅ +750 phrase |
 | Ham kelime | 28.573 | 29.429 | 29.429 | ✅ C2 yolu sabit, +106 arşiv kaydı |
-| Grammar | 48 | 109 | 109 | ✅ Tamam |
-| Speaking | 30 | 81 | 81 | ✅ Tamam |
-| Hedef alanı | 312 | 952 | 952 | ✅ 238 kayıt × 4 |
+| Grammar | 48 | 145 | 145 | ✅ Tamam |
+| Speaking | 30 | 99 | 99 | ✅ Tamam |
+| Hedef alanı | 312 | 1552 | 1552 | ✅ 388 kayıt × 4 |
 | Reading | 12 | 27 | 27 | ✅ Tamam |
 | Mistakes | 58 | 65 | 65 | ✅ Tamam |
-| Writing | 0 | 24 | 24 | ✅ seviye başına 4 |
-| Listening | 0 | 24 | 24 | ✅ seviye başına 4 |
+| Writing | 0 | 72 | 72 | ✅ seviye başına 12 |
+| Listening | 0 | 72 | 72 | ✅ seviye başına 12 |
+| Lingua teması | 0 | 24 | 24 | ✅ seviye başına 4; gerçek ders kimliklerine bağlı |
+| Can-do ifadesi | 0 | 36 | 36 | ✅ seviye başına 6; öz değerlendirme |
 
 Dengeli turlar (P5c, P6, P7): A1/A2/B1/B2/C1 için tur başına 50'şer iki
 kelimeli phrase (`en-r6-*`, `en-r7-*`, `en-r8-*`), her seviyede 2 grammar
@@ -138,15 +142,29 @@ yazarlık + editör/şema doğrulamasıyla üretildi; üçüncü taraf tanım ve
 kopyalanmadı. Kaynaklar kapsam/rehber niteliğindedir; resmî CEFR onayı iddiası
 yoktur.
 
+P9 notu: Grammar C1/C2'ye 36 yeni ders (`gram9-*`), her seviyeye 3 speaking
+modülü (`spk9-*`) eklendi; writing/listening seviye başına 12'ye çıkarıldı.
+24 Lingua teması yalnızca mevcut modül kimliklerine yönlendiren editörel
+yollardır; resmî CEFR konu listesi değildir. 36 can-do ifadesi Companion
+Volume ölçeklerinden esinlenen özgün öz değerlendirme cümleleridir; otomatik
+puan, seviye belgesi veya onay üretmez. Mevcut ders/görev/soru metinleri
+değiştirilmedi; yeni içerik YZ destekli özgün yazarlık + editör/şema
+doğrulamasıyla üretildi.
+
 Doğrulama: `node scripts/check_all.mjs` geçti (0 hata, 0 hedef uyarısı;
-curriculum 0 hata / 0 uyarı, 77 regresyon testi, `unverified: 0`, secret
+curriculum 0 hata / 0 uyarı, 78 regresyon testi, `unverified: 0`, secret
 taramasında 0 bulgu). Yeni içerik üretimi `scripts/expand_curriculum_research.mjs`,
 `scripts/expand_curriculum_content.mjs`, `scripts/expand_curriculum_vocab.mjs`,
 `scripts/expand_curriculum_vocab_p6.mjs`, `scripts/expand_curriculum_vocab_p7.mjs`,
 `scripts/expand_curriculum_vocab_p8.mjs`, `scripts/expand_curriculum_balanced.mjs`,
 `scripts/expand_curriculum_p6.mjs`, `scripts/expand_curriculum_p7.mjs`,
 `scripts/content_writing.mjs`, `scripts/content_listening.mjs`,
-`scripts/content_vocab_p8.mjs`,
+`scripts/content_vocab_p8.mjs`, `scripts/content_grammar_p9_c1.mjs`,
+`scripts/content_grammar_p9_c2.mjs`, `scripts/content_speaking_p9.mjs`,
+`scripts/content_writing_p9.mjs`, `scripts/content_listening_p9.mjs`,
+`scripts/content_themes_p9.mjs`, `scripts/content_cando_p9.mjs`,
+`scripts/expand_curriculum_p9.mjs`, `scripts/build_themes_dataset.mjs`,
+`scripts/build_cando_dataset.mjs`,
 `scripts/generate_level_review_report.mjs` ve
 `scripts/build_writing_listening_datasets.mjs` ile tekrarlanabilir; betikler
 idempotenttir. Üretim yöntemi ve yasal sınır:

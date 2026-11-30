@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:57:19.360Z",
+  "generatedAt": "2026-11-29T22:43:57.784Z",
   "method": {
     "key": "lowercase(trim(headword)) + normalized POS",
     "posAliases": {
@@ -50,9 +50,9 @@
       "- Ham veri: A1 1.247 · A2 1.788 · B1 3.021 · B2 3.439 · C1 2.050 · C2 17.884",
       "- **Müfredat yolu:** A1 1.247 · A2 1.788 · B1 3.021 · B2 3.439 · C1 5.350 · C2 7.500",
       "- Toplam müfredat yolu: **22.345** kelime; C2/C1 = **1,402**",
-      "- 23 koleksiyon (6'sı müfredat yolu), **109 grammar dersi**, **81 speaking modülü**, **65 hata kaydı**, **27 okuma metni**, **24 writing görevi**, **24 listening öğesi**; Topic Map bu modüllerin mevcut konularını seviye bazında toplayan bir toplu görünümdür, yeni veri seti değildir",
-      "- 238 kayıtta 4'er hedef alan dolu (**952/952**, 0 eksik); diğer modüller de onaylı hedeflerinde",
-      "- Yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla 25 + 12 + 12 + 12 yeni grammar dersi, 15 + 12 + 12 + 12 yeni speaking modülü, 15 yeni okuma metni, 7 yeni hata kaydı, 24 writing görevi, 24 listening öğesi, A1–C1 için üç turda 750 iki kelimeli özgün phrase ve P8'de 106 özgün C2 QA kaydı üretildi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)"
+      "- 23 koleksiyon (6'sı müfredat yolu), **145 grammar dersi**, **99 speaking modülü**, **65 hata kaydı**, **27 okuma metni**, **72 writing görevi**, **72 listening öğesi**, **24 Lingua teması**, **36 can-do ifadesi**; Topic Map ve Tema Paketleri bu modüllerin mevcut konularını/kimliklerini seviye bazında toplayan toplu görünümlerdir, yeni kelime veri seti değildir",
+      "- 388 kayıtta 4'er hedef alan dolu (**1552/1552**, 0 eksik); diğer modüller de onaylı hedeflerinde",
+      "- Yayımlanmış araştırmanın **kapsamı** temel alınarak YZ destekli özgün yazarlıkla 25 + 12 + 12 + 12 yeni grammar dersi, 15 + 12 + 12 + 12 yeni speaking modülü, 15 yeni okuma metni, 7 yeni hata kaydı, 24 writing görevi, 24 listening öğesi, A1–C1 için üç turda 750 iki kelimeli özgün phrase ve P8'de 106 özgün C2 QA kaydı üretildi; P9'da 36 C1/C2 grammar dersi, 18 speaking modülü, 48 writing görevi, 48 listening öğesi, 24 editörel tema ve 36 can-do ifadesi eklendi; kaynak metin, betimleyici veya örnek cümle kopyalanmadı. Üretim yöntemi ve yasal sınır: [`CONTENT_GENERATION_POLICY.md`](CONTENT_GENERATION_POLICY.md), araştırma dayanağı: [`RESEARCH_BACKED_CURRICULUM.md`](RESEARCH_BACKED_CURRICULUM.md)"
     ],
     "qaReferenceNote": "Level comparison uses an internal QA reference only; it is not shipped with the app and carries no attribution duty."
   },
@@ -62,38 +62,38 @@
       "A2": 18,
       "B1": 20,
       "B2": 21,
-      "C1": 18,
-      "C2": 16
+      "C1": 36,
+      "C2": 34
     },
     "speakingLessonsByLevel": {
-      "A1": 12,
-      "A2": 14,
-      "B1": 15,
-      "B2": 15,
-      "C1": 13,
-      "C2": 12
+      "A1": 15,
+      "A2": 17,
+      "B1": 18,
+      "B2": 18,
+      "C1": 16,
+      "C2": 15
     },
     "writingTasksByLevel": {
-      "A1": 4,
-      "A2": 4,
-      "B1": 4,
-      "B2": 4,
-      "C1": 4,
-      "C2": 4
+      "A1": 12,
+      "A2": 12,
+      "B1": 12,
+      "B2": 12,
+      "C1": 12,
+      "C2": 12
     },
     "listeningItemsByLevel": {
-      "A1": 4,
-      "A2": 4,
-      "B1": 4,
-      "B2": 4,
-      "C1": 4,
-      "C2": 4
+      "A1": 12,
+      "A2": 12,
+      "B1": 12,
+      "B2": 12,
+      "C1": 12,
+      "C2": 12
     },
     "grammarStatuses": {
-      "(yok)": 109
+      "(yok)": 145
     },
     "speakingStatuses": {
-      "(yok)": 81
+      "(yok)": 99
     }
   },
   "counts": {
@@ -111,32 +111,32 @@
       "A2": 18,
       "B1": 20,
       "B2": 21,
-      "C1": 18,
-      "C2": 16
+      "C1": 36,
+      "C2": 34
     },
     "speakingLessonsByLevel": {
-      "A1": 12,
-      "A2": 14,
-      "B1": 15,
-      "B2": 15,
-      "C1": 13,
-      "C2": 12
+      "A1": 15,
+      "A2": 17,
+      "B1": 18,
+      "B2": 18,
+      "C1": 16,
+      "C2": 15
     },
     "writingTasksByLevel": {
-      "A1": 4,
-      "A2": 4,
-      "B1": 4,
-      "B2": 4,
-      "C1": 4,
-      "C2": 4
+      "A1": 12,
+      "A2": 12,
+      "B1": 12,
+      "B2": 12,
+      "C1": 12,
+      "C2": 12
     },
     "listeningItemsByLevel": {
-      "A1": 4,
-      "A2": 4,
-      "B1": 4,
-      "B2": 4,
-      "C1": 4,
-      "C2": 4
+      "A1": 12,
+      "A2": 12,
+      "B1": 12,
+      "B2": 12,
+      "C1": 12,
+      "C2": 12
     },
     "backboneByLevel": {
       "A1": 1164,

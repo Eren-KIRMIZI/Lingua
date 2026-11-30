@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-11-29T21:57:24.429Z",
+  "timestamp": "2026-11-29T22:44:02.136Z",
   "passed": true,
   "errorCount": 0,
   "warningCount": 0,
   "stats": {
     "vocabWords": 29429,
     "vocabSurfaceForms": 66980,
-    "grammarLessons": 109,
-    "speakingLessons": 81,
+    "grammarLessons": 145,
+    "speakingLessons": 99,
     "readingTexts": 27,
-    "writingTasks": 24,
-    "listeningItems": 24,
+    "writingTasks": 72,
+    "listeningItems": 72,
     "mistakes": 65
   },
   "errors": [],

@@ -156,6 +156,310 @@
       "learningObjectiveEn": "Learners can write a policy recommendation with resources, an objection and a measurable outcome.",
       "communicativeFunctionTr": "Öneriyi savunmak ve başarı ölçütlerini önceden tanımlamak.",
       "communicativeFunctionEn": "Defending a proposal and defining its success criteria in advance."
+    },
+    {
+      "id": "write-c2-05",
+      "level": "C2",
+      "category": "academic",
+      "title": "A Compact Research Abstract",
+      "titleTr": "Özlü Bir Araştırma Özeti",
+      "topic": "academic",
+      "promptTr": "Bir araştırma için 120–160 kelimelik özlü bir abstract yaz. Amaç, yöntem, bulgu ve sınırı dahil et.",
+      "structureTr": [
+        "Amacı bir cümlede ver.",
+        "Yöntemi özetle.",
+        "Ana bulguyu belirt.",
+        "Sınırı ekle.",
+        "Katkıyı son cümlede söyle."
+      ],
+      "targetWords": 150,
+      "modelAnswerEn": "This paper examines whether structured peer feedback changes the quality of revision in advanced language courses. Sixty learners revised one text twice: once after general comments and once after a short question checklist. The checklist condition produced more substantive changes, particularly in argument structure, while surface corrections remained similar. The findings are limited to written revision and do not establish transfer to speech. The study suggests that question design, rather than comment volume, deserves closer attention.",
+      "modelAnswerTr": "Bu makale yapılandırılmış akran geri bildiriminin ileri dil derslerinde revizyon kalitesini değiştirip değiştirmediğini inceliyor. Altmış öğrenen bir metni iki kez revize etti: bir kez genel yorumlarla, bir kez kısa bir soru kontrol listesiyle. Soru listesi koşulu, özellikle argüman yapısında daha özlü değişiklikler üretti; yüzey düzeltmeleri benzer kaldı. Bulgular yazılı revizyonla sınırlı ve sözlü aktarımı kanıtlamıyor. Çalışma, yorum miktarından çok soru tasarımının daha yakın incelemeyi hak ettiğini gösteriyor.",
+      "checklistTr": [
+        "Amaç, yöntem, bulgu ve sınır var mı?",
+        "Katkı son cümlede mi?",
+        "Öteleme korundu mu?"
+      ],
+      "focusWords": [
+        "research",
+        "result",
+        "method",
+        "evidence"
+      ],
+      "focusGrammar": [
+        "gram9-insofar-as-c2",
+        "gram-nominalisation-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, akademik bir abstract’ı amaç, yöntem, bulgu ve sınırla yazabilir.",
+      "learningObjectiveEn": "Learners can write a compact abstract with aim, method, finding and limit.",
+      "communicativeFunctionTr": "Akademik katkıyı ölçülü ve yapılandırılmış sunmak.",
+      "communicativeFunctionEn": "Present scholarly contribution with compact precision."
+    },
+    {
+      "id": "write-c2-06",
+      "level": "C2",
+      "category": "workplace",
+      "title": "A Critical Review of a Proposal",
+      "titleTr": "Bir Önerinin Eleştirel İncelemesi",
+      "topic": "policy",
+      "promptTr": "Bir kurumsal öneriyi destekleyici ve sınırlandırıcı yönleriyle eleştir.",
+      "structureTr": [
+        "Öneriyi tarafsız tanıt.",
+        "Güçlü yanını belirt.",
+        "Varsayımı sorgula.",
+        "Sınırı somutlaştır.",
+        "Koşullu öneri sun."
+      ],
+      "targetWords": 160,
+      "modelAnswerEn": "The proposal to centralise all scheduling is attractive in its simplicity. It reduces duplicated work and gives managers a single view of demand. Yet it assumes that local teams face comparable conditions, which the last two quarterly reports do not support. Were those differences ignored, the system would probably favour the busiest office at the expense of smaller ones. A limited pilot, with local overrides recorded and reviewed, would test the assumption without committing the whole organisation.",
+      "modelAnswerTr": "Tüm programlamayı merkezîleştirme önerisi sadeliğiyle çekici. Tekrarlayan işi azaltır ve yöneticilere talebi tek bir ekranda gösterir. Ancak yerel ekiplerin benzer koşullarla karşılaştığını varsayıyor; son iki çeyrek raporu bunu desteklemiyor. Bu farklar göz ardı edilirse sistem, küçük ofisler pahasına en yoğun ofisi kayırabilir. Yerel istisnaların kaydedilip incelendiği sınırlı bir pilot, tüm kurumu bağlamadan varsayımı sınayabilir.",
+      "checklistTr": [
+        "Güçlü yan teslim edildi mi?",
+        "Varsayım sorgulandı mı?",
+        "Öneri koşullu mu?"
+      ],
+      "focusWords": [
+        "policy",
+        "result",
+        "assumption",
+        "report"
+      ],
+      "focusGrammar": [
+        "gram9-were-it-not-c2",
+        "gram9-granted-that-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir öneriyi varsayımlarıyla birlikte eleştirel biçimde değerlendirebilir.",
+      "learningObjectiveEn": "Learners can evaluate a proposal by testing its assumptions.",
+      "communicativeFunctionTr": "Kurumsal önerileri yapıcı ve analitik biçimde sınamak.",
+      "communicativeFunctionEn": "Interrogate institutional proposals constructively."
+    },
+    {
+      "id": "write-c2-07",
+      "level": "C2",
+      "category": "creative",
+      "title": "A Diplomatic Response",
+      "titleTr": "Diplomatik Bir Yanıt",
+      "topic": "public communication",
+      "promptTr": "Eleştirel bir açıklamaya karşı teslim edici ama net bir yanıt yaz.",
+      "structureTr": [
+        "Karşı görüşü ciddiye al.",
+        "Ortak zemini belirt.",
+        "Anlaşmazlık noktasını açıkla.",
+        "Kendi konumunu koru.",
+        "İleriye dönük adım öner."
+      ],
+      "targetWords": 160,
+      "modelAnswerEn": "The concern about timing is legitimate, and we share the wish for a prompt decision. Much as we agree with the goal, we cannot accept a timetable that omits the safety review. That review is not a formality; it is the condition that makes the decision durable. We propose a short extension of one week, with daily updates, so that the final announcement rests on complete information. This would protect both credibility and speed.",
+      "modelAnswerTr": "Zamanlama konusundaki endişe haklı ve biz de hızlı bir karar arzusunu paylaşıyoruz. Amaca katılsak da güvenlik incelemesini atlayan bir takvimi kabul edemeyiz. Bu inceleme bir formalite değil; kararı kalıcı kılan koşul. Nihai duyurunun tam bilgiye dayanması için günlük güncellemelerle bir haftalık kısa bir uzatma öneriyoruz. Bu, hem güvenilirliği hem hızı korur.",
+      "checklistTr": [
+        "Teslim ciddi mi?",
+        "Konum net mi?",
+        "İleri adım somut mu?"
+      ],
+      "focusWords": [
+        "decision",
+        "result",
+        "question",
+        "time"
+      ],
+      "focusGrammar": [
+        "gram9-much-as-c2",
+        "gram9-be-that-as-it-may-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, hassas bir konuda teslim edici ve kararlı bir yanıt yazabilir.",
+      "learningObjectiveEn": "Learners can write a concessive yet firm response.",
+      "communicativeFunctionTr": "Kamuoyu yazışmasında saygı ve netliği birlikte korumak.",
+      "communicativeFunctionEn": "Combine respect and clarity in public correspondence."
+    },
+    {
+      "id": "write-c2-08",
+      "level": "C2",
+      "category": "academic",
+      "title": "A Methodological Caveat",
+      "titleTr": "Bir Metodolojik Uyarı",
+      "topic": "research",
+      "promptTr": "Bir araştırma yönteminin sınırını açıklayan kısa bir paragraf yaz.",
+      "structureTr": [
+        "Yöntemi tanıt.",
+        "Güçlü yönünü belirt.",
+        "Sınırı açıkça isimlendir.",
+        "Sonuçlara etkisini göster.",
+        "Daha ileri bir adım öner."
+      ],
+      "targetWords": 165,
+      "modelAnswerEn": "The study relies on self-reported frequency, which is efficient for a large group but vulnerable to memory error. Participants may undercount short, regular activities and overcount memorable ones. To the extent that the outcome depends on precise timing, this weakens the confidence we can place in the comparison. The direction of the result remains plausible because it matches the interview data. Future work should combine diaries with a small sample of direct observation.",
+      "modelAnswerTr": "Çalışma kendini bildirme sıklığına dayanıyor; bu büyük bir grup için verimli ama hafıza hatasına açık. Katılımcılar kısa ve düzenli etkinlikleri az, unutulabilir olanları fazla sayabilir. Sonuç kesin zamanlamaya bağlı olduğu ölçüde, karşılaştırmaya duyduğumuz güven azalır. Sonucun yönü, görüşme verileriyle uyuştuğu için makul kalıyor. Gelecek çalışma günlükleri küçük bir doğrudan gözlem örneğiyle birleştirmeli.",
+      "checklistTr": [
+        "Sınır adlandırıldı mı?",
+        "Sonuçlara etkisi gösterildi mi?",
+        "İleri adım var mı?"
+      ],
+      "focusWords": [
+        "method",
+        "result",
+        "evidence",
+        "data"
+      ],
+      "focusGrammar": [
+        "gram9-insofar-as-c2",
+        "gram9-if-anything-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, metodolojik bir sınırı sonuçlara bağlayarak açıklayabilir.",
+      "learningObjectiveEn": "Learners can explain a methodological caveat and its effect.",
+      "communicativeFunctionTr": "Araştırma sınırlarını yapıcı biçimde tartışmak.",
+      "communicativeFunctionEn": "Discuss research limitations constructively."
+    },
+    {
+      "id": "write-c2-09",
+      "level": "C2",
+      "category": "creative",
+      "title": "A Speech with a Deliberate Pause",
+      "titleTr": "Bilinçli Duraklama İçeren Bir Konuşma",
+      "topic": "public speaking",
+      "promptTr": "Kısa bir konuşma metni yaz; önemli bir noktadan önce bilinçli duraklama kullan.",
+      "structureTr": [
+        "Dinleyicilere hitap et.",
+        "Sorunu sun.",
+        "İlk argümanı ver.",
+        "Duraklamayı belirt.",
+        "Çağrıyla bitir."
+      ],
+      "targetWords": 170,
+      "modelAnswerEn": "Colleagues, we are often asked to choose between speed and care. Today I want to argue that the choice is false. Fast work without shared standards creates delays later. Careful work without clear ownership creates delays immediately. [pause] What we need is a small number of decisions, recorded in one place, with owners who can explain them. If we do that, speed and care stop competing. Let us begin with the three decisions in front of us today.",
+      "modelAnswerTr": "Meslektaşlar, çoğu zaman hız ile özen arasında seçim yapmamız isteniyor. Bugün bu seçimin yanlış olduğunu savunmak istiyorum. Ortak standartlar olmadan hızlı çalışmak sonradan gecikme yaratır. Açık sahiplik olmadan özenli çalışmak hemen gecikme yaratır. [duraklama] İhtiyacımız olan şey, tek bir yerde kaydedilmiş az sayıda karar ve onları açıklayabilecek sahipler. Bunu yaparsak hız ve özen yarışmayı bırakır. Bugün önümüzdeki üç kararla başlayalım.",
+      "checklistTr": [
+        "Hitap var mı?",
+        "Duraklama yeri belirtilmiş mi?",
+        "Çağrı net mi?"
+      ],
+      "focusWords": [
+        "decision",
+        "result",
+        "question",
+        "team"
+      ],
+      "focusGrammar": [
+        "gram9-what-clauses-c1",
+        "gram9-not-that-but-rather-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, ritim ve vurgu bilinciyle kısa bir konuşma metni yazabilir.",
+      "learningObjectiveEn": "Learners can craft a short speech with deliberate rhythm and emphasis.",
+      "communicativeFunctionTr": "Konuşma metninde vurguyu yapıyla yönetmek.",
+      "communicativeFunctionEn": "Manage emphasis through structure in speechwriting."
+    },
+    {
+      "id": "write-c2-10",
+      "level": "C2",
+      "category": "workplace",
+      "title": "A Post-Mortem Summary",
+      "titleTr": "Bir Olay Sonrası Değerlendirme Özeti",
+      "topic": "workplace",
+      "promptTr": "Başarısız bir süreç olayını suçlama olmadan özetle ve önlem öner.",
+      "structureTr": [
+        "Olayı tarafsız tanıt.",
+        "Katkıda bulunan koşulları sırala.",
+        "Kontrol noktasını belirt.",
+        "Kök nedeni ayırt et.",
+        "Önlemi ölçülebilir kıl."
+      ],
+      "targetWords": 175,
+      "modelAnswerEn": "The release was delayed by two days after the checklist was marked complete. Three conditions contributed: the reviewer changed midweek, the test file used old figures, and the final approval was assumed rather than recorded. Had the approval been visible to all participants, the mismatch would have been noticed earlier. The root cause was not individual error but an implicit handover. We will require a named sign-off and a dated test file for every future release, and review both after three cycles.",
+      "modelAnswerTr": "Yayın, kontrol listesi tamamlandı olarak işaretlendikten sonra iki gün gecikti. Üç koşul katkıda bulundu: inceleyici hafta ortasında değişti, test dosyası eski rakamları kullandı ve son onay kaydedilmek yerine varsayıldı. Onay tüm katılımcılara görünür olsaydı uyumsuzluk daha erken fark edilirdi. Kök neden bireysel hata değil, örtük bir devir teslimdi. Gelecek yayınlarda adlandırılmış onay ve tarihli test dosyası zorunlu olacak; üç döngü sonra ikisini gözden geçireceğiz.",
+      "checklistTr": [
+        "Suçlayıcı dil yok mu?",
+        "Koşullar sıralandı mı?",
+        "Önlem ölçülebilir mi?"
+      ],
+      "focusWords": [
+        "result",
+        "process",
+        "record",
+        "decision"
+      ],
+      "focusGrammar": [
+        "gram9-had-it-not-c2",
+        "gram-nominalisation-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir süreç hatasını suçlamadan ve önlemle özetleyebilir.",
+      "learningObjectiveEn": "Learners can summarise a process failure without blame.",
+      "communicativeFunctionTr": "Kurumsal öğrenmeyi nesnel bir dille kaydetmek.",
+      "communicativeFunctionEn": "Record organisational learning in objective language."
+    },
+    {
+      "id": "write-c2-11",
+      "level": "C2",
+      "category": "academic",
+      "title": "A Critical Literature Note",
+      "titleTr": "Eleştirel Bir Literatür Notu",
+      "topic": "literature",
+      "promptTr": "İki yaklaşımı aynı soru üzerinde karşılaştırıp hangisinin daha ikna edici olduğunu tartış.",
+      "structureTr": [
+        "Ortak soruyu belirt.",
+        "İlk yaklaşımı özetle.",
+        "İkinci yaklaşımı özetle.",
+        "Farkın sonucunu göster.",
+        "Tercihini gerekçelendir."
+      ],
+      "targetWords": 175,
+      "modelAnswerEn": "Both approaches ask why feedback sometimes fails to change performance. The first treats failure as a problem of clarity and recommends shorter instructions. The second treats it as a problem of motivation and recommends learner choice. These explanations are not mutually exclusive, but they lead to different interventions. The first is more convincing when tasks are simple; the second better accounts for sustained effort on difficult tasks. A combined design would therefore be stronger than either alone.",
+      "modelAnswerTr": "İki yaklaşım da geri bildirimin neden bazen performansı değiştirmediğini soruyor. İlki başarısızlığı netlik sorunu sayıp daha kısa talimatlar öneriyor. İkincisi motivasyon sorunu sayıp öğrenen seçimi öneriyor. Bu açıklamalar birbirini dışlamıyor ama farklı müdahalelere yol açıyor. İlki basit görevlerde daha ikna edici; ikincisi zor görevlerdeki sürekli çabayı daha iyi açıklıyor. Birleşik bir tasarım bu nedenle ikisinden daha güçlü olur.",
+      "checklistTr": [
+        "Ortak soru belli mi?",
+        "İki yaklaşım ayrı mı?",
+        "Tercih gerekçeli mi?"
+      ],
+      "focusWords": [
+        "argument",
+        "evidence",
+        "result",
+        "question"
+      ],
+      "focusGrammar": [
+        "gram9-no-more-than-c2",
+        "gram9-not-that-but-rather-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, iki akademik yaklaşımı karşılaştırıp gerekçeli tercih yapabilir.",
+      "learningObjectiveEn": "Learners can compare two approaches and justify a preference.",
+      "communicativeFunctionTr": "Akademik tartışmada karşılaştırma ve tercihi birlikte kurmak.",
+      "communicativeFunctionEn": "Combine comparison and judgement in scholarly discussion."
+    },
+    {
+      "id": "write-c2-12",
+      "level": "C2",
+      "category": "creative",
+      "title": "A Nuanced Public Statement",
+      "titleTr": "İncelikli Bir Kamuoyu Açıklaması",
+      "topic": "public communication",
+      "promptTr": "Belirsiz bir konuda kamuoyuna yönelik ölçülü bir açıklama yaz.",
+      "structureTr": [
+        "Durumu tanıt.",
+        "Bilinmeyeni kabul et.",
+        "Doğrulanan bilgiyi ver.",
+        "Yanlış yorumu düzelt.",
+        "Sonraki güncellemeyi belirt."
+      ],
+      "targetWords": 180,
+      "modelAnswerEn": "We are aware of the questions about the published figures. At this stage, we cannot confirm the final reason for the difference between the two reports. What we can confirm is that the underlying records were preserved and that an independent check began yesterday. If anything, the early estimates were less precise than we first suggested; they were not intended as a final result. We will publish a corrected note once the check is complete, and we will state clearly what changed.",
+      "modelAnswerTr": "Yayımlanan rakamlarla ilgili soruların farkındayız. Bu aşamada iki rapor arasındaki farkın nihai nedenini doğrulayamayız. Doğrulayabildiğimiz şey, temel kayıtların korunduğu ve bağımsız bir kontrolün dün başladığı. Erken tahminler ilk belirttiğimizden daha az kesin; bunlar nihai sonuç olarak tasarlanmadı. Kontrol tamamlandığında düzeltilmiş bir not yayımlayacak ve neyin değiştiğini açıkça belirteceğiz.",
+      "checklistTr": [
+        "Belirsizlik kabul edildi mi?",
+        "Doğrulanan bilgi ayrı mı?",
+        "Düzeltme ötelemeyle yapıldı mı?"
+      ],
+      "focusWords": [
+        "figure",
+        "result",
+        "evidence",
+        "question"
+      ],
+      "focusGrammar": [
+        "gram9-if-anything-c2",
+        "gram9-to-say-nothing-of-c2"
+      ],
+      "learningObjectiveTr": "Öğrenci, belirsiz bir konuda ölçülü ve güven veren açıklama yazabilir.",
+      "learningObjectiveEn": "Learners can write a measured public statement under uncertainty.",
+      "communicativeFunctionTr": "Kamuoyu iletişiminde kesinlik ile belirsizliği dengelemek.",
+      "communicativeFunctionEn": "Balance certainty and uncertainty in public communication."
     }
   ]
 }

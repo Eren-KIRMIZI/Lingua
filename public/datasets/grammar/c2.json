@@ -1343,6 +1343,1536 @@
       "learningObjectiveEn": "Use nominalisation for concise academic style.",
       "communicativeFunctionTr": "Yoğun bilgiyi isim öbekleriyle düzenlemek.",
       "communicativeFunctionEn": "Package processes and results in dense noun phrases."
+    },
+    {
+      "id": "gram9-were-it-not-c2",
+      "category": "conditionals",
+      "level": "C2",
+      "title": "Counterfactual Inversion: “Were it not for ...”",
+      "titleTr": "“Were it not for ...” ile Karşılgıçlı Devriklik",
+      "summaryTr": "If it were not for yerine were öne alınarak kurulan bu yapı, C2 yazıda soyut bir koşulu zarif biçimde sunar.",
+      "formula": "Were it not for + noun, subject + would ... | Were I/you + to-infinitive, ...",
+      "rulesTr": [
+        "Were it not for the deadline, we would continue the research.",
+        "Were I in your position, I would ask for more time.",
+        "The inverted form is more formal than If it were not for.",
+        "Were can also introduce a future hypothetical: Were you to fail, we would help."
+      ],
+      "examples": [
+        {
+          "en": "Were it not for your support, the project would have stopped.",
+          "tr": "Desteğiniz olmasaydı proje dururdu.",
+          "highlight": "Were it not for your support",
+          "explanationTr": "If it were not for yapısının devrik biçimidir."
+        },
+        {
+          "en": "Were I asked to choose, I would take the slower option.",
+          "tr": "Seçmem istenseydi daha yavaş seçeneği alırdım.",
+          "highlight": "Were I asked to choose",
+          "explanationTr": "Koşul cümlesinde were özneye geçmiştir."
+        },
+        {
+          "en": "Were you to publish the data, the response would be immediate.",
+          "tr": "Verileri yayımlasaydın tepki hemen gelirdi.",
+          "highlight": "Were you to publish",
+          "explanationTr": "Were + özne + to-infinitives hayali gelecek bildirir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If it were not for your support, the project would have stopped.",
+          "right": "Were it not for your support, the project would have stopped.",
+          "whyTr": "Bu cümle doğrudur; resmî devrik karşılığı gösterilmiştir."
+        },
+        {
+          "wrong": "Were it not for your support, the project will stop.",
+          "right": "Were it not for your support, the project would stop.",
+          "whyTr": "Karşılgıçlı koşulda would gerekir."
+        },
+        {
+          "wrong": "Were I was in your position, I would ask for time.",
+          "right": "Were I in your position, I would ask for time.",
+          "whyTr": "Were yapısında ayrıca was kullanılmaz."
+        }
+      ],
+      "wordConnections": [
+        "support",
+        "result",
+        "research"
+      ],
+      "quiz": [
+        {
+          "prompt": "Choose the formal inversion.",
+          "options": [
+            "If I were you, I would wait.",
+            "Were I you, I would wait.",
+            "Was I you, I would wait.",
+            "If I was you, I will wait."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Were I you, devrik ve resmî karşılgıçlı yapıdır."
+        },
+        {
+          "prompt": "Which form is correct?",
+          "options": [
+            "Were it not for the cost, we would continue.",
+            "Were it not for the cost, we will continue.",
+            "If it were not for the cost, we continue.",
+            "Were not it for the cost, we would continue."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Were it not for + would doğru sıralamadır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, resmî karşılgıçlı koşulları were ile devrik biçimde kurabilir.",
+      "learningObjectiveEn": "Learners can form formal counterfactuals with inverted were.",
+      "communicativeFunctionTr": "Akademik yazıda varsayımsal durumları zarif ve özlü biçimde sunmak.",
+      "communicativeFunctionEn": "Present hypothetical situations elegantly in advanced prose."
+    },
+    {
+      "id": "gram9-had-it-not-c2",
+      "category": "conditionals",
+      "level": "C2",
+      "title": "Inverted Third Conditionals: “Had it not been for ...”",
+      "titleTr": "“Had it not been for ...” ile Üçüncü Koşul Devrikliği",
+      "summaryTr": "Geçmişte gerçekleşmeyen bir koşulu if etmek için if cümlesindeki had öne alınabilir; sonuç cümlesi would have ile kurulur.",
+      "formula": "Had + subject + past participle, subject + would have + past participle",
+      "rulesTr": [
+        "Had we known the risk, we would have changed the plan.",
+        "Had it not been for the early warning, the delay would have been longer.",
+        "Inversion removes if and moves the auxiliary to the front.",
+        "The meaning stays counterfactual: the condition did not happen."
+      ],
+      "examples": [
+        {
+          "en": "Had the team checked the figures, the error would have been clear.",
+          "tr": "Ekip rakamları kontrol etseydi hata açıkça görülürdü.",
+          "highlight": "Had the team checked",
+          "explanationTr": "If the team had checked yapısının devrik biçimidir."
+        },
+        {
+          "en": "Had it not been for her note, we would have missed the meeting.",
+          "tr": "Onun notu olmasaydı toplantıyı kaçırırdık.",
+          "highlight": "Had it not been for",
+          "explanationTr": "Geçmişe ait olmayan koşul bu kalıpla verilir."
+        },
+        {
+          "en": "Had I realised the cost, I would not have signed.",
+          "tr": "Maliyeti fark etseydim imzalamazdım.",
+          "highlight": "Had I realised",
+          "explanationTr": "Özne yardımcı fiilden sonra gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Had we known the risk, we would change the plan.",
+          "right": "Had we known the risk, we would have changed the plan.",
+          "whyTr": "Geçmiş koşulda would have kullanılır."
+        },
+        {
+          "wrong": "Had it not been for the warning, the delay will be longer.",
+          "right": "Had it not been for the warning, the delay would have been longer.",
+          "whyTr": "Sonuç cümlesi would have ile kurulur."
+        },
+        {
+          "wrong": "Had not we known the risk, we would have stopped.",
+          "right": "Had we not known the risk, we would have stopped.",
+          "whyTr": "Not özneden sonra gelir; Had not we yanlıştır."
+        }
+      ],
+      "wordConnections": [
+        "risk",
+        "result",
+        "plan"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which sentence is an inverted third conditional?",
+          "options": [
+            "Had we known, we would have acted.",
+            "If we know, we will act.",
+            "Were we told, we would act.",
+            "Had we know, we would act."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Had + özne + past participle üçüncü koşuldur."
+        },
+        {
+          "prompt": "Choose the correct negative.",
+          "options": [
+            "Had not we known, we would have stopped.",
+            "Had we not known, we would have stopped.",
+            "Had we not know, we would have stopped.",
+            "If had we not known, we would have stopped."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Not özne sonrasına konur."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, geçmişe ait karşılgıçlı koşulları devrik yapıda yazabilir.",
+      "learningObjectiveEn": "Learners can use inverted third conditionals in formal writing.",
+      "communicativeFunctionTr": "Geçmişte değiştirilemeyen bir durumu nedamet veya analizle değerlendirmek.",
+      "communicativeFunctionEn": "Reflect on an unchangeable past situation precisely."
+    },
+    {
+      "id": "gram9-only-focused-inversion-c2",
+      "category": "sentenceForms",
+      "level": "C2",
+      "title": "Focused Inversion after “Only by / Only then / Only once”",
+      "titleTr": "“only” Odaklı Devriklik",
+      "summaryTr": "Only ile başlayan odak öbeği cümle başına gelince yardımcı fiil özneye geçer; bu yapı koşulu güçlü biçimde vurgular.",
+      "formula": "Only by + noun/-ing + auxiliary + subject | Only once + clause + auxiliary + subject",
+      "rulesTr": [
+        "Only by working together did we finish on time.",
+        "Only then did the real reason become clear.",
+        "Only once the data were checked could we publish the result.",
+        "Inversion is triggered by the focused only phrase, not by every fronted adverb."
+      ],
+      "examples": [
+        {
+          "en": "Only by reducing the scope did the team meet the deadline.",
+          "tr": "Kapsamı küçülterek ekip süreye yetişti.",
+          "highlight": "Only by reducing the scope did",
+          "explanationTr": "Only by öne gelince did özneye geçer."
+        },
+        {
+          "en": "Only once we had the evidence could we make a claim.",
+          "tr": "Kanıta sahip olduğumuzda ancak bir iddia ileri sürebilirdik.",
+          "highlight": "Only once we had the evidence could",
+          "explanationTr": "Modal yardımcı fiil özneye geçmiştir."
+        },
+        {
+          "en": "Only after the audit was the problem understood.",
+          "tr": "Denetimden sonra sorun ancak anlaşıldı.",
+          "highlight": "Only after the audit was",
+          "explanationTr": "Passive yapıda bile inversiyon korunur."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Only by working together we finished on time.",
+          "right": "Only by working together did we finish on time.",
+          "whyTr": "Only öbeği öne gelince yardımcı fiil gerekir."
+        },
+        {
+          "wrong": "Only then the real reason became clear.",
+          "right": "Only then did the real reason become clear.",
+          "whyTr": "Only then sonrası devriklik zorunludur."
+        },
+        {
+          "wrong": "Only once we had evidence, we could publish.",
+          "right": "Only once we had the evidence could we publish.",
+          "whyTr": "Yardımcı fiil özne sonrasında kalmaz."
+        }
+      ],
+      "wordConnections": [
+        "evidence",
+        "result",
+        "team"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which sentence needs inversion?",
+          "options": [
+            "In the morning, the team met.",
+            "Only then did the team decide.",
+            "After lunch, the team continued.",
+            "By Friday, the team had finished."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Only then cümle başında inversiyon tetikler."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "Only by checking twice we avoided the error.",
+            "Only by checking twice did we avoid the error.",
+            "Only by checking twice avoided we the error.",
+            "Only by check twice did we avoid the error."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Only by + -ing + did + özne doğru sıralamadır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, only odaklı devrik cümleleri vurgu amacıyla kullanabilir.",
+      "learningObjectiveEn": "Learners can use focused inversion after only for emphasis.",
+      "communicativeFunctionTr": "Bir başarıya giden tek yolu vurgulamak.",
+      "communicativeFunctionEn": "Emphasise the single condition that made an outcome possible."
+    },
+    {
+      "id": "gram9-be-that-as-it-may-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Concessive Set Phrases: “Be that as it may”",
+      "titleTr": "Teslim Edici Kalıp: “be that as it may”",
+      "summaryTr": "Bu donmuş yapı bir itirazı kabul edip ardından farklı bir fikri sunar; yazıda tartışmayı yumuşatır.",
+      "formula": "Be that as it may, ... | That may be true, but ...",
+      "rulesTr": [
+        "Be that as it may, the evidence still points elsewhere.",
+        "That may be true, but it does not explain the delay.",
+        "The phrase is formal and should be used sparingly.",
+        "It concedes a point before returning to the main argument."
+      ],
+      "examples": [
+        {
+          "en": "Be that as it may, we cannot ignore the cost.",
+          "tr": "Öyle olsa bile maliyeti göz ardı edemeyiz.",
+          "highlight": "Be that as it may",
+          "explanationTr": "Önce bir nokta teslim edilir, sonra ana argüman sürer."
+        },
+        {
+          "en": "That may be true, but the figures tell a different story.",
+          "tr": "Bu doğru olabilir ama rakamlar farklı bir hikâye anlatıyor.",
+          "highlight": "That may be true, but",
+          "explanationTr": "Yumuşak itiraz için yaygın bir kalıptır."
+        },
+        {
+          "en": "Be that as it may, the decision stands.",
+          "tr": "Ne dersek diyelim karar geçerli.",
+          "highlight": "the decision stands",
+          "explanationTr": "Teslimden sonra kesin sonuç gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Be that as it may, but we cannot ignore the cost.",
+          "right": "Be that as it may, we cannot ignore the cost.",
+          "whyTr": "Kalıptan sonra but gereksizdir."
+        },
+        {
+          "wrong": "Be that as it may, we cannot ignored the cost.",
+          "right": "Be that as it may, we cannot ignore the cost.",
+          "whyTr": "Modal sonrası yalın fiil gelir."
+        },
+        {
+          "wrong": "Be that as it may we cannot ignore the cost.",
+          "right": "Be that as it may, we cannot ignore the cost.",
+          "whyTr": "Kalıptan sonra virgül gerekir."
+        }
+      ],
+      "wordConnections": [
+        "cost",
+        "result",
+        "argument"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “Be that as it may” do?",
+          "options": [
+            "Adds a new example",
+            "Concedes a point before continuing",
+            "Ends the discussion",
+            "Asks a question"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Bir noktayı teslim edip argümana devam etmeyi sağlar."
+        },
+        {
+          "prompt": "Choose the correct version.",
+          "options": [
+            "Be that as it may, but the decision stands.",
+            "Be that as it may, the decision stands.",
+            "Be that as it may the decision stands.",
+            "Be that as it may, the decision stand."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Virgül ve doğru fiil uyumu gerekir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, resmî teslim kalıplarıyla itirazları yumuşatabilir.",
+      "learningObjectiveEn": "Learners can concede a point with formal set phrases.",
+      "communicativeFunctionTr": "Güçlü bir tartışmada karşı görüşü kabul edip kendi tezini korumak.",
+      "communicativeFunctionEn": "Acknowledge a counterargument while maintaining a position."
+    },
+    {
+      "id": "gram9-come-what-may-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Subjunctive Set Phrases: “Come what may”",
+      "titleTr": "Subjunctif Kalıp: “come what may”",
+      "summaryTr": "Come what may, “ne olursa olsun” anlamında donmuş bir subjunctif yapıdır; genellikle cümle başında kullanılır.",
+      "formula": "Come what may, ... | Come what will, ...",
+      "rulesTr": [
+        "Come what may, we will finish the work together.",
+        "The phrase keeps the old subjunctive form may, not will, in formal style.",
+        "It is stronger and more rhetorical than whatever happens.",
+        "Use it for resolve, not for ordinary conditions."
+      ],
+      "examples": [
+        {
+          "en": "Come what may, I will stand by the decision.",
+          "tr": "Ne olursa olsun bu kararın arkasında duracağım.",
+          "highlight": "Come what may",
+          "explanationTr": "Kararlılık bildiren donmuş kalıptır."
+        },
+        {
+          "en": "Come what may, the deadline will not change.",
+          "tr": "Ne olursa olsun süre değişmeyecek.",
+          "highlight": "the deadline will not change",
+          "explanationTr": "Ana cümlede kesinlik vurgusu vardır."
+        },
+        {
+          "en": "Come what may, we will publish the findings.",
+          "tr": "Ne olursa olsun bulguları yayımlayacağız.",
+          "highlight": "we will publish",
+          "explanationTr": "Will ile kararlılık ifade edilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Come what will, I will stand by the decision.",
+          "right": "Come what may, I will stand by the decision.",
+          "whyTr": "Donmuş kalıpta may kullanılır."
+        },
+        {
+          "wrong": "Come what may, I will standing by the decision.",
+          "right": "Come what may, I will stand by the decision.",
+          "whyTr": "Will sonrası yalın fiil gelir."
+        },
+        {
+          "wrong": "Come what may I will stand by the decision.",
+          "right": "Come what may, I will stand by the decision.",
+          "whyTr": "Kalıp virgülle ayrılır."
+        }
+      ],
+      "wordConnections": [
+        "decision",
+        "result",
+        "work"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase expresses firm resolve?",
+          "options": [
+            "Come what may",
+            "If possible",
+            "As a result",
+            "For example"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Come what may kararlılık bildirir."
+        },
+        {
+          "prompt": "Choose the correct set phrase.",
+          "options": [
+            "Come what may, we continue.",
+            "Come what will, we continue.",
+            "Comes what may, we continue.",
+            "Come what may we, continue."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Donmuş yapı Come what may şeklindedir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kararlılık bildiren donmuş subjunctif kalıpları tanıyabilir.",
+      "learningObjectiveEn": "Learners can recognise fixed subjunctive phrases of resolve.",
+      "communicativeFunctionTr": "Zor koşullara rağmen devam kararını vurgulamak.",
+      "communicativeFunctionEn": "Express determination despite uncertain circumstances."
+    },
+    {
+      "id": "gram9-far-from-anything-but-c2",
+      "category": "adjectivesAdverbs",
+      "level": "C2",
+      "title": "Emphatic Negation: “far from” and “anything but”",
+      "titleTr": "Vurgulu Olumsuzluk: “far from” ve “anything but”",
+      "summaryTr": "Far from ve anything bir şeyin tam tersini veya beklenenden uzak olduğunu güçlü biçimde söyler; basit not’tan daha kesindir.",
+      "formula": "far from + adjective/noun | anything but + adjective",
+      "rulesTr": [
+        "The result was far from disappointing; it was excellent.",
+        "The instructions were anything but clear.",
+        "Far from can be followed by a noun: Far from a solution, it created a new problem.",
+        "Anything but is followed by an adjective, not by a noun phrase."
+      ],
+      "examples": [
+        {
+          "en": "The review was far from positive.",
+          "tr": "İnceleme olumludan çok uzaktı.",
+          "highlight": "far from positive",
+          "explanationTr": "Güçlü olumsuzluk bildirir."
+        },
+        {
+          "en": "The answer was anything but simple.",
+          "tr": "Cevap hiç de basit değildi.",
+          "highlight": "anything but simple",
+          "explanationTr": "Anything but sıfatla kullanılır."
+        },
+        {
+          "en": "Far from a fix, the change created another issue.",
+          "tr": "Bir çözüm olmaktan uzak, değişiklik başka sorun yarattı.",
+          "highlight": "Far from a fix",
+          "explanationTr": "Far from isim öbeğiyle de gelebilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The answer was anything but simplicity.",
+          "right": "The answer was anything but simple.",
+          "whyTr": "Anything but sonrası sıfat gelir."
+        },
+        {
+          "wrong": "The result was far from disappoint.",
+          "right": "The result was far from disappointing.",
+          "whyTr": "Far from sonrası sıfat veya isim öbeği gelir."
+        },
+        {
+          "wrong": "The result was far from being disappointed.",
+          "right": "The result was far from disappointing.",
+          "whyTr": "Anlam ve yapı daha doğal biçimde kurulur."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "answer",
+        "problem"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase means “not at all simple”?",
+          "options": [
+            "anything but simple",
+            "nothing but simple",
+            "far simple",
+            "anything simple"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Anything but simple hiç basit olmadığını söyler."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "Far from a solution, it created a problem.",
+            "Far from a solution, it creating a problem.",
+            "Far from a solution, it creates a problem that.",
+            "Far a solution, it created a problem."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Far from + isim öbeği ve finite ana cümle doğrudur."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, güçlü olumsuzluk ifadelerini doğru yapıda kullanabilir.",
+      "learningObjectiveEn": "Learners can use emphatic negation precisely.",
+      "communicativeFunctionTr": "Bir sonucun beklentinin tam tersi olduğunu vurgulamak.",
+      "communicativeFunctionEn": "Stress that an outcome is the opposite of what was expected."
+    },
+    {
+      "id": "gram9-no-more-than-c2",
+      "category": "adjectivesAdverbs",
+      "level": "C2",
+      "title": "Nuanced Comparison: “no more ... than”",
+      "titleTr": "İnce Karşılaştırma: “no more ... than”",
+      "summaryTr": "No more ... than iki şeyin aynı derecede olmadığını, genellikle olumsuz bir eşitlik kurduğunu gösterir; dikkatli kullanılmalıdır.",
+      "formula": "no more + adjective + than | not any more ... than",
+      "rulesTr": [
+        "This method is no more reliable than the old one.",
+        "He is no more a leader than I am an engineer.",
+        "The phrase often rejects both alternatives at once.",
+        "Do not confuse no more than with merely: no more than ten means only ten."
+      ],
+      "examples": [
+        {
+          "en": "The new version is no more stable than the previous one.",
+          "tr": "Yeni sürüm öncekinden daha kararlı değil.",
+          "highlight": "no more stable than",
+          "explanationTr": "İki sürüm de kararlı sayılmaz."
+        },
+        {
+          "en": "He is no more qualified than his assistant.",
+          "tr": "O da asistanı kadar nitelikli değil.",
+          "highlight": "no more qualified than",
+          "explanationTr": "İkisi de nitelikli değil anlamı vardır."
+        },
+        {
+          "en": "The plan is no more realistic now than it was yesterday.",
+          "tr": "Plan bugün dün olduğundan daha gerçekçi değil.",
+          "highlight": "no more realistic now than",
+          "explanationTr": "Zamanlar arası olumsuz eşitlik kurar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The new version is no more stable like the previous one.",
+          "right": "The new version is no more stable than the previous one.",
+          "whyTr": "Karşılaştırmada than kullanılır."
+        },
+        {
+          "wrong": "He is no more qualified as his assistant.",
+          "right": "He is no more qualified than his assistant.",
+          "whyTr": "Than gerekir; as değil."
+        },
+        {
+          "wrong": "The plan is no more realistic now then it was yesterday.",
+          "right": "The plan is no more realistic now than it was yesterday.",
+          "whyTr": "Then zaman zarfı, than karşılaştırma bağlacıdır."
+        }
+      ],
+      "wordConnections": [
+        "method",
+        "result",
+        "plan"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “no more reliable than” suggest?",
+          "options": [
+            "The first is much better",
+            "Neither is really reliable",
+            "Both are perfect",
+            "The second is worse"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Yapı genellikle ikisini de olumsuzlar."
+        },
+        {
+          "prompt": "Choose the correct word.",
+          "options": [
+            "no more stable like",
+            "no more stable than",
+            "no more stable as",
+            "no more stable then"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "No more ... than kalıbı doğrudur."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, ince olumsuz eşitlik karşılaştırmalarını doğru yorumlayabilir.",
+      "learningObjectiveEn": "Learners can interpret nuanced negative comparisons.",
+      "communicativeFunctionTr": "İki seçeneğin de yetersiz olduğunu abartmadan belirtmek.",
+      "communicativeFunctionEn": "Say that two options are equally unsatisfactory with precision."
+    },
+    {
+      "id": "gram9-as-it-were-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Hedging Parenthesis: “as it were”",
+      "titleTr": "Öteleme Parantezi: “as it were”",
+      "summaryTr": "As it were, bir benzetmeyi veya yaklaşık ifadeyi yumuşatmak için kullanılan üst anlatım aracıdır; gerçek anlamda “öyleydi” demek değildir.",
+      "formula": "as it were | in a sense | so to speak",
+      "rulesTr": [
+        "The plan was, as it were, a bridge between two incompatible systems.",
+        "He is, so to speak, the memory of the whole department.",
+        "The phrase signals metaphorical rather than literal meaning.",
+        "Use commas around the parenthesis in careful writing."
+      ],
+      "examples": [
+        {
+          "en": "The policy was, as it were, a patch on a broken system.",
+          "tr": "Politika, bir anlamda bozuk sisteme atılmış bir yamaydı.",
+          "highlight": "as it were",
+          "explanationTr": "Benzetmeyi yumuşatan üst anlatım ifadesidir."
+        },
+        {
+          "en": "She is, so to speak, the compass of the whole team.",
+          "tr": "O, bir bakıma tüm ekibin pusulasıdır.",
+          "highlight": "so to speak",
+          "explanationTr": "As it were ile aynı işlevi görür."
+        },
+        {
+          "en": "It was, in a sense, the end of an era.",
+          "tr": "Bu, bir anlamda bir dönemin sonuydu.",
+          "highlight": "in a sense",
+          "explanationTr": "Yorumu öteleyen bir ara ifadedir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The plan was as it were a bridge.",
+          "right": "The plan was, as it were, a bridge.",
+          "whyTr": "Üst anlatım ifadesi virgülle ayrılır."
+        },
+        {
+          "wrong": "The plan was, as it were was, a bridge.",
+          "right": "The plan was, as it were, a bridge.",
+          "whyTr": "Gereksiz ikinci fiil kullanılmıştır."
+        },
+        {
+          "wrong": "The plan was, as it is, a bridge.",
+          "right": "The plan was, as it were, a bridge.",
+          "whyTr": "Donmuş ifade as it were şeklindedir."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "system",
+        "team"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “as it were” signal?",
+          "options": [
+            "A literal statement",
+            "A metaphorical or approximate expression",
+            "A correction",
+            "A question"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Benzetme veya yaklaşık anlam gösterir."
+        },
+        {
+          "prompt": "Choose the correctly punctuated sentence.",
+          "options": [
+            "The plan was, as it were, a bridge.",
+            "The plan was as it were, a bridge.",
+            "The plan was, as it were a bridge.",
+            "The plan was as, it were, a bridge."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "İfade iki virgül arasında gelir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, üst anlatım ve öteleme ifadelerini yazıda doğru kullanabilir.",
+      "learningObjectiveEn": "Learners can use hedging parentheses in advanced prose.",
+      "communicativeFunctionTr": "Benzetmeleri gerçek gibi sunmadan nazikçe ifade etmek.",
+      "communicativeFunctionEn": "Present metaphors without claiming literal truth."
+    },
+    {
+      "id": "gram9-if-anything-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Corrective Qualifier: “if anything”",
+      "titleTr": "Düzeltici Niteleyici: “if anything”",
+      "summaryTr": "If anything, önceki ifadeyi hafifçe düzeltir veya tersine çevirir; genellikle beklenenin aksini vurgular.",
+      "formula": "If anything, ... | If anything, the opposite is true.",
+      "rulesTr": [
+        "The task was not easier; if anything, it was harder.",
+        "If anything, the delay helped us review the plan.",
+        "The phrase usually softens a correction rather than attacking it.",
+        "Place it at the start of the corrective clause with a comma."
+      ],
+      "examples": [
+        {
+          "en": "The second version is not worse; if anything, it is clearer.",
+          "tr": "İkinci sürüm daha kötü değil; aksine daha açık.",
+          "highlight": "if anything, it is clearer",
+          "explanationTr": "Önceki yargı nazikçe düzeltilir."
+        },
+        {
+          "en": "If anything, the criticism was too mild.",
+          "tr": "Aksine, eleştiri fazla yumuşaktı.",
+          "highlight": "If anything,",
+          "explanationTr": "Beklenenin tersi vurgulanır."
+        },
+        {
+          "en": "The delay was not harmful; if anything, it gave us time.",
+          "tr": "Gecikme zararlı değildi; aksine bize zaman verdi.",
+          "highlight": "if anything, it gave us time",
+          "explanationTr": "Düzeltici cümle virgülle ayrılır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The task was not easier; if anything it was harder.",
+          "right": "The task was not easier; if anything, it was harder.",
+          "whyTr": "If anything sonrasında virgül gelir."
+        },
+        {
+          "wrong": "If anything, the delay was helped us.",
+          "right": "If anything, the delay helped us.",
+          "whyTr": "Edilgen yapı gereksizdir ve fiil uyumu bozulur."
+        },
+        {
+          "wrong": "The version is not worse; if anything, it is more clear.",
+          "right": "The version is not worse; if anything, it is clearer.",
+          "whyTr": "Kısa sıfat karşılaştırması clearer olur."
+        }
+      ],
+      "wordConnections": [
+        "result",
+        "plan",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “if anything” usually do?",
+          "options": [
+            "Adds an example",
+            "Softly reverses a previous claim",
+            "Ends a topic",
+            "Asks for confirmation"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Önceki ifadeyi nazikçe düzeltir veya tersine çevirir."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "If anything, the delay helped us.",
+            "If anything the delay, helped us.",
+            "If anything, the delay was helped us.",
+            "If anything the delay helped us."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Virgül ve aktif fiil doğru kullanımdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, if anything ile nazik düzeltici yorumlar yapabilir.",
+      "learningObjectiveEn": "Learners can make gentle corrective comments with if anything.",
+      "communicativeFunctionTr": "Bir değerlendirmeyi çelişkili görünmeden tersine çevirmek.",
+      "communicativeFunctionEn": "Reverse an evaluation without sounding confrontational."
+    },
+    {
+      "id": "gram9-to-say-nothing-of-c2",
+      "category": "adjectivesAdverbs",
+      "level": "C2",
+      "title": "Additive Emphasis: “to say nothing of”",
+      "titleTr": "Ek Vurgu: “to say nothing of”",
+      "summaryTr": "To say nothing of, zaten önemli bir noktadan sonra daha da güçlü bir öğe ekler; let alone ile benzer ama daha resmîdir.",
+      "formula": "to say nothing of + noun | not to mention + noun",
+      "rulesTr": [
+        "The delay cost money, to say nothing of the lost trust.",
+        "Not to mention the extra work, the timeline was unrealistic.",
+        "The added item is often more surprising or serious than the first.",
+        "Use a comma before the phrase when it comes at the end."
+      ],
+      "examples": [
+        {
+          "en": "The error wasted time, to say nothing of the money.",
+          "tr": "Hata zaman kaybettirdi, parayı saymıyoruz bile.",
+          "highlight": "to say nothing of the money",
+          "explanationTr": "Daha ciddi ek bir maliyet vurgulanır."
+        },
+        {
+          "en": "She handled the clients, not to mention the whole team.",
+          "tr": "Müşterileri idare etti, tüm ekibi saymıyoruz bile.",
+          "highlight": "not to mention the whole team",
+          "explanationTr": "Ek öğe daha şaşırtıcıdır."
+        },
+        {
+          "en": "To say nothing of the risk, the plan was too expensive.",
+          "tr": "Riski saymıyoruz bile, plan çok pahalıydı.",
+          "highlight": "To say nothing of the risk",
+          "explanationTr": "Kalıp cümle başına da gelebilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The error wasted time, to say nothing of money it.",
+          "right": "The error wasted time, to say nothing of the money.",
+          "whyTr": "İsim öbeği doğal sırayla gelir."
+        },
+        {
+          "wrong": "The error wasted time, to say nothing the money.",
+          "right": "The error wasted time, to say nothing of the money.",
+          "whyTr": "Of zorunludur."
+        },
+        {
+          "wrong": "To say nothing of the risk, the plan was too much expensive.",
+          "right": "To say nothing of the risk, the plan was too expensive.",
+          "whyTr": "Too doğrudan sıfattan önce gelir."
+        }
+      ],
+      "wordConnections": [
+        "risk",
+        "cost",
+        "time"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase adds an even stronger point?",
+          "options": [
+            "to say nothing of",
+            "in addition to that of",
+            "because of",
+            "instead of"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "To say nothing of daha güçlü ek öğe sunar."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "The delay cost money, to say nothing of trust.",
+            "The delay cost money, to say nothing trust.",
+            "The delay cost money, to say nothing of the trust.",
+            "The delay cost money, to say nothing the trust."
+          ],
+          "answerIndex": 2,
+          "explanationTr": "To say nothing of + isim öbeği doğru yapıdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, ek vurgu kalıplarıyla argümanını güçlendirebilir.",
+      "learningObjectiveEn": "Learners can strengthen an argument with additive emphasis.",
+      "communicativeFunctionTr": "Bir sorunun göründüğünden daha büyük olduğunu göstermek.",
+      "communicativeFunctionEn": "Show that a problem is larger than it first appears."
+    },
+    {
+      "id": "gram9-let-alone-c2",
+      "category": "sentenceForms",
+      "level": "C2",
+      "title": "After a Negative: “let alone”",
+      "titleTr": "Olumsuz Cümleden Sonra: “let alone”",
+      "summaryTr": "Let alone, bir öğenin yapılamadığını belirttikten sonra daha ekstrem bir seçeneğin de imkânsız olduğunu gösterir; önce olumsuz cümle gerekir.",
+      "formula": "negative clause + let alone + stronger noun/clause",
+      "rulesTr": [
+        "He could not solve the basic task, let alone the advanced one.",
+        "We have no time for a call, let alone a meeting.",
+        "The first clause must normally be negative.",
+        "Let alone is more informal than to say nothing of."
+      ],
+      "examples": [
+        {
+          "en": "She cannot spare ten minutes, let alone a whole afternoon.",
+          "tr": "On dakika bile ayıramaz, bütün bir öğleden sonrayı hiç söylemiyorum.",
+          "highlight": "let alone a whole afternoon",
+          "explanationTr": "Daha büyük talep imkânsız olarak eklenir."
+        },
+        {
+          "en": "The team did not finish the draft, let alone publish it.",
+          "tr": "Ekip taslağı bile bitirmedi, yayımlamayı hiç söylemiyorum.",
+          "highlight": "let alone publish it",
+          "explanationTr": "Daha ileri eylem de olumsuzlanır."
+        },
+        {
+          "en": "I have no budget for travel, let alone for a conference.",
+          "tr": "Seyahat için bütçem yok, konferansı hiç söylemiyorum.",
+          "highlight": "let alone for a conference",
+          "explanationTr": "Önceki olumsuzluk daha güçlü öğeye taşınır."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "She can spare ten minutes, let alone an afternoon.",
+          "right": "She cannot spare ten minutes, let alone an afternoon.",
+          "whyTr": "İlk cümle olumsuz olmalıdır."
+        },
+        {
+          "wrong": "She cannot spare ten minutes, let alone to an afternoon.",
+          "right": "She cannot spare ten minutes, let alone an afternoon.",
+          "whyTr": "Edat gereksizdir; paralel isim öbeği kullanılır."
+        },
+        {
+          "wrong": "The team did not finish the draft, let alone published it.",
+          "right": "The team did not finish the draft, let alone publish it.",
+          "whyTr": "Let alone sonrası yalın fiil gelir."
+        }
+      ],
+      "wordConnections": [
+        "time",
+        "budget",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "He can solve basics, let alone advanced ones.",
+            "He cannot solve basics, let alone advanced ones.",
+            "He cannot solve basics, let alone to advanced ones.",
+            "He cannot solve basics, let alone solved advanced ones."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Let alone genellikle olumsuz cümleyi takip eder."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "We have no time for a call, let alone a meeting.",
+            "We have no time for a call, let alone to a meeting.",
+            "We have no time for a call, let alone having a meeting.",
+            "We have no time for a call, let alone had a meeting."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Paralel isim öbekleri kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, let alone ile olumsuzlamayı daha güçlü bir öğeye taşıyabilir.",
+      "learningObjectiveEn": "Learners can extend a negative statement with let alone.",
+      "communicativeFunctionTr": "Küçük bir talebin bile karşılanamadığını vurgulamak.",
+      "communicativeFunctionEn": "Stress that even a small request is impossible."
+    },
+    {
+      "id": "gram9-much-as-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Concessive “Much as / Much though”",
+      "titleTr": "Teslim Edici “much as / much though”",
+      "summaryTr": "Much as ve much though, bir isteği veya gerçeği kabul edip ardından bir sınır koyar; although’dan daha vurgulu ve resmîdir.",
+      "formula": "Much as + subject + verb, main clause | Much though + subject + verb, main clause",
+      "rulesTr": [
+        "Much as I agree with the aim, I doubt the method.",
+        "Much though we tried, the file would not open.",
+        "The conceded point comes first; the main argument follows the comma.",
+        "Although can replace it in less formal writing."
+      ],
+      "examples": [
+        {
+          "en": "Much as I like the idea, the cost is too high.",
+          "tr": "Fikri çok sevsem de maliyet çok yüksek.",
+          "highlight": "Much as I like the idea",
+          "explanationTr": "Önce kabul, sonra sınır gelir."
+        },
+        {
+          "en": "Much though we tried, we could not fix the error.",
+          "tr": "Çok çalışsak da hatayı düzeltemedik.",
+          "highlight": "Much though we tried",
+          "explanationTr": "Teslim edici yapı çaba kabulünü gösterir."
+        },
+        {
+          "en": "Much as the plan is clever, it ignores the risk.",
+          "tr": "Plan akıllıca olsa da riski göz ardı ediyor.",
+          "highlight": "Much as the plan is clever",
+          "explanationTr": "Olumlu yön teslim edilir, itiraz sürer."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Much as I like the idea, but the cost is high.",
+          "right": "Much as I like the idea, the cost is high.",
+          "whyTr": "But gereksizdir; tek bağlaç yeterlidir."
+        },
+        {
+          "wrong": "Much though we tried, we cannot fixed the error.",
+          "right": "Much though we tried, we could not fix the error.",
+          "whyTr": "Modal sonrası yalın fiil ve past uyumu gerekir."
+        },
+        {
+          "wrong": "Much as I liking the idea, the cost is high.",
+          "right": "Much as I like the idea, the cost is high.",
+          "whyTr": "Much as sonrası finite fiil kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "cost",
+        "risk",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “Much as I agree” do?",
+          "options": [
+            "Adds a reason",
+            "Concedes agreement before a limitation",
+            "Asks a question",
+            "Gives an example"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Önce uzlaşma teslim edilir, sonra sınır belirtilir."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "Much as I agree, but the method is weak.",
+            "Much as I agree, the method is weak.",
+            "Much as I agreeing, the method is weak.",
+            "Much as I agreed, but the method is weak."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "But olmadan tek bağlaç kullanılır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, resmî teslim-edici yapılarla itirazını çerçeveleyebilir.",
+      "learningObjectiveEn": "Learners can frame a limitation with formal concessive structures.",
+      "communicativeFunctionTr": "Bir öneriyi tamamen reddetmeden sınırını göstermek.",
+      "communicativeFunctionEn": "Limit a proposal without rejecting it outright."
+    },
+    {
+      "id": "gram9-granted-that-c2",
+      "category": "conditionals",
+      "level": "C2",
+      "title": "Premise Concessions: “granted that / granting that”",
+      "titleTr": "Öncül Teslimi: “granted that / granting that”",
+      "summaryTr": "Granted that bir öncülü geçici olarak kabul edip sonuca geçmeyi sağlar; given that’dan daha çok tartışma diline aitir.",
+      "formula": "Granted that + clause, main clause | Granting that + clause, main clause",
+      "rulesTr": [
+        "Granted that the figures are accurate, the conclusion is still weak.",
+        "Granting that time is short, we can reduce the scope.",
+        "The phrase treats the first clause as a temporary premise.",
+        "It is common in debate and analytical writing."
+      ],
+      "examples": [
+        {
+          "en": "Granted that the data are old, the trend is still clear.",
+          "tr": "Veriler eski olsa da eğilim hâlâ açık.",
+          "highlight": "Granted that the data are old",
+          "explanationTr": "Öncül geçici olarak kabul edilir."
+        },
+        {
+          "en": "Granting that we have limited funds, the plan is realistic.",
+          "tr": "Sınırlı fonumuz olsa da plan gerçekçi.",
+          "highlight": "Granting that we have limited funds",
+          "explanationTr": "Tartışma için varsayım kabul edilir."
+        },
+        {
+          "en": "Granted that he was late, his explanation was reasonable.",
+          "tr": "Geç kalsa da açıklaması makuldu.",
+          "highlight": "his explanation was reasonable",
+          "explanationTr": "Ana argüman teslimden sonra gelir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Granted that the data are old, so the trend is clear.",
+          "right": "Granted that the data are old, the trend is clear.",
+          "whyTr": "So gereksizdir; bağlaç yeterlidir."
+        },
+        {
+          "wrong": "Granting that we have limited funds, the plan being realistic.",
+          "right": "Granting that we have limited funds, the plan is realistic.",
+          "whyTr": "Ana cümlede finite fiil gerekir."
+        },
+        {
+          "wrong": "Granted that the data are old, the trend is clearly.",
+          "right": "Granted that the data are old, the trend is clear.",
+          "whyTr": "Be fiilinden sonra sıfat kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "data",
+        "plan",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “granted that” introduce?",
+          "options": [
+            "A temporary premise",
+            "A final conclusion",
+            "An example",
+            "A question"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Geçici bir öncül kabul edilir."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "Granted that time is short, we can reduce scope.",
+            "Granted that time is short, so we reduce scope.",
+            "Granted that time is short, reducing scope.",
+            "Granted time is short, we can reduce scope."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Granted that + cümle, ardından ana cümle gelir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, granted that ile tartışma öncülleri kurabilir.",
+      "learningObjectiveEn": "Learners can introduce temporary premises with granted that.",
+      "communicativeFunctionTr": "Bir varsayımı kabul edip analizini sürdürmek.",
+      "communicativeFunctionEn": "Accept an assumption for the sake of analysis."
+    },
+    {
+      "id": "gram9-insofar-as-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Scope Limitation: “insofar as / to the extent that”",
+      "titleTr": "Kapsam Sınırı: “insofar as / to the extent that”",
+      "summaryTr": "Bu ifadeler bir yargının hangi ölçüde geçerli olduğunu belirtir; genellemeyi abartmadan sınırlandırır.",
+      "formula": "insofar as + clause | to the extent that + clause",
+      "rulesTr": [
+        "The claim is valid insofar as it describes recent data.",
+        "To the extent that the plan saves time, it is useful.",
+        "The phrase limits the truth of the main clause.",
+        "It is more precise than a simple but or however."
+      ],
+      "examples": [
+        {
+          "en": "The argument works insofar as it concerns cost.",
+          "tr": "Bu argüman maliyetle ilgili olduğu ölçüde işe yarar.",
+          "highlight": "insofar as it concerns cost",
+          "explanationTr": "Geçerlilik belirli bir alana sınırlandırılır."
+        },
+        {
+          "en": "To the extent that customers trust the brand, sales will recover.",
+          "tr": "Müşteriler markaya güvendiği ölçüde satışlar toparlanır.",
+          "highlight": "To the extent that customers trust the brand",
+          "explanationTr": "Oran ve koşul birlikte belirtilir."
+        },
+        {
+          "en": "The result is useful only to the extent that it can be repeated.",
+          "tr": "Sonuç ancak tekrarlanabildiği ölçüde faydalıdır.",
+          "highlight": "only to the extent that",
+          "explanationTr": "Sınır daha da keskinleştirilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The claim is valid insofar as it describing recent data.",
+          "right": "The claim is valid insofar as it describes recent data.",
+          "whyTr": "Finite fiil kullanılmalıdır."
+        },
+        {
+          "wrong": "To the extent that the plan saves time, it is usefulness.",
+          "right": "To the extent that the plan saves time, it is useful.",
+          "whyTr": "Be fiilinden sonra sıfat gelir."
+        },
+        {
+          "wrong": "The argument works insofar that it concerns cost.",
+          "right": "The argument works insofar as it concerns cost.",
+          "whyTr": "Donmuş ifade insofar as şeklindedir."
+        }
+      ],
+      "wordConnections": [
+        "claim",
+        "result",
+        "cost"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does “insofar as” do?",
+          "options": [
+            "Limits the scope of a claim",
+            "Adds a contrast",
+            "Gives an example",
+            "Ends the argument"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Bir yargının geçerlilik alanını sınırlandırır."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "To the extent that the plan saves time, it is useful.",
+            "To the extent that the plan saves time, it is usefully.",
+            "To the extent the plan saves time, it is useful.",
+            "To the extent that the plan saving time, it is useful."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "To the extent that + cümle ve sıfat tümleci doğrudur."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, iddiaların kapsamını dikkatlice sınırlandırabilir.",
+      "learningObjectiveEn": "Learners can limit the scope of a claim precisely.",
+      "communicativeFunctionTr": "Akademik tartışmada aşırı genellemeden kaçınmak.",
+      "communicativeFunctionEn": "Avoid overgeneralisation in analytical writing."
+    },
+    {
+      "id": "gram9-save-that-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Exceptions with “save that / except that”",
+      "titleTr": "İstisna Bildirme: “save that / except that”",
+      "summaryTr": "Save that ve except that, genel bir yargıya istisna ekler; save that daha resmî ve edebî bir tondadır.",
+      "formula": "except that + clause | save that + clause",
+      "rulesTr": [
+        "The report is accurate, except that one date is wrong.",
+        "The plan is sound, save that the budget is unclear.",
+        "Save that is more formal than except that.",
+        "Do not use save for ordinary negative sentences: use except."
+      ],
+      "examples": [
+        {
+          "en": "The figures are correct, except that one total is missing.",
+          "tr": "Rakamlar doğru, ancak bir toplam eksik.",
+          "highlight": "except that one total is missing",
+          "explanationTr": "Genel yargıya istisna eklenir."
+        },
+        {
+          "en": "The proposal is strong, save that the timing is poor.",
+          "tr": "Öneri güçlü, ancak zamanlama kötü.",
+          "highlight": "save that the timing is poor",
+          "explanationTr": "Resmî istisna bildirimi."
+        },
+        {
+          "en": "Everything went well, except that the file was late.",
+          "tr": "Her şey iyi gitti, sadece dosya geç geldi.",
+          "highlight": "except that the file was late",
+          "explanationTr": "Tek bir istisna cümlesi eklenir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The report is accurate, except that one date is wrongly.",
+          "right": "The report is accurate, except that one date is wrong.",
+          "whyTr": "Be fiilinden sonra sıfat kullanılır."
+        },
+        {
+          "wrong": "The report is accurate, except one date is wrong.",
+          "right": "The report is accurate, except that one date is wrong.",
+          "whyTr": "Cümle bağlamak için that gerekir."
+        },
+        {
+          "wrong": "The proposal is strong, save that the timing is poorly.",
+          "right": "The proposal is strong, save that the timing is poor.",
+          "whyTr": "Sıfat doğru biçimde kullanılır."
+        }
+      ],
+      "wordConnections": [
+        "report",
+        "result",
+        "timing"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase is more formal?",
+          "options": [
+            "except that",
+            "save that",
+            "but also",
+            "besides"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Save that daha resmî bir istisna ifadesidir."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "The plan is sound, save that the budget unclear.",
+            "The plan is sound, save that the budget is unclear.",
+            "The plan is sound, save that the budget is clearly.",
+            "The plan is sound, save the budget is unclear."
+          ],
+          "answerIndex": 1,
+          "explanationTr": "That + cümle ve be + sıfat doğru yapıdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, resmî istisna ifadeleriyle genel yargıları düzeltebilir.",
+      "learningObjectiveEn": "Learners can add exceptions with formal set phrases.",
+      "communicativeFunctionTr": "Bir değerlendirmeyi tek bir istisnayla hassaslaştırmak.",
+      "communicativeFunctionEn": "Refine an overall judgement with a single exception."
+    },
+    {
+      "id": "gram9-such-as-apposition-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Exemplifying Apposition: “such as”",
+      "titleTr": "Örnekleyen Appositif: “such as”",
+      "summaryTr": "Such as, bir kategoriden sonra somut örnekler verir; for example’dan farklı olarak doğrudan isim öbeğiyle devam eder.",
+      "formula": "noun phrase + such as + noun phrases | such as + -ing",
+      "rulesTr": [
+        "The team needs practical skills, such as testing and documentation.",
+        "Costs, such as travel and equipment, rose sharply.",
+        "Unlike for example, such as is followed by a noun phrase rather than a full sentence.",
+        "Place such as close to the category it illustrates."
+      ],
+      "examples": [
+        {
+          "en": "The course covers tools, such as surveys and interviews.",
+          "tr": "Kurs, anketler ve görüşmeler gibi araçları kapsıyor.",
+          "highlight": "such as surveys and interviews",
+          "explanationTr": "Kategoriyi somut örnekler açıklar."
+        },
+        {
+          "en": "Costs, such as travel and equipment, rose sharply.",
+          "tr": "Seyahat ve ekipman gibi maliyetler hızla arttı.",
+          "highlight": "such as travel and equipment",
+          "explanationTr": "Örnekler doğrudan isim öbekleriyle verilir."
+        },
+        {
+          "en": "She enjoys tasks such as checking data and writing summaries.",
+          "tr": "Veri kontrolü ve özet yazma gibi işlerden hoşlanır.",
+          "highlight": "such as checking data",
+          "explanationTr": "Such as sonrası -ing gelebilir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "The course covers tools, such as surveys and interviews are used.",
+          "right": "The course covers tools, such as surveys and interviews.",
+          "whyTr": "Örnekler isim öbeği olarak kalır."
+        },
+        {
+          "wrong": "The course covers tools such like surveys.",
+          "right": "The course covers tools such as surveys.",
+          "whyTr": "Such as kullanılır, such like değil."
+        },
+        {
+          "wrong": "Costs such as, travel and equipment rose.",
+          "right": "Costs, such as travel and equipment, rose.",
+          "whyTr": "Virgül yerleşimi doğru olmalıdır."
+        }
+      ],
+      "wordConnections": [
+        "course",
+        "cost",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which phrase is followed directly by noun phrases?",
+          "options": [
+            "such as",
+            "for example",
+            "however",
+            "therefore"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Such as doğrudan isim öbekleriyle gelir."
+        },
+        {
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            "The course covers tools such as surveys and interviews.",
+            "The course covers tools such as surveys and interviews are used.",
+            "The course covers tools such like surveys.",
+            "The course covers tools, such as, surveys."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Such as + isim öbekleri doğru yapıdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, such as ile örnekleri akıcı biçimde ekleyebilir.",
+      "learningObjectiveEn": "Learners can introduce examples with such as.",
+      "communicativeFunctionTr": "Bir kategoriyi somut örneklerle açıklamak.",
+      "communicativeFunctionEn": "Clarify a category with concrete examples in writing."
+    },
+    {
+      "id": "gram9-formal-bundles-c2",
+      "category": "complexStructures",
+      "level": "C2",
+      "title": "Formal Bundles: “in the event that / with a view to”",
+      "titleTr": "Resmî Kalıp Öbekleri: “in the event that / with a view to”",
+      "summaryTr": "Bu öbekler koşul ve amaç ilişkilerini resmî yazımda sık kullanılan, öngörülebilir biçimlerde ifade eder.",
+      "formula": "in the event that + clause | with a view to + noun/-ing",
+      "rulesTr": [
+        "In the event that the shipment is late, contact the office.",
+        "We revised the plan with a view to reducing costs.",
+        "With a view to is followed by a noun or -ing, never a bare infinitive.",
+        "These bundles sound formal and suit contracts, notices and reports."
+      ],
+      "examples": [
+        {
+          "en": "In the event that the data change, we will update the report.",
+          "tr": "Veriler değişirse raporu güncelleyeceğiz.",
+          "highlight": "In the event that the data change",
+          "explanationTr": "Resmî koşul öbeği cümle başındadır."
+        },
+        {
+          "en": "We simplified the form with a view to saving time.",
+          "tr": "Formu zaman kazanmak amacıyla sadeleştirdik.",
+          "highlight": "with a view to saving time",
+          "explanationTr": "With a view to sonrası -ing gelir."
+        },
+        {
+          "en": "With a view to clarity, the guide uses short steps.",
+          "tr": "Netlik amacıyla kılavuz kısa adımlar kullanır.",
+          "highlight": "With a view to clarity",
+          "explanationTr": "Amaç isim öbeğiyle verilmiştir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "We revised the plan with a view to reduce costs.",
+          "right": "We revised the plan with a view to reducing costs.",
+          "whyTr": "With a view to sonrası -ing gelir."
+        },
+        {
+          "wrong": "In the event that the shipment is late, contacting the office.",
+          "right": "In the event that the shipment is late, contact the office.",
+          "whyTr": "Ana cümlede finite fiil gerekir."
+        },
+        {
+          "wrong": "In the event the shipment is late, contact the office.",
+          "right": "In the event that the shipment is late, contact the office.",
+          "whyTr": "That bağlacı zorunludur."
+        }
+      ],
+      "wordConnections": [
+        "plan",
+        "cost",
+        "report"
+      ],
+      "quiz": [
+        {
+          "prompt": "Which form follows “with a view to”?",
+          "options": [
+            "bare infinitive",
+            "-ing",
+            "past tense",
+            "that clause"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "With a view to sonrası -ing veya isim gelir."
+        },
+        {
+          "prompt": "Choose the correct form.",
+          "options": [
+            "In the event that data change, we will update the report.",
+            "In the event data change, we will update the report.",
+            "In the event that data changing, we will update the report.",
+            "In the event that data changes, we will updated the report."
+          ],
+          "answerIndex": 0,
+          "explanationTr": "In the event that + cümle doğru yapıdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, resmî koşul ve amaç öbeklerini doğru biçimde kullanabilir.",
+      "learningObjectiveEn": "Learners can use formal condition and purpose bundles.",
+      "communicativeFunctionTr": "Resmî metinlerde koşul ve amacı öngörülebilir kalıplarla ifade etmek.",
+      "communicativeFunctionEn": "Express condition and purpose in predictable formal phrasing."
+    },
+    {
+      "id": "gram9-not-that-but-rather-c2",
+      "category": "sentenceForms",
+      "level": "C2",
+      "title": "Contrastive Correction: “not that ... but rather ...”",
+      "titleTr": "Zıtlıkla Düzeltme: “not that ... but rather ...”",
+      "summaryTr": "Bu yapı yanlış bir yorumu reddedip doğru olanı vurgular; tartışmalarda kesinlik katar.",
+      "formula": "not that + clause, but rather + clause | not X but rather Y",
+      "rulesTr": [
+        "It is not that the plan is wrong, but rather that it is too early.",
+        "The issue is not money but rather trust.",
+        "The first clause rejects an interpretation; the second supplies the real one.",
+        "Keep the two parts grammatically parallel where possible."
+      ],
+      "examples": [
+        {
+          "en": "It is not that I disagree, but rather that I need more evidence.",
+          "tr": "Katılmıyor değilim, daha çok kanıta ihtiyacım var.",
+          "highlight": "not that I disagree, but rather that",
+          "explanationTr": "Yanlış yorum reddedilip gerçek sebep verilir."
+        },
+        {
+          "en": "The problem is not cost but rather timing.",
+          "tr": "Sorun maliyet değil, daha çok zamanlama.",
+          "highlight": "not cost but rather timing",
+          "explanationTr": "İki isim öbeği paraleldir."
+        },
+        {
+          "en": "She was not angry, but rather disappointed.",
+          "tr": "Kızgın değildi, daha çok hayal kırıklığına uğramıştı.",
+          "highlight": "not angry, but rather disappointed",
+          "explanationTr": "İki sıfat paraleldir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "It is not that I disagree, but rather I need more evidence.",
+          "right": "It is not that I disagree, but rather that I need more evidence.",
+          "whyTr": "İkinci cümlede that tekrar edilir."
+        },
+        {
+          "wrong": "The problem is not cost but rather is timing.",
+          "right": "The problem is not cost but rather timing.",
+          "whyTr": "Paralellik için ikinci be gereksizdir."
+        },
+        {
+          "wrong": "She was not angry, but rather disappointing.",
+          "right": "She was not angry, but rather disappointed.",
+          "whyTr": "Kişinin durumu disappointed ile anlatılır."
+        }
+      ],
+      "wordConnections": [
+        "evidence",
+        "problem",
+        "result"
+      ],
+      "quiz": [
+        {
+          "prompt": "What does the first part of this pattern do?",
+          "options": [
+            "Adds a fact",
+            "Rejects an interpretation",
+            "Asks a question",
+            "Gives an example"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Not that bölümü yanlış yorumu reddeder."
+        },
+        {
+          "prompt": "Choose the parallel version.",
+          "options": [
+            "not cost but rather is timing",
+            "not cost but rather timing",
+            "not costing but rather timing",
+            "not cost but rather to timing"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İki isim öbeği paralel olmalıdır."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, zıtlıkla düzeltme yapılarıyla argümanını netleştirebilir.",
+      "learningObjectiveEn": "Learners can clarify a position with contrastive correction.",
+      "communicativeFunctionTr": "Bir yanlış anlamayı kabul etmeden düzeltmek.",
+      "communicativeFunctionEn": "Correct a misinterpretation without sounding defensive."
     }
   ]
 }

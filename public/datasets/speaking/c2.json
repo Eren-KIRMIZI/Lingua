@@ -1158,6 +1158,305 @@
       "learningObjectiveEn": "Handle a hostile question calmly and constructively.",
       "communicativeFunctionTr": "Bir panelde suçlayıcı bir yoruma gerekçeli cevap vermek.",
       "communicativeFunctionEn": "Turn a challenge into a focused, evidence-based exchange."
+    },
+    {
+      "id": "spk9-stakeholders-c2",
+      "category": "mediation",
+      "level": "C2",
+      "title": "Mediating Between Stakeholders",
+      "titleTr": "Paydaşlar Arasında Arabuluculuk",
+      "contextTr": "Farklı kurumsal çıkarları olan paydaşları ortak bir çerçevede buluşturup kabul edilebilir bir yol haritası çizmek.",
+      "keyPhrases": [
+        {
+          "en": "Each position is defensible within its own constraints.",
+          "tr": "Her konum kendi sınırları içinde savunulabilir.",
+          "phonetic": "/iːtʃ pəˈzɪʃən ɪz dɪˈfensəbl wɪˈðɪn ɪts əʊn kənˈstreɪnts/",
+          "register": "formal",
+          "tipTr": "Hiçbir tarafı küçültmeden tanır."
+        },
+        {
+          "en": "The question is not who is right, but what we can commit to.",
+          "tr": "Soru kimin haklı olduğu değil, neyi taahhüt edebileceğimiz.",
+          "phonetic": "/ðə ˈkwestʃən ɪz nɒt huː ɪz raɪt, bʌt wɒt wiː kæn kənˈmɪt tə/",
+          "register": "formal",
+          "tipTr": "Tartışmayı eyleme çevirir."
+        },
+        {
+          "en": "A phased commitment would protect both the budget and the timeline.",
+          "tr": "Aşamalı bir taahhüt hem bütçeyi hem takvimi korur.",
+          "phonetic": "/ə ˈfeɪzd kənˈmɪtmənt wʊd prəˈtekt bəʊθ ðə ˈbʌdʒɪt ænd ðə ˈtaɪmlaɪn/",
+          "register": "formal",
+          "tipTr": "Somut ve dengeli bir çözüm sunar."
+        },
+        {
+          "en": "If we can agree on the sequence, the details can follow.",
+          "tr": "Sıralama konusunda anlaşabilirsek ayrıntılar gelir.",
+          "phonetic": "/ɪf wiː kæn əˈɡriː ɒn ðə ˈsiːkwəns, ðə ˈdiːteɪlz kæn ˈfɒləʊ/",
+          "register": "formal",
+          "tipTr": "Anlaşmayı uygulanabilir bir adıma indirger."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Each position is defensible within its own constraints.",
+          "tr": "Her konum kendi sınırları içinde savunulabilir.",
+          "noteTr": "Tarafları eşit saygıyla tanıyın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Our budget cannot absorb a full rollout this year.",
+          "tr": "Bütçemiz bu yıl tam bir dağıtımı kaldıramaz.",
+          "noteTr": "Kendi kısıtınızı net biçimde belirtin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "The question is not who is right, but what we can commit to. A phased commitment would protect both sides.",
+          "tr": "Mesele kimin haklı olduğu değil, neyi taahhüt edebileceğimiz. Aşamalı taahhüt iki tarafı da korur.",
+          "noteTr": "Odak taahhüte kaydırın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "If we agree on the sequence, I can support that.",
+          "tr": "Sıralamada anlaşırsak bunu destekleyebilirim.",
+          "noteTr": "Koşullu desteğinizi verin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "What we can commit to ... — Neyi taahhüt edebileceğimiz ...",
+        "ipa": "/wɒt wiː kæn kənˈmɪt tə/",
+        "tipTr": "Commit vurgusu ikinci hecede; cümle sonunda kararlı bir iniş tonu kullanın.",
+        "words": [
+          "budget",
+          "decision",
+          "result",
+          "timeline"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "İki tarafı nasıl eşit tanırsın?",
+          "sampleAnswerEn": "Each position is defensible within its own constraints.",
+          "sampleAnswerTr": "Her konum kendi sınırları içinde savunulabilir."
+        },
+        {
+          "promptTr": "Anlaşmayı nasıl uygulanabilir kılarsın?",
+          "sampleAnswerEn": "If we can agree on the sequence, the details can follow.",
+          "sampleAnswerTr": "Sıralamada anlaşırsak ayrıntılar gelir."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, paydaş çatışmasını ortak taahhüte dönüştürebilir.",
+      "learningObjectiveEn": "Learners can turn stakeholder conflict into a shared commitment.",
+      "communicativeFunctionTr": "Kurumsal düzeyde farklı çıkarları kabul edilebilir bir plano birleştirmek.",
+      "communicativeFunctionEn": "Align competing institutional interests around a workable plan."
+    },
+    {
+      "id": "spk9-negotiate-c2",
+      "category": "onlineInteraction",
+      "level": "C2",
+      "title": "High-Stakes Virtual Negotiation",
+      "titleTr": "Yüksek Riskli Sanal Müzakere",
+      "contextTr": "Çevrim içi, çok taraflı bir müzakerede söz almak, çekince koymak ve koşullu bir anlaşma önerip kapatmak.",
+      "keyPhrases": [
+        {
+          "en": "Before we move on, I should place one reservation on the record.",
+          "tr": "Devam etmeden önce bir çekincemi kayda geçirmeliyim.",
+          "phonetic": "/bɪˈfɔː wiː muːv ɒn, aɪ ʃʊd pleɪs wʌn ˌrezərˈveɪʃən ɒn ðə rɪˈkɔːd/",
+          "register": "formal",
+          "tipTr": "Resmî çekince bildirir."
+        },
+        {
+          "en": "Our approval is conditional on the review being completed first.",
+          "tr": "Onayımız öncelikle incelemenin tamamlanmasına bağlıdır.",
+          "phonetic": "/aʊr əˈprəʊvl ɪz kənˈdɪʃənl ɒn ðə rɪˈvjuː bɪɪŋ ˈkɒmplɪtɪd fɜːst/",
+          "register": "formal",
+          "tipTr": "Koşullu onayın sınırlarını çizer."
+        },
+        {
+          "en": "Can we settle the principle today and the wording tomorrow?",
+          "tr": "İlkeyi bugün, ifadeyi yarın netleştirebilir miyiz?",
+          "phonetic": "/kæn wiː ˈsetl ðə ˈprɪnsəpl təˈdeɪ ænd ðə ˈwɜːdɪŋ təˈmɒrəʊ/",
+          "register": "formal",
+          "tipTr": "Zamana yayılmış bir anlaşma önerir."
+        },
+        {
+          "en": "Then we have an agreement in principle, subject to that review.",
+          "tr": "O zaman söz konusu incelemeye tabi olarak ilke anlaşmamız var.",
+          "phonetic": "/ðen wiː hæv ən əˈɡriːmənt ɪn ˈprɪnsəpl, ˈsʌbdʒɪkt tə ðæt rɪˈvjuː/",
+          "register": "formal",
+          "tipTr": "Koşullu anlaşmayı net biçimde kapatır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Before we move on, I should place one reservation on the record.",
+          "tr": "Devam etmeden önce bir çekincemi kayda geçirmeliyim.",
+          "noteTr": "Çekinceyi resmî ve sakin biçimde koyun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That reservation affects the timetable, does it not?",
+          "tr": "Bu çekince takvimi etkiliyor, değil mi?",
+          "noteTr": "Etkisini kısa bir soruyla netleştirin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "It does. Our approval is conditional on the review being completed first.",
+          "tr": "Evet. Onayımız incelemenin önce tamamlanmasına bağlı.",
+          "noteTr": "Koşulu açıkça belirtin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Can we settle the principle today and the wording tomorrow?",
+          "tr": "İlkeyi bugün, ifadeyi yarın netleştirebilir miyiz?",
+          "noteTr": "Uygulanabilir bir zaman önerisi getirin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Then we have an agreement in principle, subject to that review.",
+          "tr": "O zaman o incelemeye tabi ilke anlaşmamız var.",
+          "noteTr": "Anlaşmayı koşuluyla birlikte kapatın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Subject to that review — O incelemeye tabi",
+        "ipa": "/ˈsʌbdʒɪkt tə ðæt rɪˈvjuː/",
+        "tipTr": "Subject vurgusu ilk hecededir; kapanışta koşulu açıkça vurgulayın.",
+        "words": [
+          "review",
+          "agreement",
+          "decision",
+          "result"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Resmî bir çekince nasıl koyulur?",
+          "sampleAnswerEn": "Before we move on, I should place one reservation on the record.",
+          "sampleAnswerTr": "Devam etmeden önce bir çekincemi kayda geçirmeliyim."
+        },
+        {
+          "promptTr": "Koşullu anlaşma nasıl kapatılır?",
+          "sampleAnswerEn": "We have an agreement in principle, subject to that review.",
+          "sampleAnswerTr": "O incelemeye tabi ilke anlaşmamız var."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, yüksek riskli sanal müzakerelerde çekince ve koşullu anlaşma ifadelerini kullanabilir.",
+      "learningObjectiveEn": "Learners can state reservations and close conditional agreements virtually.",
+      "communicativeFunctionTr": "Çok taraflı dijital görüşmelerde net ve bağlayıcı sonuç üretmek.",
+      "communicativeFunctionEn": "Produce clear, binding outcomes in multilateral virtual talks."
+    },
+    {
+      "id": "spk9-close-virtual-c2",
+      "category": "onlineInteraction",
+      "level": "C2",
+      "title": "Closing a Virtual Agreement",
+      "titleTr": "Sanal Bir Anlaşmayı Kapatmak",
+      "contextTr": "Uzun bir çevrim içi görüşmenin sonunda alınan kararları, sorumlulukları ve takip adımını özetleyip kapatmak.",
+      "keyPhrases": [
+        {
+          "en": "Before we close, let me state what we have actually agreed.",
+          "tr": "Kapatmadan önce gerçekte neye anlaştığımızı belirteyim.",
+          "phonetic": "/bɪˈfɔː wiː kləʊz, let miː steɪt wɒt wiː hæv ˈæktʃəli əˈɡriːd/",
+          "register": "formal",
+          "tipTr": "Kapanışı kesin bir özetle başlatır."
+        },
+        {
+          "en": "Emma will own the review; the rest of us will comment by Friday.",
+          "tr": "İncelemeyi Emma üstlenecek; geri kalanımız cumaya kadar yorum yapacak.",
+          "phonetic": "/ˈemə wɪl əʊn ðə rɪˈvjuː; ðə rest ɒv ʌs wɪl ˈkɒment baɪ ˈfraɪdeɪ/",
+          "register": "formal",
+          "tipTr": "Sorumluluk ve süreyi netleştirir."
+        },
+        {
+          "en": "Anything not recorded here remains open.",
+          "tr": "Burada kaydedilmeyen her şey açık kalır.",
+          "phonetic": "/ˈeniθɪŋ nɒt ˈrɛkɔːdɪd hɪə rɪˈmeɪnz əʊpən/",
+          "register": "formal",
+          "tipTr": "Kapsamı disiplinli biçimde sınırlar."
+        },
+        {
+          "en": "Then we are aligned. I will send the note after this call.",
+          "tr": "O zaman uzlaştık. Bu görüşmeden sonra notu göndereceğim.",
+          "phonetic": "/ðen wiː ɑːr əˈlaɪnd. aɪ wɪl send ðə nəʊt ˈɑːftə ðɪs kɔːl/",
+          "register": "formal",
+          "tipTr": "Anlaşmayı ve takip eylemini kapatır."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Before we close, let me state what we have actually agreed.",
+          "tr": "Kapatmadan önce gerçekte neye anlaştığımızı belirteyim.",
+          "noteTr": "Kararları özetleyerek başlayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "We should also mention the risk note.",
+          "tr": "Risk notunu da belirtmeliyiz.",
+          "noteTr": "Eksik bir kaydı kısa biçimde ekleyin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Emma will own the review; the rest will comment by Friday. Anything not recorded here remains open.",
+          "tr": "İncelemeyi Emma üstlenecek; diğerleri cumaya kadar yorum yapacak. Burada kaydedilmeyen açık kalır.",
+          "noteTr": "Sorumluluk ve kapsamı netleştirin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "That reflects the discussion. We are aligned.",
+          "tr": "Bu tartışmayı yansıtıyor. Uzlaştık.",
+          "noteTr": "Özeti onaylayın."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I will send the note after this call.",
+          "tr": "Bu görüşmeden sonra notu göndereceğim.",
+          "noteTr": "Takip eylemini net biçimde üstlenin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Then we are aligned — O zaman uzlaştık",
+        "ipa": "/ðen wiː ɑːr əˈlaɪnd/",
+        "tipTr": "Aligned vurgusu ikinci hecededir; final cümlede kararlı bir iniş tonu kullanın.",
+        "words": [
+          "agreement",
+          "review",
+          "risk",
+          "decision"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Kapanış özetini nasıl başlatırsın?",
+          "sampleAnswerEn": "Before we close, let me state what we have agreed.",
+          "sampleAnswerTr": "Kapatmadan önce neye anlaştığımızı belirteyim."
+        },
+        {
+          "promptTr": "Takip eylemini nasıl netleştirirsin?",
+          "sampleAnswerEn": "I will send the note after this call.",
+          "sampleAnswerTr": "Bu görüşmeden sonra notu göndereceğim."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, sanal bir görüşmeyi karar, sorumluluk ve takip adımıyla kapatabilir.",
+      "learningObjectiveEn": "Learners can close a virtual meeting with decisions, owners and follow-up.",
+      "communicativeFunctionTr": "Dağınık görüşmeleri kayıtlı ve uygulanabilir bir sonuca dönüştürmek.",
+      "communicativeFunctionEn": "Convert a long virtual discussion into a recorded, actionable close."
     }
   ]
 }

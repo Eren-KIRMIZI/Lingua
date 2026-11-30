@@ -180,6 +180,358 @@
       "learningObjectiveEn": "Learners can find the reason for a payment method and who carries what in a market scene.",
       "communicativeFunctionTr": "Basit bir alışverişi ve sorumlulukları anlamak.",
       "communicativeFunctionEn": "Understanding a simple shopping trip and who carries each item."
+    },
+    {
+      "id": "listen-a1-11",
+      "level": "A1",
+      "category": "daily",
+      "title": "A New Classmate",
+      "titleTr": "Yeni Bir Sınıf Arkadaşı",
+      "topic": "introductions",
+      "transcript": "Hello. My name is Linda. I am ten years old. I come from London, but I live in Izmir now. I like books and cats. My favourite colour is blue. Nice to meet you.",
+      "transcriptTr": "Merhaba. Adım Linda. On yaşındayım. Londra’dan geliyorum ama şu anda İzmir’de yaşıyorum. Kitapları ve kedileri seviyorum. En sevdiğim renk mavi. Tanıştığıma memnun oldum.",
+      "focusWords": [
+        "name",
+        "book",
+        "question",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Linda kaç yaşında?",
+          "optionsTr": [
+            "Sekiz",
+            "On",
+            "On iki"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Konuşmacı “I am ten years old” diyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Linda nereden geliyor?",
+          "optionsTr": [
+            "Londra’dan",
+            "İzmir’den",
+            "Ankara’dan"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“I come from London” ifadesi açıkça verilmiş."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir tanıtımda yaş ve memleket bilgisini çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract age and origin from a short introduction.",
+      "communicativeFunctionTr": "Tanışma sırasında temel kişisel bilgileri dinlemek.",
+      "communicativeFunctionEn": "Listen for basic personal details in an introduction."
+    },
+    {
+      "id": "listen-a1-12",
+      "level": "A1",
+      "category": "daily",
+      "title": "Breakfast at Home",
+      "titleTr": "Evde Kahvaltı",
+      "topic": "food",
+      "transcript": "Good morning. I get up at seven. I drink water and eat bread with cheese. My brother drinks tea. We sit at the small table and talk for five minutes. Then I take my bag and go to school.",
+      "transcriptTr": "Günaydın. Saat yedide kalkıyorum. Su içiyor, ekmek ve peynir yiyorum. Kardeşim çay içiyor. Küçük masada oturup beş dakika konuşuyoruz. Sonra çantamı alıp okula gidiyorum.",
+      "focusWords": [
+        "water",
+        "bread",
+        "bag",
+        "morning"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Kahvaltıda ne yiyor?",
+          "optionsTr": [
+            "Ekmek ve peynir",
+            "Elma ve çay",
+            "Pilav"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“eat bread with cheese” ifadesi geçiyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Kahvaltıdan sonra ne yapıyor?",
+          "optionsTr": [
+            "Uyuyor",
+            "Çantasını alıp okula gidiyor",
+            "Oyun oynuyor"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "Son cümlede okula gittiği söyleniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, günlük bir sabah rutinindeki yiyecek ve eylem bilgilerini yakalayabilir.",
+      "learningObjectiveEn": "Learners can catch food and action details in a morning routine.",
+      "communicativeFunctionTr": "Sabah rutini hakkında kısa bir anlatımı takip etmek.",
+      "communicativeFunctionEn": "Follow a short account of a morning routine."
+    },
+    {
+      "id": "listen-a1-05",
+      "level": "A1",
+      "category": "daily",
+      "title": "My Favourite Toy",
+      "titleTr": "En Sevdiğim Oyuncak",
+      "topic": "personal possessions",
+      "transcript": "This is my old teddy bear. It is brown and small. I sleep with it every night. My mother made it for me when I was four. I like it because it is soft and kind.",
+      "transcriptTr": "Bu benim eski ayıcığım. Kahverengi ve küçük. Her gece onunla uyuyorum. Annem dört yaşındayken onu benim için yaptı. Yumuşak ve nazik olduğu için onu seviyorum.",
+      "focusWords": [
+        "book",
+        "family",
+        "question",
+        "morning"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ayıcık ne renk?",
+          "optionsTr": [
+            "Mavi",
+            "Kahverengi",
+            "Beyaz"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“It is brown and small” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Ayıcığı kim yaptı?",
+          "optionsTr": [
+            "Annesi",
+            "Arkadaşı",
+            "Öğretmeni"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“My mother made it for me” ifadesi açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kişisel bir eşya hakkındaki basit betimlemeleri anlayabilir.",
+      "learningObjectiveEn": "Learners can understand simple descriptions of a personal object.",
+      "communicativeFunctionTr": "Bir eşyanın özelliklerini ve kökenini dinlemek.",
+      "communicativeFunctionEn": "Listen for features and origin of an object."
+    },
+    {
+      "id": "listen-a1-06",
+      "level": "A1",
+      "category": "daily",
+      "title": "Rainy Morning",
+      "titleTr": "Yağmurlu Sabah",
+      "topic": "weather",
+      "transcript": "Today it is rainy and cool. I take my umbrella and wear a warm coat. The bus is late, so I wait at the stop for ten minutes. I am not sad because I like the sound of rain.",
+      "transcriptTr": "Bugün yağmurlu ve serin. Şemsiyesimi alıp sıcak bir ceket giyiyorum. Otobüs geç kaldığı için durakta on dakika bekliyorum. Yağmur sesini sevdiğim için üzgün değilim.",
+      "focusWords": [
+        "weather",
+        "time",
+        "question",
+        "morning"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Hava nasıl?",
+          "optionsTr": [
+            "Güneşli ve sıcak",
+            "Yağmurlu ve serin",
+            "Karlı"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk cümlede yağmurlu ve serin deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Neden üzgün değil?",
+          "optionsTr": [
+            "Yağmur sesini seviyor",
+            "Otobüs gelmedi",
+            "Evde kalıyor"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "Son cümlede neden açıkça veriliyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, hava durumu ve duygu bildiren basit cümleleri anlayabilir.",
+      "learningObjectiveEn": "Learners can understand simple weather and feeling statements.",
+      "communicativeFunctionTr": "Hava koşullarına verilen kişisel tepkiyi dinlemek.",
+      "communicativeFunctionEn": "Listen for a personal reaction to weather."
+    },
+    {
+      "id": "listen-a1-07",
+      "level": "A1",
+      "category": "daily",
+      "title": "At the Small Shop",
+      "titleTr": "Küçük Dükkânda",
+      "topic": "shopping",
+      "transcript": "I go to a small shop after school. I buy one notebook and two pens. I pay with cash. The woman puts everything in a bag and says thank you. I walk home in ten minutes.",
+      "transcriptTr": "Okuldan sonra küçük bir dükkâna gidiyorum. Bir defter ve iki kalem alıyorum. Nakit ödüyorum. Kadın her şeyi bir çantaya koyup teşekkür ediyor. On dakikada eve yürüyorum.",
+      "focusWords": [
+        "cash",
+        "bag",
+        "book",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ne kadar kalem alıyor?",
+          "optionsTr": [
+            "Bir",
+            "İki",
+            "Üç"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“two pens” ifadesi geçiyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Nasıl ödeme yapıyor?",
+          "optionsTr": [
+            "Nakit",
+            "Telefonla",
+            "Kartla"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“I pay with cash” açıkça söyleniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, basit bir alışveriş diyaloğundan miktar ve ödeme bilgisi çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract quantity and payment details from a simple shop text.",
+      "communicativeFunctionTr": "Alışverişte sayı ve ödeme yöntemini dinlemek.",
+      "communicativeFunctionEn": "Listen for quantities and payment method in a shop."
+    },
+    {
+      "id": "listen-a1-08",
+      "level": "A1",
+      "category": "daily",
+      "title": "My Family in the Evening",
+      "titleTr": "Akşam Ailem",
+      "topic": "family",
+      "transcript": "In the evening, my father reads a book. My mother makes tea in the kitchen. I write my new English words at the table. We talk about the day for twenty minutes. Then we watch a short film.",
+      "transcriptTr": "Akşam babam kitap okur. Annem mutfakta çay yapar. Masada yeni İngilizce kelimelerimi yazarız. Gün hakkında yirmi dakika konuşuruz. Sonra kısa bir film izleriz.",
+      "focusWords": [
+        "family",
+        "book",
+        "question",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Baba akşam ne yapıyor?",
+          "optionsTr": [
+            "Kitap okuyor",
+            "Çay yapıyor",
+            "Film izliyor"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "İlk cümlede babanın kitap okuduğu belirtiliyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Aile ne kadar konuşuyor?",
+          "optionsTr": [
+            "Beş dakika",
+            "Yirmi dakika",
+            "Bir saat"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“for twenty minutes” ifadesi geçiyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, aile rutini hakkındaki eylem ve süre bilgilerini yakalayabilir.",
+      "learningObjectiveEn": "Learners can identify actions and durations in a family routine.",
+      "communicativeFunctionTr": "Günlük aile etkinliklerini ve sürelerini dinlemek.",
+      "communicativeFunctionEn": "Listen for everyday family activities and durations."
+    },
+    {
+      "id": "listen-a1-09",
+      "level": "A1",
+      "category": "daily",
+      "title": "In the Classroom",
+      "titleTr": "Sınıfta",
+      "topic": "education",
+      "transcript": "Our English class starts at nine. Today we learn five new words and write three sentences. The teacher asks me a question about my morning. I answer slowly, but clearly. After class, I feel happy.",
+      "transcriptTr": "İngilizce dersimiz dokuzda başlıyor. Bugün beş yeni kelime öğrenip üç cümle yazıyoruz. Öğretmen bana sabahım hakkında bir soru soruyor. Yavaş ama net cevap veriyorum. Dersin sonunda mutlu hissediyorum.",
+      "focusWords": [
+        "question",
+        "morning",
+        "result",
+        "time"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Ders kaçta başlıyor?",
+          "optionsTr": [
+            "Sekizde",
+            "Dokuzda",
+            "Onuda"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "İlk cümlede “starts at nine” deniyor."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Öğrenci nasıl cevap veriyor?",
+          "optionsTr": [
+            "Hızlı ve yüksek",
+            "Yavaş ama net",
+            "Hiç cevap vermiyor"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“slowly, but clearly” ifadesi açık."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, sınıf etkinlikleri ve kişisel tepkiler hakkında kısa bir anlatımı anlayabilir.",
+      "learningObjectiveEn": "Learners can understand a short account of classroom actions and reactions.",
+      "communicativeFunctionTr": "Ders içeriği ve öğrenci deneyimini dinlemek.",
+      "communicativeFunctionEn": "Listen for lesson content and a learner’s experience."
+    },
+    {
+      "id": "listen-a1-10",
+      "level": "A1",
+      "category": "daily",
+      "title": "The Bus Stop",
+      "titleTr": "Otobüs Durağı",
+      "topic": "travel",
+      "transcript": "The number twelve bus comes at eight thirty. I stand near the small tree with my friend. The driver smiles and opens the door. We sit in the front and talk about the weather. We arrive at school before nine.",
+      "transcriptTr": "On iki numaralı otobüs sekiz buçukta geliyor. Arkadaşımla küçük ağacın yanında duruyoruz. Şoför gülümser ve kapıyı açar. Ön tarafta oturup hava hakkında konuşuruz. Dokuzdan önce okula varırız.",
+      "focusWords": [
+        "station",
+        "weather",
+        "time",
+        "friend"
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "promptTr": "Otobüs kaçta geliyor?",
+          "optionsTr": [
+            "Sekiz buçukta",
+            "Dokuzda",
+            "Yedide"
+          ],
+          "answerIndex": 0,
+          "explanationTr": "“comes at eight thirty” ifadesi verilmiş."
+        },
+        {
+          "id": "q2",
+          "promptTr": "Nerede oturuyorlar?",
+          "optionsTr": [
+            "Arkada",
+            "Önde",
+            "Dışarıda"
+          ],
+          "answerIndex": 1,
+          "explanationTr": "“We sit in the front” deniyor."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, kısa bir yolculuk anlatımında saat ve konum bilgilerini çıkarabilir.",
+      "learningObjectiveEn": "Learners can extract time and location details from a short journey.",
+      "communicativeFunctionTr": "Otobüs yolculuğunda temel bilgileri dinlemek.",
+      "communicativeFunctionEn": "Listen for essential details in a bus journey."
     }
   ]
 }

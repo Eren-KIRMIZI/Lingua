@@ -8,8 +8,13 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import writingTasks from './content_writing.mjs';
-import listeningItems from './content_listening.mjs';
+import writingTasksBase from './content_writing.mjs';
+import listeningItemsBase from './content_listening.mjs';
+import writingTasksP9 from './content_writing_p9.mjs';
+import listeningItemsP9 from './content_listening_p9.mjs';
+
+const writingTasks = [...writingTasksBase, ...writingTasksP9];
+const listeningItems = [...listeningItemsBase, ...listeningItemsP9];
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -40,7 +45,7 @@ const LISTENING_CATEGORIES = [
 
 function assertContent(items, label, categories) {
   if (!Array.isArray(items)) throw new Error(`${label}: content must be an array`);
-  if (items.length !== 24) throw new Error(`${label}: expected 24 items, got ${items.length}`);
+  if (items.length !== 72) throw new Error(`${label}: expected 72 items, got ${items.length}`);
 
   const categoryIds = new Set(categories.map((c) => c.id));
   const seenIds = new Set();
@@ -68,8 +73,8 @@ function assertContent(items, label, categories) {
   });
 
   for (const level of LEVELS) {
-    if (counts[level] !== 4) {
-      throw new Error(`${label}: expected 4 items for ${level}, got ${counts[level]}`);
+    if (counts[level] !== 12) {
+      throw new Error(`${label}: expected 12 items for ${level}, got ${counts[level]}`);
     }
   }
   return counts;

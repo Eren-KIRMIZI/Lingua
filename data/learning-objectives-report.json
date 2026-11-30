@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:57:20.161Z",
+  "generatedAt": "2026-11-29T22:43:58.461Z",
   "method": {
     "readOnly": true,
     "fields": [
@@ -12,30 +12,30 @@
     "note": "No dataset entry or level label is modified. Groups are keyed by level + category, not lesson count alone."
   },
   "totals": {
-    "lessons": 238,
+    "lessons": 388,
     "lessonsWithMissingFields": 0,
-    "fieldChecks": 952,
+    "fieldChecks": 1552,
     "missingFieldChecks": 0
   },
   "modules": [
     {
       "id": "grammar",
-      "totalLessons": 109,
+      "totalLessons": 145,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 109,
+          "present": 145,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 109,
+          "present": 145,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 109,
+          "present": 145,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 109,
+          "present": 145,
           "missing": 0
         }
       },
@@ -450,7 +450,7 @@
         {
           "level": "C1",
           "category": "adjectivesAdverbs",
-          "lessons": 2,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -461,7 +461,7 @@
         {
           "level": "C1",
           "category": "complexStructures",
-          "lessons": 8,
+          "lessons": 14,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -472,7 +472,7 @@
         {
           "level": "C1",
           "category": "conditionals",
-          "lessons": 3,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -483,7 +483,7 @@
         {
           "level": "C1",
           "category": "modals",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -504,8 +504,30 @@
         },
         {
           "level": "C1",
-          "category": "verbsAuxiliaries",
+          "category": "sentenceForms",
+          "lessons": 3,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "tenses",
           "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "verbsAuxiliaries",
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -516,7 +538,7 @@
         {
           "level": "C2",
           "category": "adjectivesAdverbs",
-          "lessons": 1,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -527,7 +549,18 @@
         {
           "level": "C2",
           "category": "complexStructures",
-          "lessons": 10,
+          "lessons": 19,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "conditionals",
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -560,7 +593,7 @@
         {
           "level": "C2",
           "category": "sentenceForms",
-          "lessons": 1,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -573,22 +606,22 @@
     },
     {
       "id": "speaking",
-      "totalLessons": 81,
+      "totalLessons": 99,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 81,
+          "present": 99,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 81,
+          "present": 99,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 81,
+          "present": 99,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 81,
+          "present": 99,
           "missing": 0
         }
       },
@@ -608,6 +641,28 @@
           "level": "A1",
           "category": "introductions",
           "lessons": 6,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A1",
+          "category": "mediation",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A1",
+          "category": "onlineInteraction",
+          "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -651,6 +706,28 @@
         {
           "level": "A2",
           "category": "interactionStrategies",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "mediation",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "onlineInteraction",
           "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
@@ -739,7 +816,7 @@
         {
           "level": "B1",
           "category": "mediation",
-          "lessons": 1,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -760,6 +837,17 @@
         },
         {
           "level": "B1",
+          "category": "onlineInteraction",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
           "category": "workInterviews",
           "lessons": 2,
           "missingByField": {
@@ -794,7 +882,7 @@
         {
           "level": "B2",
           "category": "mediation",
-          "lessons": 2,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -815,6 +903,17 @@
         },
         {
           "level": "B2",
+          "category": "onlineInteraction",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
           "category": "techEngineering",
           "lessons": 3,
           "missingByField": {
@@ -860,7 +959,7 @@
         {
           "level": "C1",
           "category": "mediation",
-          "lessons": 2,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -872,6 +971,17 @@
           "level": "C1",
           "category": "meetingsDebate",
           "lessons": 3,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "onlineInteraction",
+          "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -926,7 +1036,7 @@
         {
           "level": "C2",
           "category": "mediation",
-          "lessons": 4,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -937,6 +1047,17 @@
         {
           "level": "C2",
           "category": "meetingsDebate",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "onlineInteraction",
           "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
@@ -961,30 +1082,30 @@
     },
     {
       "id": "writing",
-      "totalLessons": 24,
+      "totalLessons": 72,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         }
       },
       "groups": [
         {
           "level": "A1",
-          "category": "everyday",
-          "lessons": 2,
+          "category": "creative",
+          "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -994,6 +1115,72 @@
         },
         {
           "level": "A1",
+          "category": "digital",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A1",
+          "category": "everyday",
+          "lessons": 5,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A1",
+          "category": "personal",
+          "lessons": 5,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "creative",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "digital",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
+          "category": "everyday",
+          "lessons": 6,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "A2",
           "category": "personal",
           "lessons": 2,
           "missingByField": {
@@ -1005,7 +1192,7 @@
         },
         {
           "level": "A2",
-          "category": "digital",
+          "category": "workplace",
           "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
@@ -1015,8 +1202,8 @@
           }
         },
         {
-          "level": "A2",
-          "category": "everyday",
+          "level": "B1",
+          "category": "academic",
           "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
@@ -1027,8 +1214,8 @@
         },
         {
           "level": "B1",
-          "category": "academic",
-          "lessons": 2,
+          "category": "creative",
+          "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1039,6 +1226,17 @@
         {
           "level": "B1",
           "category": "everyday",
+          "lessons": 4,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "personal",
           "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
@@ -1050,7 +1248,7 @@
         {
           "level": "B1",
           "category": "workplace",
-          "lessons": 1,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1061,7 +1259,7 @@
         {
           "level": "B2",
           "category": "academic",
-          "lessons": 1,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1082,8 +1280,41 @@
         },
         {
           "level": "B2",
+          "category": "digital",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "everyday",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "personal",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
           "category": "workplace",
-          "lessons": 2,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1094,7 +1325,18 @@
         {
           "level": "C1",
           "category": "academic",
-          "lessons": 2,
+          "lessons": 5,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "creative",
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1105,7 +1347,7 @@
         {
           "level": "C1",
           "category": "workplace",
-          "lessons": 2,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1116,7 +1358,7 @@
         {
           "level": "C2",
           "category": "academic",
-          "lessons": 2,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1127,7 +1369,7 @@
         {
           "level": "C2",
           "category": "creative",
-          "lessons": 1,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1138,7 +1380,7 @@
         {
           "level": "C2",
           "category": "workplace",
-          "lessons": 1,
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1151,22 +1393,22 @@
     },
     {
       "id": "listening",
-      "totalLessons": 24,
+      "totalLessons": 72,
       "fieldCounts": {
         "learningObjectiveTr": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         },
         "learningObjectiveEn": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         },
         "communicativeFunctionTr": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         },
         "communicativeFunctionEn": {
-          "present": 24,
+          "present": 72,
           "missing": 0
         }
       },
@@ -1174,7 +1416,7 @@
         {
           "level": "A1",
           "category": "daily",
-          "lessons": 2,
+          "lessons": 10,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1196,7 +1438,7 @@
         {
           "level": "A2",
           "category": "daily",
-          "lessons": 1,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1207,7 +1449,7 @@
         {
           "level": "A2",
           "category": "service",
-          "lessons": 2,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1218,7 +1460,7 @@
         {
           "level": "A2",
           "category": "travel",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1229,6 +1471,39 @@
         {
           "level": "B1",
           "category": "academic",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "daily",
+          "lessons": 2,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "media",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B1",
+          "category": "service",
           "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
@@ -1240,7 +1515,7 @@
         {
           "level": "B1",
           "category": "travel",
-          "lessons": 1,
+          "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1251,7 +1526,7 @@
         {
           "level": "B1",
           "category": "workplace",
-          "lessons": 2,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1262,7 +1537,51 @@
         {
           "level": "B2",
           "category": "academic",
-          "lessons": 2,
+          "lessons": 4,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "daily",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "media",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "service",
+          "lessons": 1,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "B2",
+          "category": "travel",
+          "lessons": 1,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1273,7 +1592,7 @@
         {
           "level": "B2",
           "category": "workplace",
-          "lessons": 2,
+          "lessons": 4,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1284,7 +1603,7 @@
         {
           "level": "C1",
           "category": "academic",
-          "lessons": 2,
+          "lessons": 5,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1295,7 +1614,18 @@
         {
           "level": "C1",
           "category": "media",
-          "lessons": 2,
+          "lessons": 4,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C1",
+          "category": "workplace",
+          "lessons": 3,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1306,7 +1636,7 @@
         {
           "level": "C2",
           "category": "academic",
-          "lessons": 2,
+          "lessons": 6,
           "missingByField": {
             "learningObjectiveTr": 0,
             "learningObjectiveEn": 0,
@@ -1317,6 +1647,17 @@
         {
           "level": "C2",
           "category": "media",
+          "lessons": 4,
+          "missingByField": {
+            "learningObjectiveTr": 0,
+            "learningObjectiveEn": 0,
+            "communicativeFunctionTr": 0,
+            "communicativeFunctionEn": 0
+          }
+        },
+        {
+          "level": "C2",
+          "category": "workplace",
           "lessons": 2,
           "missingByField": {
             "learningObjectiveTr": 0,

@@ -1,0 +1,249 @@
+{
+  "level": "A1",
+  "themes": [
+    {
+      "id": "theme-a1-01",
+      "level": "A1",
+      "title": "First Words and Introductions",
+      "titleTr": "İlk Kelimeler ve Tanışma",
+      "summaryTr": "Adını söyleme, basit sorular sorma ve ilk okuma parçalarıyla tanışma.",
+      "objectiveTr": "Kendini ve bir arkadaşını çok kısa cümlelerle tanıtabilirsin.",
+      "objectiveEn": "You can introduce yourself and a friend with very short sentences.",
+      "icon": "user",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-nouns-a1",
+          "title": "Articles: a, an, the & Zero Article",
+          "titleTr": "Belirli ve Belirsiz Tanımlıklar (a / an / the)",
+          "topic": "nounsArticles",
+          "learningObjectiveTr": "Belirli ve belirsiz tekil isimleri a/an/the ya da artikelsiz kullanarak doğru tanıtabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram2-plurals-a1",
+          "title": "Regular & Irregular Plurals",
+          "titleTr": "Düzenli ve Düzensiz Çoğullar",
+          "topic": "nounsArticles",
+          "learningObjectiveTr": "Tekil ve çoğul isimleri doğru biçimde kullanabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-describe-a1",
+          "title": "Describing Where You Live & People You Know",
+          "titleTr": "Yaşadığın Yeri ve Tanıdıklarını Anlatma",
+          "topic": "introductions",
+          "learningObjectiveTr": "Yaşadığın yeri ve tanıdıklarını basit cümlelerle tanıtabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-intro-a1",
+          "title": "Introducing Yourself & Daily Routine",
+          "titleTr": "Kendini Tanıtma ve Günlük Rutin",
+          "topic": "introductions",
+          "learningObjectiveTr": "Adını, geldiği yeri ve işini 2–3 cümleyle tanıtabilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-a1-01",
+          "title": "A day in the countryside",
+          "titleTr": "Kırda bir gün",
+          "topic": "daily life",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-a1-01",
+          "title": "Introducing myself",
+          "titleTr": "Kendimi tanıtıyorum",
+          "topic": "introductions",
+          "learningObjectiveTr": "Öğrenci, kendisi hakkında dört kısa bilgiyi İngilizce yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a1-11",
+          "title": "A New Classmate",
+          "titleTr": "Yeni Bir Sınıf Arkadaşı",
+          "topic": "introductions",
+          "learningObjectiveTr": "Öğrenci, kısa bir tanıtımda yaş ve memleket bilgisini çıkarabilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-a1-02",
+      "level": "A1",
+      "title": "Daily Routines at Home",
+      "titleTr": "Evde Günlük Rutinler",
+      "summaryTr": "Gününü anlatma, basit zaman ifadeleri ve evle ilgili kısa diyaloglar.",
+      "objectiveTr": "Günlük rutinini sırayla ve basit cümlelerle anlatabilirsin.",
+      "objectiveEn": "You can describe your daily routine in a simple sequence.",
+      "icon": "sun",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-tenses-a1-present",
+          "title": "Present Simple vs Present Continuous",
+          "titleTr": "Geniş Zaman ve Şimdiki Zaman Farkı",
+          "topic": "tenses",
+          "learningObjectiveTr": "Rutinler ile şu an olan eylemleri Present Simple ve Present Continuous ile ayırt edebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-daily-cafe-a1",
+          "title": "Ordering at a Café & Restaurant",
+          "titleTr": "Kafede ve Restoranda Sipariş Verme",
+          "topic": "dailySituations",
+          "learningObjectiveTr": "Kafede sipariş verebilir, fiyat ve ödeme hakkında kısa sorular sorabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-shopping-a1",
+          "title": "Shopping for Clothes & Asking Prices",
+          "titleTr": "Alışveriş Yapma, Beden ve Fiyat Sorma",
+          "topic": "dailySituations",
+          "learningObjectiveTr": "Beden, renk ve fiyat sorarak kısa alışveriş diyaloğu yürütebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-a1-02",
+          "title": "My morning",
+          "titleTr": "Sabah rutinim",
+          "topic": "daily routine",
+          "learningObjectiveTr": "Öğrenci, günlük bir rutini zaman ve mekân ifadeleriyle yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a1-01",
+          "title": "A busy morning",
+          "titleTr": "Yoğun bir sabah",
+          "topic": "morning routine",
+          "learningObjectiveTr": "Öğrenci, kısa bir sabah rutininde zaman ve eşya bilgilerini dinleyip ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-a1-03",
+      "level": "A1",
+      "title": "Food, Shopping and Health",
+      "titleTr": "Yemek, Alışveriş ve Sağlık",
+      "summaryTr": "Bir kafede sipariş verme, market alışverişi ve basit sağlık ifadeleri.",
+      "objectiveTr": "Yemek ve alışverişle ilgili kısa, anlaşılır cümleler kurabilirsin.",
+      "objectiveEn": "You can use short, clear sentences for food and shopping.",
+      "icon": "coffee",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-daily-cafe-a1",
+          "title": "Ordering at a Café & Restaurant",
+          "titleTr": "Kafede ve Restoranda Sipariş Verme",
+          "topic": "dailySituations",
+          "learningObjectiveTr": "Kafede sipariş verebilir, fiyat ve ödeme hakkında kısa sorular sorabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-shopping-a1",
+          "title": "Shopping for Clothes & Asking Prices",
+          "titleTr": "Alışveriş Yapma, Beden ve Fiyat Sorma",
+          "topic": "dailySituations",
+          "learningObjectiveTr": "Beden, renk ve fiyat sorarak kısa alışveriş diyaloğu yürütebilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-a1-03",
+          "title": "At the market",
+          "titleTr": "Pazarda",
+          "topic": "food",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-a1-05",
+          "title": "What I Like to Eat",
+          "titleTr": "Yemek Tercihlerim",
+          "topic": "food and health",
+          "learningObjectiveTr": "Öğrenci, basit neden cümleleriyle yiyecek tercihlerini yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a1-02",
+          "title": "At the café",
+          "titleTr": "Kafede",
+          "topic": "café order",
+          "learningObjectiveTr": "Öğrenci, bir kafede geçen kısa sipariş konuşmasından seçim ve yer bilgisini çıkarabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a1-04",
+          "title": "At the market",
+          "titleTr": "Pazarda",
+          "topic": "market",
+          "learningObjectiveTr": "Öğrenci, bir alışveriş konuşmasından ödeme nedenini ve eşya dağılımını bulabilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-a1-04",
+      "level": "A1",
+      "title": "Weather, Places and Travel",
+      "titleTr": "Hava, Yerler ve Seyahat",
+      "summaryTr": "Havayı tarif etme, yön sorma ve kısa seyahat metinlerini anlama.",
+      "objectiveTr": "Hava durumu ve basit seyahat bilgisi hakkında konuşabilirsin.",
+      "objectiveEn": "You can talk about the weather and simple travel information.",
+      "icon": "plane",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-prep-a1-time-place",
+          "title": "Prepositions of Time & Place: in, on, at",
+          "titleTr": "Zaman ve Yer Edatları: in / on / at",
+          "topic": "prepositions",
+          "learningObjectiveTr": "Zaman ve yer bildiren in/on/at edatlarını doğru seçebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-directions-a1",
+          "title": "Asking for Directions & Public Transport",
+          "titleTr": "Yol Tarifi Sorma ve Toplu Taşıma",
+          "topic": "travelHousing",
+          "learningObjectiveTr": "Yol tarifi sorabilir ve basit yönlendirmeleri anlayabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-hotel-a1",
+          "title": "Checking In at a Hotel",
+          "titleTr": "Otele Giriş Yapma (Check-in)",
+          "topic": "travelHousing",
+          "learningObjectiveTr": "Otele girişte rezervasyonunu ve oda tercihini kısaca ifade edebilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-a1-02",
+          "title": "At the station",
+          "titleTr": "İstasyonda",
+          "topic": "travel",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-a1-04",
+          "title": "A rainy afternoon",
+          "titleTr": "Yağmurlu bir öğleden sonra",
+          "topic": "weather",
+          "learningObjectiveTr": "Öğrenci, hava durumunu ve basit bir etkinliği zaman ve yer ifadeleriyle yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a1-10",
+          "title": "The Bus Stop",
+          "titleTr": "Otobüs Durağı",
+          "topic": "travel",
+          "learningObjectiveTr": "Öğrenci, kısa bir yolculuk anlatımında saat ve konum bilgilerini çıkarabilir."
+        }
+      ]
+    }
+  ]
+}

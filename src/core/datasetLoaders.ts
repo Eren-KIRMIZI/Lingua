@@ -114,6 +114,59 @@ export interface ListeningDataset {
   items: ListeningItem[];
 }
 
+export type ThemeModule = 'grammar' | 'speaking' | 'reading' | 'writing' | 'listening';
+
+export interface ThemeLink {
+  module: ThemeModule;
+  id: string;
+  title: string;
+  titleTr: string;
+  topic: string;
+  learningObjectiveTr: string;
+}
+
+export interface Theme {
+  id: string;
+  level: CEFRLevel;
+  title: string;
+  titleTr: string;
+  summaryTr: string;
+  objectiveTr: string;
+  objectiveEn: string;
+  icon: string;
+  note: string;
+  items: ThemeLink[];
+}
+
+export interface ThemeDataset {
+  id: string;
+  version: number;
+  levels: string[];
+  totalThemes: number;
+  note: string;
+  themes: Theme[];
+}
+
+export interface CandoDescriptor {
+  id: string;
+  level: CEFRLevel;
+  skill: string;
+  descriptorTr: string;
+  descriptorEn: string;
+  reflectionTr: string;
+  reflectionEn: string;
+}
+
+export interface CandoDataset {
+  id: string;
+  version: number;
+  levels: string[];
+  totalDescriptors: number;
+  skills: string[];
+  note: string;
+  descriptors: CandoDescriptor[];
+}
+
 interface GrammarIndex {
   id: string;
   version: number;
@@ -141,6 +194,8 @@ let mistakesCache: MistakesDataset | null = null;
 let readingCache: ReadingDataset | null = null;
 let writingCache: WritingDataset | null = null;
 let listeningCache: ListeningDataset | null = null;
+let themesCache: ThemeDataset | null = null;
+let candoCache: CandoDataset | null = null;
 
 async function fetchShards<T>(basePath: string, levels: string[], extract: (data: Record<string, unknown>) => T[]): Promise<T[]> {
   const results = await Promise.all(
@@ -285,6 +340,42 @@ export async function loadListeningDataset(): Promise<ListeningDataset | null> {
     );
     listeningCache = { id: index.id, version: index.version, levels, categories: index.categories, items };
     return listeningCache;
+  } catch {
+    return null;
+  }
+}
+
+/** Loads and caches the A1-C2 Lingua editorial theme packs. */
+export async function loadThemesDataset(): Promise<ThemeDataset | null> {
+  if (themesCache) return themesCache;
+  try {
+    const idxRes = await fetch('/datasets/themes/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as ThemeDataset;
+    const levels = index.levels?.length ? index.levels : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const themes = await fetchShards<Theme>('/datasets/themes', levels, (d) =>
+      Array.isArray(d.themes) ? (d.themes as Theme[]) : [],
+    );
+    themesCache = { ...index, levels, themes };
+    return themesCache;
+  } catch {
+    return null;
+  }
+}
+
+/** Loads and caches the A1-C2 can-do self-assessment descriptors. */
+export async function loadCandoDataset(): Promise<CandoDataset | null> {
+  if (candoCache) return candoCache;
+  try {
+    const idxRes = await fetch('/datasets/cando/index.json');
+    if (!idxRes.ok) return null;
+    const index = (await idxRes.json()) as CandoDataset;
+    const levels = index.levels?.length ? index.levels : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const descriptors = await fetchShards<CandoDescriptor>('/datasets/cando', levels, (d) =>
+      Array.isArray(d.descriptors) ? (d.descriptors as CandoDescriptor[]) : [],
+    );
+    candoCache = { ...index, levels, descriptors };
+    return candoCache;
   } catch {
     return null;
   }

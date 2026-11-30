@@ -1429,6 +1429,291 @@
       "learningObjectiveEn": "Describe a login issue and suggest basic troubleshooting steps.",
       "communicativeFunctionTr": "Teknik destek konuşmasında sorunu ve denenen adımları aktarmak.",
       "communicativeFunctionEn": "Exchange clear diagnostic steps in a support exchange."
+    },
+    {
+      "id": "spk9-broker-b2",
+      "category": "mediation",
+      "level": "B2",
+      "title": "Brokering a Disagreement at Work",
+      "titleTr": "İşte Bir Anlaşmazlığı Arabuluculukla Çözmek",
+      "contextTr": "İki meslektaşın çatışan önceliklerini duyup ortak bir çözüm önerisi sunmak.",
+      "keyPhrases": [
+        {
+          "en": "I can see why speed matters to you, and why accuracy matters to her.",
+          "tr": "Hızın senin için, doğruluğun onun için neden önemli olduğunu anlıyorum.",
+          "phonetic": "/aɪ kæn siː waɪ spiːd ˈmætəz tə juː, ænd waɪ ˌækjʊrəsi ˈmætəz tə ʃɜː/",
+          "register": "formal",
+          "tipTr": "İki tarafın gerekçesini eşit tanır."
+        },
+        {
+          "en": "Would a two-stage release address both concerns?",
+          "tr": "İki aşamalı yayın iki endişeyi de karşılar mı?",
+          "phonetic": "/wʊd ə tuː steɪdʒ rɪˈliːs əˈdres bəʊθ kənˈsɜːnz/",
+          "register": "formal",
+          "tipTr": "Çözüm önerisini soru olarak sunar."
+        },
+        {
+          "en": "That keeps the deadline and the quality check.",
+          "tr": "Bu hem süreyi hem kalite kontrolünü korur.",
+          "phonetic": "/ðæt kiːps ðə ˈdeɪdlaɪn ænd ðə ˈkwɒləti tʃek/",
+          "register": "formal",
+          "tipTr": "Önerinin faydasını özetler."
+        },
+        {
+          "en": "Can we agree to try it for one week?",
+          "tr": "Bunu bir hafta denemek için anlaşabilir miyiz?",
+          "phonetic": "/kæn wiː əˈɡriː tə traɪ ɪt fɔː wʌn wiːk/",
+          "register": "formal",
+          "tipTr": "Küçük ve ölçülebilir bir taahhüt ister."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I can see why speed matters to you, and why accuracy matters to her.",
+          "tr": "Hızın senin için, doğruluğun onun için neden önemli olduğunu anlıyorum.",
+          "noteTr": "Önce her iki gerekçeyi tanıyın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "The deadline is still fixed, though.",
+          "tr": "Yine de süre sabit.",
+          "noteTr": "Bir itirazı kısaca ekleyin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Would a two-stage release address both concerns? That keeps the deadline and the check.",
+          "tr": "İki aşamalı yayın iki endişeyi karşılar mı? Süreyi ve kontrolü korur.",
+          "noteTr": "Somut bir çözüm önerin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Can we agree to try it for one week?",
+          "tr": "Bunu bir hafta denemek için anlaşabilir miyiz?",
+          "noteTr": "Deneysel bir anlaşma önerin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Would a two-stage release address ...? — İki aşamalı yayın ... karşılar mı?",
+        "ipa": "/wʊd ə tuː steɪdʒ rɪˈliːs əˈdres/",
+        "tipTr": "Address vurgusu ikinci hecededir; onay arayan bir yükseliş tonu kullanın.",
+        "words": [
+          "deadline",
+          "quality",
+          "result",
+          "team"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "İki tarafın gerekçesini nasıl tanırsın?",
+          "sampleAnswerEn": "I can see why speed matters to you and why accuracy matters to her.",
+          "sampleAnswerTr": "Hızın senin, doğruluğun onun için önemli olduğunu anlıyorum."
+        },
+        {
+          "promptTr": "Çözüm önerisini nasıl sunarsın?",
+          "sampleAnswerEn": "Would a two-stage release address both concerns?",
+          "sampleAnswerTr": "İki aşamalı yayın iki endişeyi karşılar mı?"
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, çatışan öncelikleri tanıyıp ortak çözüm önerisi sunabilir.",
+      "learningObjectiveEn": "Learners can acknowledge competing priorities and propose a compromise.",
+      "communicativeFunctionTr": "Ekip içi anlaşmazlıkta tarafsız ve yapıcı rol üstlenmek.",
+      "communicativeFunctionEn": "Take a neutral, constructive role in a workplace disagreement."
+    },
+    {
+      "id": "spk9-facilitate-b2",
+      "category": "onlineInteraction",
+      "level": "B2",
+      "title": "Facilitating an Online Meeting",
+      "titleTr": "Çevrim İçi Toplantıyı Yönetmek",
+      "contextTr": "Çevrim içi toplantıda gündemi açmak, söz sırası vermek ve kararı özetleyip kapatmak.",
+      "keyPhrases": [
+        {
+          "en": "Let us start with the agenda: budget, timing and ownership.",
+          "tr": "Gündemle başlayalım: bütçe, zamanlama ve sorumluluk.",
+          "phonetic": "/let ʌs stɑːt wɪð ðə ˈædʒendə: ˈbʌdʒɪt, ˈtaɪmɪŋ ænd ˈəʊnəʃɪp/",
+          "register": "formal",
+          "tipTr": "Toplantıyı net bir gündemle açar."
+        },
+        {
+          "en": "Emma, would you like to go first?",
+          "tr": "Emma, önce sen konuşmak ister misin?",
+          "phonetic": "/ˈemə, wʊd juː laɪk tə ɡəʊ fɜːst/",
+          "register": "formal",
+          "tipTr": "Söz sırasını nazikçe verir."
+        },
+        {
+          "en": "We have two minutes left, so let us decide.",
+          "tr": "İki dakikamız kaldı, karar verelim.",
+          "phonetic": "/wiː hæv tuː ˈmɪnɪts left, səʊ let ʌs dɪˈsaɪd/",
+          "register": "formal",
+          "tipTr": "Zamanı yönetip karara yönlendirir."
+        },
+        {
+          "en": "To recap, we will test the plan next week.",
+          "tr": "Özetlemek gerekirse planı gelecek hafta test edeceğiz.",
+          "phonetic": "/tə ˈriːkæp, wiː wɪl test ðə plæn nekst wiːk/",
+          "register": "formal",
+          "tipTr": "Kararı kısa biçimde özetler."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Let us start with the agenda: budget, timing and ownership.",
+          "tr": "Gündemle başlayalım: bütçe, zamanlama ve sorumluluk.",
+          "noteTr": "Gündemi üç maddeyle sınırlayın."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Can I add a short point about risk?",
+          "tr": "Risk hakkında kısa bir nokta ekleyebilir miyim?",
+          "noteTr": "Ek madde talebini nazikçe iletin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Yes, but we have two minutes left, so let us decide.",
+          "tr": "Evet, ama iki dakikamız kaldı; karar verelim.",
+          "noteTr": "Süreyi hatırlatıp karara geçin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "To recap, we will test the plan next week.",
+          "tr": "Özetle planı gelecek hafta test edeceğiz.",
+          "noteTr": "Kararı kısaca tekrar edin."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "To recap, we will ... — Özetle, ... yapacağız",
+        "ipa": "/tə ˈriːkæp/",
+        "tipTr": "Recap vurgusu ilk hecededir; kapanışta sakin bir iniş tonu kullanın.",
+        "words": [
+          "agenda",
+          "budget",
+          "decision",
+          "result"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Toplantıyı nasıl açarsın?",
+          "sampleAnswerEn": "Let us start with the agenda: budget, timing and ownership.",
+          "sampleAnswerTr": "Gündemle başlayalım: bütçe, zamanlama ve sorumluluk."
+        },
+        {
+          "promptTr": "Kararı nasıl özetlersin?",
+          "sampleAnswerEn": "To recap, we will test the plan next week.",
+          "sampleAnswerTr": "Özetle planı gelecek hafta test edeceğiz."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, çevrim içi toplantıyı gündem, sıra ve özetle yönetebilir.",
+      "learningObjectiveEn": "Learners can facilitate an online meeting with an agenda and recap.",
+      "communicativeFunctionTr": "Dağınık bir çevrim içi görüşmeyi verimli biçimde yönlendirmek.",
+      "communicativeFunctionEn": "Keep a distributed meeting focused and conclusive."
+    },
+    {
+      "id": "spk9-share-screen-b2",
+      "category": "onlineInteraction",
+      "level": "B2",
+      "title": "Guiding a Shared Screen",
+      "titleTr": "Paylaşılan Ekranı Yönlendirmek",
+      "contextTr": "Çevrim içi bir sunumda ekran paylaşımını duyurmak, katılımcıları yönlendirmek ve gördüklerini özetlemek.",
+      "keyPhrases": [
+        {
+          "en": "I am sharing my screen now; can you see the chart?",
+          "tr": "Şimdi ekranımı paylaşıyorum; grafiği görüyor musunuz?",
+          "phonetic": "/aɪ æm ˈʃeərɪŋ maɪ skriːn naʊ; kæn juː siː ðə tʃɑːt/",
+          "register": "formal",
+          "tipTr": "Ekran paylaşımını ve odağı duyurur."
+        },
+        {
+          "en": "Please look at the second column.",
+          "tr": "Lütfen ikinci sütuna bakın.",
+          "phonetic": "/pliːz lʊk æt ðə ˈsekənd ˈkɒləm/",
+          "register": "formal",
+          "tipTr": "Dikkati belirli bir yere yönlendirir."
+        },
+        {
+          "en": "I will pause here in case anyone needs a moment.",
+          "tr": "Birinin zamana ihtiyacı olabilir diye burada duracağım.",
+          "phonetic": "/aɪ wɪl pɔːz hɪə ɪn keɪs ˈeniwʌn niːdz ə ˈməʊmənt/",
+          "register": "formal",
+          "tipTr": "Katılımcıları kapsayıcı biçimde duraklatır."
+        },
+        {
+          "en": "What you see is the final version, not a draft.",
+          "tr": "Gördüğünüz son sürüm, taslak değil.",
+          "phonetic": "/wɒt juː siː ɪz ðə ˈfaɪnəl ˈvɜːʒən, nɒt ə drɑːft/",
+          "register": "formal",
+          "tipTr": "Durumu net biçimde doğrular."
+        }
+      ],
+      "dialogue": [
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "I am sharing my screen now; can you see the chart?",
+          "tr": "Şimdi ekranımı paylaşıyorum; grafiği görüyor musunuz?",
+          "noteTr": "Paylaşımı başlatıp görünürlüğü sorun."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Yes, but the second column is small.",
+          "tr": "Evet, ama ikinci sütun küçük.",
+          "noteTr": "Görsel bir sorunu nazikçe belirtin."
+        },
+        {
+          "speaker": "A",
+          "role": "self",
+          "en": "Please look at the second column. I will zoom in and pause here.",
+          "tr": "Lütfen ikinci sütuna bakın. Yakınlaştırıp burada duracağım.",
+          "noteTr": "Yönlendirme ve duraklama ekleyin."
+        },
+        {
+          "speaker": "B",
+          "role": "partner",
+          "en": "Now it is clear. This is the final version.",
+          "tr": "Şimdi açık. Bu son sürüm.",
+          "noteTr": "Doğrulayarak kapanış yapın."
+        }
+      ],
+      "pronunciationFocus": {
+        "pattern": "Can you see the chart? — Grafiği görüyor musunuz?",
+        "ipa": "/kæn juː siː ðə tʃɑːt/",
+        "tipTr": "See vurgusu tek hecededir; chart kelimesini net bitirin.",
+        "words": [
+          "chart",
+          "screen",
+          "column",
+          "version"
+        ]
+      },
+      "practicePrompts": [
+        {
+          "promptTr": "Ekran paylaşımını nasıl duyurursun?",
+          "sampleAnswerEn": "I am sharing my screen now; can you see the chart?",
+          "sampleAnswerTr": "Şimdi ekranımı paylaşıyorum; grafiği görüyor musunuz?"
+        },
+        {
+          "promptTr": "Dikkati nasıl yönlendirirsin?",
+          "sampleAnswerEn": "Please look at the second column.",
+          "sampleAnswerTr": "Lütfen ikinci sütuna bakın."
+        }
+      ],
+      "learningObjectiveTr": "Öğrenci, paylaşılan ekranı çevrim içi olarak net biçimde yönlendirebilir.",
+      "learningObjectiveEn": "Learners can guide an audience through a shared screen.",
+      "communicativeFunctionTr": "Uzak bir sunumda görsel odağı ve anlayışı korumak.",
+      "communicativeFunctionEn": "Keep visual focus and comprehension in a remote presentation."
     }
   ]
 }

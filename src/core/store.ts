@@ -1,12 +1,12 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import {
-  BACKUP_VERSION, applyWordProgress, buildWordProgress, resetPackWord,
+  BACKUP_VERSION, applyWordProgress, buildWordProgress, isCanDoSelfAssessment, resetPackWord,
   type BackupFile, type WordProgressMap,
 } from './backup';
 import {
-  Collection, MistakeEntry, Rating, ReviewLog, SessionRecord, Settings, StudyMode, Word,
-  localDateKey, uid,
+  CanDoSelfAssessment, CanDoStatus, Collection, MistakeEntry, Rating, ReviewLog,
+  SessionRecord, Settings, StudyMode, Word, localDateKey, uid,
 } from './types';
 import { freshSrs, scheduleNext } from './srs';
 import { buildSeed } from './seed';
@@ -111,7 +111,7 @@ const CORE_PACK_PREFIX = 'lingua-en-core-v';
 type PersistedState = Pick<
   AppState,
   'collections' | 'reviewLogs' | 'sessions' | 'settings' | 'sampleData'
-  | 'installedPacks' | 'mistakes' | 'completedLessonIds' | 'farm'
+  | 'installedPacks' | 'mistakes' | 'completedLessonIds' | 'canDoSelfAssessment' | 'farm'
 > & {
   /** v2: user-created words only; pack words are re-read from the dataset. */
   words: Word[];
@@ -143,12 +143,18 @@ function requestPackReload(): void {
 /** Bump when the persisted state shape changes; old states go through migrate(). */
 export const PERSIST_VERSION = 2;
 
+function normalizeCanDo(value: unknown): CanDoSelfAssessment {
+  return isCanDoSelfAssessment(value) ? { ...value } : {};
+}
+
 /** Normalizes pre-versioned and partially written persisted state. */
 export function migratePersistedState(persisted: unknown, fromVersion: number): Partial<AppState> {
   const p = (persisted ?? {}) as Partial<AppState>;
-  if (fromVersion >= PERSIST_VERSION) return p;
+  const canDoSelfAssessment = normalizeCanDo(p.canDoSelfAssessment);
+  if (fromVersion >= PERSIST_VERSION) return { ...p, canDoSelfAssessment };
   return {
     ...p,
+    canDoSelfAssessment,
     // Drop stale core pack ids so the loader can re-install and tag those
     // words with sourcePackId; their SRS state is preserved by installBuiltInPack.
     installedPacks: (Array.isArray(p.installedPacks) ? p.installedPacks : [])
@@ -169,6 +175,8 @@ interface AppState {
   installedPacks: string[];
   mistakes: MistakeEntry[];
   completedLessonIds: string[];
+  /** P9: local self-assessment markers only; never a score. */
+  canDoSelfAssessment: CanDoSelfAssessment;
   farm: FarmState;
   undoBuffer: UndoBuffer | null;
   /** Full pre-import state; ephemeral (not persisted) and used by Undo Import. */
@@ -188,6 +196,7 @@ interface AppState {
   toggleMistakeResolved: (id: string) => void;
   addMistake: (m: Omit<MistakeEntry, 'id' | 'count' | 'lastSeenAt' | 'resolved'>) => void;
   markLessonCompleted: (lessonId: string, result?: { correct: number; total: number }) => void;
+  setCanDoStatus: (descriptorId: string, status: CanDoStatus) => void;
   buyAndPlaceFarmItem: (itemId: string, x: number, y: number) => string | null;
   moveFarmItem: (placedUid: string, x: number, y: number) => void;
   flipFarmItem: (placedUid: string) => void;
@@ -221,6 +230,7 @@ export const useStore = create<AppState>()(
       installedPacks: [],
       mistakes: DEFAULT_TURKISH_MISTAKES,
       completedLessonIds: [],
+      canDoSelfAssessment: {},
       farm: defaultFarmState,
       undoBuffer: null,
       importSnapshot: null,
@@ -371,6 +381,10 @@ export const useStore = create<AppState>()(
               : s.farm,
           };
         }),
+      setCanDoStatus: (descriptorId, status) =>
+        set((s) => (s.canDoSelfAssessment[descriptorId] === status
+          ? s
+          : { canDoSelfAssessment: { ...s.canDoSelfAssessment, [descriptorId]: status } })),
       buyAndPlaceFarmItem: (itemId, x, y) => {
         const s = get();
         const item = FARM_CATALOG_MAP[itemId];
@@ -556,6 +570,7 @@ export const useStore = create<AppState>()(
           sampleData: false, installedPacks: [], undoBuffer: null, importSnapshot: null,
           mistakes: DEFAULT_TURKISH_MISTAKES,
           completedLessonIds: [],
+          canDoSelfAssessment: {},
           farm: { ...defaultFarmState, items: STARTER_MEADOW_ITEMS.map((it) => ({ ...it })) },
           settings: { ...defaultSettings, uiLang, onboarded: true },
         });
@@ -570,6 +585,7 @@ export const useStore = create<AppState>()(
           collections: s.collections,
           reviewLogs: s.reviewLogs, sessions: s.sessions, settings: s.settings, farm: s.farm,
           mistakes: s.mistakes, completedLessonIds: s.completedLessonIds,
+          canDoSelfAssessment: s.canDoSelfAssessment,
           installedPacks: s.installedPacks,
         };
       },
@@ -591,6 +607,9 @@ export const useStore = create<AppState>()(
         const sessions = Array.isArray(incoming.sessions) ? incoming.sessions : [];
         const mistakes = Array.isArray(incoming.mistakes) ? incoming.mistakes : null;
         const completedLessonIds = Array.isArray(incoming.completedLessonIds) ? incoming.completedLessonIds : null;
+        const canDoSelfAssessment = isCanDoSelfAssessment(incoming.canDoSelfAssessment)
+          ? { ...incoming.canDoSelfAssessment }
+          : null;
         const incomingFarm = incoming.farm as Partial<FarmState> | undefined;
 
         // v3 packs are reproducible: keep the local copy, reset user state and
@@ -633,6 +652,7 @@ export const useStore = create<AppState>()(
               : { ...defaultFarmState, items: defaultFarmState.items.map((it) => ({ ...it })) },
             mistakes: mistakes ?? DEFAULT_TURKISH_MISTAKES,
             completedLessonIds: completedLessonIds ?? [],
+            canDoSelfAssessment: canDoSelfAssessment ?? {},
             installedPacks: isV3 ? nextPacks([]) : (incomingPacks.length ? incomingPacks : []),
             sampleData: false,
             undoBuffer: null,
@@ -673,6 +693,9 @@ export const useStore = create<AppState>()(
           completedLessonIds: completedLessonIds
             ? [...new Set([...s.completedLessonIds, ...completedLessonIds])]
             : s.completedLessonIds,
+          canDoSelfAssessment: canDoSelfAssessment
+            ? { ...s.canDoSelfAssessment, ...canDoSelfAssessment }
+            : s.canDoSelfAssessment,
           installedPacks: isV3 ? nextPacks(s.installedPacks) : (incomingPacks.length ? [...new Set([...s.installedPacks, ...incomingPacks])] : s.installedPacks),
           importSnapshot: snapshot,
         });
@@ -725,6 +748,7 @@ export const useStore = create<AppState>()(
           installedPacks: Array.isArray(p.installedPacks) ? p.installedPacks : [],
           mistakes: Array.isArray(p.mistakes) && p.mistakes.length > 0 ? p.mistakes : DEFAULT_TURKISH_MISTAKES,
           completedLessonIds: Array.isArray(p.completedLessonIds) ? p.completedLessonIds : [],
+          canDoSelfAssessment: normalizeCanDo(p.canDoSelfAssessment),
           settings: { ...defaultSettings, ...(p.settings ?? {}) },
           farm,
         };
@@ -736,7 +760,8 @@ export const useStore = create<AppState>()(
         collections: s.collections, reviewLogs: s.reviewLogs,
         sessions: s.sessions, settings: s.settings, sampleData: s.sampleData,
         installedPacks: s.installedPacks, mistakes: s.mistakes,
-        completedLessonIds: s.completedLessonIds, farm: s.farm,
+        completedLessonIds: s.completedLessonIds,
+        canDoSelfAssessment: s.canDoSelfAssessment, farm: s.farm,
       }),
     },
   ),

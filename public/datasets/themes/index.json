@@ -1,0 +1,14 @@
+{
+  "id": "lingua-themes",
+  "version": 1,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "totalThemes": 24,
+  "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe."
+}

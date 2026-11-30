@@ -2,6 +2,7 @@ import {
   BookOpen, ArrowLeft, Flame, Play, ArrowRight, ChevronRight, SlidersHorizontal,
   Copy, Repeat, ClipboardList, PenLine, Headphones, CircleDot, AlignLeft, Zap, Check,
   BookMarked, MessageCircle, AlertCircle, BookOpenText, GraduationCap, Compass, Layers3,
+  Sparkles, BadgeCheck,
 } from 'lucide-react';
 import { useStore } from '../../core/store';
 import { useNav } from '../../app/navigation';
@@ -198,6 +199,22 @@ export default function LearnScreen() {
             <span className="practice-card-body">
               <span className="practice-card-title">{t('topics.title')}</span>
               <div className="practice-card-desc">{t('topics.subtitle')} · {t('topics.cardDesc')}</div>
+            </span>
+            <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
+          </button>
+          <button className="practice-card" onClick={() => push({ name: 'topics' })}>
+            <span className="mode-icon rose"><Sparkles size={19} /></span>
+            <span className="practice-card-body">
+              <span className="practice-card-title">{t('topics.themes')}</span>
+              <div className="practice-card-desc">{t('topics.themeBadge')} · {t('topics.themeCount')}</div>
+            </span>
+            <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
+          </button>
+          <button className="practice-card" onClick={() => push({ name: 'canDo' })}>
+            <span className="mode-icon green"><BadgeCheck size={19} /></span>
+            <span className="practice-card-body">
+              <span className="practice-card-title">{t('canDo.title')}</span>
+              <div className="practice-card-desc">{t('learn.canDoShortcutDesc')}</div>
             </span>
             <ChevronRight size={16} style={{ color: 'var(--text-3)', flexShrink: 0 }} />
           </button>

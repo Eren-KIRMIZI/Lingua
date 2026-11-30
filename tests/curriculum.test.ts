@@ -91,8 +91,8 @@ test('all grammar and speaking lessons carry the four objective fields', () => {
       }
     }
   }
-  assert.equal(lessons, 190);
-  assert.equal(lessons * fields.length, 760);
+  assert.equal(lessons, 244);
+  assert.equal(lessons * fields.length, 976);
 });
 
 test('balanced rounds add phrases and two lessons per level without touching C2', () => {
@@ -123,6 +123,51 @@ test('balanced rounds add phrases and two lessons per level without touching C2'
   }
 });
 
+test('P9 adds C1/C2 grammar, per-level speaking, themes and can-do descriptors', () => {
+  const grammar = LEVELS.flatMap((level) =>
+    readJson<LessonShard>(`public/datasets/grammar/${level}.json`).lessons);
+  const speaking = LEVELS.flatMap((level) =>
+    readJson<LessonShard>(`public/datasets/speaking/${level}.json`).lessons);
+  const p9Grammar = grammar.filter((lesson) => lesson.id.startsWith('gram9-'));
+  assert.equal(p9Grammar.length, 36, 'grammar9 total');
+  assert.equal(p9Grammar.filter((lesson) => lesson.level === 'C1').length, 18);
+  assert.equal(p9Grammar.filter((lesson) => lesson.level === 'C2').length, 18);
+  const p9Speaking = speaking.filter((lesson) => lesson.id.startsWith('spk9-'));
+  assert.equal(p9Speaking.length, 18, 'speaking9 total');
+  for (const level of LEVELS) {
+    assert.equal(p9Speaking.filter((lesson) => lesson.level === level.toUpperCase()).length, 3, `speaking9 ${level}`);
+  }
+
+  type ThemeLink = { module: string; id: string };
+  type ThemeShard = { themes: { id: string; level: string; items: ThemeLink[] }[] };
+  type CandoShard = { descriptors: { id: string; level: string }[] };
+  const themeShards = LEVELS.map((level) => readJson<ThemeShard>(`public/datasets/themes/${level}.json`));
+  const themes = themeShards.flatMap((shard) => shard.themes);
+  assert.equal(themes.length, 24, 'theme total');
+  for (const level of LEVELS) {
+    assert.equal(themeShards.find((shard) => shard.themes[0]?.level === level.toUpperCase())?.themes.length ?? 0, 4, `themes ${level}`);
+  }
+  const moduleKeys = { grammar: 'lessons', speaking: 'lessons', reading: 'texts', writing: 'tasks', listening: 'items' } as const;
+  const idsByModule = new Map<string, Set<string>>();
+  for (const [module, key] of Object.entries(moduleKeys)) {
+    idsByModule.set(module, new Set(LEVELS.flatMap((level) =>
+      (readJson<Record<string, Lesson[]>>(`public/datasets/${module}/${level}.json`)[key] ?? []).map((item) => item.id))));
+  }
+  for (const theme of themes) {
+    assert.ok(theme.items.length > 0, `${theme.id} has links`);
+    for (const link of theme.items) {
+      assert.ok(idsByModule.get(link.module)?.has(link.id), `${theme.id} has broken link ${link.module}:${link.id}`);
+    }
+  }
+
+  const cando = LEVELS.flatMap((level) =>
+    readJson<CandoShard>(`public/datasets/cando/${level}.json`).descriptors);
+  assert.equal(cando.length, 36, 'can-do total');
+  for (const level of LEVELS) {
+    assert.equal(cando.filter((item) => item.level === level.toUpperCase()).length, 6, `can-do ${level}`);
+  }
+});
+
 test('writing and listening cover every level with complete objective fields', () => {
   const fields = [
     'learningObjectiveTr', 'learningObjectiveEn',
@@ -139,7 +184,7 @@ test('writing and listening cover every level with complete objective fields', (
       const shard = readJson<Record<string, unknown>>(`public/datasets/${dir}/${level}.json`);
       const records = shard[key] as Lesson[];
       assert.ok(Array.isArray(records), `${dir}/${level}.${key} must be an array`);
-      assert.equal(records.length, 4, `${dir}/${level} item count`);
+      assert.equal(records.length, 12, `${dir}/${level} item count`);
       for (const record of records) {
         count += 1;
         assert.ok(!ids.has(record.id), `duplicate lesson id ${record.id}`);
@@ -151,7 +196,7 @@ test('writing and listening cover every level with complete objective fields', (
         }
       }
     }
-    assert.equal(count, 24, `${dir} total`);
+    assert.equal(count, 72, `${dir} total`);
   }
 });
 

@@ -156,6 +156,310 @@
       "learningObjectiveEn": "Learners can write a short community announcement with clear details and an invitation.",
       "communicativeFunctionTr": "Bir etkinliği duyurmak ve katılımı teşvik etmek.",
       "communicativeFunctionEn": "Announcing an event and encouraging participation."
+    },
+    {
+      "id": "write-b2-05",
+      "level": "B2",
+      "category": "workplace",
+      "title": "A Project Update Note",
+      "titleTr": "Bir Proje Güncelleme Notu",
+      "topic": "workplace",
+      "promptTr": "Bir projenin durumunu ekibe özetleyen kısa bir not yaz. İlerleme, risk ve sonraki adımı belirt.",
+      "structureTr": [
+        "Projenin adını veya amacını yaz.",
+        "İlerlemeyi özetle.",
+        "Bir riski açıkla.",
+        "Sonraki adımı belirt.",
+        "Geri bildirim iste."
+      ],
+      "targetWords": 110,
+      "modelAnswerEn": "The customer portal project is now in its testing stage. We have finished the registration flow and completed the first round of checks with ten users. One risk remains: the payment page is slow on older phones. The team will reduce the file size before Thursday and repeat the test. Please send any user comments by Wednesday so we can include them.",
+      "modelAnswerTr": "Müşteri portalı projesi şu anda test aşamasında. Kayıt akışını bitirdik ve on kullanıcıyla ilk kontrol turunu tamamladık. Bir risk kalıyor: ödeme sayfası eski telefonlarda yavaş. Ekip perşembe’den önce dosya boyutunu küçültüp testi tekrarlayacak. Çarşamba’ya kadar kullanıcı yorumlarını gönderin ki onları dahil edelim.",
+      "checklistTr": [
+        "İlerleme net mi?",
+        "Risk somut mu?",
+        "Sonraki adım belli mi?"
+      ],
+      "focusWords": [
+        "project",
+        "result",
+        "risk",
+        "request"
+      ],
+      "focusGrammar": [
+        "gram-passive-b1-b2",
+        "gram2-purpose-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, proje durumunu risk ve eylemle birlikte özetleyebilir.",
+      "learningObjectiveEn": "Learners can summarise a project with risks and actions.",
+      "communicativeFunctionTr": "Teknik ilerlemeyi yönetici dilinde özlü biçimde aktarmak.",
+      "communicativeFunctionEn": "Report technical progress concisely for a team audience."
+    },
+    {
+      "id": "write-b2-06",
+      "level": "B2",
+      "category": "workplace",
+      "title": "A Formal Complaint",
+      "titleTr": "Resmî Bir Şikâyet",
+      "topic": "consumer rights",
+      "promptTr": "Geç gelen bir teslimat için resmî bir şikâyet yaz. Olayı, etkisini ve talebini belirt.",
+      "structureTr": [
+        "Sipariş veya hizmeti tanıt.",
+        "Sorunu tarihle belirt.",
+        "Etkisini açıkla.",
+        "Çözüm talebini yaz.",
+        "Nazik ama kararlı kapanış yap."
+      ],
+      "targetWords": 110,
+      "modelAnswerEn": "I am writing about order number 4821, which was delivered six days after the promised date. The delay meant that our office could not prepare the training materials on time. We received no message explaining the change. I would like either a refund of the delivery fee or a written explanation of the reason. I would appreciate a reply within five working days.",
+      "modelAnswerTr": "4821 numaralı siparişle ilgili yazıyorum; vaat edilen tarihten altı gün sonra teslim edildi. Gecikme nedeniyle ofisimiz eğitim materyallerini zamanında hazırlayamadı. Değişikliği açıklayan bir mesaj almadık. Teslimat ücretinin iadesini veya gecikmenin nedenine dair yazılı açıklama istiyorum. Beş iş günü içinde yanıt almayı umuyorum.",
+      "checklistTr": [
+        "Olay tarihlendirildi mi?",
+        "Etkisi açıklandı mı?",
+        "Talep net mi?"
+      ],
+      "focusWords": [
+        "order",
+        "delivery",
+        "request",
+        "result"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b2-past-perfect",
+        "gram3-formal-prepositions-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, resmî bir şikâyeti olgu, etki ve taleple yazabilir.",
+      "learningObjectiveEn": "Learners can write a formal complaint with facts, impact and a request.",
+      "communicativeFunctionTr": "Bir hizmet sorununu ölçülü ve talepkar biçimde iletmek.",
+      "communicativeFunctionEn": "Raise a service problem with measured firmness."
+    },
+    {
+      "id": "write-b2-07",
+      "level": "B2",
+      "category": "academic",
+      "title": "A Paragraph Summary of an Article",
+      "titleTr": "Bir Makalenin Paragraf Özeti",
+      "topic": "academic",
+      "promptTr": "Okuduğun bir makalenin ana iddiasını ve iki destekleyici noktasını özetle.",
+      "structureTr": [
+        "Ana iddiayı yaz.",
+        "İlk destek noktasını ekle.",
+        "İkinci destek noktasını ekle.",
+        "Bir sınırlandırma belirt.",
+        "Kendi değerlendirmeni ekle."
+      ],
+      "targetWords": 120,
+      "modelAnswerEn": "The article argues that short reports are more useful than long ones when teams work under time pressure. It supports this claim with a survey of project leaders and with two examples from public services. The conclusion is limited because the survey covered only one sector. Overall, the argument is convincing, but it would be stronger with data from a second year.",
+      "modelAnswerTr": "Makale, ekipler zaman baskısı altında çalışırken kısa raporların uzun raporlardan daha faydalı olduğunu savunuyor. Bu iddiayı proje liderleriyle yapılan bir anket ve kamu hizmetlerinden iki örnekle destekliyor. Sonuç, anket yalnızca bir sektörü kapsadığı için sınırlı. Genel olarak argüman ikna edici ama ikinci bir yıla ait veriyle daha güçlü olurdu.",
+      "checklistTr": [
+        "Ana iddia belli mi?",
+        "İki destek noktası var mı?",
+        "Sınırlandırma yazıldı mı?"
+      ],
+      "focusWords": [
+        "article",
+        "report",
+        "claim",
+        "result"
+      ],
+      "focusGrammar": [
+        "gram-reported-b2",
+        "gram-attitudinal-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, bir makalenin iddiasını sınırlandırmayla birlikte özetleyebilir.",
+      "learningObjectiveEn": "Learners can summarise an article’s claim with limitations.",
+      "communicativeFunctionTr": "Akademik bir iddiayı abartmadan özetlemek.",
+      "communicativeFunctionEn": "Summarise an academic claim without overstating it."
+    },
+    {
+      "id": "write-b2-08",
+      "level": "B2",
+      "category": "workplace",
+      "title": "An Opinion for a Team Debate",
+      "titleTr": "Ekip Tartışması İçin Görüş",
+      "topic": "meetings",
+      "promptTr": "Bir ekip tartışmasında iki seçeneği karşılaştırıp görüşünü savun.",
+      "structureTr": [
+        "Tartışma konusunu belirt.",
+        "İlk seçeneğin güçlü yönünü yaz.",
+        "İkinci seçeneğin güçlü yönünü ekle.",
+        "Kendi tercihini gerekçelendir.",
+        "Karşı görüşe nazikçe yanıt ver."
+      ],
+      "targetWords": 120,
+      "modelAnswerEn": "We can either keep the current supplier or move to a local one. The current supplier is reliable and already knows our standards. A local supplier would reduce delivery time and make communication easier, but the prices are not fully clear. I prefer a short trial with the local company because the risk is limited. If colleagues worry about quality, we can set clear checks before the trial ends.",
+      "modelAnswerTr": "Mevcut tedarikçiyi tutabilir ya da yerel birine geçebiliriz. Mevcut tedarikçi güvenilir ve standartlarımızı biliyor. Yerel tedarikçi teslimat süresini kısaltır ve iletişimi kolaylaştırır ama fiyatlar tam belli değil. Risk sınırlı olduğu için yerel şirketle kısa bir deneme yapmayı tercih ediyorum. Meslektaşlar kalite konusunda endişelenirse deneme bitmeden açık kontroller koyabiliriz.",
+      "checklistTr": [
+        "İki seçenek karşılaştırıldı mı?",
+        "Görüş gerekçeli mi?",
+        "Karşı görüşe yanıt var mı?"
+      ],
+      "focusWords": [
+        "decision",
+        "result",
+        "meeting",
+        "risk"
+      ],
+      "focusGrammar": [
+        "gram2-reason-contrast-b2",
+        "gram-speculation-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, iki seçeneği karşılaştırıp görüşünü savunabilir.",
+      "learningObjectiveEn": "Learners can compare options and defend an opinion.",
+      "communicativeFunctionTr": "Tartışmada dengeleyici ve gerekçeli bir tutum sergilemek.",
+      "communicativeFunctionEn": "Maintain a balanced, reasoned stance in debate."
+    },
+    {
+      "id": "write-b2-09",
+      "level": "B2",
+      "category": "everyday",
+      "title": "A Letter About Housing",
+      "titleTr": "Konut Hakkında Bir Mektup",
+      "topic": "housing",
+      "promptTr": "Kiraladığın bir evdeki sorun için ev sahibine mektup yaz.",
+      "structureTr": [
+        "Sorunu tanıt.",
+        "Ne zamandır devam ettiğini yaz.",
+        "Günlük hayata etkisini belirt.",
+        "Onarım talebini söyle.",
+        "Uygun bir tarih öner."
+      ],
+      "targetWords": 110,
+      "modelAnswerEn": "I am writing about the kitchen window in the flat I rent from you. It has not closed properly since last week, and the room gets cold at night. This makes it difficult to study in the evening. Could you arrange a repair before the weekend? I will be at home on Friday afternoon and Saturday morning. Thank you for your attention.",
+      "modelAnswerTr": "Kiraladığınız dairedeki mutfak penceresi hakkında yazıyorum. Geçen haftadan beri düzgün kapanmıyor ve oda geceleri soğuyor. Bu, akşamları çalışmamı zorlaştırıyor. Hafta sonundan önce bir onarım düzenleyebilir misiniz? Cuma öğleden sonra ve cumartesi sabah evde olacağım. İlgınız için teşekkür ederim.",
+      "checklistTr": [
+        "Sorun açık mı?",
+        "Günlük etki yazıldı mı?",
+        "Tarih önerisi var mı?"
+      ],
+      "focusWords": [
+        "housing",
+        "window",
+        "result",
+        "request"
+      ],
+      "focusGrammar": [
+        "gram-tenses-b2-past-perfect",
+        "gram-modals-b2-past"
+      ],
+      "learningObjectiveTr": "Öğrenci, konut sorununu etkisi ve çözüm talebiyle yazabilir.",
+      "learningObjectiveEn": "Learners can report a housing issue with impact and a request.",
+      "communicativeFunctionTr": "Günlük konforu etkileyen bir sorunu resmî biçimde bildirmek.",
+      "communicativeFunctionEn": "Report a practical housing problem in a formal register."
+    },
+    {
+      "id": "write-b2-10",
+      "level": "B2",
+      "category": "digital",
+      "title": "Feedback on an Online Service",
+      "titleTr": "Çevrim İçi Hizmet Hakkında Geri Bildirim",
+      "topic": "technology",
+      "promptTr": "Bir çevrim içi hizmetin kullanım deneyimi hakkında geri bildirim yaz.",
+      "structureTr": [
+        "Hizmeti tanıt.",
+        "Kullanım amacını belirt.",
+        "İyi çalışan bir özelliği yaz.",
+        "Bir sorunu açıkla.",
+        "İyileştirme önerisi getir."
+      ],
+      "targetWords": 115,
+      "modelAnswerEn": "I used the library booking system yesterday to reserve two books. The search was fast, and the confirmation arrived immediately. However, the calendar did not show which dates were already full, so I chose a busy day and had to change it. I suggest showing unavailable dates in a different colour. Overall, the service is useful once this detail is fixed.",
+      "modelAnswerTr": "Dün iki kitap ayırtmak için kütüphane rezervasyon sistemini kullandım. Arama hızlıydı ve onay hemen geldi. Ancak takvim hangi tarihlerin dolu olduğunu göstermediği için yoğun bir gün seçtim ve değiştirmek zorunda kaldım. Dolu tarihlerin farklı renkte gösterilmesini öneriyorum. Genel olarak bu ayrıntı düzeltildiğinde hizmet faydalı.",
+      "checklistTr": [
+        "İyi yön ve sorun ayrı mı?",
+        "Öneri somut mu?",
+        "Genel değerlendirme var mı?"
+      ],
+      "focusWords": [
+        "library",
+        "screen",
+        "system",
+        "result"
+      ],
+      "focusGrammar": [
+        "gram-passives-b2",
+        "gram2-purpose-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, dijital hizmet deneyimini dengeli geri bildirimle yazabilir.",
+      "learningObjectiveEn": "Learners can give balanced feedback on a digital service.",
+      "communicativeFunctionTr": "Kullanıcı deneyimini somut bir öneriyle iyileştirmek.",
+      "communicativeFunctionEn": "Turn user experience into a concrete improvement suggestion."
+    },
+    {
+      "id": "write-b2-11",
+      "level": "B2",
+      "category": "personal",
+      "title": "A Career Decision",
+      "titleTr": "Bir Kariyer Kararı",
+      "topic": "workplace",
+      "promptTr": "İki iş teklifi arasındaki tercihini gerekçeleriyle yaz.",
+      "structureTr": [
+        "Teklifleri kısaca tanıt.",
+        "İlk teklifin artısını yaz.",
+        "İkinci teklifin artısını ekle.",
+        "Kişisel önceliğini belirt.",
+        "Kararını ve sonraki adımı söyle."
+      ],
+      "targetWords": 120,
+      "modelAnswerEn": "I have two offers: a larger company with a fixed role and a small team with more variety. The larger company offers clearer training and a known routine. The small team would let me work on different projects and learn faster, but the hours are less predictable. Since I value learning at this stage, I will accept the small team and ask for a written plan after six months.",
+      "modelAnswerTr": "İki teklifim var: sabit bir görevi olan büyük bir şirket ve daha çeşitli işleri olan küçük bir ekip. Büyük şirket daha net eğitim ve bilinen bir düzen sunuyor. Küçük ekip farklı projelerde çalışmamı ve daha hızlı öğrenmemi sağlar ama saatler daha belirsiz. Bu aşamada öğrenmeyi önemli gördüğüm için küçük ekibi kabul edip altı ay sonunda yazılı bir plan isteyeceğim.",
+      "checklistTr": [
+        "İki teklif karşılaştırıldı mı?",
+        "Öncelik açıkça belirtildi mi?",
+        "Sonraki adım var mı?"
+      ],
+      "focusWords": [
+        "decision",
+        "work",
+        "result",
+        "plan"
+      ],
+      "focusGrammar": [
+        "gram-cond-b1-second",
+        "gram2-reason-contrast-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, kariyer tercihini gerekçeleriyle açıklayabilir.",
+      "learningObjectiveEn": "Learners can justify a career choice with reasons.",
+      "communicativeFunctionTr": "Mesleki kararı kişisel önceliklerle ilişkilendirmek.",
+      "communicativeFunctionEn": "Connect a career decision to personal priorities."
+    },
+    {
+      "id": "write-b2-12",
+      "level": "B2",
+      "category": "academic",
+      "title": "Interpreting a Simple Chart",
+      "titleTr": "Basit Bir Grafiği Yorumlamak",
+      "topic": "academic",
+      "promptTr": "Bir grafikteki iki eğilimi karşılaştırıp olası bir neden öner.",
+      "structureTr": [
+        "Grafiğin konusunu yaz.",
+        "İlk eğilimi belirt.",
+        "İkinci eğilimi ekle.",
+        "Karşılaştırmayı yap.",
+        "Olası nedeni ötelemeyle sun."
+      ],
+      "targetWords": 120,
+      "modelAnswerEn": "The chart shows library visits over six months. Visits rose sharply in February and then stayed almost level until April. Attendance at evening sessions, however, fell during the same period. This may be because the library changed its evening schedule, although the data do not prove it. A second year of figures would help us decide.",
+      "modelAnswerTr": "Grafik altı ay boyunca kütüphane ziyaretlerini gösteriyor. Ziyaretler şubatta hızla arttı, sonra nisan ayına kadar neredeyse sabit kaldı. Akşam oturumlarının katılımı ise aynı dönemde düştü. Bu, kütüphane akşam programını değiştirdiği için olabilir; ancak veriler bunu kanıtlamıyor. İkinci bir yılın rakamları karar vermemize yardımcı olur.",
+      "checklistTr": [
+        "İki eğilim ayrı mı?",
+        "Karşılaştırma net mi?",
+        "Neden ötelemeyle sunuldu mu?"
+      ],
+      "focusWords": [
+        "figure",
+        "result",
+        "cause",
+        "data"
+      ],
+      "focusGrammar": [
+        "gram9-modified-comparatives-c1",
+        "gram-speculation-b2"
+      ],
+      "learningObjectiveTr": "Öğrenci, basit veriyi karşılaştırıp ötelemeyle yorumlayabilir.",
+      "learningObjectiveEn": "Learners can compare simple data and hedge a possible cause.",
+      "communicativeFunctionTr": "Veriyi abartmadan yorumlamak ve sınırını belirtmek.",
+      "communicativeFunctionEn": "Interpret data cautiously and state its limits."
     }
   ]
 }

@@ -1,0 +1,241 @@
+{
+  "level": "B1",
+  "themes": [
+    {
+      "id": "theme-b1-01",
+      "level": "B1",
+      "title": "Work and Email",
+      "titleTr": "İş ve E-posta",
+      "summaryTr": "İş görüşmesi, kısa e-posta ve iş yerinde günlük yazışmalar.",
+      "objectiveTr": "İşle ilgili kısa bir e-posta yazabilir ve temel soruları cevaplayabilirsin.",
+      "objectiveEn": "You can write a short work email and answer basic interview questions.",
+      "icon": "briefcase",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-work-b1",
+          "title": "Job Interview: Strengths, Experience & STAR Method",
+          "titleTr": "İş Görüşmesi: Deneyim ve Başarılarını Anlatma",
+          "topic": "workInterviews",
+          "learningObjectiveTr": "İş görüşmesinde deneyimini STAR yöntemiyle örnekleyerek anlatabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk3-instructions-b1",
+          "title": "Giving Simple Instructions and Checking Understanding",
+          "titleTr": "Basit Talimat Verme ve Anlayışı Kontrol Etme",
+          "topic": "workInterviews",
+          "learningObjectiveTr": "Talimatları sırayla verebilir ve anlayışı kontrol edebilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-b1-05",
+          "title": "A first week at work",
+          "titleTr": "İşte ilk hafta",
+          "topic": "work",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-b1-01",
+          "title": "An email to your manager",
+          "titleTr": "Yöneticine bir e-posta",
+          "topic": "email",
+          "learningObjectiveTr": "Öğrenci, iş ortamında nazik ve net bir talep e-postası yazabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b1-06",
+          "title": "A Request to a Colleague",
+          "titleTr": "Bir Meslektaşa İstek",
+          "topic": "workplace",
+          "learningObjectiveTr": "Öğrenci, nazik ve net bir iş isteği yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b1-06",
+          "title": "A Meeting Change",
+          "titleTr": "Bir Toplantı Değişikliği",
+          "topic": "workplace",
+          "learningObjectiveTr": "Öğrenci, iş toplantısıyla ilgili değişiklik ve hazırlık talimatlarını anlayabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b1-12",
+          "title": "A Workload Discussion",
+          "titleTr": "İş Yükü Tartışması",
+          "topic": "workplace",
+          "learningObjectiveTr": "Öğrenci, iş yükü tartışmasındaki gerekçe ve öneriyi anlayabilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-b1-02",
+      "level": "B1",
+      "title": "Opinions and Discussion",
+      "titleTr": "Görüşler ve Tartışma",
+      "summaryTr": "Fikir bildirme, nazikçe katılmama ve bir toplantıda söz alma.",
+      "objectiveTr": "Bir konuda görüşünü gerekçesiyle ifade edebilirsin.",
+      "objectiveEn": "You can give an opinion with a simple reason.",
+      "icon": "message",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-deduction-b1",
+          "title": "Present Deduction: must, can't, might",
+          "titleTr": "Şu An İçin Çıkarım: must, can't, might",
+          "topic": "modals",
+          "learningObjectiveTr": "Kanıt derecesine göre şu anki durumları çıkarımla anlatabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-meetings-b1",
+          "title": "Sharing Opinions & Disagreeing Politely",
+          "titleTr": "Fikir Belirtme ve Kibar Şekilde Karşı Çıkma",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Toplantıda fikrini söyleyebilir ve kibar biçimde karşı çıkabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-opinion-b1",
+          "title": "Expressing & Defending Opinions Politely",
+          "titleTr": "Görüş Bildirme ve Nazikçe Karşı Çıkma",
+          "topic": "meetingsDebate",
+          "learningObjectiveTr": "Görüşünü gerekçesiyle savunabilir ve farklı görüşe nazikçe yanıt verebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b1-02",
+          "title": "My view on school uniforms",
+          "titleTr": "Okul üniforması hakkındaki görüşüm",
+          "topic": "opinion",
+          "learningObjectiveTr": "Öğrenci, dengeli bir görüş yazısında fayda, sorun ve örnek kullanabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b1-01",
+          "title": "Moving the team meeting",
+          "titleTr": "Ekip toplantısını ertelemek",
+          "topic": "meeting",
+          "learningObjectiveTr": "Öğrenci, bir iş toplantısı duyurusunda sebep, saat ve eylem talebini ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-b1-03",
+      "level": "B1",
+      "title": "Study and Environment",
+      "titleTr": "Eğitim ve Çevre",
+      "summaryTr": "Kurs değerlendirmesi, kütüphane ve çevre üzerine okuma parçaları.",
+      "objectiveTr": "Bir kursu veya çevre konusunu birkaç cümleyle değerlendirebilirsin.",
+      "objectiveEn": "You can evaluate a course or an environmental topic in a few sentences.",
+      "icon": "graduation",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "reading",
+          "id": "read-b1-02",
+          "title": "Energy at home",
+          "titleTr": "Evde enerji",
+          "topic": "environment",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-b1-07",
+          "title": "A Short Learning Reflection",
+          "titleTr": "Kısa Bir Öğrenme Yansıması",
+          "topic": "education",
+          "learningObjectiveTr": "Öğrenci, kendi öğrenme sürecini kısa bir yansımayla anlatabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b1-11",
+          "title": "Advice for a New Student",
+          "titleTr": "Yeni Bir Öğrenciye Tavsiye",
+          "topic": "education",
+          "learningObjectiveTr": "Öğrenci, yeni birine üç somut tavsiye yazabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b1-04",
+          "title": "A review of a short course",
+          "titleTr": "Kısa bir kursun değerlendirmesi",
+          "topic": "course review",
+          "learningObjectiveTr": "Öğrenci, bir öğrenme deneyimini örnek ve öneriyle değerlendirebilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b1-02",
+          "title": "Library orientation",
+          "titleTr": "Kütüphane tanıtımı",
+          "topic": "library",
+          "learningObjectiveTr": "Öğrenci, bir kütüphane tanıtımından ödünç alma koşullarını ve oda kurallarını çıkarabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b1-03",
+          "title": "Planning a study trip",
+          "titleTr": "Bir çalışma gezisi planlamak",
+          "topic": "study trip",
+          "learningObjectiveTr": "Öğrenci, bir gezi planında saat, hazırlık ve iletişim talimatlarını ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-b1-04",
+      "level": "B1",
+      "title": "Everyday Interaction and Mediation",
+      "titleTr": "Günlük Etkileşim ve Aracılık",
+      "summaryTr": "Bir mesajı iletme, anlamadığını sorma ve günlük hizmetleri kullanma.",
+      "objectiveTr": "Başka birinin sözünü sade bir dille aktarabilirsin.",
+      "objectiveEn": "You can pass on someone else’s message in plain language.",
+      "icon": "layers",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-relay-b1",
+          "title": "Relaying Messages & Explaining Simple Information",
+          "titleTr": "Mesaj İletme ve Basit Bilgiyi Açıklama",
+          "topic": "mediation",
+          "learningObjectiveTr": "Başkasından aldığın bilgiyi kaynağını belirterek aktarabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk9-bridge-b1",
+          "title": "Explaining One Side to Another",
+          "titleTr": "Bir Tarafın Görüşünü Diğerine Açıklamak",
+          "topic": "mediation",
+          "learningObjectiveTr": "Öğrenci, bir itirazı savunucu olmadan yeniden çerçeveleyebilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram-reported-b1",
+          "title": "Reported Speech Basics (say vs tell & Tense Shift)",
+          "titleTr": "Dolaylı Anlatım Temelleri (say / tell ve Zaman Kaydırma)",
+          "topic": "reportedSpeech",
+          "learningObjectiveTr": "say/tell ve zaman kaydırmasıyla temel dolaylı anlatım yapabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-b1-10",
+          "title": "An Apology and an Explanation",
+          "titleTr": "Bir Özür ve Açıklama",
+          "topic": "interpersonal",
+          "learningObjectiveTr": "Öğrenci, gecikme için sorumlu ve nazik bir özür yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-b1-10",
+          "title": "A Service Complaint",
+          "titleTr": "Bir Hizmet Şikâyeti",
+          "topic": "service",
+          "learningObjectiveTr": "Öğrenci, bir şikâyetteki tutarsızlık ve talebi ayırt edebilir."
+        }
+      ]
+    }
+  ]
+}

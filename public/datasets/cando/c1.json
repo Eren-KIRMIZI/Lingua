@@ -1,0 +1,59 @@
+{
+  "level": "C1",
+  "descriptors": [
+    {
+      "id": "cando-c1-01",
+      "level": "C1",
+      "skill": "understanding",
+      "descriptorTr": "Uzun ve karmaşık bir metinde ima edilen anlamı ve üslubu ayırt edebilirim.",
+      "descriptorEn": "I can distinguish implied meaning and tone in a long, complex text.",
+      "reflectionTr": "Yazarın doğrudan söylemediği bir noktayı fark edebiliyor muyum?",
+      "reflectionEn": "Can I notice something the writer does not say directly?"
+    },
+    {
+      "id": "cando-c1-02",
+      "level": "C1",
+      "skill": "spokenInteraction",
+      "descriptorTr": "Hassas bir konuda uzun bir görüşmeyi ölçülü bir üslupla sürdürebilirim.",
+      "descriptorEn": "I can sustain a long conversation on a delicate topic in a measured register.",
+      "reflectionTr": "Konu hassaslaştığında dilim hâlâ dengeli mi?",
+      "reflectionEn": "Does my language stay balanced when the topic becomes delicate?"
+    },
+    {
+      "id": "cando-c1-03",
+      "level": "C1",
+      "skill": "spokenProduction",
+      "descriptorTr": "Karmaşık bir fikri akıcı ve ayrıntılı biçimde, doğal bir akışla anlatabilirim.",
+      "descriptorEn": "I can explain a complex idea fluently and in detail with a natural flow.",
+      "reflectionTr": "Duraklamalarım anlamı zorlaştırıyor mu?",
+      "reflectionEn": "Do my pauses make the meaning harder to follow?"
+    },
+    {
+      "id": "cando-c1-04",
+      "level": "C1",
+      "skill": "writing",
+      "descriptorTr": "Bir politika veya araştırma yazısında kesinlik derecelerini doğru kullanabilirim.",
+      "descriptorEn": "I can use degrees of certainty accurately in a policy or research paper.",
+      "reflectionTr": "“Muhtemel” ile “kesin” arasındaki ayrımı netleştirebiliyor muyum?",
+      "reflectionEn": "Can I make the difference between “likely” and “certain” clear?"
+    },
+    {
+      "id": "cando-c1-05",
+      "level": "C1",
+      "skill": "mediation",
+      "descriptorTr": "Karmaşık bir kaynağı farklı bir dinleyici kitlesi için sadeleştirebilirim.",
+      "descriptorEn": "I can simplify a complex source for a different audience without distorting it.",
+      "reflectionTr": "Sadeleştirirken önemli bir ayrıntıyı kaybediyor muyum?",
+      "reflectionEn": "Do I lose an important detail while simplifying?"
+    },
+    {
+      "id": "cando-c1-06",
+      "level": "C1",
+      "skill": "strategies",
+      "descriptorTr": "Bir terimi ilk kez kullanırken dinleyici için kısa bir açıklama ekleyebilirim.",
+      "descriptorEn": "I can add a brief explanation when I first use a specialist term.",
+      "reflectionTr": "Terimi açıklamadan geçmiyor muyum?",
+      "reflectionEn": "Do I move past a technical term without explaining it?"
+    }
+  ]
+}

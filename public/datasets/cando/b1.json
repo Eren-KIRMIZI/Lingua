@@ -1,0 +1,59 @@
+{
+  "level": "B1",
+  "descriptors": [
+    {
+      "id": "cando-b1-01",
+      "level": "B1",
+      "skill": "understanding",
+      "descriptorTr": "Tanıdık konulardaki metinlerin ana fikrini ve önemli ayrıntılarını bulabilirim.",
+      "descriptorEn": "I can find the main idea and key details in texts on familiar topics.",
+      "reflectionTr": "Okuduğumu kendi cümlelerimle özetleyebiliyor muyum?",
+      "reflectionEn": "Can I summarise what I read in my own words?"
+    },
+    {
+      "id": "cando-b1-02",
+      "level": "B1",
+      "skill": "spokenInteraction",
+      "descriptorTr": "Bir toplantıda görüşümü söyleyebilir ve kısa bir soruya cevap verebilirim.",
+      "descriptorEn": "I can give my opinion in a meeting and answer a short question.",
+      "reflectionTr": "Görüşümü bir örnek veya gerekçeyle destekliyor muyum?",
+      "reflectionEn": "Do I support my opinion with an example or reason?"
+    },
+    {
+      "id": "cando-b1-03",
+      "level": "B1",
+      "skill": "spokenProduction",
+      "descriptorTr": "Bir deneyimi veya planı akıcı bir biçimde birkaç dakika anlatabilirim.",
+      "descriptorEn": "I can describe an experience or a plan at some length.",
+      "reflectionTr": "Anlatımımda gereksiz tekrarlardan kaçınıyor muyum?",
+      "reflectionEn": "Do I avoid needless repetition when I speak at length?"
+    },
+    {
+      "id": "cando-b1-04",
+      "level": "B1",
+      "skill": "writing",
+      "descriptorTr": "Kısa bir e-posta veya görüş yazısı yazıp düzenleyebilirim.",
+      "descriptorEn": "I can write and edit a short email or opinion piece.",
+      "reflectionTr": "Yazımı bitirmeden önce yapısını kontrol ediyor muyum?",
+      "reflectionEn": "Do I check the structure before I finish writing?"
+    },
+    {
+      "id": "cando-b1-05",
+      "level": "B1",
+      "skill": "mediation",
+      "descriptorTr": "Birinin sözünü özetleyerek üçüncü bir kişiye aktarabilirim.",
+      "descriptorEn": "I can summarise what someone said for a third person.",
+      "reflectionTr": "Özetimde asıl mesajı koruyor muyum?",
+      "reflectionEn": "Does my summary keep the original message intact?"
+    },
+    {
+      "id": "cando-b1-06",
+      "level": "B1",
+      "skill": "strategies",
+      "descriptorTr": "Anlamadığım bir ifadeyi bağlamdan tahmin edebilirim.",
+      "descriptorEn": "I can guess the meaning of an unfamiliar phrase from its context.",
+      "reflectionTr": "Tahminimi metindeki ipuçlarıyla doğruluyor muyum?",
+      "reflectionEn": "Do I check my guess against clues in the text?"
+    }
+  ]
+}

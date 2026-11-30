@@ -3,9 +3,10 @@
  * Lingua unified reliability gate.
  *
  * Runs the same steps CI runs, in a deterministic order:
- *   TypeScript → production build → schema validator → content references
- *   → provenance → curriculum alignment → P0 review report → objective/function gaps
- *   → vocabulary quality audit → secret scan → regression tests.
+ *   TypeScript → production build → dataset builders → schema validator
+ *   → content references → provenance → curriculum alignment → P0 review report
+ *   → objective/function gaps → vocabulary quality audit → secret scan
+ *   → regression tests.
  *
  * Usage: node scripts/check_all.mjs
  */
@@ -19,6 +20,10 @@ const node = process.execPath;
 const steps = [
   ['TypeScript', ['node_modules/typescript/bin/tsc', '-b']],
   ['Production build', ['node_modules/vite/bin/vite.js', 'build']],
+  ['P9 curriculum build', ['scripts/expand_curriculum_p9.mjs']],
+  ['Writing/Listening dataset', ['scripts/build_writing_listening_datasets.mjs']],
+  ['Themes dataset', ['scripts/build_themes_dataset.mjs']],
+  ['Can-do dataset', ['scripts/build_cando_dataset.mjs']],
   ['Dataset schema', ['scripts/build_and_validate_dataset.mjs']],
   ['Content references', ['scripts/validate_content_references.mjs']],
   ['Content provenance', ['scripts/validate_content_provenance.mjs']],

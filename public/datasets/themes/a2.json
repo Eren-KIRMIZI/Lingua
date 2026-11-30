@@ -1,0 +1,249 @@
+{
+  "level": "A2",
+  "themes": [
+    {
+      "id": "theme-a2-01",
+      "level": "A2",
+      "title": "Past Stories and Family",
+      "titleTr": "Geçmiş Hikâyeler ve Aile",
+      "summaryTr": "Geçmişi anlatma, aileyi tanıtma ve arkadaşlık üzerine kısa metinler.",
+      "objectiveTr": "Geçmişte olan bir olayı ve ailenle ilgili bir bilgiyi anlatabilirsin.",
+      "objectiveEn": "You can tell a short story about the past and your family.",
+      "icon": "clock",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-tenses-a2-future",
+          "title": "Future Forms: Will vs Be Going To",
+          "titleTr": "Gelecek Zaman: Will ve Be Going To Farkı",
+          "topic": "tenses",
+          "learningObjectiveTr": "Will ve be going to arasında plan, niyet ve tahmin ayrımı yapabilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram-tenses-a2-past",
+          "title": "Past Simple vs Past Continuous",
+          "titleTr": "Geçmiş Zaman ve Geçmişte Süreklilik",
+          "topic": "tenses",
+          "learningObjectiveTr": "Tamamlanmış geçmiş olaylarla o sırada süren olayları ayırt edebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-daily-a2",
+          "title": "Ordering Food & Shopping Polite Requests",
+          "titleTr": "Restoran, Kafe ve Alışverişte Nazik İstekler",
+          "topic": "dailySituations",
+          "learningObjectiveTr": "Restoran ve alışverişte nazik istek ve iade cümleleri kurabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-invitations-a2",
+          "title": "Making Invitations & Weekend Plans",
+          "titleTr": "Davet Etme, Kabul Etme ve Kibar Reddetme",
+          "topic": "dailySituations",
+          "learningObjectiveTr": "Davet edebilir, kabul edebilir ve kibarca reddedebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-a2-05",
+          "title": "A Weekend Plan",
+          "titleTr": "Bir Hafta Sonu Planı",
+          "topic": "daily routines",
+          "learningObjectiveTr": "Öğrenci, basit bir gelecek planını will ile yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a2-03",
+          "title": "A letter from a friend",
+          "titleTr": "Bir arkadaştan mektup",
+          "topic": "friendship",
+          "learningObjectiveTr": "Öğrenci, bir mektupta tanışma bilgilerini ve yakın tarihli bir planı ayırt edebilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-a2-02",
+      "level": "A2",
+      "title": "Travel and Directions",
+      "titleTr": "Seyahat ve Yol Tarifi",
+      "summaryTr": "İstasyonda konuşma, yol sorma ve seyahat planını yazma.",
+      "objectiveTr": "Bir yere nasıl gidileceğini sorabilir ve kısaca anlatabilirsin.",
+      "objectiveEn": "You can ask for and give simple directions.",
+      "icon": "plane",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "grammar",
+          "id": "gram-prep-a2",
+          "title": "Prepositions of Time & Place: at, on, in + Dependent Prepositions",
+          "titleTr": "Zaman/Yer Edatları (at, on, in) ve Fiil+Edat Kalıpları",
+          "topic": "prepositions",
+          "learningObjectiveTr": "in/on/at ve fiile bağlı edatları yaygın bağlamlarda doğru seçebilir."
+        },
+        {
+          "module": "grammar",
+          "id": "gram3-movement-prep-a2",
+          "title": "Prepositions of Movement: into, out of, across, along, past",
+          "titleTr": "Hareket Edatları: into, out of, across, along, past",
+          "topic": "prepositions",
+          "learningObjectiveTr": "Hareket yönünü doğru edatlarla tarif edebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-airport-a2",
+          "title": "At the Airport: Check-in, Bag Drop & Gate",
+          "titleTr": "Havalimanında Check-in, Bagaj ve Biniş Kapısı",
+          "topic": "travelHousing",
+          "learningObjectiveTr": "Havalimanında check-in, bagaj ve kapı bilgisi alabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk-travel-a2",
+          "title": "Airport, Hotel & Renting an Apartment",
+          "titleTr": "Seyahat, Otel ve Ev Kiralama Görüşmeleri",
+          "topic": "travelHousing",
+          "learningObjectiveTr": "Otel ve daire kiralama görüşmesinde temel koşulları sorabilir."
+        },
+        {
+          "module": "reading",
+          "id": "read-a2-03",
+          "title": "A trip to the coast",
+          "titleTr": "Sahile yolculuk",
+          "topic": "travel",
+          "learningObjectiveTr": ""
+        },
+        {
+          "module": "writing",
+          "id": "write-a2-08",
+          "title": "A Note About a Bus Trip",
+          "titleTr": "Bir Otobüs Yolculuğu Notu",
+          "topic": "travel",
+          "learningObjectiveTr": "Öğrenci, kısa bir yolculuğu geçmiş zamanla anlatabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-a2-12",
+          "title": "A Postcard from the City",
+          "titleTr": "Şehirden Bir Kartpostal",
+          "topic": "travel",
+          "learningObjectiveTr": "Öğrenci, bir yer hakkında kısa bir kartpostal yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a2-01",
+          "title": "The train to Ankara",
+          "titleTr": "Ankara treni",
+          "topic": "station",
+          "learningObjectiveTr": "Öğrenci, istasyonda geçen bir konuşmadan peron, saat ve kural bilgilerini bulabilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-a2-03",
+      "level": "A2",
+      "title": "Health and Local Services",
+      "titleTr": "Sağlık ve Yerel Hizmetler",
+      "summaryTr": "Eczane, sağlık ve günlük hizmetlerle ilgili kısa diyaloglar.",
+      "objectiveTr": "Basit bir sağlık veya hizmet ihtiyacını nazikçe ifade edebilirsin.",
+      "objectiveEn": "You can express a simple health or service need politely.",
+      "icon": "heart",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk-health-a2",
+          "title": "At the Pharmacy & Doctor's Clinic",
+          "titleTr": "Eczanede ve Klinikte",
+          "topic": "healthOfficial",
+          "learningObjectiveTr": "Eczane ve klinikte belirti tarif edip temel sorular sorabilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk2-symptoms-a2",
+          "title": "Describing Symptoms at the Pharmacy",
+          "titleTr": "Eczanede Belirtileri Anlatma",
+          "topic": "healthOfficial",
+          "learningObjectiveTr": "Belirtileri ve süreyi eczanede anlatabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-a2-09",
+          "title": "A Visit to the Pharmacy",
+          "titleTr": "Eczane Ziyareti",
+          "topic": "health",
+          "learningObjectiveTr": "Öğrenci, basit bir sağlık hizmeti etkileşimini yazabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a2-02",
+          "title": "At the pharmacy",
+          "titleTr": "Eczanede",
+          "topic": "pharmacy",
+          "learningObjectiveTr": "Öğrenci, bir eczane konuşmasından kullanım talimatını ve ödeme bilgisini çıkarabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a2-07",
+          "title": "A Lost Bag",
+          "titleTr": "Kayıp Çanta",
+          "topic": "service",
+          "learningObjectiveTr": "Öğrenci, kayıp eşya bildirimindeki ayırt edici bilgileri çıkarabilir."
+        }
+      ]
+    },
+    {
+      "id": "theme-a2-04",
+      "level": "A2",
+      "title": "Community and Digital Messages",
+      "titleTr": "Topluluk ve Dijital Mesajlar",
+      "summaryTr": "Kısa mesaj yazma, çevrimiçi iletişim ve topluluk haberleri.",
+      "objectiveTr": "Kısa bir bilgilendirme mesajı yazabilir ve anlayabilirsin.",
+      "objectiveEn": "You can write and understand a short informational message.",
+      "icon": "message",
+      "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe.",
+      "items": [
+        {
+          "module": "speaking",
+          "id": "spk9-clarify-a2",
+          "title": "Clarifying a Short Chat Message",
+          "titleTr": "Kısa Bir Sohbet Mesajını Netleştirmek",
+          "topic": "onlineInteraction",
+          "learningObjectiveTr": "Öğrenci, yazılı sohbette belirsizliği nazikçe giderebilir."
+        },
+        {
+          "module": "speaking",
+          "id": "spk9-video-a2",
+          "title": "Joining a Video Call",
+          "titleTr": "Görüntülü Aramaya Katılmak",
+          "topic": "onlineInteraction",
+          "learningObjectiveTr": "Öğrenci, görüntülü görüşmede temel teknik ve sıra ifadelerini kullanabilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-a2-02",
+          "title": "A message to a friend",
+          "titleTr": "Bir arkadaşa mesaj",
+          "topic": "message",
+          "learningObjectiveTr": "Öğrenci, samimi bir dijital mesajda buluşma düzenleyebilir."
+        },
+        {
+          "module": "writing",
+          "id": "write-a2-07",
+          "title": "My Neighbourhood",
+          "titleTr": "Mahallem",
+          "topic": "community",
+          "learningObjectiveTr": "Öğrenci, mahallesini there is/are ve basit sıfatlarla tanıtabilir."
+        },
+        {
+          "module": "listening",
+          "id": "listen-a2-10",
+          "title": "A Phone Message",
+          "titleTr": "Bir Telefon Mesajı",
+          "topic": "digital communication",
+          "learningObjectiveTr": "Öğrenci, kısa bir sesli mesajda değişiklik ve nedenini anlayabilir."
+        }
+      ]
+    }
+  ]
+}

@@ -244,7 +244,7 @@ Her `MistakeEntry`:
 }
 ```
 
-Seviye başına **4 görev**, toplam **24 görev**. Seviye dosyasındaki dizi anahtarı `tasks`'tır; ilk 2 görev P7'den, son 2 görev P8'den gelir ve mevcut metinler değişmemiştir.
+Seviye başına **12 görev**, toplam **72 görev**. Seviye dosyasındaki dizi anahtarı `tasks`'tır; ilk 4 görev P7/P8'den, kalan 8 görev P9'dan gelir ve mevcut metinler değişmemiştir. A1'de P9'un ilk iki görevi `11`/`12`, diğerleri `05`–`10` kimliklerini kullanır.
 
 ### `WritingTask` Standart Alanları
 
@@ -278,7 +278,7 @@ Seviye başına **4 görev**, toplam **24 görev**. Seviye dosyasındaki dizi an
   "version": 1,
   "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
   "categories": [ /* daily | travel | workplace | academic | media | service */ ],
-  "totalTasks": 24,
+  "totalTasks": 72,
   "note": "Listening Lab metinleri; ses cihaz TTS ile üretilir, sorular metindeki bilgiye dayanır."
 }
 ```
@@ -292,7 +292,7 @@ Seviye başına **4 görev**, toplam **24 görev**. Seviye dosyasındaki dizi an
 }
 ```
 
-Seviye başına **4 öğe**, toplam **24 öğe**. Seviye dosyasındaki dizi anahtarı `items`'tır; `index.json` alanı `totalTasks` olarak kalır. İlk 2 öğe P7'den, son 2 öğe P8'den gelir; mevcut metinler değişmemiştir.
+Seviye başına **12 öğe**, toplam **72 öğe**. Seviye dosyasındaki dizi anahtarı `items`'tır; `index.json` alanı `totalTasks` olarak kalır. İlk 4 öğe P7/P8'den, kalan 8 öğe P9'dan gelir; mevcut metinler değişmemiştir. A1'de P9'un ilk iki öğesi `11`/`12`, diğerleri `05`–`10` kimliklerini kullanır.
 
 ### `ListeningItem` Standart Alanları
 
@@ -312,12 +312,83 @@ Seviye başına **4 öğe**, toplam **24 öğe**. Seviye dosyasındaki dizi anah
 
 ---
 
+## 8. Theme Packs (`public/datasets/themes/{index,a1..c2}.json`)
+
+```jsonc
+// index.json
+{
+  "id": "lingua-themes",
+  "version": 1,
+  "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+  "totalThemes": 24,
+  "note": "Lingua editorial theme. Not an official CEFR topic list and not an endorsement by the Council of Europe."
+}
+```
+
+```jsonc
+// a1.json
+{
+  "level": "A1",
+  "themes": [{
+    "id": "theme-a1-01", "level": "A1", "title": "…", "titleTr": "…",
+    "summaryTr": "…", "objectiveTr": "…", "objectiveEn": "…", "icon": "user",
+    "note": "…",
+    "items": [{
+      "module": "grammar | speaking | reading | writing | listening",
+      "id": "gerçek ders kimliği", "title": "…", "titleTr": "…",
+      "topic": "kategori veya konu", "learningObjectiveTr": "…"
+    }]
+  }]
+}
+```
+
+Seviye başına **4 tema**, toplam **24 tema**. Seçiciler yayımlanmış modül
+parçalarında çözümlenir; her `items[]` girdisi mevcut bir ders kimliğine
+yönlendirir. Temalar Lingua editörel yollarıdır; resmî CEFR konu listesi veya
+onayı değildir. Üretim: `node scripts/build_themes_dataset.mjs`.
+
+---
+
+## 9. Can-Do Self-Assessment (`public/datasets/cando/{index,a1..c2}.json`)
+
+```jsonc
+// index.json
+{
+  "id": "lingua-cando",
+  "version": 1,
+  "levels": ["A1", "A2", "B1", "B2", "C1", "C2"],
+  "totalDescriptors": 36,
+  "skills": ["understanding", "spokenInteraction", "spokenProduction", "writing", "mediation", "strategies"],
+  "note": "Lingua can-do self-assessment only. English Profile informed wording; not an official CEFR descriptor list or endorsement, and never an automatic score."
+}
+```
+
+```jsonc
+// a1.json
+{
+  "level": "A1",
+  "descriptors": [{
+    "id": "cando-a1-01", "level": "A1", "skill": "understanding",
+    "descriptorTr": "…", "descriptorEn": "…",
+    "reflectionTr": "…", "reflectionEn": "…"
+  }]
+}
+```
+
+Seviye başına **6 ifade**, toplam **36 ifade**; her beceri seviyede bir kez
+geçer. Kullanıcı seçimleri (`notYet` / `developing` / `confident`) yalnızca yerel
+store'da tutulur ve isteğe bağlı yedek dosyasına dahil edilir; **otomatik puan,
+seviye belgesi veya resmî onay üretilmez**. Üretim:
+`node scripts/build_cando_dataset.mjs`.
+
+---
+
 ## Doğrulama Komutu
 
 ```bash
 node scripts/build_and_validate_dataset.mjs
 ```
-Tüm 7 modülü (`vocab`, `grammar`, `speaking`, `reading`, `mistakes`, `writing`, `listening`) A1–C2 bazında tek komutta doğrular ve `data/validation-report.json` çıktısını üretir. Reading için ayrıca `focusWords` değerlerinin vocab üzerinden çözülebilirliğini, `focusGrammar` kimliklerinin grammar veri setinde varlığını ve bir sonraki seviye metninin (`read-<level>-01`) mevcudiyetini denetler; writing/listening kayıtlarında da hedef alanlar ve referanslar aynı kapıda kontrol edilir.
+Tüm 7 modülü (`vocab`, `grammar`, `speaking`, `reading`, `mistakes`, `writing`, `listening`) A1–C2 bazında tek komutta doğrular ve `data/validation-report.json` çıktısını üretir. Reading için ayrıca `focusWords` değerlerinin vocab üzerinden çözülebilirliğini, `focusGrammar` kimliklerinin grammar veri setinde varlığını ve bir sonraki seviye metninin (`read-<level>-01`) mevcudiyetini denetler; writing/listening kayıtlarında da hedef alanlar ve referanslar aynı kapıda kontrol edilir. Tema ve can-do parçaları kendi betiklerinde doğrulanır; birleşik kapı `node scripts/check_all.mjs` tüm üretim ve doğrulama adımlarını sırayla çalıştırır.
 
 ---
 

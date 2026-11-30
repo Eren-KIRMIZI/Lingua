@@ -38,16 +38,22 @@ doğrulayıcılardan geçer:
 | Vocab (P7 phrase turu) | `scripts/content_vocab_p7.mjs` + `scripts/expand_curriculum_vocab_p7.mjs` | 250 phrase |
 | Grammar (P7) | `scripts/content_grammar_p7.mjs` + `scripts/expand_curriculum_p7.mjs` | 12 ders |
 | Speaking (P7) | `scripts/content_speaking_p7.mjs` + `scripts/expand_curriculum_p7.mjs` | 12 modül |
-| Writing | `scripts/content_writing.mjs` + `scripts/build_writing_listening_datasets.mjs` | 24 görev |
-| Listening | `scripts/content_listening.mjs` + `scripts/build_writing_listening_datasets.mjs` | 24 öğe |
+| Writing | `scripts/content_writing.mjs` + `scripts/content_writing_p9.mjs` + `scripts/build_writing_listening_datasets.mjs` | 72 görev |
+| Listening | `scripts/content_listening.mjs` + `scripts/content_listening_p9.mjs` + `scripts/build_writing_listening_datasets.mjs` | 72 öğe |
 | Vocab (P8 C2 QA) | `scripts/content_vocab_p8.mjs` + `scripts/expand_curriculum_vocab_p8.mjs` | 106 C2 kaydı |
+| Grammar (P9 C1/C2) | `scripts/content_grammar_p9_c1.mjs` + `scripts/content_grammar_p9_c2.mjs` + `scripts/expand_curriculum_p9.mjs` | 36 ders |
+| Speaking (P9) | `scripts/content_speaking_p9.mjs` + `scripts/expand_curriculum_p9.mjs` | 18 modül |
+| Themes (P9) | `scripts/content_themes_p9.mjs` + `scripts/build_themes_dataset.mjs` | 24 tema |
+| Can-do (P9) | `scripts/content_cando_p9.mjs` + `scripts/build_cando_dataset.mjs` | 36 ifade |
 
 Üç dengeli turda toplam 750 iki kelimeli özgün phrase (`en-r6-*`, `en-r7-*`,
-`en-r8-*`); P7/P8'de üçüncü taraf tanım/örnek kopyalanmadı. Mevcut grammar/speaking
+`en-r8-*`); P7/P8/P9'da üçüncü taraf tanım/örnek kopyalanmadı. Mevcut grammar/speaking
 derslerinin kural, örnek ve quiz metinleri; mevcut writing/listening görev, soru
 ve transkript metinleri değiştirilmedi; yalnızca yeni dersler, görevler ve
 öğeler eklendi. P8 C2 kayıtları (`en-r9-*`) dahili omurga boşluklarını kapatır ve
-hiçbir müfredat yolunda yer almaz.
+hiçbir müfredat yolunda yer almaz. P9 temaları mevcut ders kimliklerine bağlanan
+editörel yollardır; can-do ifadeleri yalnızca yerel öz değerlendirme içindir,
+otomatik puan üretmez ve resmî CEFR onayı iddiası taşımaz.
 
 ## 2. Yasal sınır
 
@@ -107,5 +113,5 @@ aynı writing/listening üretim betiğiyle üretildi; 583 P0 satırının okunab
 görünümü `scripts/generate_level_review_report.mjs` ile oluşturulur.
 
 `verification: "internal"` ve `license: "Lingua internal original content"`
-değişmedi; son `check_all` çalıştırmasında `unverified: 0` (77 regresyon testi,
+değişmedi; son `check_all` çalıştırmasında `unverified: 0` (78 regresyon testi,
 secret taramasında 0 bulgu).

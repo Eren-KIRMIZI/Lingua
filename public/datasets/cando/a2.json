@@ -1,0 +1,59 @@
+{
+  "level": "A2",
+  "descriptors": [
+    {
+      "id": "cando-a2-01",
+      "level": "A2",
+      "skill": "understanding",
+      "descriptorTr": "Günlük hayatla ilgili kısa konuşmaların ana fikrini anlayabilirim.",
+      "descriptorEn": "I can understand the main point of short conversations about everyday life.",
+      "reflectionTr": "Konuşmanın ne hakkında olduğunu birkaç saniye içinde söyleyebiliyor muyum?",
+      "reflectionEn": "Can I say what the conversation is about within a few seconds?"
+    },
+    {
+      "id": "cando-a2-02",
+      "level": "A2",
+      "skill": "spokenInteraction",
+      "descriptorTr": "Alışverişte veya bir hizmette ihtiyacımı nazikçe ifade edebilirim.",
+      "descriptorEn": "I can state what I need politely in a shop or at a service desk.",
+      "reflectionTr": "İsteğimi kısa ve nazik bir cümleyle söyleyebiliyor muyum?",
+      "reflectionEn": "Can I say what I need in one short, polite sentence?"
+    },
+    {
+      "id": "cando-a2-03",
+      "level": "A2",
+      "skill": "spokenProduction",
+      "descriptorTr": "Geçmişte yaptığım bir şeyi birkaç cümleyle anlatabilirim.",
+      "descriptorEn": "I can tell someone about something I did in the past in a few sentences.",
+      "reflectionTr": "Olayı sırayla ve anlaşılır biçimde anlatabiliyor muyum?",
+      "reflectionEn": "Can I tell the events in a clear order?"
+    },
+    {
+      "id": "cando-a2-04",
+      "level": "A2",
+      "skill": "writing",
+      "descriptorTr": "Kısa bir not veya mesaj yazıp temel bilgileri aktarabilirim.",
+      "descriptorEn": "I can write a short note or message and pass on the basic information.",
+      "reflectionTr": "Notumda kim, ne, ne zaman bilgileri var mı?",
+      "reflectionEn": "Does my note include who, what and when?"
+    },
+    {
+      "id": "cando-a2-05",
+      "level": "A2",
+      "skill": "mediation",
+      "descriptorTr": "Basit bir duyuruyu kendi sözlerimle bir arkadaşıma açıklayabilirim.",
+      "descriptorEn": "I can explain a simple announcement to a friend in my own words.",
+      "reflectionTr": "Aynı bilgiyi farklı bir cümleyle tekrar edebiliyor muyum?",
+      "reflectionEn": "Can I say the same information again in a different sentence?"
+    },
+    {
+      "id": "cando-a2-06",
+      "level": "A2",
+      "skill": "strategies",
+      "descriptorTr": "Yavaş konuşulmasını veya bir kelimenin tekrar edilmesini isteyebilirim.",
+      "descriptorEn": "I can ask someone to speak more slowly or repeat a word.",
+      "reflectionTr": "Yardım istediğimde cümlem nazik ve net mi?",
+      "reflectionEn": "Is my request polite and clear when I ask for help?"
+    }
+  ]
+}

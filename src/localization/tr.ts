@@ -114,6 +114,7 @@ export const tr = {
     fillBlank: 'Cümle Tamamlama', fillBlankDesc: 'Bağlam içinde eksik kelimeyi doldur',
     hard: 'Zor Kelimeler', hardDesc: 'Sık unutulan kelimelere odaklan',
     custom: 'Kendi Çalışmanı Oluştur', customDesc: 'Mod, kelime sayısı, koleksiyon ve CEFR seviyesi seç',
+    canDoShortcut: 'Yeterliliklerim', canDoShortcutDesc: 'A1 – C2 · Kendini değerlendir, otomatik puan yok',
     recentSessions: 'Son Çalışmalar', completed: 'Tamamlandı', great: 'Harika', goodJob: 'İyi iş',
     noSessions: 'Henüz çalışma yok', noSessionsDesc: 'Bir mod seçerek ilk çalışmanı başlat.',
     setup: 'Çalışma Ayarları', mode: 'Mod', wordCount: 'Kelime sayısı', source: 'Kelime kaynağı',
@@ -275,6 +276,7 @@ export const tr = {
     title: 'Konu Haritası', subtitle: 'A1–C2 konu ve beceri haritası',
     intro: 'Müfredattaki konuları seviyeye göre tek ekranda gör. Etiketler Lingua’nın editörsel sınıflandırmasıdır; resmî CEFR konu listesi değildir.',
     cardDesc: 'Seviyeye göre tüm temalar', levelFilter: 'Seviye', empty: 'Bu seviyede konu kaydı yok.', count: 'konu',
+    themes: 'Tema Paketleri', themeCount: 'tema', themeBadge: 'Lingua teması',
     grammar: 'Dilbilgisi', speaking: 'Konuşma', reading: 'Okuma', writing: 'Yazma', listening: 'Dinleme',
   },
   roadmap: {
@@ -300,6 +302,22 @@ export const tr = {
     title: 'Konu Paketi', intro: 'Bu konuya ait tüm modül kayıtları tek ekranda. Lingua özgün içeriği; resmî CEFR konu listesi değildir.',
     allTopics: 'Tüm konular', items: 'kayıt', empty: 'Bu seviyede bu konuya ait kayıt yok.',
     note: 'Yazma ve dinleme bölümleri puan vermez; öz değerlendirme ve anlama içindir.',
+  },
+  themePack: {
+    title: 'Tema Paketi', intro: 'Bu Lingua teması, aynı seviyedeki ilgili dilbilgisi, konuşma, okuma, yazma ve dinleme çalışmalarını bir araya getirir.',
+    items: 'çalışma', empty: 'Bu temada henüz çalışma yok.',
+    note: 'Temalar Lingua editörsel yollarıdır; resmî CEFR konu listesi veya onayı değildir. Bağlantılar mevcut içeriğe yönlendirir.',
+  },
+  canDo: {
+    title: 'Yeterliliklerim', subtitle: 'A1–C2 öz değerlendirme',
+    intro: 'Her ifadeyi kendin değerlendir. Bu bölüm otomatik puan, seviye belgesi veya resmî CEFR onayı vermez.',
+    levelFilter: 'Seviye', progress: '{{n}} / {{total}} işaretlendi', empty: 'Bu seviyede ifade yok.',
+    note: 'Seçimlerin yalnızca bu cihazda saklanır ve yedek dosyana dahil edilir.',
+    skills: {
+      understanding: 'Anlama', spokenInteraction: 'Etkileşim', spokenProduction: 'Sözlü anlatım',
+      writing: 'Yazma', mediation: 'Aracılık', strategies: 'Stratejiler',
+    },
+    statuses: { notYet: 'Henüz değil', developing: 'Gelişiyor', confident: 'Rahatım' },
   },
   placement: {
     title: 'Seviye Belirleme Testi', subtitle: 'Kısa ve uyarlanır test',
